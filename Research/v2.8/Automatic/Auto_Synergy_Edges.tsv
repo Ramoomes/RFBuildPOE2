@@ -1,0 +1,23 @@
+source	gate	target	measured_or_bound	assessment
+Cloak Fire Thorns	eligible melee Attack Hit received	personal global Hit / possible Melancholy	427–467 hit	positive runtime calc; server eligibility only rules
+T7 physical Thorns shield	melee attack hits owner	independent physical hit	2756/hit; drops Life	reject as offense
+Thorns+Heart Poison	normal hit plus proc	independent Poison	147.32 PoB disease active	conditional; no observed periods
+Thorns+Heart Bleed	normal physical hit plus proc	independent Bleed	441.96 PoB active	conditional; duplicate poison and bleed different tags
+Melancholy Emerald	plain Ruby and Sapphire, actual personal Hit	Blind	4s base duration; chance not parsed	client test before using
+Melancholy Sapphire	Ruby and Emerald, actual personal Hit	elemental Exposure	only elemental resistance; do not lower Blackflame chaos	alternative direct Fire, no assumed double dip
+Melancholy Ruby	Emerald and Sapphire, actual personal Hit	Debilitate	defensive, no extra damage	verify personal hit and target scope
+Arctic Armour	30 Spirit, melee Hit, active stage	cold spell Hit; potential Chill without Focus	2361 per Hit	same event class as Cloak; no new ranged coverage
+Wind Dancer	30 Spirit, enemy Hit; martial weapon	Gale Force attack	no wand hit	weapon incompatibility in tested build
+Trail of Caltrops	30 Spirit, Dodge/Travel, enemy steps	attack hazard	wand no useful hit; radius 0.6m	not ordinary movement
+Kaom Mountain Wake	stand to charge, move within 2.4m	pre-Ignite personal Hit	4547 L13/hit	Shield/Cloak preserved, caps lost; v2.2 retest
+Solerai Glare	actual incoming hit, possibly Fireflower after Ignite	Fire spell Hit + Blind	27939/hit 0.726s	only proven externally with Fireflower sequence, not Smith cadence
+Ravenous Swarm	30 Spirit and enemies within reach	minion hits, Poison, optional rare/unique Cull	46.875+76.09 native per minion; Cull not DPS	minion may not be personal source
+Beetle Swarm	boots, 2s passive or corpses	independent minion explosion	native no explosion link	candidate unpriced weak caps
+Serpent Bearer	Quatl's Molt, start and end sprint	independent Necrotic Poison	L10 stores 140 base/s cap660; Nova no payload in PoB	depleted 4836; reject
+Doomgate	eligible Block at threshold	finisher	5% Unique health, not DPS	depleted 8266; reject
+Spirits of Solerai	30 Spirit; valid Fire Spell use	Spiritfire hit	1959.89 per hit; not established from free Radiance or Glare	no assumed autoplay
+Demon Magus	Infernalist-only tree, meta Fire spell	triggers Raging Spirits or Spirits of Solerai	GGG 1.0.0c confirms	cannot transfer ascendancy
+Bloodstalker	Assassin-only tree, cast, Prey death	controlled dagger chain; heal	not start/endgame smith damage	incompatible
+Walking Calamity	talisman, Bear form, Glory from excess Rage and manual cast	temporary meteor fire attacks	not continuous zero-input	not retained with wand + shield
+Trampletoe	Overkill damage on actual kill	on-kill AoE	zero boss DPS absent adds	Ignite-only Overkill not verified
+Cloak+Solerai Shield retained	debuff Blinded by you	anti-ailment on blinded enemies	conditional mitigation	does not turn Blind into permanent cap

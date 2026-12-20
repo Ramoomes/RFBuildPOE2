@@ -1,0 +1,19 @@
+stage,character_level,authored_area,item,base,minimum_item_level,over_area,available_on_an_ordinary_same_area_drop,above_even_plus_two,tree_unchanged,affix_ids_at_minimum,note
+L016,16,15,Ember Track,Iron Greaves,16,1,no,no,yes,MovementVelocity2,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L016,16,15,Kitava Ember Loop,Sapphire Ring,22,7,no,yes,yes,Intelligence3,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L016,16,15,Kitava Ember Signet,Ruby Ring,22,7,no,yes,yes,Intelligence3,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L020,20,17,Kitava Ember Loop,Sapphire Ring,22,5,no,yes,yes,Intelligence3,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L020,20,17,Kitava Ember Signet,Ruby Ring,22,5,no,yes,yes,Intelligence3,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L035,35,32,Kitava Ember Loop,Sapphire Ring,33,1,no,no,yes,FireDamagePercent3,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L035,35,32,Kitava Ember Signet,Ruby Ring,33,1,no,no,yes,FireDamagePercent3,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L040,40,38,Ember Grip,Moulded Mitts,78,40,no,yes,yes,LocalIncreasedArmourAndLife6,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L040,40,38,Kitava Ember Loop,Sapphire Ring,49,11,no,yes,yes,LightningResist5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L040,40,38,Kitava Ember Signet,Ruby Ring,49,11,no,yes,yes,LightningResist5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L045,45,43,Ember Grip,Moulded Mitts,78,35,no,yes,yes,LocalIncreasedArmourAndLife6,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L045,45,43,Kitava Ember Loop,Sapphire Ring,49,6,no,yes,yes,LightningResist5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L045,45,43,Kitava Ember Bulwark,Crucible Tower Shield,48,5,no,yes,yes,FireResist5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L050,50,48,Ember Grip,Moulded Mitts,78,30,no,yes,yes,LocalIncreasedArmourAndLife6,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L050,50,48,Kitava Ember Loop,Sapphire Ring,49,1,no,no,yes,LightningResist5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L052,52,50,Ember Grip,Moulded Mitts,78,28,no,yes,yes,LocalIncreasedArmourAndLife6,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L065,65,61,Kitava Ember Loop,Sapphire Ring,65,4,no,yes,yes,FireDamagePercent5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.
+L065,65,61,Kitava Ember Bulwark,Crucible Tower Shield,68,7,no,yes,yes,ChaosResist5,Stash/trade may supply higher item level if character meets true equip requirements. No quote or drop guarantee.

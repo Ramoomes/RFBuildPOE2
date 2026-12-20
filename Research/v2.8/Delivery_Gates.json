@@ -1,0 +1,33 @@
+{
+  "historical_loadouts": 235,
+  "historical_item_objects": 4229,
+  "published_master_loadouts": 244,
+  "master_item_objects": 4249,
+  "new_master_loadouts": 9,
+  "new_standalone_sidecars": 9,
+  "research_planner_files": 18,
+  "public_additive_planner_files": 4,
+  "rec_xml_byte_exact": 16,
+  "master_sha256": "03e9d8aabf2ecd0eb0c3771ac669010ef0cd3f97fb431c6e32119e8e8bac8053",
+  "master_size": 2689314,
+  "native_exact_selected_profiles": 9,
+  "native_stable_and_dev_matched_codes": true,
+  "default_level": 16,
+  "tested_code_route": "PoB native import controls -> New Build -> save/reopen -> previous L16",
+  "measured_in_live_client": false,
+  "native_scenarios_by_block_nonadditive": {
+    "flammability": 54,
+    "primary_final_pairs": 49,
+    "jewels": 342,
+    "jewels_paired": 45,
+    "defense_distinct": 162,
+    "defense_paired": 44,
+    "auto_paired_skill_rows": 78,
+    "historical_master": 235,
+    "historical_public": 28
+  },
+  "matrix_rows": 3248,
+  "regression_clear": 19,
+  "regression_legality": 15,
+  "regression_jewels": 7
+}

@@ -51,6 +51,7 @@ class Scenario:
     spread_duration: str = 'remaining'
     detour_seconds: float = 1.
     fixed_phase: float | None = None
+    route_margin: float = 5.5
     external_fire_hit_period: float = math.inf
     external_fire_p_add: float = 0.
     flammability_window: float = 8.
@@ -86,10 +87,11 @@ def simulate(b: Build,s: Scenario,seed:int):
     geom=[(0.,0.)]+[(rng.uniform(-s.longitudinal,s.longitudinal),rng.uniform(-s.lateral,s.lateral)) for _ in range(s.count-1)]
     v=s.velocity*b.move_mult
     if v:
-        x0=-max(b.radius,s.longitudinal)-s.longitudinal
+        x0=-s.route_margin-s.longitudinal
         passed=[((x-x0-math.sqrt(max(0.,b.radius*b.radius-y*y)))/v,(x-x0+math.sqrt(max(0.,b.radius*b.radius-y*y)))/v) if abs(y)<b.radius else (math.inf,-math.inf) for x,y in geom]
     else:
         passed=[(0.,s.horizon) if math.hypot(x,y)<b.radius else (math.inf,-math.inf) for x,y in geom]
+    travel_seconds=2*(s.route_margin+s.longitudinal)/v if v else s.horizon
     near=[[j for j,(u,w) in enumerate(geom) if j!=i and math.hypot(x-u,y-w)<=b.spread_radius] for i,(x,y) in enumerate(geom)]
     p=k_chance(b,s)
     added_by_pulses=[[] for _ in geom]
@@ -101,16 +103,22 @@ def simulate(b: Build,s: Scenario,seed:int):
     if b.spread_radius>0:
         for i in range(1,math.ceil(s.horizon/b.spread_period)):
             events[i*b.spread_period].add('spread')
+    if s.despair_on:
+        for a,z in passed:
+            for edge in (a,z):
+                if 0<edge<s.horizon: events[edge].add('aura_edge')
     if s.wither_cap:
-        for i in range(1,s.wither_cap+1):
-            if i*s.wither_interval<s.horizon: events[i*s.wither_interval].add('wither')
+        for i in range(1,math.ceil(s.horizon/s.wither_interval)):
+            events[i*s.wither_interval].add('wither')
     events[s.horizon].add('end')
     hp=[s.hp]*s.count; active=[[] for _ in hp]
     first=[math.inf]*s.count; killed=[math.inf]*s.count
-    damage=0.; states=sorted(events); t0=0.; wither=0; blinded_apps=0; direct_apps=0; spreads=0
+    damage=0.; states=sorted(events); t0=0.; wither=[0]*s.count; blinded_apps=0; direct_apps=0; spreads=0
     chosen_res=s.chaos_res if b.dmg_type=='chaos' else s.fire_res
-    if s.despair_on and b.dmg_type=='chaos': chosen_res-=b.despair
-    resistance=max(0.,1-chosen_res)/(1-b.reference_res)
+    def resistance(j,t):
+        # Uses Radiance radius as a sensitivity placeholder for the curse reach.
+        curse=s.despair_on and b.dmg_type=='chaos' and passed[j][0]<=t<passed[j][1]
+        return max(0.,1-chosen_res+(b.despair if curse else 0.))/(1-b.reference_res)
     def add(j,t,dps,dur,kind):
         nonlocal blinded_apps,direct_apps,spreads
         if hp[j]<=0 or dur<=0 or (s.rule=='expiry' and active[j]): return
@@ -123,9 +131,9 @@ def simulate(b: Build,s: Scenario,seed:int):
         if kind=='blind': direct_apps+=1; blinded_apps+=1
         if kind=='spread': spreads+=1
     for t in states:
-        rate_multiplier=resistance*(1+wither*b.wither_per_stack)
         for j, stack in enumerate(active):
             if hp[j]<=0 or not stack: continue
+            rate_multiplier=resistance(j,t0)*(1+wither[j]*b.wither_per_stack)
             lo=t0
             for hi in sorted({t}|{e for _,e,_ in stack if t0<e<t}):
                 dps=max((r for r,e,_ in stack if e>lo),default=0.)*rate_multiplier
@@ -139,7 +147,10 @@ def simulate(b: Build,s: Scenario,seed:int):
             active[j]=[(r,e,d) for r,e,d in stack if e>t and hp[j]>0]
         t0=t
         ev=events[t]
-        if 'wither' in ev: wither+=1
+        if 'wither' in ev:
+            for j,(a,z) in enumerate(passed):
+                if a<=t<z and hp[j]>0: wither[j]=min(s.wither_cap,wither[j]+1)
+                elif not active[j]: wither[j]=0
         if 'pulse' in ev:
             # Draw for all enemies, even out of range, to keep common-random comparisons.
             for j,(a,z) in enumerate(passed):
@@ -186,7 +197,8 @@ def simulate(b: Build,s: Scenario,seed:int):
         centre_kill=killed[0],centre_first=first[0],avg_dps=damage/s.horizon,
         not_applied=sum(not math.isfinite(x) for x in first),backtrack_penalty=penalty,
         applied_blind=blinded_apps,direct_apps=direct_apps,spreads=spreads,
-        kill_rate_penalized=(s.count-survivors)/(s.horizon+penalty))
+        travel_seconds=travel_seconds,kill_rate_penalized=(s.count-survivors)/(s.horizon+penalty),
+        kills_per_route_s=(s.count-survivors)/(travel_seconds+penalty))
 
 def measure(b,s,runs):
     obs=[simulate(b,s,i) for i in range(runs)]
@@ -198,16 +210,18 @@ def measure(b,s,runs):
         if k=='kill_fraction': row['kill_fraction_mcse']=statistics.stdev(finite)/math.sqrt(runs) if runs>1 else 0.
     return row
 
-def load_baseline(path):
+def load_baseline(path, include_all=False, movement=None):
     import json
     chosen={'F00','J_bal_fast_1_4_0','J_bal_fast_1_7_0','Width27','J_deep_fast_1_4_0','TX_fast_fast','TX_long_long','G000_reactive_short','G005_reactive_long'}
     with open(path) as f:
         for r in csv.DictReader(f):
-            if r['id'] not in chosen: continue
+            if not include_all and r['id'] not in chosen: continue
             m=json.loads(r.get('mechanics') or '{}').get('blind',{})
+            move=(movement or {}).get(r['id'],float(r.get('move') or 1.269)/1.269)
+            element=r.get('dmg_type') or 'chaos'
             # Rates are already mitigation-adjusted via the same v2.7 reference enemy.
             # Zero event resistance in examples means no delta to that reference.
-            yield Build(r['id'],float(r['Light_active']),float(r['duration']),float(r['radius']),
+            yield Build(r['id'],float(r['Light_active']),float(r['duration']),float(r['radius']),move_mult=move,dmg_type=element,
                     blind_rate=m.get('external_light'),blind_duration=m.get('duration'),reference_res=0.)
 
 def scenarios():
@@ -233,10 +247,17 @@ def scenarios():
         yield replace(root,name='threshold_'+str(damage_ratio),p_model='threshold-linear',fire_roll=damage_ratio)
 
 def main():
-    ap=argparse.ArgumentParser(description=__doc__); ap.add_argument('profiles');ap.add_argument('output');ap.add_argument('--runs',type=int,default=128)
+    ap=argparse.ArgumentParser(description=__doc__); ap.add_argument('profiles');ap.add_argument('output');ap.add_argument('--runs',type=int,default=128);ap.add_argument('--all',action='store_true');ap.add_argument('--movement-native-log',action='append',default=[])
     args=ap.parse_args()
     if args.runs<2: ap.error('need at least 2 repetitions')
-    builds=list(load_baseline(args.profiles))
+    import json
+    move_profiles={}
+    for path in args.movement_native_log:
+        with open(path) as f:
+            for line in f:
+                if line.startswith('REOPEN24\t'):
+                    r=json.loads(line.split('\t',1)[1]);move_profiles[r['id']]=r['move']/1.269
+    builds=list(load_baseline(args.profiles,args.all,move_profiles))
     with open(args.output,'w',newline='') as f:
         w=None
         for b in builds:

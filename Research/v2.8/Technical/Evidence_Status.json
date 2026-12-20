@@ -1,0 +1,24 @@
+{
+  "measurements_by_log": {
+    "defence_stable.log": 40,
+    "dev_refined.log": 53,
+    "extra_dev_0.log": 5,
+    "extra_dev_10.log": 2,
+    "extra_stable_0.log": 5,
+    "extra_stable_10.log": 2,
+    "final_dev.log": 42,
+    "final_stable.log": 42,
+    "polish_dev_0.log": 38,
+    "polish_dev_10.log": 4,
+    "polish_stable_0.log": 38,
+    "polish_stable_10.log": 4,
+    "rune_stable.log": 14,
+    "stable.log": 123
+  },
+  "final_native_rows": 49,
+  "engine_matched_exact": 49,
+  "XML_files": 12,
+  "real_client_runs": 0,
+  "market_purchases": 0,
+  "separate_paid_services": false
+}

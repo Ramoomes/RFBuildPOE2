@@ -19,6 +19,6 @@ test_zero_chance (test_clear_efficiency.Clear.test_zero_chance) ... ok
 test_zero_radius (test_clear_efficiency.Clear.test_zero_radius) ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.005s
+Ran 19 tests in 0.006s
 
 OK

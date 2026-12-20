@@ -1,0 +1,363 @@
+stage,skill_en,skill_type,parent_skill,slot_order,min_Uncut_Skill_Gem,min_Uncut_Spirit_Gem,Uncut_Support_level,suggested_gem_level,effective_native_level,min_character_level_for_suggested_level,gem_min_Str,gem_min_Dex,gem_min_Int,global_support_budget_increment,additional_spirit,area_drop_gate,verified_compatibility,obtain_replace_or_using_note
+L001,Rolling Slam,Skill,,,1,,,1,1,0,0,0,0,0,0,1,True,Primary starter until the Radiant Grief swap.
+L006,Rolling Slam,Skill,,,1,,,2,2,3,0,0,0,0,0,4,True,Primary starter until the Radiant Grief swap.
+L006,Brutality I,Support,Rolling Slam,1,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L006,Rage I,Support,Rolling Slam,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L006,Boneshatter,Skill,,,1,,,2,2,3,0,0,0,0,0,4,True,Only when the target is primed for Heavy Stun; do not spam.
+L006,Brutality I,Support,Boneshatter,1,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L010,Rolling Slam,Skill,,,1,,,3,3,6,9,0,0,0,0,7,True,Primary starter until the Radiant Grief swap.
+L010,Brutality I,Support,Rolling Slam,1,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L010,Rage I,Support,Rolling Slam,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L010,Boneshatter,Skill,,,1,,,3,3,6,9,0,0,0,0,7,True,Only when the target is primed for Heavy Stun; do not spam.
+L010,Brutality I,Support,Boneshatter,1,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L016,Radiance,Item,,,,,,,5,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L016,Ignite I,Support,Radiance,1,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L016,Eternal Flame I,Support,Radiance,2,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L016,Ember Fusillade,Skill,,,5,,,5,5,14,0,0,12,0,0,15,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L016,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L016,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L016,Frost Bomb,Skill,,,1,,,3,3,6,0,0,9,0,0,7,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L016,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L016,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L016,Solar Orb,Item,,,,,,,5,,0,0,12,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L016,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L016,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L020,Radiance,Item,,,,,,,6,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L020,Ignite I,Support,Radiance,1,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L020,Eternal Flame I,Support,Radiance,2,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L020,Ember Fusillade,Skill,,,5,,,5,5,14,0,0,12,0,0,15,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L020,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L020,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L020,Frost Bomb,Skill,,,1,,,3,3,6,0,0,9,0,0,7,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L020,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L020,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L020,Orb of Storms,Skill,,,5,,,5,5,14,0,0,12,0,0,15,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L020,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L020,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L020,Solar Orb,Item,,,,,,,6,,0,0,14,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L020,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L020,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L025,Radiance,Item,,,,,,,7,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L025,Ignite I,Support,Radiance,1,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L025,Eternal Flame I,Support,Radiance,2,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L025,Ember Fusillade,Skill,,,5,,,5,5,14,0,0,12,0,0,15,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L025,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L025,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L025,Frost Bomb,Skill,,,1,,,3,3,6,0,0,9,0,0,7,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L025,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L025,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L025,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L025,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L025,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L025,Solar Orb,Item,,,,,,,7,,0,0,16,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L025,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L025,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L026,Radiance,Item,,,,,,,8,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L026,Ignite I,Support,Radiance,1,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L026,Eternal Flame I,Support,Radiance,2,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L026,Ember Fusillade,Skill,,,5,,,5,5,14,0,0,12,0,0,15,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L026,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L026,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L026,Frost Bomb,Skill,,,1,,,3,3,6,0,0,9,0,0,7,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L026,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L026,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L026,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L026,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L026,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L026,Solar Orb,Item,,,,,,,8,,0,0,18,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L026,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L026,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L030,Radiance,Item,,,,,,,8,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L030,Ignite I,Support,Radiance,1,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L030,Eternal Flame I,Support,Radiance,2,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L030,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,16,0,0,23,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L030,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L030,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L030,Frost Bomb,Skill,,,1,,,5,5,14,0,0,12,0,0,15,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L030,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L030,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L030,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L030,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L030,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L030,Solar Orb,Item,,,,,,,8,,0,0,18,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L030,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L030,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L030,Time of Need,Spirit,,,,8,,8,8,26,14,0,8,0,30,27,True,"Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent."
+L035,Radiance,Item,,,,,,,9,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L035,Ignite I,Support,Radiance,1,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L035,Eternal Flame I,Support,Radiance,2,,,1,1,1,0,,,,+5 STR,0,4,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame II"
+L035,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,16,0,0,23,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L035,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L035,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L035,Frost Bomb,Skill,,,1,,,5,5,14,0,0,12,0,0,15,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L035,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L035,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L035,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L035,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L035,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L035,Solar Orb,Item,,,,,,,9,,0,0,19,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L035,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L035,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L035,Time of Need,Spirit,,,,8,,8,8,26,14,0,8,0,30,27,True,"Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent."
+L040,Radiance,Item,,,,,,,10,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L040,Ignite II,Support,Radiance,1,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame III"
+L040,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame III"
+L040,Searing Flame II,Support,Radiance,3,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame III"
+L040,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,16,0,0,23,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L040,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L040,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L040,Frost Bomb,Skill,,,1,,,5,5,14,0,0,12,0,0,15,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L040,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L040,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L040,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L040,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L040,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L040,Solar Orb,Item,,,,,,,10,,0,0,21,0,0,,True,Item skill; cast only for slow targets; standalone hits are separate from Radiance.
+L040,Magnified Area I,Support,Solar Orb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L040,Efficiency I,Support,Solar Orb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L040,Time of Need,Spirit,,,,8,,8,8,26,14,0,8,0,30,27,True,"Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent."
+L045,Radiance,Item,,,,,,,11,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L045,Ignite II,Support,Radiance,1,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame III"
+L045,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame III"
+L045,Searing Flame II,Support,Radiance,3,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite II, Eternal Flame II, Searing Flame III"
+L045,Ember Fusillade,Skill,,,5,,,8,8,26,0,0,18,0,0,27,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L045,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L045,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L045,Frost Bomb,Skill,,,1,,,5,5,14,0,0,12,0,0,15,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L045,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L045,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L045,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L045,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L045,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L045,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L045,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L045,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L045,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L045,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L045,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L050,Radiance,Item,,,,,,,12,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L050,Ignite II,Support,Radiance,1,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III"
+L050,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III"
+L050,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III"
+L050,Ember Fusillade,Skill,,,5,,,8,8,26,0,0,18,0,0,27,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L050,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L050,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L050,Frost Bomb,Skill,,,1,,,5,5,14,0,0,12,0,0,15,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L050,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L050,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L050,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L050,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L050,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L050,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L050,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L050,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L050,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L050,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L050,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L052,Radiance,Item,,,,,,,13,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L052,Ignite II,Support,Radiance,1,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III"
+L052,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III"
+L052,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III"
+L052,Ember Fusillade,Skill,,,5,,,8,8,26,0,0,18,0,0,27,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L052,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L052,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L052,Frost Bomb,Skill,,,1,,,5,5,14,0,0,12,0,0,15,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L052,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L052,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L052,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L052,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L052,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L052,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L052,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L052,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L052,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L052,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L052,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L060,Radiance,Item,,,,,,,16,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L060,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III, Magnified Area II"
+L060,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III, Magnified Area II"
+L060,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,"Order shown; subsequent layout: Ignite III, Eternal Flame II, Searing Flame III, Magnified Area II"
+L060,Ember Fusillade,Skill,,,5,,,10,12,36,0,0,21,0,0,37,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L060,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L060,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L060,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L060,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L060,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L060,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L060,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L060,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L060,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L060,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L060,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L060,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L060,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L060,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L065,Radiance,Item,,,,,,,17,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L065,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L065,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L065,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L065,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L065,Ember Fusillade,Skill,,,5,,,10,12,36,0,0,21,0,0,37,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L065,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L065,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L065,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L065,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L065,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L065,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L065,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L065,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L065,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L065,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L065,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L065,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L065,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L065,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L070,Radiance,Item,,,,,,,18,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L070,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L070,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L070,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L070,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L070,Ember Fusillade,Skill,,,5,,,10,12,36,0,0,21,0,0,37,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L070,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L070,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L070,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L070,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L070,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L070,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L070,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L070,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L070,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L070,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L070,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L070,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L070,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L070,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L075,Radiance,Item,,,,,,,19,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L075,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L075,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L075,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L075,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L075,Ember Fusillade,Skill,,,5,,,11,13,41,0,0,23,0,0,42,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L075,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L075,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L075,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L075,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L075,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L075,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L075,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L075,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L075,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L075,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L075,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L075,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L075,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L075,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L080,Radiance,Item,,,,,,,20,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L080,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L080,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L080,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L080,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L080,Ember Fusillade,Skill,,,5,,,11,13,41,0,0,23,0,0,42,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L080,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L080,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L080,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L080,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L080,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L080,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L080,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L080,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L080,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L080,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L080,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L080,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L080,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L080,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L085,Radiance,Item,,,,,,,21,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L085,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L085,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L085,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L085,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L085,Ember Fusillade,Skill,,,5,,,11,13,41,0,0,23,0,0,42,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L085,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L085,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L085,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L085,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L085,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L085,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L085,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L085,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L085,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L085,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L085,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L085,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L085,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L085,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L090,Radiance,Item,,,,,,,21,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L090,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L090,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L090,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L090,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L090,Ember Fusillade,Skill,,,5,,,11,13,41,0,0,23,0,0,42,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L090,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L090,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L090,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L090,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L090,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L090,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L090,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L090,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L090,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L090,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L090,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L090,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L090,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L090,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L090,Flameblast,Skill,,,13,,,13,15,52,0,0,26,0,0,53,True,"Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins."
+L090,Controlled Destruction,Support,Flameblast,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L090,Elemental Focus,Support,Flameblast,2,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L095,Radiance,Item,,,,,,,21,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L095,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L095,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L095,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L095,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L095,Ember Fusillade,Skill,,,5,,,11,13,41,0,0,23,0,0,42,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L095,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L095,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L095,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L095,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L095,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L095,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L095,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L095,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L095,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L095,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L095,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L095,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L095,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L095,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L095,Flameblast,Skill,,,13,,,13,15,52,0,0,26,0,0,53,True,"Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins."
+L095,Controlled Destruction,Support,Flameblast,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L095,Elemental Focus,Support,Flameblast,2,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L100,Radiance,Item,,,,,,,21,,0,0,0,0,0,,True,Helmet; walk across pack edges; circle back if not ignited.
+L100,Ignite III,Support,Radiance,1,,,5,1,1,0,,,,+5 STR,0,55,True,Highest recommended; no mandatory replacement
+L100,Eternal Flame II,Support,Radiance,2,,,3,1,1,0,,,,+5 STR,0,33,True,Highest recommended; no mandatory replacement
+L100,Searing Flame III,Support,Radiance,3,,,4,1,1,0,,,,+5 STR,0,45,True,Highest recommended; no mandatory replacement
+L100,Magnified Area II,Support,Radiance,4,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement
+L100,Ember Fusillade,Skill,,,5,,,11,13,41,0,0,23,0,0,42,True,"Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+L100,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L100,Rapid Casting I,Support,Ember Fusillade,2,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L100,Frost Bomb,Skill,,,1,,,7,7,22,0,0,16,0,0,23,True,Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.
+L100,Magnified Area I,Support,Frost Bomb,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L100,Efficiency I,Support,Frost Bomb,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L100,Orb of Storms,Skill,,,5,,,6,6,18,0,0,14,0,0,19,True,Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.
+L100,Magnified Area I,Support,Orb of Storms,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L100,Efficiency I,Support,Orb of Storms,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L100,Withering Presence,Spirit,,,,4,,7,7,22,0,0,16,0,30,23,True,"Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+L100,Vitality I,Support,Withering Presence,1,,,1,1,1,0,,,,+5 STR,20,4,True,Highest recommended; no mandatory replacement
+L100,Clarity I,Support,Withering Presence,2,,,1,1,1,0,,,,+5 INT,10,4,True,Highest recommended; no mandatory replacement
+L100,Despair,Skill,,,9,,,9,9,31,0,0,19,0,0,32,True,Manual boss curse when using Blackflame; not assumed permanently active.
+L100,Magnified Area I,Support,Despair,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L100,Efficiency I,Support,Despair,2,,,1,1,1,0,,,,+5 STR,0,4,True,Highest recommended; no mandatory replacement
+L100,Flameblast,Skill,,,13,,,13,15,52,0,0,26,0,0,53,True,"Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins."
+L100,Controlled Destruction,Support,Flameblast,1,,,1,1,1,0,,,,+5 INT,0,4,True,Highest recommended; no mandatory replacement
+L100,Elemental Focus,Support,Flameblast,2,,,3,1,1,0,,,,+5 INT,0,33,True,Highest recommended; no mandatory replacement

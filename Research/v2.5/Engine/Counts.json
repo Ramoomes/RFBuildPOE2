@@ -1,0 +1,12 @@
+{
+  "generated_inputs": 733,
+  "native_completed": 733,
+  "unique_exact": 723,
+  "new_exact": 711,
+  "new_pass_filtered": 534,
+  "new_pass_full_caps": 387,
+  "pareto_full_cap": 93,
+  "paired_reopens": 38,
+  "pressure_rows": 560,
+  "automation_selections": 173
+}

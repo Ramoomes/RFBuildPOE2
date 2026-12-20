@@ -1,0 +1,174 @@
+case,selected_skill,skill_level,clicked_minion_index,minion_skill,direct_avg,poison,ignite,native_cycle_raw,net_spirit,attribute_pairs,native_RF,light_RF,caps,supports
+D018_Beetle_0,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,41,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Beetle_0,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+D018_Beetle_0,BeetleSwarmPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Beetle_0,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Beetle_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Beetle_0,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Beetle_1,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,41,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Beetle_1,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+D018_Beetle_1,BeetleSwarmPlayer,21,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Cooldown Recovery II; Minion Mastery
+D018_Beetle_1,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Beetle_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Beetle_1,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Blood_0,RadiancePlayer,28,,,69837.87,0,320566.79880122,0,11,"[[273, 80], [77, 55], [122, 114]]",406460.933424,481487.190912,87/87/87/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Blood_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,Vitality II
+D018_Blood_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+D018_Blood_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+D018_Blood_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+D018_Blood_0,ThornsPlayer,1,,,455.84,0,191.35077523559,455.84,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+D018_Corpse_0,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,11,"[[284, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Corpse_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[284, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+D018_Corpse_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[284, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Corpse_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[284, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Corpse_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[284, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Corpse_0,CorpsewadeCorpseCloudPlayer,27,,,0,7063.20612,0,0,11,"[[284, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Corpse_0,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,11,"[[284, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_0,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,41,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Flame_0,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+D018_Flame_0,FlamewalkerPlayer,27,,,64069.94,0,138360.01264289,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_0,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_0,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_1,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,41,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Flame_1,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+D018_Flame_1,FlamewalkerPlayer,28,,,74386.65,0,363685.98988693,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Flame_1,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Flame_1,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Frost_0,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,-2,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Frost_0,TimeOfNeedPlayer,14,,,0,0,0,0,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,Vitality II
+D018_Frost_0,SummonSkeletalFrostMagesPlayer,11,,FrostBoltSkeletonMageMinion,50.7825,0,0,40.626,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_0,SummonSkeletalFrostMagesPlayer,11,1,FrostBoltSkeletonMageMinion,50.7825,0,0,40.626,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_0,SummonSkeletalFrostMagesPlayer,11,2,IceArmourSkeletonMageMinion,0,0,0,0,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_0,ManifestWeaponPlayer,20,,,0,0,0,0,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_0,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,-2,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_1,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,70,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Frost_1,SummonSkeletalFrostMagesPlayer,14,,FrostBoltSkeletonMageMinion,76.59,0,0,61.272,70,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_1,SummonSkeletalFrostMagesPlayer,14,1,FrostBoltSkeletonMageMinion,76.59,0,0,61.272,70,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_1,SummonSkeletalFrostMagesPlayer,14,2,IceArmourSkeletonMageMinion,0,0,0,0,70,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_1,ManifestWeaponPlayer,20,,,0,0,0,0,70,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,70,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Frost_1,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,70,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Kaom_0,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,11,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Kaom_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+D018_Kaom_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Kaom_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Kaom_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Kaom_0,TriggeredMountainsWakePlayer,20,,,21046.161862948,0,63942.014832987,21046.161862948,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Kaom_0,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+D018_Storm_0,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,-1,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Storm_0,TimeOfNeedPlayer,14,,,0,0,0,0,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,Vitality II
+D018_Storm_0,SummonSkeletalStormMagesPlayer,11,,ArcSkeletonMageMinion,60.7675,0,0,48.614,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_0,SummonSkeletalStormMagesPlayer,11,1,ArcSkeletonMageMinion,60.7675,0,0,48.614,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_0,SummonSkeletalStormMagesPlayer,11,2,DeathStormSkeletonStormMageMinion,494.45,0,0,98.574561403509,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_0,ManifestWeaponPlayer,20,,,0,0,0,0,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_0,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,-1,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_1,RadiancePlayer,28,,,71523.22,0,336225.52969215,0,71,"[[273, 107], [77, 55], [122, 114]]",416269.779744,493106.595072,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+D018_Storm_1,SummonSkeletalStormMagesPlayer,14,,ArcSkeletonMageMinion,94.5575,0,0,75.646,71,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_1,SummonSkeletalStormMagesPlayer,14,1,ArcSkeletonMageMinion,94.5575,0,0,75.646,71,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_1,SummonSkeletalStormMagesPlayer,14,2,DeathStormSkeletonStormMageMinion,782.1,0,0,155.92105263158,71,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_1,ManifestWeaponPlayer,20,,,0,0,0,0,71,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,71,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+D018_Storm_1,ThornsPlayer,1,,,466.94,0,200.78326872834,466.94,71,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/75,
+F013_Beetle_0,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,41,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Beetle_0,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Vitality II
+F013_Beetle_0,BeetleSwarmPlayer,20,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Beetle_0,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Beetle_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Beetle_0,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Beetle_1,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,41,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Beetle_1,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Vitality II
+F013_Beetle_1,BeetleSwarmPlayer,21,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Cooldown Recovery II; Minion Mastery
+F013_Beetle_1,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Beetle_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Beetle_1,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Blood_0,RadiancePlayer,28,,,58158.08,0,147647.58399623,0,11,"[[305, 80], [77, 25], [125, 114]]",224805.814272,278359.031808,87/87/87/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Blood_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[305, 80], [77, 25], [125, 114]]",,,87/87/87/75,Vitality II
+F013_Blood_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[305, 80], [77, 25], [125, 114]]",,,87/87/87/75,
+F013_Blood_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[305, 80], [77, 25], [125, 114]]",,,87/87/87/75,
+F013_Blood_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[305, 80], [77, 25], [125, 114]]",,,87/87/87/75,
+F013_Blood_0,ThornsPlayer,1,,,379.25,0,81.164650766265,379.25,11,"[[305, 80], [77, 25], [125, 114]]",,,87/87/87/75,
+F013_Corpse_0,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,11,"[[315, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Corpse_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[315, 107], [77, 25], [125, 114]]",,,90/90/90/72,Vitality II
+F013_Corpse_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[315, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Corpse_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[315, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Corpse_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[315, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Corpse_0,CorpsewadeCorpseCloudPlayer,27,,,0,4037.7688,0,0,11,"[[315, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Corpse_0,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,11,"[[315, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_0,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,41,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Flame_0,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Vitality II
+F013_Flame_0,FlamewalkerPlayer,27,,,53607.45,0,64331.238256401,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_0,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_0,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_1,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,41,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Flame_1,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Vitality II
+F013_Flame_1,FlamewalkerPlayer,28,,,62239.55,0,169098.24949223,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Flame_1,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Flame_1,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,41,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Frost_0,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,-2,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Frost_0,TimeOfNeedPlayer,14,,,0,0,0,0,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,Vitality II
+F013_Frost_0,SummonSkeletalFrostMagesPlayer,11,,FrostBoltSkeletonMageMinion,50.7825,0,0,40.626,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_0,SummonSkeletalFrostMagesPlayer,11,1,FrostBoltSkeletonMageMinion,50.7825,0,0,40.626,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_0,SummonSkeletalFrostMagesPlayer,11,2,IceArmourSkeletonMageMinion,0,0,0,0,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_0,ManifestWeaponPlayer,20,,,0,0,0,0,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_0,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,-2,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_1,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,70,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Frost_1,SummonSkeletalFrostMagesPlayer,14,,FrostBoltSkeletonMageMinion,76.59,0,0,61.272,70,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_1,SummonSkeletalFrostMagesPlayer,14,1,FrostBoltSkeletonMageMinion,76.59,0,0,61.272,70,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_1,SummonSkeletalFrostMagesPlayer,14,2,IceArmourSkeletonMageMinion,0,0,0,0,70,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_1,ManifestWeaponPlayer,20,,,0,0,0,0,70,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,70,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Frost_1,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,70,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Kaom_0,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,11,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Kaom_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,Vitality II
+F013_Kaom_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Kaom_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Kaom_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Kaom_0,TriggeredMountainsWakePlayer,20,,,18614.148162948,0,36120.919556123,19544.855571096,11,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Kaom_0,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,11,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/72,
+F013_Storm_0,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,-1,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Storm_0,TimeOfNeedPlayer,14,,,0,0,0,0,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,Vitality II
+F013_Storm_0,SummonSkeletalStormMagesPlayer,11,,ArcSkeletonMageMinion,60.7675,0,0,48.614,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_0,SummonSkeletalStormMagesPlayer,11,1,ArcSkeletonMageMinion,60.7675,0,0,48.614,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_0,SummonSkeletalStormMagesPlayer,11,2,DeathStormSkeletonStormMageMinion,494.45,0,0,98.574561403509,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_0,ManifestWeaponPlayer,20,,,0,0,0,0,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_0,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,-1,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_1,RadiancePlayer,28,,,59843.43,0,156328.86659656,0,71,"[[305, 107], [77, 25], [125, 114]]",231320.411712,286425.535968,90/90/90/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+F013_Storm_1,SummonSkeletalStormMagesPlayer,14,,ArcSkeletonMageMinion,94.5575,0,0,75.646,71,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_1,SummonSkeletalStormMagesPlayer,14,1,ArcSkeletonMageMinion,94.5575,0,0,75.646,71,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_1,SummonSkeletalStormMagesPlayer,14,2,DeathStormSkeletonStormMageMinion,782.1,0,0,155.92105263158,71,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_1,ManifestWeaponPlayer,20,,,0,0,0,0,71,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,71,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+F013_Storm_1,ThornsPlayer,1,,,390.72,0,86.148363114232,390.72,71,"[[305, 107], [77, 25], [125, 114]]",,,90/90/90/75,
+I011_Beetle_0,RadiancePlayer,28,,,70319.61,0,325004.5766546,0,41,"[[273, 107], [77, 55], [122, 114]]",409264.691472,484808.478336,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+I011_Beetle_0,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+I011_Beetle_0,BeetleSwarmPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Beetle_0,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Beetle_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Beetle_0,ThornsPlayer,1,,,459.17,0,194.15669621485,459.17,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Beetle_1,RadiancePlayer,28,,,70319.61,0,325004.5766546,0,41,"[[273, 107], [77, 55], [122, 114]]",409264.691472,484808.478336,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+I011_Beetle_1,TimeOfNeedPlayer,14,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+I011_Beetle_1,BeetleSwarmPlayer,21,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Cooldown Recovery II; Minion Mastery
+I011_Beetle_1,ManifestWeaponPlayer,20,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Beetle_1,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Beetle_1,ThornsPlayer,1,,,459.17,0,194.15669621485,459.17,41,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Blood_0,RadiancePlayer,28,,,69837.87,0,320566.79880122,0,11,"[[273, 80], [77, 55], [122, 114]]",406460.933424,481487.190912,87/87/87/75,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+I011_Blood_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,Vitality II
+I011_Blood_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+I011_Blood_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+I011_Blood_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+I011_Blood_0,ThornsPlayer,1,,,455.84,0,191.35077523559,455.84,11,"[[273, 80], [77, 55], [122, 114]]",,,87/87/87/75,
+I011_Kaom_0,RadiancePlayer,28,,,70319.61,0,325004.5766546,0,11,"[[273, 107], [77, 55], [122, 114]]",409264.691472,484808.478336,90/90/90/72,Scouring Flame; Eternal Flame II; Magnified Area II; Swift Affliction II; Fire Mastery
+I011_Kaom_0,TimeOfNeedPlayer,14,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,Vitality II
+I011_Kaom_0,WitheringPresencePlayer,13,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Kaom_0,ManifestWeaponPlayer,20,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Kaom_0,MetaCastFireSpellOnHitPlayer,27,,,0,0,0,0,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Kaom_0,TriggeredMountainsWakePlayer,20,,,20665.482576337,0,62997.444535605,20665.482576337,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,
+I011_Kaom_0,ThornsPlayer,1,,,459.17,0,194.15669621485,459.17,11,"[[273, 107], [77, 55], [122, 114]]",,,90/90/90/72,

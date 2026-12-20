@@ -1,0 +1,18 @@
+{
+  "supports": 657,
+  "subjects": 26,
+  "native_stable": 234,
+  "native_dev": 78,
+  "static_compatibility_pairs": 17082,
+  "wiki_entries_crosschecked": 632,
+  "classification": {
+    "mechanic_unknown": 439,
+    "confirmed_compatible": 28,
+    "confirmed_incompatible": 166,
+    "possible_pob_error": 3,
+    "requires_game_test": 3,
+    "conditionally_compatible": 18
+  },
+  "mechanics_family_comparisons": 470,
+  "stable_dev_exact_extraction": 657
+}

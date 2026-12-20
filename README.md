@@ -2,6 +2,11 @@
 
 Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем автоматическую зачистку, длительность поджога и защиту раздельно. Историческая REC v1.3 не изменена.
 
+## v2.5 · механики, экономика и устойчивая защита
+- [Публичная прогрессия RU](Public/README_RU.md) · [Public EN](Public/README_EN.md) · [таблица навыков](Public/Skills.csv) · [Build Planner](Public/Planner/) · [итоги исследования](Research/v2.5/REPORT.md).
+- M000 сохраняет 493 107 Light-model active D018 и повышает EHP 51 487 → 56 381, а depleted Phys 8 734 → 10 125. M004: 353 337 / 61 261 / 11 297 depleted. Это PoB и модель, не живой тест. K115 1 776 979 при 2,4 м без второго Fireflower; K117 выше только при гипотетическом полном +6/+1.
+- [Registry](Research/v2.5/Registry/REPORT_RU.md), [Fire/Chaos и Wither](Research/v2.5/Scenarios/MECHANICAL_CORRECTIONS.md), [цены](Research/v2.5/Economy/MARKET_RU.md). Полный исследовательский PoB на 211 Loadouts, персональный маршрут и развёрнутая история поставлены приватно одним ZIP.
+
 ## v2.4 · Public Edition
 - [Старт, кампания и карты (RU)](Public/README_RU.md) · [Public guide (EN)](Public/README_EN.md) · [уровни и переходы](Public/Progression.md) · [Build Planner](Public/Planner/) · [постоянные бонусы](Public/Campaign_Bonuses.md).
 - [Исследовательский отчёт](Research/v2.4/REPORT.md) · [кандидаты A–O](Research/v2.4/Finalist_Categories.md) · [защита и серии](Research/v2.4/Defence_Pressure.csv) · [смета](Research/v2.4/Economy/MARKET_RU.md). D018 для баланса, E053 для ширины, F013 для физического порога. Технический E019 не является публичной рекомендацией для карт.

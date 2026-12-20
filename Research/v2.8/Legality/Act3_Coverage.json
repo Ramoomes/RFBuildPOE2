@@ -1,0 +1,38 @@
+{
+  "catalogued_affix_records": 4259,
+  "catalogued_unique_pairs": 507,
+  "summaries": [
+    {
+      "file": "Act3_TimeOfNeed_L35.xml",
+      "sha256": "78d607cf11f746ba74331a8a2bf0bcbfaf1edd30f00f7f035c31b07003d901b9",
+      "items": {
+        "PASS": 12
+      },
+      "unique_raws": 12,
+      "native_items": 12,
+      "native_builds": 1,
+      "loadouts": {
+        "PASS": 1
+      }
+    },
+    {
+      "file": "Act3_TimeOfNeed_Withering_L40.xml",
+      "sha256": "80f51962fd5800923b80513d2a164f838cd2dcbdc84197ff16a47ad9d23eba00",
+      "items": {
+        "PASS": 12
+      },
+      "unique_raws": 12,
+      "native_items": 12,
+      "native_builds": 1,
+      "loadouts": {
+        "PASS": 1
+      }
+    }
+  ],
+  "item_totals": {
+    "PASS": 24
+  },
+  "build_totals": {
+    "PASS": 2
+  }
+}

@@ -15,7 +15,7 @@ Full Plate
 Quality: 15
 Sockets: S
 Rune: Greater Body Rune
-Item Level: 35
+Item Level: 38
 Implicits: 1
 {enchant}{rune}+75 to maximum Life
 </Item>
@@ -23,7 +23,7 @@ Implicits: 1
 Rarity: RARE
 Ember Track
 Trimmed Greaves
-Item Level: 35
+Item Level: 38
 Implicits: 0
 20% increased Movement Speed
 +45 to maximum Life
@@ -36,7 +36,7 @@ Ember Grip
 Moulded Mitts
 Sockets: S
 Rune: Greater Glacial Rune
-Item Level: 35
+Item Level: 38
 Implicits: 1
 {enchant}{rune}+18% to Cold Resistance
 +45 to maximum Life
@@ -80,7 +80,7 @@ stay within 1.5 metres for 0.5 seconds
 Rarity: RARE
 Ember Thread
 Lapis Amulet
-Item Level: 35
+Item Level: 38
 Implicits: 1
 +15 to Intelligence
 +45 to maximum Life
@@ -91,12 +91,11 @@ Implicits: 1
 Rarity: RARE
 Ember Cord
 Rawhide Belt
-Item Level: 35
+Item Level: 38
 Implicits: 2
 Has 1 Charm Slot
 35% increased Life Recovery from Flasks
 +45 to maximum Life
-+20 to Strength
 +23% to Cold Resistance
 +10% to Chaos Resistance
 +20% to Fire Resistance

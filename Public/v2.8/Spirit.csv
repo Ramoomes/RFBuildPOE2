@@ -1,0 +1,9 @@
+option,total_min_spirit,source,conditions
+Radiance provided by Radiant Grief,0,item,do not confuse with standalone gem reservation
+Time of Need L8 or L10 alone,30,Uncut Spirit 8 or 10,actual attributes and character level required
+Time of Need plus Cooldown Recovery I or II,30,Uncut Support III or IV,interval shorter in native PoB; actual client cadence unmeasured
+Time of Need plus Withering Presence,60,second persistent skill reserves 30,quality/support budget may add reservations
+Withering Presence L4 baseline,30,Uncut Spirit L4 with 21 Int,Wither stacks need actual contact
+Time of Need with Vitality I only,50,add 20 Spirit,not interchangeable with temporary recovery from kills
+Time of Need with Clarity I only,40,add 10 Spirit,for mana need not life sustain
+Time of Need with both Vitality I and Clarity I,60,add 30 Spirit total,do not also toggle Withering Presence without reserve

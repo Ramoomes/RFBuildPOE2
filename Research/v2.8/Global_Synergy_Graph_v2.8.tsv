@@ -1,0 +1,35 @@
+id	source	target	relation	gate	status	verification
+28-01	Radiant Grief	Radiance	grants	helmet equipped	source	pob RadiancePlayer + https://poe2db.tw/us/Radiant_Grief
+28-02	Light Radius	Ignite Magnitude	converted	Radiant Grief modifier	in-game text; missing native conversion	External native A/B adds only identical Increase, no flat conversion
+28-03	Light Radius	Radiance Area of Effect	converted	Radiance skill	in-game text; missing native conversion	Only skill geometry; radius follows AoE relation not 1:1 radius
+28-04	Radiance faux Fire	Ignite magnitude	scales	Cannot Ignite must be absent	native active	Ailment calculations use faux hit; no actual Hit credit
+28-05	Radiance as-though source	Flammability	builds	Real amount per check unknown	in-game wording, cadence unknown	Primary threshold sensitivity with no Bernoulli roll
+28-06	50% Flammability	Ignite application	gate	non-hit; active target in range	in-game text, Radiance timing unknown	https://www.pathofexile.com/forum/view-thread/3826682
+28-07	Fire Hit	Flammability	builds	hit target; own damage threshold	in-game text	independent stacks and ordinary on-hit chance
+28-08	Ignite support	Flammability	amplifies	compatible link, same-family variants exclusive	native proxy and in-game description	I 30% / II 40% / III 50% more
+28-09	Ignite support	Ignite duration	rate tradeoff	compatible link	native active and duration	more faster not more total for unchanged base
+28-10	Blackflame	Ignite conversion	Fire to Chaos	item equipped	native	Different enemy Resistance, not automatically native best
+28-11	Withering Presence	Wither	stacks	contact near target and Spirit	native aura rate; actual ramp unverified	Not credited >=3 stacks on short packs
+28-12	Wither	damage over time taken	amplifies	1.0, actually applied	native Fire and Chaos v2.5	same additive taken family if other sources present
+28-13	Blackflame	active Wither	retains	enemy ignited by you	source	not a way to conjure stacks
+28-14	Despair	Chaos resistance	reduces	curse/radius and Spirit if Blasphemy	native	Aura not identical to manually entered permanent curse
+28-15	Fire Exposure	Fire resistance	reduces	not Chaos Ignite	native	No increase to Blackflame's active Chaos
+28-16	Fireflower	Blazing Glare	reactive hit trigger	self takes eligible hit; reach and cooldown	require client Kitava cadence	Solerai source; model not assumed
+28-17	Blazing Glare	Blind	applies	Glare hits enemy; no Blind immunity	native conditional	Blind may occur after Ignite, without benefit to old snapshot
+28-18	Blind	Solerai faster Ignite	amplifies active, compresses duration	Blind present at apply	native neutral/blind A/B	Full Ignite vs active separated
+28-19	Fire Thorns	Independent hit damage	retaliates	eligible nearby melee attack	native per hit, not per second	Default not projectile/spell retaliation
+28-20	Fire Thorns	Blind	hypothesis	own eligible Hit + Potent Melancholy + real Ruby/Sapphire	generic control only	Actual Melancholy native parser gap; client needed
+28-21	Potent Liquid Ferocity	Jewel prefixes or faster affix	sacrifices and crafts	ordinary compatible jewel; one removed	random cost and structural proof	Not a free extra line; Ancient Ferocity distinct
+28-22	Ancient liquid	Time-Lost notables	adds designated local affix	constrained sockets and affix budget	source, simulations separate	No local-radius credit in special internal sockets
+28-23	Grand Spectrum Ruby	Maximum Life	amplifies	legal jewel count and installed sources	native	Depleted pool protection measured separately
+28-24	Rare body + conversion	physical mitigation	redistributes	max res and damage from hits condition	native expected	No double counting Ward, ES and Mana
+28-25	Regen + Time of Need	life recovery	independent pulse	reserves Spirit; eligible support	native & tooltip	Use gross periodic HP/sec not continuous life regen
+28-26	The Searing Touch	Ignite spreading	transfers	active Ignite and 1.5m nearby 0.5s	source scenario	A second Ignite is not parallel free DPS
+28-27	Cloak of Flame	Fire Thorns	gives	hit on wearer and eligible hit	native, market unquoted	Good defensive slot; standalone DPS small
+28-28	Beetle Swarm	minion explosion	independent	source alive/corpse and overlap constraints	game text/native coverage gap	PoB 0 is unknown, not measured 0
+28-29	Wind Dancer	reactive direct hit	independent	Spirit, attacker hits, stacks rebuilt	native per event	boss rate depends on incoming not just fast attack
+28-30	Arctic Armour	retaliatory Cold hit	independent	Spirit, stationary stacks, eligible attacker	native compatibility	moving does not retain stationary stacking schedule
+28-31	Ravenous Swarm	independent chaos DoT	candidate	required nearby time and trigger	conditional candidate	not counted as measured additive without proc
+28-32	Gloam Ring	rare suffix capacity	base exception	base implicits 2 prefixes/4 suffixes	source and gate	current cannot combine unlimited other corruption
+28-33	Condition text in PoB	legality	does not imply	valid sources, affix groups and equip checks	required	Independently validate frozen historical trees and whole gear
+28-34	Mana/ES/Ward	effective hit pool	absorbs	test each dry/fully depleted separately	native	Reliability differs between first spike and consecutive hits

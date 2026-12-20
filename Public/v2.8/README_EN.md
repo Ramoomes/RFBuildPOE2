@@ -13,3 +13,5 @@ These checkpoints supplement the existing guide. REC v1.3 and the previous impor
 - L16 lower rare affixes preserve damage and EHP but lose movement speed. L65 loses about 0.63% active damage and 1.36% EHP. These restrictions apply to the rare affix item level, and do not imply guaranteed found uniques or gems.
 - Radiance is a non-hit source. Displayed PoB hit chance is not its application probability; compare the 50% Flammability threshold, contact time, full Ignite and damage radius separately. [Method](../../Research/v2.8/Model_RU.md)
 - Some historical research gear is illegal or unresolved. Do not build shopping lists from the benchmark XML. [Audit](../../Research/v2.8/Legality/LEGALITY.md)
+
+[Gear](Gear.csv) · [Spirit budget](Spirit.csv) · [Gems and requirements](../Skills.csv).

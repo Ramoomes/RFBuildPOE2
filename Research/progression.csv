@@ -162,3 +162,7 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.7,TL27_Capped_Technical_Diamond,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2094487.8869,3932167.546,1.87738854,2.5,13750.931,2317,exact basket unobserved
 2.7,TL27_Capped_Technical_Sapphire,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1800242.1072,3173356.708,1.76273885,,14128.991,2317,exact basket unobserved
 2.7,TL27_Capped_Technical_Sapphire,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2107476.6558,3714930.984,1.76273885,2.5,14128.991,2317,exact basket unobserved
+2.8,N28_PEAK_sixPerfect,Stable+Dev,L83 Pinnacle neutral,2397220,3607281,1.505,2.5,13751,2317,technical HOLD model
+2.8,SixP_LONG_DnFerSL_o2n6,Stable+Dev,L83 Pinnacle neutral,1082424,14053765,12.9836,2.5,13751,2317,technical HOLD separate one-ignite
+2.8,V28_PEAK_Contact20,Stable+Dev,L83 Despair20 plus 10 actually achieved Wither,4243079,6384888,1.505,2.5,13751,2317,conditional HOLD model
+2.8,V28_LONG_Contact20,Stable+Dev,L83 Despair20 plus 10 actually achieved Wither,2546916,22796981,8.9508,2.5,13751,2317,conditional HOLD separate one-ignite

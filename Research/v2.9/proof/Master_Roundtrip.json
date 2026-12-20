@@ -1,0 +1,13 @@
+{
+  "native_import_and_reopen_both": true,
+  "loadouts": 265,
+  "initial_level": 16,
+  "switch_then_reopen_and_switch_back": true,
+  "raw_snapshot_sha_stable": "e8c4b75f8f18afa1d10cfc2673fd25922024a9f6dedc6f4a6ad392b0b33c5daf",
+  "raw_snapshot_sha_dev": "178c1a40dffcda24b4ca43d96f7fa100180846e4e77e1ab2a2432c6d22294c16",
+  "byte_identical_snapshots": false,
+  "canonical_equal_with_indexed_base_lines_reordered": true,
+  "order_only_items": [
+    "4275"
+  ]
+}

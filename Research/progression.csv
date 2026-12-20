@@ -1,0 +1,6 @@
+version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_duration_s,radius_m,ehp,dry_physical_max_hit,status
+2.0,H019,Dev,L83 Pinnacle,230304,1007842,4.376,3.7,44842,6374,reported model
+2.1,E0027,Dev,L83 Pinnacle,290036,1603856,5.530,3.7,46482,6430,reported model
+2.1,E0027,Stable,L83 Pinnacle,222992,,,,,5974,reported model
+2.1,D0049,Dev,L83 Pinnacle,273079,1284968,4.705,3.7,47698,6338,reported model
+2.1,E0031,Dev,L83 Pinnacle,309982,1714152,5.530,3.7,46482,6430,hypothetical gear

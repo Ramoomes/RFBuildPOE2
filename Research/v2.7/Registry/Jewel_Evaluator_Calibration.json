@@ -1,0 +1,42 @@
+{
+  "G000": {
+    "native_base": 416269.779744,
+    "damage_pct_per_stat": 0.16834276570135884,
+    "magnitude_pct_per_stat": 0.20283975659229161,
+    "validation_both": 435015.91224,
+    "pseudo_ignite_availability_no_mod": 80.771064,
+    "pseudo_ignite_availability_flammability14": 84.418789,
+    "pseudo_ignite_availability_fire12_flammability14": 86.124144,
+    "basis": "v2.7 archived normalized diagnostic axes; G000 historical invalid-affix comparator only; not gear recommendation"
+  },
+  "L29": {
+    "native_base": 648.475875,
+    "damage_pct_per_stat": 0.6354708261120742,
+    "magnitude_pct_per_stat": 0.3003003003003009,
+    "validation_both": 723.076875,
+    "pseudo_ignite_availability_no_mod": 41.587207,
+    "pseudo_ignite_availability_flammability14": 43.351513,
+    "pseudo_ignite_availability_fire12_flammability14": 46.657348,
+    "basis": "v2.7 archived normalized diagnostic axes; G000 historical invalid-affix comparator only; not gear recommendation"
+  },
+  "L44": {
+    "native_base": 1214.908875,
+    "damage_pct_per_stat": 0.5781683626271961,
+    "magnitude_pct_per_stat": 0.3003003003002991,
+    "validation_both": 1346.0175,
+    "pseudo_ignite_availability_no_mod": 22.78385,
+    "pseudo_ignite_availability_flammability14": 23.750438,
+    "pseudo_ignite_availability_fire12_flammability14": 25.398248,
+    "basis": "v2.7 archived normalized diagnostic axes; G000 historical invalid-affix comparator only; not gear recommendation"
+  },
+  "L65": {
+    "native_base": 8048.801912,
+    "damage_pct_per_stat": 0.31532906111356174,
+    "magnitude_pct_per_stat": 0.42194092824383206,
+    "validation_both": 8776.319612,
+    "pseudo_ignite_availability_no_mod": 19.018758,
+    "pseudo_ignite_availability_flammability14": 20.350072,
+    "pseudo_ignite_availability_fire12_flammability14": 21.120108,
+    "basis": "v2.7 archived normalized diagnostic axes; G000 historical invalid-affix comparator only; not gear recommendation"
+  }
+}

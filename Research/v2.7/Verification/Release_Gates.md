@@ -1,0 +1,9 @@
+# Gates v2.7
+
+- Dev and Stable independently decoded the exact import bytes, opened 235 synchronized Loadouts, selected the final L100 balance, saved, reopened, and switched back to the historical L16. Upstream SHA is identical; not independent game implementations or live client GUI. First parallel Stable proof did not complete; it was retried sequentially and succeeded.
+- 12 paired native master finalists and four late sidecars, identical numeric/legality output fields between the two engine replays. Numerical gates address allocated points, attributes, Spirit and sockets/augment category. Independent source proof is required for affix count and item legality, market proofs were not faked.
+- 16 new Planner outputs reopened structurally, no unknown IDs, connected path. 28 Public Planner bytes and all old 332 remain.
+- The first route-generator controls depleted Spirit by removing free quest nodes and appeared to use more points; excluded. A separately versioned final run protects the 29 recognizable free/quest nodes before computing any refund, keeps the original campaign configuration, and compares revised native gates. Independent second route track did not assume fresh allocated quest points.
+- Snapshot and after-expiry arrival sensitivity models use explicit event accounting and never combine overlapping Ignite damage. Approximate copied jewel values use observed stages only; thresholds and actual client timing are not claimed. Technical, hypothetical, practical and known incomplete search scopes are separate.
+
+Итоговый защищённый от возврата quest-пассивок проход: 160 staged native, 148 включая 16 контролей прошли равенство оплаченных очков/Spirit/атрибуты/резисты и рунный фильтр; 43 недоминируемые строки внутри своих контрольных уровней. Эти результаты не смешиваются с независимо проверенным другим подмножеством 202/126/66.

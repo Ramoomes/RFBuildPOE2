@@ -38,5 +38,14 @@
     "pseudo_ignite_availability_flammability14": 20.350072,
     "pseudo_ignite_availability_fire12_flammability14": 21.120108,
     "basis": "v2.7 archived normalized diagnostic axes; G000 historical invalid-affix comparator only; not gear recommendation"
+  },
+  "F00": {
+    "native_base": 384677.876817,
+    "damage_pct_per_stat": 0.16834276570135884,
+    "magnitude_pct_per_stat": 0.20283975659229161,
+    "validation_both": 402001.3117575,
+    "pseudo_ignite_availability_no_mod": 80.771063875672,
+    "pseudo_ignite_availability_flammability14": 84.418789341025,
+    "basis": "Repaired F00 native exact A/B, Stable+Dev matching, no forced uptime."
   }
 }

@@ -101,7 +101,7 @@ def analyse(value,pool,cal,stage,points,threshold):
    endgame_ru='Проверить атрибуты, капы, истощённый max hit и нативное фактическое замещение; неизвестные строки не оцениваются.',
    cheap_upgrade_ru='Искать второй полезный мод (Fire/Elemental и Ignite/общая Magnitude). Не портить хороший предмет случайной перековкой без цены и запаса.')
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('item',nargs='?',help='File with copied jewel text; stdin if omitted');p.add_argument('--pool',type=Path,required=True);p.add_argument('--calibration',type=Path,required=True);p.add_argument('--stage',default='G000');p.add_argument('--points',type=int);p.add_argument('--comparison-pct-per-point',type=float);a=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('item',nargs='?',help='File with copied jewel text; stdin if omitted');p.add_argument('--pool',type=Path,required=True);p.add_argument('--calibration',type=Path,required=True);p.add_argument('--stage',default='F00');p.add_argument('--points',type=int);p.add_argument('--comparison-pct-per-point',type=float);a=p.parse_args()
  if a.points is not None and a.points<0 or a.comparison_pct_per_point is not None and a.comparison_pct_per_point<=0:p.error('positive comparison, nonnegative route cost required')
  try:r=analyse(Path(a.item).read_text(encoding='utf-8-sig') if a.item else sys.stdin.read(),a.pool,json.loads(a.calibration.read_text()),a.stage,a.points,a.comparison_pct_per_point)
  except (ValueError,KeyError,FileNotFoundError) as e:p.error(str(e))

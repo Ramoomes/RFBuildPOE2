@@ -57,7 +57,7 @@ for i=3,#arg do
   print('NATIVE\t'..id..'\t'..json.encode(r))
   local actual=string.format('PoB: STR %s / DEX %s / INT %s. Spirit %s used of %s.',r.stats.Str or '?',r.stats.Dex or '?',r.stats.Int or '?',(r.stats.Spirit or 0)-(r.stats.SpiritUnreserved or 0),r.stats.Spirit or 0)
   local desc= input and input.area and string.format('Character level %d; area %d+ gem access; up to %d quest passive points assumed. %s. See Progression/Campaign_Bonuses for timing and fallback.',input.level,input.area,input.book_points,actual) or (input and input.note or 'Public Edition')..' '..actual
-  local obj=assert(export.BuildTable(build,{name='Kitava RF v2.4 / '..id,author='Kitava RF Public',description=desc},{specIndex=1,skillSetId=1,itemSetId=1}))
+  local obj=assert(export.BuildTable(build,{name='Kitava RF v2.5 / '..id,author='Kitava RF Public',description=desc},{specIndex=1,skillSetId=1,itemSetId=1}))
   obj.link='https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public'
   if #obj.passives==0 then obj.passives=setmetatable({},{__jsontype='array'}) end
   if #obj.skills==0 then obj.skills=setmetatable({},{__jsontype='array'}) end
@@ -84,9 +84,11 @@ for i=3,#arg do
     t.additional_text=isItem and ('Item skill: '..source..'; no separate Uncut Gem. Effective native L'..actualLevel..'. '..v.role) or (baseReq..' '..v.role)
     t.support_skills={}
     local ordered={}
+    local roles={['Fire Attunement']='Extra fire; penalizes cold and lightning damage.', ['Controlled Destruction']='Direct spell hits, no critical strikes; not generic Ignite scaling.', ['Rage I']='Build Rage only when melee hits land.', ['Eternal Flame I']='Longer Ignite; no critical hit needed.', ['Eternal Flame II']='Longer Ignite; no critical hit needed.', ['Ignite I']='More Flammability and faster damage, not raw Ignite magnitude.', ['Ignite II']='More Flammability and faster damage, not raw Ignite magnitude.', ['Ignite III']='More Flammability and faster damage, not raw Ignite magnitude.', ['Magnified Area I']='More area; does not assume permanent uptime.', ['Magnified Area II']='More area; does not assume permanent uptime.', ['Clarity I']='10 additional Spirit; mana recovery support.', ['Vitality I']='20 additional Spirit; life recovery support.'}
     for n,sup in ipairs(v.supports) do
      local m=manifest.metadata[sup];local rank=({'I','II','III','IV','V'})[m.tier]
-     local text='#'..n..': '..sup..'; '..(rank and ('Uncut Support Gem '..rank..'.') or 'Lineage; special drop/trade.')
+     local text='#'..n..': '..sup..'; '..(rank and ('Uncut Support Gem '..rank..'.') or 'Special source; not an Uncut support gem.')
+     text=text..(roles[sup] and (' '..roles[sup]) or '')
      ordered[n]=text;t.support_skills[n]={id=m.gameId,additional_text=text}
     end
     if #v.supports==0 then t.support_skills=nil end

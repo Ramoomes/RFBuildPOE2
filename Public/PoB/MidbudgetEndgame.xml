@@ -2,7 +2,7 @@
 <PathOfBuilding2>
   <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
   <Tree activeSpec="1">
-    <Spec title="100 | Public v2.4 MidbudgetEndgame" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,18448,30141,20874,1200,2617,13326,55188,52669,17517,13233,19873,28950,6872,33939,62034,28982,41768,29611,32474,31290,32764,21213,52125,2847,55802,58814,26952,59661,12245,47931,53329,64724,11525,53030,38876,61490,8600,27439,22975,49023,12817,22967,38707,49734,20115,51821,65509,41384,51672,31955,37258,28304,21762,32314,27256,29453,52880,16845,52298,52126,21885,1352,64870,34090,14655,372,11916,5852,9988,8525,61039,14960,57959,9997,60913,13772,64962,34570,46213,17386,49308,14354,55625,48343,44745" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+    <Spec title="100 | Public v2.5 MidbudgetEndgame" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,18448,30141,20874,1200,2617,13326,55188,52669,17517,13233,19873,28950,6872,33939,62034,28982,41768,29611,32474,31290,32764,21213,52125,2847,55802,58814,26952,59661,12245,47931,53329,64724,11525,53030,38876,61490,8600,27439,22975,49023,12817,22967,38707,49734,20115,51821,65509,41384,51672,31955,37258,28304,21762,32314,27256,29453,52880,16845,52298,52126,21885,1352,64870,34090,14655,372,11916,5852,9988,8525,61039,14960,57959,9997,60913,13772,64962,34570,46213,17386,49308,14354,55625,48343,44745" ascendClassId="3" classId="5" secondaryAscendClassId="0">
       <Overrides>
         <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="56608,54282,48631,22616,14654,58295,47263,18448,30141,20874,1200,54232,16168,25374" strNodes="53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,37612,13279,2864,54818,15182,28982,41768,29611,32474,52125,2847,55802,58814,47931,38876,61490,8600,27439,22975,38707,49734,20115,51821,37258,28304,21762,16845,52298" />
       </Overrides>
@@ -161,7 +161,7 @@ Implicits: 0
 +30% to Lightning Resistance
 +15% to Chaos Resistance
 </Item>
-    <ItemSet id="1" title="100 | Public v2.4 MidbudgetEndgame">
+    <ItemSet id="1" title="100 | Public v2.5 MidbudgetEndgame">
       <Slot name="Body Armour" itemId="1" active="false" />
       <Slot name="Boots" itemId="2" active="false" />
       <Slot name="Gloves" itemId="3" active="false" />
@@ -178,7 +178,7 @@ Implicits: 0
     </ItemSet>
   </Items>
   <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
-    <SkillSet id="1" title="100 | Public v2.4 MidbudgetEndgame">
+    <SkillSet id="1" title="100 | Public v2.5 MidbudgetEndgame">
       <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
         <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
         <Gem nameSpec="Ignite III" gemId="Metadata/Items/Gems/SupportGemIgnitionThree" skillId="SupportIgnitePlayerThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" />
@@ -197,7 +197,7 @@ Implicits: 0
     </SkillSet>
   </Skills>
   <Config activeConfigSet="1">
-    <ConfigSet id="1" title="100 | Public v2.4 MidbudgetEndgame">
+    <ConfigSet id="1" title="100 | Public v2.5 MidbudgetEndgame">
       <Input name="resistancePenalty" number="-50" />
       <Input name="enemyLevel" number="65" />
       <Input name="enemyIsBoss" string="Boss" />
@@ -212,5 +212,5 @@ Implicits: 0
       <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
     </ConfigSet>
   </Config>
-  <Notes>Kitava RF v2.4 Public Edition: Reuse route; no claim of complete current budget. No private character data. See READMEs and the price limitations.</Notes>
+  <Notes>Kitava RF v2.5 Public Edition: Reuse route; no claim of complete current budget. No private character data. See READMEs and the price limitations.</Notes>
 </PathOfBuilding2>

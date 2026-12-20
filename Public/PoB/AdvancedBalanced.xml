@@ -2,7 +2,7 @@
 <PathOfBuilding2>
   <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
   <Tree activeSpec="1">
-    <Spec title="100 | Public v2.4 AdvancedBalanced" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14960,15580,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,31290,31746,31903,32194,32474,32764,32845,34570,35265,35426,36325,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49153,49231,49256,49308,49938,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61471,61490,61534,61977,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+    <Spec title="100 | Public v2.5 AdvancedBalanced" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14960,15580,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,31290,31746,31903,32194,32474,32764,32845,34570,35265,35426,36325,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49153,49231,49256,49308,49938,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61471,61490,61534,61977,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
       <Overrides>
         <AttributeOverride dexNodes="54232,41646,51048" intNodes="28510,35426,8406,48305,38876,61490,37629,55933,32194,28002,1200,2847" strNodes="49938,30494,11741,39131,47931,32474,37258,28304,21762,28175,64471,8493,54099,55802,58814,29611,41768,28982,20874,52125,54282,1207,6015,13397,38323,16168,25374,53589,48670,51299,35265,31903,45969" />
       </Overrides>
@@ -49,18 +49,18 @@ Twice Corrupted
     <Item id="2">
 Rarity: RARE
 Vigil's March
-Vaal Greaves
+Sekhema Sandals
 Quality: 20
 Sockets: S S
 Rune: Perfect Body Rune
 Rune: Perfect Body Rune
 Implicits: 1
 {enchant}{rune}+180 to maximum Life
-{tags:life,resource}+155 to maximum Life
+{tags:defences,energy_shield}+60 to maximum Energy Shield
 {tags:speed}35% increased Movement Speed
-98% increased Armour
+100% increased Energy Shield
 {tags:cold,cold_resistance,elemental,elemental_resistance,resistance}+38% to Cold Resistance
-{tags:elemental,elemental_resistance,lightning,lightning_resistance,resistance}+37% to Lightning Resistance
+{tags:life,resource}23 Life Regeneration per second
 {tags:chaos,chaos_resistance,resistance}+26% to Chaos Resistance
 Corrupted
 </Item>
@@ -101,7 +101,7 @@ Rune: Legacy of Greymake
 LevelReq: 60
 Implicits: 4
 {enchant}{rune}Raven-Touched
-{enchant}Allocates Vampiric Transfusion
+{enchant}Allocates Catalysis
 {enchant}{rune}+50 to all Attributes
 Grants Skill: Level 20 Radiance
 88% increased Evasion Rating
@@ -117,20 +117,19 @@ apply to Ignite Magnitude
 Runeseeker's Call
 Runemastered Runic Fork
 Base Type Id: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3
-Unique ID: 3db1b32ab201d5d25c84eb6838be6c4c619a05cda24c18accca2668af26e6530
 Item Level: 86
 Quality: 20
 Sockets: S S S S S S
-Rune: Greater Desert Rune
-Rune: Greater Desert Rune
-Rune: Greater Desert Rune
-Rune: Greater Desert Rune
-Rune: Greater Desert Rune
-Rune: Greater Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
 LevelReq: 65
 Implicits: 4
-{enchant}{rune}Gain 192% of Damage as Extra Fire Damage
-{enchant}{rune}Bonded: 360% increased Ignite Magnitude
+{enchant}{rune}Gain 216% of Damage as Extra Fire Damage
+{enchant}{rune}Bonded: 480% increased Ignite Magnitude
 {tags:runic_ward}+300 to maximum Runic Ward
 Grants Skill: Level 20 The Stars Answer
 Only Runes can be Socketed in this item
@@ -161,6 +160,7 @@ Implicits: 3
 {corrupted}+3% to Maximum Fire Resistance
 {tags:charm}Has 1 Charm Slot
 {tags:flask,life,resource}34% increased Life Recovery from Flasks
+{tags:mana,resource}+124 to maximum Mana
 {tags:life,resource}+175 to maximum Life
 {tags:armour,defences}+318 to Armour
 {tags:conquerors_vampire_mod}20% increased bonuses gained from left Equipped Ring
@@ -178,7 +178,8 @@ CatalystQuality: 20
 Implicits: 3
 -1 Prefix Modifier allowed
 +1 Suffix Modifier allowed
-{corrupted}{tags:damage}60% increased Damage
+{corrupted}{tags:damage}30% increased Damage
+{tags:life,resource}+125 to maximum Life
 {tags:fire}40% increased Fire Damage
 {tags:fire}+16% to all Elemental Resistances
 +27% to Chaos Resistance
@@ -215,7 +216,7 @@ Ultimate Mana Flask
     <Item id="13">
 Rarity: RARE
 Vigil's Shelter
-Blacksteel Tower Shield
+Vaal Tower Shield
 Quality: 20
 Sockets: S S
 Rune: Ox Idol
@@ -242,7 +243,7 @@ Diamond
 Limited to: 1
 Implicits: 0
 {desecrated}Gain 15% of Damage as Extra Fire Damage
-{desecrated}60% increased Armour from Equipped Body Armour
+{desecrated}+1% to all Maximum Elemental Resistances
 {desecrated}+1% to Maximum Fire Resistance
 {desecrated}10% increased Life Regeneration rate
 </Item>
@@ -274,7 +275,7 @@ Diamond
 Limited to: 1
 Implicits: 0
 Grants Lesser Molten Affinity
-Grants Moderate Scorching Affinity
+Grants Moderate Vitae Affinity
 Grants Greater Molten Affinity
 Corrupted
 </Item>
@@ -292,11 +293,13 @@ Damaging Ailments deal damage 6% faster
 Rarity: RARE
 Kitava Jewel
 Emerald
-Implicits: 0
+Implicits: 1
+{corrupted}+10% to Lightning Resistance
 12% increased Elemental Damage
 12% increased Magnitude of Ailments you inflict
 9% increased Duration of Ignite, Shock and Chill on Enemies
 Damaging Ailments deal damage 6% faster
+Corrupted
 </Item>
     <Item id="21">
 			Rarity: UNIQUE
@@ -309,7 +312,7 @@ Implicits: 0
 Allocates 4 Sinister Jewel sockets
 Corrupted
 			</Item>
-    <ItemSet id="1" title="100 | Public v2.4 AdvancedBalanced">
+    <ItemSet id="1" title="100 | Public v2.5 AdvancedBalanced">
       <Slot name="Body Armour" itemId="1" active="false" />
       <Slot name="Boots" itemId="2" active="false" />
       <Slot name="Gloves" itemId="3" active="false" />
@@ -329,31 +332,37 @@ Corrupted
 Rarity: RARE
 Test green
 Emerald
-Implicits: 0
+Implicits: 1
+{corrupted}+10% to Lightning Resistance
 12% increased Elemental Damage
 12% increased Magnitude of Ailments you inflict
 9% increased Duration of Ignite, Shock and Chill on Enemies
 Damaging Ailments deal damage 6% faster
+Corrupted
 </Item>
     <Item id="23">
 Rarity: RARE
 Test green
 Emerald
-Implicits: 0
+Implicits: 1
+{corrupted}+10% to Lightning Resistance
 12% increased Elemental Damage
 12% increased Magnitude of Ailments you inflict
 9% increased Duration of Ignite, Shock and Chill on Enemies
 Damaging Ailments deal damage 6% faster
+Corrupted
 </Item>
     <Item id="24">
 Rarity: RARE
 Test green
 Emerald
-Implicits: 0
+Implicits: 1
+{corrupted}+10% to Lightning Resistance
 12% increased Elemental Damage
 12% increased Magnitude of Ailments you inflict
 9% increased Duration of Ignite, Shock and Chill on Enemies
 Damaging Ailments deal damage 6% faster
+Corrupted
 </Item>
     <Item id="30">
 Rarity: RARE
@@ -377,7 +386,7 @@ Damaging Ailments deal damage 6% faster
 </Item>
   </Items>
   <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
-    <SkillSet id="1" title="100 | Public v2.4 AdvancedBalanced">
+    <SkillSet id="1" title="100 | Public v2.5 AdvancedBalanced">
       <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
         <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
         <Gem nameSpec="Scouring Flame" skillId="SupportScouringFlamePlayer" gemId="Metadata/Items/Gems/SupportGemScouringFlame" variantId="ScouringFlame" level="1" quality="0" enabled="true" />
@@ -399,7 +408,7 @@ Damaging Ailments deal damage 6% faster
     </SkillSet>
   </Skills>
   <Config activeConfigSet="1">
-    <ConfigSet id="1" title="100 | Public v2.4 AdvancedBalanced">
+    <ConfigSet id="1" title="100 | Public v2.5 AdvancedBalanced">
       <Input name="resistancePenalty" number="-60" />
       <Input name="enemyLevel" number="83" />
       <Input name="enemyIsBoss" string="Pinnacle" />
@@ -414,5 +423,5 @@ Damaging Ailments deal damage 6% faster
       <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
     </ConfigSet>
   </Config>
-  <Notes>Kitava RF v2.4 Public Edition: Practical wide Q048: protect Mana/ES, no validated current basket. No private character data. See READMEs and the price limitations.</Notes>
+  <Notes>Kitava RF v2.5 Public Edition: Practical wide D018; protect Mana/ES, no validated current basket. No private character data. See READMEs and the price limitations.</Notes>
 </PathOfBuilding2>

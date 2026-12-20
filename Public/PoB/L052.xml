@@ -2,7 +2,7 @@
 <PathOfBuilding2>
   <Build level="52" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
   <Tree activeSpec="1">
-    <Spec title="052 | Public v2.4" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,18448,30141,20874,1200,2617,5852,14960,57959,9988,61039,9997,34570,17386,46213,49308,14354,49123,9654" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+    <Spec title="052 | Public v2.5" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,18448,30141,20874,1200,2617,5852,14960,57959,9988,61039,9997,34570,17386,46213,49308,14354,49123,9654" ascendClassId="3" classId="5" secondaryAscendClassId="0">
       <Overrides>
         <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="56608,54282,48631,22616,14654,58295,47263,18448,30141,20874,1200" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,37612,13279,2864,54818,15182" />
       </Overrides>
@@ -143,7 +143,7 @@ Grants Skill: Raise Shield
 +26% to Fire Resistance
 +15% to Chaos Resistance
 </Item>
-    <ItemSet id="1" title="052 | Public v2.4">
+    <ItemSet id="1" title="052 | Public v2.5">
       <Slot name="Body Armour" itemId="1" active="false" />
       <Slot name="Boots" itemId="2" active="false" />
       <Slot name="Gloves" itemId="3" active="false" />
@@ -160,7 +160,7 @@ Grants Skill: Raise Shield
     </ItemSet>
   </Items>
   <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
-    <SkillSet id="1" title="052 | Public v2.4">
+    <SkillSet id="1" title="052 | Public v2.5">
       <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
         <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="13" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 13; no Uncut Gem. Helmet; walk across pack edges; circle back if not ignited." />
         <Gem nameSpec="Ignite II" gemId="Metadata/Items/Gems/SkillGemIgniteSupportTwo" skillId="SupportIgnitePlayerTwo" variantId="IgniteSupportTwo" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Ignite II: Uncut Support Gem III (area level 33+) / +5 Str capacity" />
@@ -168,14 +168,9 @@ Grants Skill: Raise Shield
         <Gem nameSpec="Searing Flame III" gemId="Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree" skillId="SupportDeadlyIgnitesPlayerThree" variantId="DeadlyIgnitesSupportThree" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#3 Searing Flame III: Uncut Support Gem IV (area level 45+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Ember Fusillade" mainActiveSkill="1" set1="true" set2="true" set3="true">
-        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L8. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned." />
+        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L8. Manual fire hits; release several Embers, then move. Swap Fire Attunement for Rapid Casting I if movement or startup time matters more; do not add any Bolt or Ignite without its condition." />
         <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
-        <Gem nameSpec="Rapid Casting I" gemId="Metadata/Items/Gems/SkillGemRapidCastingSupport" skillId="SupportRapidCastingPlayer" variantId="RapidCastingSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Rapid Casting I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
-      </Skill>
-      <Skill enabled="true" label="Frost Bomb" mainActiveSkill="1" set1="true" set2="true" set3="true">
-        <Gem nameSpec="Frost Bomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" skillId="FrostBombPlayer" variantId="FrostBomb" level="5" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L5. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame." />
-        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
-        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Fire Attunement" gemId="Metadata/Items/Gems/SkillGemAddedFireDamageSupport" skillId="SupportAddedFireDamagePlayer" variantId="AddedFireDamageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Fire Attunement: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Orb of Storms" mainActiveSkill="1" set1="true" set2="true" set3="true">
         <Gem nameSpec="Orb of Storms" gemId="Metadata/Items/Gems/SkillGemOrbOfStorms" skillId="OrbOfStormsPlayer" variantId="OrbOfStorms" level="6" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L6. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains." />
@@ -183,7 +178,7 @@ Grants Skill: Raise Shield
         <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Withering Presence" mainActiveSkill="1" set1="true" set2="true" set3="true">
-        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="7" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Spirit Gem L4; recommended L7. Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS." />
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="7" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Spirit Gem L4; recommended L7. 1.0 Wither increases all damage over time taken, even without Blackflame. Ramp in range; zero stacks assumed when comparing pure Radiance. Blackflame preserves Wither while the target remains Ignited." />
         <Gem nameSpec="Vitality I" gemId="Metadata/Items/Gems/SkillGemVitalitySupport" skillId="SupportVitalityPlayer" variantId="VitalitySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Vitality I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
         <Gem nameSpec="Clarity I" gemId="Metadata/Items/Gems/SkillGemClaritySupport" skillId="SupportClarityPlayer" variantId="ClaritySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Clarity I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
       </Skill>
@@ -195,13 +190,13 @@ Grants Skill: Raise Shield
     </SkillSet>
   </Skills>
   <Config activeConfigSet="1">
-    <ConfigSet id="1" title="052 | Public v2.4">
+    <ConfigSet id="1" title="052 | Public v2.5">
       <Input name="resistancePenalty" number="-30" />
       <Input name="enemyLevel" number="50" />
       <Input name="enemyIsBoss" string="Boss" />
     </ConfigSet>
   </Config>
-  <Notes>Kitava RF v2.4 Public Edition • Level 52
+  <Notes>Kitava RF v2.5 Public Edition • Level 52
 Expected area level 50, not equivalent to character level.
 See Progression.md, Campaign_Bonuses.md and the stage Planner.
 No owner snapshot or research-only modifiers. Keep REC v1.3 separate.</Notes>

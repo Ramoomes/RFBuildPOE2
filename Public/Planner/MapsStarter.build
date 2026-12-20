@@ -3,14 +3,6 @@
   "author":"Kitava RF Public",
   "description":"Entry maps progression fixture; prices are historical incremental estimates. PoB: STR 200 / DEX 32 / INT 87. Spirit 50 used of 112.",
   "inventory_slots":[{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nDestroyer Mitts}}\n\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}\n<rgb(136, 136, 255)>{65% increased Armour}",
-      "inventory_id":"Gloves1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nCarved Greaves}}\n\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}",
-      "inventory_id":"Boots1",
-      "slot_x":0
-    },{
       "additional_text":"<rgb(255, 255, 119)>{<b>{Dread Circle\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+277 to Accuracy Rating}\n<rgb(136, 136, 255)>{+99 to maximum Life}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}\n<rgb(136, 136, 255)>{19% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{15% increased Light Radius}",
       "inventory_id":"Ring1",
       "slot_x":0
@@ -19,29 +11,9 @@
       "inventory_id":"Ring2",
       "slot_x":0
     },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+25 to Strength}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}",
-      "inventory_id":"Belt1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(200, 200, 200)>{<b>{Heavy Plate}}\n\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}",
-      "inventory_id":"BodyArmour1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Life Flask}}\n",
-      "inventory_id":"Flask1",
-      "slot_x":0
-    },{
       "additional_text":"<rgb(175, 96, 37)>{<b>{Ashcaller\nSearing Wand}}\n\n<rgb(184, 218, 241)>{Gain 16% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Burning Effigy}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spirits of Ngamahu}\n<rgb(136, 136, 255)>{Gain 50% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted}\n<rgb(136, 136, 255)>{Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu}\n<rgb(136, 136, 255)>{+1 to maximum Fire Infusions}",
       "inventory_id":"Weapon1",
       "slot_x":0
-    },{
-      "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Mana Flask}}\n",
-      "inventory_id":"Flask1",
-      "slot_x":1
-    },{
-      "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
-      "inventory_id":"Flask1",
-      "slot_x":2
     },{
       "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{12% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{35% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 100 Fire Damage when you Ignite an Enemy}",
       "inventory_id":"Amulet1",
@@ -54,9 +26,37 @@
       "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Bulwark\nCrucible Tower Shield}}\n\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{27% increased Block chance}\n<rgb(136, 136, 255)>{65% increased Armour}\n<rgb(136, 136, 255)>{+85 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+22% to Chaos Resistance}",
       "inventory_id":"Offhand1",
       "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Heavy Plate}}\n\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nDestroyer Mitts}}\n\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}\n<rgb(136, 136, 255)>{65% increased Armour}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nCarved Greaves}}\n\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Life Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+25 to Strength}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}",
+      "inventory_id":"Belt1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Mana Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":1
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":2
     }],
   "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
-  "name":"Kitava RF v2.4 / MapsStarter",
+  "name":"Kitava RF v2.5 / MapsStarter",
   "passives":[{
       "additional_text":"Allocate Intelligence",
       "id":"attributes15",

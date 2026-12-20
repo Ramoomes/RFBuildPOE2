@@ -2,7 +2,7 @@
 <PathOfBuilding2>
   <Build level="26" targetVersion="0_1" className="Warrior" ascendClassName="None" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
   <Tree activeSpec="1">
-    <Spec title="026 | Public v2.4" treeVersion="1_0" classInternalId="6" ascendancyInternalId="" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,34570,17386,46213" ascendClassId="0" classId="5" secondaryAscendClassId="0">
+    <Spec title="026 | Public v2.5" treeVersion="1_0" classInternalId="6" ascendancyInternalId="" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,34570,17386,46213" ascendClassId="0" classId="5" secondaryAscendClassId="0">
       <Overrides>
         <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510" />
       </Overrides>
@@ -125,7 +125,7 @@ Grand Life Flask
 Rarity: NORMAL
 Grand Mana Flask
 </Item>
-    <ItemSet id="1" title="026 | Public v2.4">
+    <ItemSet id="1" title="026 | Public v2.5">
       <Slot name="Body Armour" itemId="1" active="false" />
       <Slot name="Boots" itemId="2" active="false" />
       <Slot name="Gloves" itemId="3" active="false" />
@@ -141,19 +141,19 @@ Grand Mana Flask
     </ItemSet>
   </Items>
   <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
-    <SkillSet id="1" title="026 | Public v2.4">
+    <SkillSet id="1" title="026 | Public v2.5">
       <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
         <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Helmet; walk across pack edges; circle back if not ignited." />
         <Gem nameSpec="Ignite I" gemId="Metadata/Items/Gems/SkillGemIgniteSupport" skillId="SupportIgnitePlayer" variantId="IgniteSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Ignite I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
         <Gem nameSpec="Eternal Flame I" gemId="Metadata/Items/Gems/SkillGemIgniteDurationSupport" skillId="SupportIgniteDurationPlayer" variantId="IgniteDurationSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Eternal Flame I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Ember Fusillade" mainActiveSkill="1" set1="true" set2="true" set3="true">
-        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="5" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L5. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned." />
+        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="5" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L5. Manual fire hits; release several Embers, then move. Swap Fire Attunement for Rapid Casting I if movement or startup time matters more; do not add any Bolt or Ignite without its condition." />
         <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
-        <Gem nameSpec="Rapid Casting I" gemId="Metadata/Items/Gems/SkillGemRapidCastingSupport" skillId="SupportRapidCastingPlayer" variantId="RapidCastingSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Rapid Casting I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Fire Attunement" gemId="Metadata/Items/Gems/SkillGemAddedFireDamageSupport" skillId="SupportAddedFireDamagePlayer" variantId="AddedFireDamageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Fire Attunement: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Frost Bomb" mainActiveSkill="1" set1="true" set2="true" set3="true">
-        <Gem nameSpec="Frost Bomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" skillId="FrostBombPlayer" variantId="FrostBomb" level="3" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L3. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame." />
+        <Gem nameSpec="Frost Bomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" skillId="FrostBombPlayer" variantId="FrostBomb" level="3" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L3. Optional for fire route: Elemental Exposure at enemy L25 or below, Cold Infusion on detonation. Never anti-recovery or Chaos Exposure." />
         <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
         <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
@@ -163,20 +163,23 @@ Grand Mana Flask
         <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Solar Orb" mainActiveSkill="1" set1="true" set2="false" set3="false" slot="Weapon 1" source="Item:5:The Searing Touch, Pyrophyte Staff">
-        <Gem nameSpec="Solar Orb" gemId="Metadata/Items/Gem/SkillGemSolarOrb" skillId="SolarOrbPlayer" variantId="SolarOrb" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Item skill; cast only for slow targets; standalone hits are separate from Radiance." />
-        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
-        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Solar Orb" gemId="Metadata/Items/Gem/SkillGemSolarOrb" skillId="SolarOrbPlayer" variantId="SolarOrb" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Item skill; the measured pulse hit is separate from Radiance. Efficiency was neutral at zero native ManaCost. Swap Magnified Area for Fire Attunement only on stationary boss if desired." />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+      </Skill>
+      <Skill enabled="true" label="Withering Presence" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="4" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Spirit Gem L4; recommended L4. Early offensive alternative once Gembloom +30 and Uncut Spirit L4 are in hand. Wither affects Fire or Chaos DoT in 1.0; requires ramp, not assumed in base DPS." />
       </Skill>
     </SkillSet>
   </Skills>
   <Config activeConfigSet="1">
-    <ConfigSet id="1" title="026 | Public v2.4">
+    <ConfigSet id="1" title="026 | Public v2.5">
       <Input name="resistancePenalty" number="-10" />
       <Input name="enemyLevel" number="23" />
       <Input name="enemyIsBoss" string="Boss" />
     </ConfigSet>
   </Config>
-  <Notes>Kitava RF v2.4 Public Edition • Level 26
+  <Notes>Kitava RF v2.5 Public Edition • Level 26
 Expected area level 23, not equivalent to character level.
 See Progression.md, Campaign_Bonuses.md and the stage Planner.
 No owner snapshot or research-only modifiers. Keep REC v1.3 separate.</Notes>

@@ -2,9 +2,9 @@
 <PathOfBuilding2>
   <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
   <Tree activeSpec="1">
-    <Spec title="100 | Public v2.4 TechnicalOnly" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14960,15580,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,31290,31746,31903,32194,32474,32764,32845,34570,35265,35426,36325,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49153,49231,49256,49308,49938,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61471,61490,61534,61977,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+    <Spec title="100 | Public v2.5 TechnicalOnly" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14960,15580,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,31290,31746,31903,32194,32474,32764,32845,34570,35265,35426,36325,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49153,49231,49256,49308,49938,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61471,61490,61534,61977,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
       <Overrides>
-        <AttributeOverride dexNodes="54232,41646,51048" intNodes="28510,35426,8406,48305,38876,61490,37629,55933,32194,28002,1200,2847" strNodes="49938,30494,11741,39131,47931,32474,37258,28304,21762,28175,64471,8493,54099,55802,58814,29611,41768,28982,20874,52125,54282,1207,6015,13397,38323,16168,25374,53589,48670,51299,35265,31903,45969" />
+        <AttributeOverride dexNodes="54232,41646,51048,45969,31903,35265,51299,48670,53589,25374,16168,38323,13397,6015,1207,54282,52125,20874,28982" intNodes="28510,35426,8406,48305,38876,61490,37629,55933,32194,28002,1200,2847,41768,29611,58814,55802,54099,8493,64471" strNodes="49938,30494,11741,39131,47931,32474,37258,28304,21762,28175" />
       </Overrides>
       <Sockets>
         <Socket nodeId="20785" itemId="15" />
@@ -87,7 +87,7 @@ Rune: Legacy of Greymake
 LevelReq: 60
 Implicits: 4
 {enchant}{rune}Raven-Touched
-{enchant}Allocates Fast Acting Toxins
+{enchant}Allocates Jack of all Trades
 {enchant}{rune}+50 to all Attributes
 Grants Skill: Level 20 Radiance
 88% increased Evasion Rating
@@ -176,6 +176,8 @@ Corrupted
 Rarity: UNIQUE
 Blackflame
 Amethyst Ring
+Catalyst: Xoph's
+CatalystQuality: 20
 Implicits: 1
 {tags:chaos,chaos_resistance,resistance}+13% to Chaos Resistance
 {tags:ailment,elemental,fire}Ignite you inflict deals Chaos Damage instead of Fire Damage
@@ -234,7 +236,7 @@ Implicits: 0
 {desecrated}Gain 15% of Damage as Extra Fire Damage
 {desecrated}+1% to all Maximum Elemental Resistances
 {desecrated}+1% to Maximum Fire Resistance
-{desecrated}12% increased Life Regeneration rate
+{desecrated}Damaging Ailments deal damage 4% faster
 </Item>
     <Item id="16">
 Rarity: UNIQUE
@@ -244,7 +246,7 @@ Limited to: 1
 Implicits: 3
 {enchant}Allocates Lasting Trauma
 {enchant}Allocates Burnout
-{enchant}Allocates Burning Nature
+{enchant}Allocates Fast Acting Toxins
 Corrupted
 </Item>
     <Item id="17">
@@ -301,7 +303,7 @@ Implicits: 0
 Allocates 4 Sinister Jewel sockets
 Corrupted
 			</Item>
-    <ItemSet id="1" title="100 | Public v2.4 TechnicalOnly">
+    <ItemSet id="1" title="100 | Public v2.5 TechnicalOnly">
       <Slot name="Body Armour" itemId="1" active="false" />
       <Slot name="Boots" itemId="2" active="false" />
       <Slot name="Gloves" itemId="3" active="false" />
@@ -457,12 +459,12 @@ Corrupted
 </Item>
   </Items>
   <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
-    <SkillSet id="1" title="100 | Public v2.4 TechnicalOnly">
+    <SkillSet id="1" title="100 | Public v2.5 TechnicalOnly">
       <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
         <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
         <Gem nameSpec="Scouring Flame" skillId="SupportScouringFlamePlayer" gemId="Metadata/Items/Gems/SupportGemScouringFlame" variantId="ScouringFlame" level="1" quality="0" enabled="true" />
-        <Gem nameSpec="Eternal Flame II" skillId="SupportIgniteDurationPlayerTwo" gemId="Metadata/Items/Gems/SupportGemEternalFlameTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" />
-        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Ignite III" skillId="SupportIgnitePlayerThree" gemId="Metadata/Items/Gems/SupportGemIgnitionThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Concentrated Area" skillId="SupportConcentratedAreaPlayer" gemId="Metadata/Items/Gems/SupportGemConcentratedEffect" variantId="ConcentratedAreaSupport" level="1" quality="0" enabled="true" />
         <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gem/SupportGemSwiftAfflictionTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" />
         <Gem nameSpec="Fire Mastery" skillId="SupportFireMasteryPlayer" gemId="Metadata/Items/Gems/SupportGemFireMastery" variantId="FireMasterySupport" level="1" quality="0" enabled="true" />
       </Skill>
@@ -479,7 +481,7 @@ Corrupted
     </SkillSet>
   </Skills>
   <Config activeConfigSet="1">
-    <ConfigSet id="1" title="100 | Public v2.4 TechnicalOnly">
+    <ConfigSet id="1" title="100 | Public v2.5 TechnicalOnly">
       <Input name="resistancePenalty" number="-60" />
       <Input name="enemyLevel" number="83" />
       <Input name="enemyIsBoss" string="Pinnacle" />
@@ -494,5 +496,5 @@ Corrupted
       <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
     </ConfigSet>
   </Config>
-  <Notes>Kitava RF v2.4 Public Edition: Exhibition T018 only; not a progression recommendation. No private character data. See READMEs and the price limitations.</Notes>
+  <Notes>Kitava RF v2.5 Public Edition: Exhibition E009; not a progression recommendation. No private character data. See READMEs and the price limitations.</Notes>
 </PathOfBuilding2>

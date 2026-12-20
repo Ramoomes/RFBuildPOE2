@@ -32,7 +32,7 @@ ACTIVE_DROP=[0,1,4,7,11,15,19,23,27,32,37,42,47,53,59,62,62,62,62,62,62]
 shead=['stage','skill_en','skill_type','parent_skill','slot_order','min_Uncut_Skill_Gem','min_Uncut_Spirit_Gem','Uncut_Support_level','suggested_gem_level','effective_native_level','min_character_level_for_suggested_level','gem_min_Str','gem_min_Dex','gem_min_Int','global_support_budget_increment','additional_spirit','area_drop_gate','verified_compatibility','obtain_replace_or_using_note']
 srows=[shead];pheader=['stage','level','area','quest_passives_max','spent','ascendancy_paid','Str','Dex','Int','ReqStr','ReqDex','ReqInt','Spirit','Spirit_unreserved','active_main_skill','native_ignite_active','native_ignite_duration','radius_native','Life','EHP','Phys_Max_Hit_native','next_tree_ids']
 pcsv=[pheader]
-pm=[ '# Кампания / campaign: публичный маршрут v2.4','','Для каждого уровня используйте **отдельный** XML/импорт-код: общий мастер сохраняет глобальный уровень отдельно от Loadout. Если открыли общий файл, выставьте уровень руками. Unlock a stage only after its area/gem gates and any quest books shown. Optional skills can be omitted without invalidating the passive route. Quest passive maxima do not imply that the stage spends every point.','','PoB pins: native attributes/Spirit after the stated rewards and sample equipment, not guaranteed live stats. See [permanent bonuses](Campaign_Bonuses.md), [detailed gem sheet](Skills.csv) and [gear guidance](README_RU.md). All currency values are evidence snapshots in the separate economy report.','','| Этап / stage | Зона / area | Очки книг (потрачено) / books (spent) | Asc | STR/DEX/INT | Spirit свободно/всего | Навыки и поддержки / skills in socket order |','|---|---:|---:|---:|---|---|---|']
+pm=[ '# Кампания / campaign: публичный маршрут v2.5','','Для каждого уровня используйте **отдельный** XML/импорт-код: общий мастер сохраняет глобальный уровень отдельно от Loadout. Если открыли общий файл, выставьте уровень руками. Unlock a stage only after its area/gem gates and any quest books shown. Optional skills can be omitted without invalidating the passive route. Quest passive maxima do not imply that the stage spends every point.','','PoB pins: native attributes/Spirit after the stated rewards and sample equipment, not guaranteed live stats. See [permanent bonuses](Campaign_Bonuses.md), [detailed gem sheet](Skills.csv) and [gear guidance](README_RU.md). All currency values are evidence snapshots in the separate economy report.','','| Этап / stage | Зона / area | Очки книг (потрачено) / books (spent) | Asc | STR/DEX/INT | Spirit свободно/всего | Навыки и поддержки / skills in socket order |','|---|---:|---:|---:|---|---|---|']
 details=[]
 for j,r in enumerate(stages):
  n=r['id']; lv=r['level']; issues=errors.setdefault(n,[])
@@ -71,6 +71,14 @@ for j,r in enumerate(stages):
   req=m['levels'][want['level']-1]
   spirit=20 if sk=='Vitality I' else 0
   spirit=30 if sk in ('Withering Presence','Time of Need') else spirit
+  # Budget-only gems are not promoted by family name or generic connection flags.
+  if sk in ('Radiance','Ember Fusillade','Solar Orb','Orb of Storms','Frost Bomb') and any(x in want['supports'] for x in ('Pure Brutality','Brutality I','Brutality II','Acute Affliction','Inferno')):
+   issues.append(f'semantic gate wrong damage, non-ailment-only, or unproven crit-refresh on {sk}')
+  if sk=='Frost Bomb':
+   gate=(0,20,23,25,29,32,36,39,43,47,52,56,61,66,72,74,76,78,100,100,100)[want['level']]
+   if gate<r['area']: issues.append(f'Frost Bomb Exposure gate {gate} below area {r["area"]}')
+  if sk=='Solar Orb' and 'Efficiency I' in want['supports']:
+   issues.append('native baseline has no mana cost; Efficiency not a primary recommendation')
   if not skill or not g:issues.append(f'missing {sk}: native {bool(skill)}, planner {bool(g)}')
   if req.get('char',0)>lv:issues.append(f'character level {sk}')
   parent='Item' if m.get('sourceKind') else ('Spirit' if m['tags'].get('persistent') else 'Skill')
@@ -107,13 +115,13 @@ for j,r in enumerate(stages):
   6:'Start Boneshatter only after the character can equip the gem and a suitable mace; fit 3 total red supports with 15 STR.',
   10:'After reaching L10, a Slim Mace is an optional upgrade if you already have 21 STR; the actual starter sample keeps Smithing Hammer.',
   16:'At least 25 DEX for the helm, 31 INT for the staff; if Radiance is slow, keep a single-target spell rather than forcing contact.',
-  20:'Claim Freythorn +30 if available; until Uncut Spirit L8, keep it free or test Vitality I by replacing Eternal Flame I (only if the damage trade is tolerable). Retain earlier supports until actual drops.',
+  20:'Claim Freythorn +30 and actual Uncut Spirit L4. Withering Presence is compatible with plain Fire Ignite, ramps in range, and does not require Blackflame. Use Time of Need when L8 becomes available if survival is more important.',
   25:'Wear rare resistance boots or buy a cheap alternative only if it fills the missing stat. Delay gem upgrades if INT or casting Mana is short.',
-  26:'Optional Time of Need only after Uncut Spirit 8 drops; normal zone drop is level 27+, not this stage’s assumed area 23.',
+  26:'Optional Time of Need only after Uncut Spirit 8 drops; normal zone drop is level 27+, not this stage’s assumed area 23. Stay on the L4 Withering Presence alternative until then.',
   30:'First paid Ascendancy pair = Coal Stoker only after the first trial. Frost Bomb and Orb of Storms are optional.',
   35:'Do not buy a late body yet. If desired, start comparing the normal-body Masterwork branch against a rare with better protection.',
   40:'Third Radiance socket: install Searing Flame II only after an Uncut Support III and a real third socket; otherwise retain two.',
-  45:'Blackflame is a separate Chaos conversion decision. If you cannot source it, retain the prior Fire setup and Time of Need; do not plan Despair/Wither before conversion.',
+  45:'Blackflame changes taken Ignite damage to Chaos. Drop Frost Bomb from the core; Frost Bomb has Elemental Exposure, never Chaos Exposure. Use Despair for Chaos Ignite only; Wither applies to both Fire and Chaos DoT. If you cannot source Blackflame, retain the previous fire setup/Time of Need.',
   50:'Trial completion before claiming 4 paid ascendancy points; spend on defence first. Support IV can only be cut after the zone benchmark (or trade).',
   52:'L52 alone does not make an Uncut 13 available or guarantee 92 INT. Keep Ember as the one-button boss baseline.',
   60:'Aim for elemental caps first; actual resistance totals listed are calculated for the sample gear and patch penalties, not assumed innate character modifiers.',
@@ -124,7 +132,7 @@ for j,r in enumerate(stages):
   85:'Before buying Fireflower or Gloam compare actual price, self-hit and effective protection. Prefer an available low-roll defensive move over a paper DPS upgrade.',
   90:'Flameblast L13 requires 92 INT; the sample adds 5 INT to a rare ring. Compare it as an alternative to Ember, not as another required button.',
   95:'Do not buy a fifth socket if your helmet cannot use it or if automatic clear is already good. See higher-end alternatives for conditional models.',
-  100:'Choose a separate budget/defensive endpoint. The T018 technical-only route is not a public farming recommendation.',
+  100:'Choose a separate budget/defensive endpoint. The E009 technical-only route is not a public farming recommendation.',
  }
  details.extend([f'### {n}',f'- Gear: {eq}.','- Minimum native STR/DEX/INT (including all selected support capacity): '+reqattr+'. If lower, keep the earlier skill level or source the needed attribute before switching.','- Next passives, in path order / следующие пассивки: '+val([kitfmt(q) for q in nxt])+'.','- Next ascendancy candidates: '+val([kitfmt(q) for q in ascn])+'.','- Action/fallback: '+notes[lv],''])
 pm+=['','## Изменения по этапам / step-by-step transitions','']+details
@@ -134,7 +142,7 @@ for q,e in errors.items():
  if e and q in {v['id'] for v in stages}:print('GATE_FAIL',q,'; '.join(e))
 failed=sum(bool(errors.get(t['id'])) for t in stages)
 print(f'STAGES {len(stages)-failed}/{len(stages)} PASS; required campaign stages {stage_count}; rendered skill/support rows {len(srows)-1}')
-master=root/'Kitava_RF_v2.4_Public.xml'; m=ET.parse(master)
+master=root/'Kitava_RF_v2.5_Public.xml'; m=ET.parse(master)
 assert [len(m.findall(k)) for k in ('Tree/Spec','Items/ItemSet','Skills/SkillSet','Config/ConfigSet')]==[len(stages)]*4
 t=code(master);assert zlib.decompress(base64.urlsafe_b64decode(t+'='*(-len(t)%4)))==master.read_bytes()
 sys.exit(bool(failed))

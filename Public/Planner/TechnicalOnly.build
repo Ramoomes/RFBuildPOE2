@@ -1,8 +1,36 @@
 {
   "ascendancy":"Warrior3",
   "author":"Kitava RF Public",
-  "description":"Exhibition T018 only; not a progression recommendation. PoB: STR 286 / DEX 84 / INT 122. Spirit 100 used of 111.",
+  "description":"Exhibition E009; not a progression recommendation. PoB: STR 165 / DEX 164 / INT 157. Spirit 100 used of 111.",
   "inventory_slots":[{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Modeled resistance bank gloam\nGloam Ring}}\n\n<rgb(136, 136, 255)>{-1 Prefix Modifier allowed}\n<rgb(136, 136, 255)>{+1 Suffix Modifier allowed}\n<rgb(136, 136, 255)>{60% increased Damage}\n<rgb(136, 136, 255)>{40% increased Fire Damage}\n<rgb(136, 136, 255)>{+16% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+45% to Fire Resistance}\n<rgb(136, 136, 255)>{18% increased Light Radius}\n<rgb(136, 136, 255)>{26% increased Mana Regeneration Rate}",
+      "inventory_id":"Ring1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Blackflame\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+13% to Chaos Resistance}\n<rgb(136, 136, 255)>{Ignite you inflict deals Chaos Damage instead of Fire Damage}\n<rgb(136, 136, 255)>{120% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{72% reduced Ignite Duration on Enemies}\n<rgb(136, 136, 255)>{Withered does not expire on Enemies Ignited by you}\n<rgb(136, 136, 255)>{Withered you inflict also increases Fire Hit Damage Taken}\n<rgb(136, 136, 255)>{25% increased Mana Regeneration Rate}",
+      "inventory_id":"Ring2",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Runeseeker's Call\nRunemastered Runic Fork}}\n\n<rgb(184, 218, 241)>{Gain 216% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 360% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{+300 to maximum Runic Ward}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 The Stars Answer}\n<rgb(136, 136, 255)>{Only Runes can be Socketed in this item}\n<rgb(136, 136, 255)>{100% increased effect of Socketed Runes}",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Chakra of Sight}\n<rgb(136, 136, 255)>{+11 to Spirit}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+6 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{32% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 102 Fire Damage when you Ignite an Enemy}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(184, 218, 241)>{Allocates Jack of all Trades}\n<rgb(184, 218, 241)>{+50 to all Attributes}\n<rgb(184, 218, 241)>{Bonded: +1 Maximum Life per Level}\n<rgb(184, 218, 241)>{Raven-Touched}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 Radiance}\n<rgb(136, 136, 255)>{88% increased Evasion Rating}\n<rgb(136, 136, 255)>{+43 to maximum Life}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Sunsplinter\nArray Buckler}}\n\n<rgb(184, 218, 241)>{+180 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{Grants Skill: Parry}\n<rgb(136, 136, 255)>{287% increased Evasion Rating}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{+1 to Level of all Cold Skills}\n<rgb(136, 136, 255)>{+1 to Level of all Lightning Skills}\n<rgb(136, 136, 255)>{+3% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{+1% to Maximum Cold Resistance}\n<rgb(136, 136, 255)>{+2% to Maximum Lightning Resistance}",
+      "inventory_id":"Offhand1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Tabula Rasa\nGarment}}\n",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
       "additional_text":"<rgb(255, 255, 119)>{<b>{Vengeance Vise\nBlacksteel Gauntlets}}\n\n<rgb(184, 218, 241)>{Bonded: 24% increased Duration of Damaging Ailments on Enemies}\n<rgb(184, 218, 241)>{32% increased Magnitude of Damaging Ailments you inflict}\n<rgb(184, 218, 241)>{Bonded: 40% reduced Effect of Non-Damaging Ailments on you}\n<rgb(184, 218, 241)>{Can roll Decay modifiers}\n<rgb(162, 145, 96)>{49% increased Exposure Effect}\n<rgb(136, 136, 255)>{49% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{27% increased Curse Magnitudes}\n<rgb(136, 136, 255)>{32% increased Magnitude of Ailments you inflict}\n<rgb(136, 136, 255)>{Damaging Ailments deal damage 17% faster}\n<rgb(184, 218, 241)>{60% increased effect of Socketed Augment Items}",
       "inventory_id":"Gloves1",
       "slot_x":0
@@ -11,28 +39,12 @@
       "inventory_id":"Boots1",
       "slot_x":0
     },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Modeled resistance bank gloam\nGloam Ring}}\n\n<rgb(136, 136, 255)>{-1 Prefix Modifier allowed}\n<rgb(136, 136, 255)>{+1 Suffix Modifier allowed}\n<rgb(136, 136, 255)>{60% increased Damage}\n<rgb(136, 136, 255)>{40% increased Fire Damage}\n<rgb(136, 136, 255)>{+16% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+45% to Fire Resistance}\n<rgb(136, 136, 255)>{18% increased Light Radius}\n<rgb(136, 136, 255)>{26% increased Mana Regeneration Rate}",
-      "inventory_id":"Ring1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Blackflame\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+13% to Chaos Resistance}\n<rgb(136, 136, 255)>{Ignite you inflict deals Chaos Damage instead of Fire Damage}\n<rgb(136, 136, 255)>{100% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{60% reduced Ignite Duration on Enemies}\n<rgb(136, 136, 255)>{Withered does not expire on Enemies Ignited by you}\n<rgb(136, 136, 255)>{Withered you inflict also increases Fire Hit Damage Taken}\n<rgb(136, 136, 255)>{25% increased Mana Regeneration Rate}",
-      "inventory_id":"Ring2",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's Girdle\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{+5% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{34% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+175 to maximum Life}\n<rgb(136, 136, 255)>{+318 to Armour}\n<rgb(136, 136, 255)>{20% increased bonuses gained from left Equipped Ring}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}",
-      "inventory_id":"Belt1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Tabula Rasa\nGarment}}\n",
-      "inventory_id":"BodyArmour1",
-      "slot_x":0
-    },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Life Flask}}\n",
       "inventory_id":"Flask1",
       "slot_x":0
     },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Runeseeker's Call\nRunemastered Runic Fork}}\n\n<rgb(184, 218, 241)>{Gain 216% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 360% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{+300 to maximum Runic Ward}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 The Stars Answer}\n<rgb(136, 136, 255)>{Only Runes can be Socketed in this item}\n<rgb(136, 136, 255)>{100% increased effect of Socketed Runes}",
-      "inventory_id":"Weapon1",
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's Girdle\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{+5% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{34% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+175 to maximum Life}\n<rgb(136, 136, 255)>{+318 to Armour}\n<rgb(136, 136, 255)>{20% increased bonuses gained from left Equipped Ring}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}",
+      "inventory_id":"Belt1",
       "slot_x":0
     },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Mana Flask}}\n",
@@ -46,26 +58,14 @@
       "additional_text":"<rgb(200, 200, 200)>{<b>{Grounding Charm}}\n",
       "inventory_id":"Flask1",
       "slot_x":3
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Chakra of Sight}\n<rgb(136, 136, 255)>{+11 to Spirit}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+6 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{32% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 102 Fire Damage when you Ignite an Enemy}",
-      "inventory_id":"Amulet1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(184, 218, 241)>{Allocates Fast Acting Toxins}\n<rgb(184, 218, 241)>{+50 to all Attributes}\n<rgb(184, 218, 241)>{Bonded: +1 Maximum Life per Level}\n<rgb(184, 218, 241)>{Raven-Touched}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 Radiance}\n<rgb(136, 136, 255)>{88% increased Evasion Rating}\n<rgb(136, 136, 255)>{+43 to maximum Life}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}",
-      "inventory_id":"Helm1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Sunsplinter\nArray Buckler}}\n\n<rgb(184, 218, 241)>{+180 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{Grants Skill: Parry}\n<rgb(136, 136, 255)>{287% increased Evasion Rating}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{+1 to Level of all Cold Skills}\n<rgb(136, 136, 255)>{+1 to Level of all Lightning Skills}\n<rgb(136, 136, 255)>{+3% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{+1% to Maximum Cold Resistance}\n<rgb(136, 136, 255)>{+2% to Maximum Lightning Resistance}",
-      "inventory_id":"Offhand1",
-      "slot_x":0
     }],
   "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
-  "name":"Kitava RF v2.4 / TechnicalOnly",
+  "name":"Kitava RF v2.5 / TechnicalOnly",
   "passives":[{
       "id":"attack_speed22",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"attributes8_",
       "weapon_set":0
     },{
@@ -79,7 +79,7 @@
       "id":"QuestFlagRewardPassiveManorGargoyleUsed",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength79",
       "weapon_set":0
     },{
@@ -126,7 +126,7 @@
       "id":"energy_shield_and_armour55_",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength76",
       "weapon_set":0
     },{
@@ -149,7 +149,7 @@
       "id":"attributes17_",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength18",
       "weapon_set":0
     },{
@@ -173,7 +173,7 @@
       "id":"ignite_mitigation7",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"strength46",
       "weapon_set":0
     },{
@@ -183,15 +183,15 @@
       "id":"energy_shield_and_armour5",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"strength83",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength86",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"dexterity79",
       "weapon_set":0
     },{
@@ -204,7 +204,7 @@
       "id":"AscendancyWarrior3Notable2",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength50",
       "weapon_set":0
     },{
@@ -214,7 +214,7 @@
       "id":"fire14",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength27",
       "weapon_set":0
     },{
@@ -226,7 +226,7 @@
       "id":"strength32",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"dexterity77",
       "weapon_set":0
     },{
@@ -248,7 +248,7 @@
       "id":"fire69",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength82",
       "weapon_set":0
     },{
@@ -269,7 +269,7 @@
       "id":"marauder594",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength31",
       "weapon_set":0
     },{
@@ -323,7 +323,7 @@
       "id":"strength7",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength3",
       "weapon_set":0
     },{
@@ -346,7 +346,7 @@
       "id":"voices_jewel_slot1",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"attributes84",
       "weapon_set":0
     },{
@@ -359,7 +359,7 @@
       "id":"ignite3",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"strength84",
       "weapon_set":0
     },{
@@ -415,7 +415,7 @@
       "id":"banners14",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"attributes64",
       "weapon_set":0
     },{
@@ -433,18 +433,18 @@
       "id":"strength6",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength16",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"strength47",
       "weapon_set":0
     },{
       "id":"fire68",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Intelligence",
       "id":"attributes7",
       "weapon_set":0
     },{
@@ -489,7 +489,7 @@
       "id":"fire56",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength17",
       "weapon_set":0
     },{
@@ -515,11 +515,11 @@
       "id":"QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength48",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Strength",
+      "additional_text":"Allocate Dexterity",
       "id":"strength40_",
       "weapon_set":0
     },{
@@ -548,7 +548,7 @@
   "skills":[{
       "additional_text":"Level 20",
       "id":"Metadata/Items/Gems/SkillGemRadiance",
-      "support_skills":["Metadata/Items/Gems/SupportGemScouringFlame","Metadata/Items/Gems/SupportGemEternalFlameTwo","Metadata/Items/Gems/SupportGemMagnifiedEffectTwo","Metadata/Items/Gem/SupportGemSwiftAfflictionTwo","Metadata/Items/Gems/SupportGemFireMastery"]
+      "support_skills":["Metadata/Items/Gems/SupportGemScouringFlame","Metadata/Items/Gems/SupportGemIgnitionThree","Metadata/Items/Gems/SupportGemConcentratedEffect","Metadata/Items/Gem/SupportGemSwiftAfflictionTwo","Metadata/Items/Gems/SupportGemFireMastery"]
     },{
       "additional_text":"Level 14",
       "id":"Metadata/Items/Gem/SkillGemTimeOfNeed",

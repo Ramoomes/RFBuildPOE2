@@ -1,16 +1,17 @@
 # Public Edition regeneration and verification
 
-- Public v2.4 derives from unchanged published REC v1.3 fixtures and vetted v2.3 PoB samples. Research/owner branches remain separate. The 22 checkpoints are level 1–100; six endgame comparison presets are deliberately outside the main route.
+- Public v2.5 extends the unchanged v2.4 Public Edition sources, REC v1.3 fixtures, and the prior vetted PoB samples. Research/owner branches remain separate. The 22 checkpoints are level 1–100; six endgame comparison presets are deliberately outside the main route.
 - Use installed pinned PoB headless host from v2.3 (`primary/tools/pob.py` in the original execution; the released v2.3 source and binary-release notes describe reproducing the Lupa/LuaJIT host). Use the exact Stable `v0.27.0` or Dev `fe64d19f40608af7595d4a737441c7651aa33e2f` baseline; verifying them separately is a replay, not two independent damage implementations. Current game effects and actual client visuals remain unmeasured here.
 - Unpack v2.3 and prepare the previous container layout: `previous/` points at the archived v2.2 root (contains `Campaign-REC-v1.3` plus `Market/Progression/Replay`); `new/` points at the v2.3 `Research/v2.3` content (contains Builds). Pass that directory as BASE. Never regenerate data into the historical directory.
 
 ```sh
-export KITAVA_POB_SOURCE=/absolute/path/to/pinned/Poe2
+export KITAVA_POB_SOURCE=/absolute/path/to/pinned/PoE2
 POB_HOST=/absolute/path/to/v23/tools/pob.py
 BASE=/absolute/path/to/archived/base/layout
+RELEASE24=/absolute/path/to/unpacked/v24/full
 python "$POB_HOST" Source/probe.lua "$BASE/previous/Campaign-REC-v1.3/Kitava-L016-rec.xml" > public-probe.log
-python Source/generate_public.py "$BASE" . public-probe.log
-python "$POB_HOST" Source/verify_export.lua "$(pwd)/Planner" "$(pwd)/Source/stage_manifest.json" "$(pwd)"/PoB/*.xml "$(pwd)/Kitava_RF_v2.4_Public.xml" > stable-output.log
+python Source/generate_public.py "$BASE" . public-probe.log "$RELEASE24"
+python "$POB_HOST" Source/verify_export.lua "$(pwd)/Planner" "$(pwd)/Source/stage_manifest.json" "$(pwd)"/PoB/*.xml "$(pwd)/Kitava_RF_v2.5_Public.xml" > stable-output.log
 python Source/render_and_validate.py . stable-output.log public-probe.log
 ```
 
@@ -19,3 +20,10 @@ python Source/render_and_validate.py . stable-output.log public-probe.log
 - Native build attribute totals include support capacity and requirements of equipped items and gems. Ordinary route is checked with an upper bound on passive points: level minus one plus listed available Books. Included nodes for unspent awards can remain unallocated until your actual progress catches up. Check the individual character's quest ring.
 - Numeric drop thresholds are cross-referenced directly to mirrored GGG game-data item metadata ([Uncut Skill](https://poe2db.tw/us/Uncut_Skill_Gems), [Uncut Spirit](https://poe2db.tw/us/Uncut_Spirit_Gems), [Uncut Support](https://poe2db.tw/us/Uncut_Support_Gems)) and [1.0 official notes](https://pathofexile2.com/community/post/683/comment/1831). A natural area threshold does not guarantee that a gem has already dropped. Rewards, trading, and specific progression routes can differ; if no gem, carry the earlier setup.
 - If you regenerate a newer patch, reread the linked official schema and display restrictions. Re-run both native log files and strict CSV/gate render; verify that all public marked stages have nonnegative Spirit, equipped item levels, supported effects, no unknown IDs, and that values do not silently depend on the global master level. Increment route version when changing recommendations; historical REC never changes.
+
+## v2.5 audit refresh
+Generation now takes the path to the extracted v2.4 full archive as its fourth argument so advanced, defence and technical options can point to D018, F013 and E009 by default. Those are proven previous checkpoints, not market-confirmed v2.5 winners. The historical archive ledger fingerprints every v2.4 Public file before generating anything new. The earlier version is not edited by this generator. Validate current output with the same pinned source (as of 20 Dec 2026 both Stable v0.27.0 and Dev resolve to fe64d19…); the [latest official 1.0.0c hotfix](https://pathofexile2.com/en/community/post/15409) is checked separately from PoB.
+
+New regressions assert mechanical deny patterns (Brutality on Elemental/DoT route, Inferno/Acute on unproven Radiance), Frost Bomb Exposure cap vs area, no Efficiency in Solar Orb's primary package, actual native support effects, local resource gates, and ordered recommendations equality against the JSON manifest. The working Planner uses the in-game schema; no game client verification was available.
+
+Native skill audit: pass the original v2.4 standalones L006, L010, L016, L025, L040, L052 and L075 to `mechanics_probe.lua` through both pinned PoB hosts. The first and second damaging Rolling Slam statsets are distinct from the old movement-only default. Raw audit includes deliberately over-tier support experiments that are not valid campaign choices; these are not in current files. `Public_Mechanics_Deltas.csv` lists directly comparable A/B controls. Radiance active damage isn't credited for any optional cast, Wither ramp, infusions, Exposure or state that isn't explicitly set in the measured scenario.

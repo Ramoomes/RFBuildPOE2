@@ -1,16 +1,8 @@
 {
   "ascendancy":"Warrior3",
   "author":"Kitava RF Public",
-  "description":"High defence S024; verify equipment cost before purchases. PoB: STR 273 / DEX 77 / INT 122. Spirit 100 used of 111.",
+  "description":"High defence F013; verify equipment cost before purchases. PoB: STR 305 / DEX 77 / INT 125. Spirit 100 used of 111.",
   "inventory_slots":[{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Vengeance Vise\nBlacksteel Gauntlets}}\n\n<rgb(184, 218, 241)>{+3% to Maximum Fire Resistance}\n<rgb(184, 218, 241)>{Bonded: 40% reduced Effect of Non-Damaging Ailments on you}\n<rgb(184, 218, 241)>{Can roll Decay modifiers}\n<rgb(162, 145, 96)>{49% increased Exposure Effect}\n<rgb(136, 136, 255)>{49% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{27% increased Curse Magnitudes}\n<rgb(136, 136, 255)>{32% increased Magnitude of Ailments you inflict}\n<rgb(136, 136, 255)>{Damaging Ailments deal damage 17% faster}\n<rgb(184, 218, 241)>{60% increased effect of Socketed Augment Items}",
-      "inventory_id":"Gloves1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's March\nSekhema Sandals}}\n\n<rgb(184, 218, 241)>{+180 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+60 to maximum Energy Shield}\n<rgb(136, 136, 255)>{35% increased Movement Speed}\n<rgb(136, 136, 255)>{100% increased Energy Shield}\n<rgb(136, 136, 255)>{+38% to Cold Resistance}\n<rgb(136, 136, 255)>{23 Life Regeneration per second}\n<rgb(136, 136, 255)>{+26% to Chaos Resistance}",
-      "inventory_id":"Boots1",
-      "slot_x":0
-    },{
       "additional_text":"<rgb(255, 255, 119)>{<b>{Modeled resistance bank gloam\nGloam Ring}}\n\n<rgb(136, 136, 255)>{-1 Prefix Modifier allowed}\n<rgb(136, 136, 255)>{+1 Suffix Modifier allowed}\n<rgb(136, 136, 255)>{30% increased Damage}\n<rgb(136, 136, 255)>{+125 to maximum Life}\n<rgb(136, 136, 255)>{40% increased Fire Damage}\n<rgb(136, 136, 255)>{+16% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+45% to Fire Resistance}\n<rgb(136, 136, 255)>{18% increased Light Radius}\n<rgb(136, 136, 255)>{26% increased Mana Regeneration Rate}",
       "inventory_id":"Ring1",
       "slot_x":0
@@ -19,20 +11,40 @@
       "inventory_id":"Ring2",
       "slot_x":0
     },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's Girdle\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{+3% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{34% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+124 to maximum Mana}\n<rgb(136, 136, 255)>{+175 to maximum Life}\n<rgb(136, 136, 255)>{+318 to Armour}\n<rgb(136, 136, 255)>{20% increased bonuses gained from left Equipped Ring}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}",
-      "inventory_id":"Belt1",
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Runeseeker's Call\nRunemastered Runic Fork}}\n\n<rgb(184, 218, 241)>{Gain 216% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 360% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{+300 to maximum Runic Ward}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 The Stars Answer}\n<rgb(136, 136, 255)>{Only Runes can be Socketed in this item}\n<rgb(136, 136, 255)>{100% increased effect of Socketed Runes}",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Chakra of Sight}\n<rgb(136, 136, 255)>{+11 to Spirit}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+6 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{32% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 102 Fire Damage when you Ignite an Enemy}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(184, 218, 241)>{Allocates Catalysis}\n<rgb(184, 218, 241)>{+50 to all Attributes}\n<rgb(184, 218, 241)>{Bonded: +1 Maximum Life per Level}\n<rgb(184, 218, 241)>{Raven-Touched}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 Radiance}\n<rgb(136, 136, 255)>{88% increased Evasion Rating}\n<rgb(136, 136, 255)>{+43 to maximum Life}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's Shelter\nVaal Tower Shield}}\n\n<rgb(184, 218, 241)>{30% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 30% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{+192 to maximum Life}\n<rgb(136, 136, 255)>{109% increased Armour}\n<rgb(136, 136, 255)>{+277 to Armour}\n<rgb(136, 136, 255)>{8% additional Physical Damage Reduction}\n<rgb(136, 136, 255)>{+3% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{+45% to Fire Resistance}",
+      "inventory_id":"Offhand1",
       "slot_x":0
     },{
       "additional_text":"<rgb(175, 96, 37)>{<b>{Cloak of Flame\nSilk Robe}}\n\n<rgb(184, 218, 241)>{+38 to maximum Life}\n<rgb(184, 218, 241)>{Regenerate 1.5% of maximum Life per second}\n<rgb(184, 218, 241)>{15% of Damage is taken from Mana before Life}\n<rgb(184, 218, 241)>{Bonded: 8% of Maximum Life Converted to Energy Shield}\n<rgb(136, 136, 255)>{+36 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+47% to Fire Resistance}\n<rgb(136, 136, 255)>{40% reduced Ignite Duration on you}\n<rgb(136, 136, 255)>{60% of Physical Damage taken as Fire Damage}\n<rgb(136, 136, 255)>{25 to 35 Fire Thorns damage}",
       "inventory_id":"BodyArmour1",
       "slot_x":0
     },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ward Weaver\nSirenscale Gloves}}\n\n<rgb(184, 218, 241)>{+90 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+2% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{+60 to maximum Energy Shield}\n<rgb(136, 136, 255)>{100% increased Energy Shield}\n<rgb(136, 136, 255)>{+145 to maximum Life}\n<rgb(136, 136, 255)>{+27% to Chaos Resistance}\n<rgb(136, 136, 255)>{+45% to Fire Resistance}\n<rgb(136, 136, 255)>{+33 to Intelligence}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's March\nSekhema Sandals}}\n\n<rgb(184, 218, 241)>{+180 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+60 to maximum Energy Shield}\n<rgb(136, 136, 255)>{35% increased Movement Speed}\n<rgb(136, 136, 255)>{100% increased Energy Shield}\n<rgb(136, 136, 255)>{+38% to Cold Resistance}\n<rgb(136, 136, 255)>{23 Life Regeneration per second}\n<rgb(136, 136, 255)>{+26% to Chaos Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Life Flask}}\n",
       "inventory_id":"Flask1",
       "slot_x":0
     },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Runeseeker's Call\nRunemastered Runic Fork}}\n\n<rgb(184, 218, 241)>{Gain 192% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 360% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{+300 to maximum Runic Ward}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 The Stars Answer}\n<rgb(136, 136, 255)>{Only Runes can be Socketed in this item}\n<rgb(136, 136, 255)>{100% increased effect of Socketed Runes}",
-      "inventory_id":"Weapon1",
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's Girdle\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{+3% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{34% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+124 to maximum Mana}\n<rgb(136, 136, 255)>{+175 to maximum Life}\n<rgb(136, 136, 255)>{+318 to Armour}\n<rgb(136, 136, 255)>{20% increased bonuses gained from left Equipped Ring}\n<rgb(136, 136, 255)>{29 Life Regeneration per second}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}",
+      "inventory_id":"Belt1",
       "slot_x":0
     },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Mana Flask}}\n",
@@ -46,21 +58,9 @@
       "additional_text":"<rgb(200, 200, 200)>{<b>{Grounding Charm}}\n",
       "inventory_id":"Flask1",
       "slot_x":3
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Chakra of Sight}\n<rgb(136, 136, 255)>{+11 to Spirit}\n<rgb(136, 136, 255)>{10% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+6 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{32% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 102 Fire Damage when you Ignite an Enemy}",
-      "inventory_id":"Amulet1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(184, 218, 241)>{Allocates Catalysis}\n<rgb(184, 218, 241)>{+50 to all Attributes}\n<rgb(184, 218, 241)>{Bonded: +1 Maximum Life per Level}\n<rgb(184, 218, 241)>{Raven-Touched}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 Radiance}\n<rgb(136, 136, 255)>{88% increased Evasion Rating}\n<rgb(136, 136, 255)>{+43 to maximum Life}\n<rgb(136, 136, 255)>{+28% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}",
-      "inventory_id":"Helm1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Vigil's Shelter\nVaal Tower Shield}}\n\n<rgb(184, 218, 241)>{30% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 30% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{+192 to maximum Life}\n<rgb(136, 136, 255)>{109% increased Armour}\n<rgb(136, 136, 255)>{+277 to Armour}\n<rgb(136, 136, 255)>{8% additional Physical Damage Reduction}\n<rgb(136, 136, 255)>{+3% to Maximum Fire Resistance}\n<rgb(136, 136, 255)>{+45% to Fire Resistance}",
-      "inventory_id":"Offhand1",
-      "slot_x":0
     }],
   "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
-  "name":"Kitava RF v2.4 / HighDefense",
+  "name":"Kitava RF v2.5 / HighDefense",
   "passives":[{
       "id":"attack_speed22",
       "weapon_set":0
@@ -119,7 +119,7 @@
       "id":"oracle_damage_and_minions2",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Intelligence",
+      "additional_text":"Allocate Strength",
       "id":"strength12",
       "weapon_set":0
     },{
@@ -222,7 +222,7 @@
       "id":"strength39_",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Intelligence",
+      "additional_text":"Allocate Strength",
       "id":"strength32",
       "weapon_set":0
     },{
@@ -262,7 +262,7 @@
       "id":"attributes49",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Intelligence",
+      "additional_text":"Allocate Strength",
       "id":"strength89",
       "weapon_set":0
     },{
@@ -369,7 +369,7 @@
       "id":"life_regeneration20",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Intelligence",
+      "additional_text":"Allocate Strength",
       "id":"strength75",
       "weapon_set":0
     },{
@@ -429,7 +429,7 @@
       "id":"AscendancyWarrior3Notable5",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Intelligence",
+      "additional_text":"Allocate Strength",
       "id":"strength6",
       "weapon_set":0
     },{
@@ -496,7 +496,7 @@
       "id":"sword4",
       "weapon_set":0
     },{
-      "additional_text":"Allocate Intelligence",
+      "additional_text":"Allocate Strength",
       "id":"attributes59_",
       "weapon_set":0
     },{

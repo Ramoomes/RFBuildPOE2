@@ -2,14 +2,14 @@
 <PathOfBuilding2>
   <Build level="10" targetVersion="0_1" className="Warrior" ascendClassName="None" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
   <Tree activeSpec="1">
-    <Spec title="010 | Public v2.4" treeVersion="1_0" classInternalId="6" ascendancyInternalId="" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,34570" ascendClassId="0" classId="5" secondaryAscendClassId="0">
+    <Spec title="010 | Public v2.5" treeVersion="1_0" classInternalId="6" ascendancyInternalId="" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,34570" ascendClassId="0" classId="5" secondaryAscendClassId="0">
       <Overrides>
         <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="" strNodes="" />
       </Overrides>
     </Spec>
   </Tree>
   <Items activeItemSet="1">
-    <ItemSet id="1" title="010 | Public v2.4">
+    <ItemSet id="1" title="010 | Public v2.5">
       <Slot name="Weapon 1" itemId="1" active="false" />
       <Slot name="Body Armour" itemId="2" active="false" />
     </ItemSet>
@@ -23,26 +23,29 @@ Fur Plate
 </Item>
   </Items>
   <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
-    <SkillSet id="1" title="010 | Public v2.4">
+    <SkillSet id="1" title="010 | Public v2.5">
       <Skill enabled="true" label="Rolling Slam" mainActiveSkill="1" set1="true" set2="true" set3="true">
-        <Gem nameSpec="Rolling Slam" gemId="Metadata/Items/Gems/SkillGemRollingSlam" skillId="RollingSlamPlayer" variantId="RollingSlam" level="3" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L3. Primary starter until the Radiant Grief swap." />
-        <Gem nameSpec="Brutality I" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" skillId="SupportBrutalityPlayer" variantId="BrutalitySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Brutality I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Rolling Slam" gemId="Metadata/Items/Gems/SkillGemRollingSlam" skillId="RollingSlamPlayer" variantId="RollingSlam" level="3" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L3. Primary starter with mixed physical/fire Smithing Hammer; first damaging slam stat set in PoB. Rage needs melee hits.">
+          <StatSetIndex grantedEffect="RollingSlamPlayer" index="2" />
+          <StatSetCalcsIndex grantedEffect="RollingSlamPlayer" index="2" />
+        </Gem>
+        <Gem nameSpec="Fire Attunement" gemId="Metadata/Items/Gems/SkillGemAddedFireDamageSupport" skillId="SupportAddedFireDamagePlayer" variantId="AddedFireDamageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Fire Attunement: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
         <Gem nameSpec="Rage I" gemId="Metadata/Items/Gems/SkillGemRageSupport" skillId="SupportRagePlayer" variantId="RageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Rage I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
       <Skill enabled="true" label="Boneshatter" mainActiveSkill="1" set1="true" set2="true" set3="true">
         <Gem nameSpec="Boneshatter" gemId="Metadata/Items/Gems/SkillGemBoneshatter" skillId="BoneshatterPlayer" variantId="Boneshatter" level="3" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L3. Only when the target is primed for Heavy Stun; do not spam." />
-        <Gem nameSpec="Brutality I" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" skillId="SupportBrutalityPlayer" variantId="BrutalitySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Brutality I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Fire Attunement" gemId="Metadata/Items/Gems/SkillGemAddedFireDamageSupport" skillId="SupportAddedFireDamagePlayer" variantId="AddedFireDamageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Fire Attunement: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
       </Skill>
     </SkillSet>
   </Skills>
   <Config activeConfigSet="1">
-    <ConfigSet id="1" title="010 | Public v2.4">
+    <ConfigSet id="1" title="010 | Public v2.5">
       <Input name="resistancePenalty" number="0" />
       <Input name="enemyLevel" number="9" />
       <Input name="enemyIsBoss" string="Boss" />
     </ConfigSet>
   </Config>
-  <Notes>Kitava RF v2.4 Public Edition • Level 10
+  <Notes>Kitava RF v2.5 Public Edition • Level 10
 Expected area level 9, not equivalent to character level.
 See Progression.md, Campaign_Bonuses.md and the stage Planner.
 No owner snapshot or research-only modifiers. Keep REC v1.3 separate.</Notes>

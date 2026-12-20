@@ -2,16 +2,16 @@
   "author":"Kitava RF Public",
   "description":"Character level 10; area 9+ gem access; up to 0 quest passive points assumed. PoB: STR 15 / DEX 27 / INT 7. Spirit 0 used of 0.. See Progression/Campaign_Bonuses for timing and fallback. Next planned step: L016.",
   "inventory_slots":[{
-      "additional_text":"<rgb(200, 200, 200)>{<b>{Fur Plate}}\n",
-      "inventory_id":"BodyArmour1",
-      "slot_x":0
-    },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Smithing Hammer}}\n",
       "inventory_id":"Weapon1",
       "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Fur Plate}}\n",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
     }],
   "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
-  "name":"Kitava RF v2.4 / L010",
+  "name":"Kitava RF v2.5 / L010",
   "passives":[{
       "additional_text":"Allocate Dexterity",
       "id":"strength17",
@@ -51,21 +51,21 @@
       "weapon_set":0
     }],
   "skills":[{
-      "additional_text":"Recommended gem L3; min Uncut Skill Gem L1. Character level 6+. Primary starter until the Radiant Grief swap.",
+      "additional_text":"Recommended gem L3; min Uncut Skill Gem L1. Character level 6+. Primary starter with mixed physical/fire Smithing Hammer; first damaging slam stat set in PoB. Rage needs melee hits.",
       "id":"Metadata/Items/Gems/SkillGemRollingSlam",
       "support_skills":[{
-          "additional_text":"#1: Brutality I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemBrutality"
+          "additional_text":"#1: Fire Attunement; Uncut Support Gem I. Extra fire; penalizes cold and lightning damage.",
+          "id":"Metadata/Items/Gems/SupportGemFireInfusion"
         },{
-          "additional_text":"#2: Rage I; Uncut Support Gem I.",
+          "additional_text":"#2: Rage I; Uncut Support Gem I. Build Rage only when melee hits land.",
           "id":"Metadata/Items/Gems/SupportGemRage"
         }]
     },{
       "additional_text":"Recommended gem L3; min Uncut Skill Gem L1. Character level 6+. Only when the target is primed for Heavy Stun; do not spam.",
       "id":"Metadata/Items/Gems/SkillGemBoneshatter",
       "support_skills":[{
-          "additional_text":"#1: Brutality I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemBrutality"
+          "additional_text":"#1: Fire Attunement; Uncut Support Gem I. Extra fire; penalizes cold and lightning damage.",
+          "id":"Metadata/Items/Gems/SupportGemFireInfusion"
         }]
     }]
 }

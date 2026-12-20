@@ -3,14 +3,6 @@
   "author":"Kitava RF Public",
   "description":"Character level 80; area 70+ gem access; up to 24 quest passive points assumed. PoB: STR 235 / DEX 32 / INT 88. Spirit 60 used of 112.. See Progression/Campaign_Bonuses for timing and fallback. Next planned step: L085.",
   "inventory_slots":[{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nKnightly Mitts}}\n\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+34% to Lightning Resistance}\n<rgb(136, 136, 255)>{+34% to Fire Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{75% increased Armour}",
-      "inventory_id":"Gloves1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nBulwark Greaves}}\n\n<rgb(136, 136, 255)>{30% increased Movement Speed}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+34% to Cold Resistance}\n<rgb(136, 136, 255)>{+34% to Lightning Resistance}",
-      "inventory_id":"Boots1",
-      "slot_x":0
-    },{
       "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Loop\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{33% increased Fire Damage}\n<rgb(136, 136, 255)>{+98 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+16 to Intelligence}\n<rgb(136, 136, 255)>{21% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{15% increased Light Radius}",
       "inventory_id":"Ring1",
       "slot_x":0
@@ -19,20 +11,40 @@
       "inventory_id":"Ring2",
       "slot_x":0
     },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+25 to Strength}\n<rgb(136, 136, 255)>{+34% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
-      "inventory_id":"Belt1",
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Ashcaller\nSearing Wand}}\n\n<rgb(184, 218, 241)>{Gain 16% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Burning Effigy}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spirits of Ngamahu}\n<rgb(136, 136, 255)>{Gain 50% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted}\n<rgb(136, 136, 255)>{Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu}\n<rgb(136, 136, 255)>{+1 to maximum Fire Infusions}",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{12% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{35% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 100 Fire Damage when you Ignite an Enemy}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{80% increased Evasion Rating}\n<rgb(136, 136, 255)>{+31 to maximum Life}\n<rgb(136, 136, 255)>{+32% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}\nItem skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L20. Helmet; walk across pack edges; circle back if not ignited.\n#1: Ignite III; Uncut Support Gem V. More Flammability and faster damage, not raw Ignite magnitude.\n#2: Eternal Flame II; Uncut Support Gem III. Longer Ignite; no critical hit needed.\n#3: Searing Flame III; Uncut Support Gem IV.\n#4: Magnified Area II; Uncut Support Gem III. More area; does not assume permanent uptime.",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Bulwark\nCrucible Tower Shield}}\n\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{27% increased Block chance}\n<rgb(136, 136, 255)>{65% increased Armour}\n<rgb(136, 136, 255)>{+98 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+22% to Chaos Resistance}",
+      "inventory_id":"Offhand1",
       "slot_x":0
     },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ornate Plate}}\n\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{Regenerate 2.3% of maximum Life per second}",
       "inventory_id":"BodyArmour1",
       "slot_x":0
     },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nKnightly Mitts}}\n\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+34% to Lightning Resistance}\n<rgb(136, 136, 255)>{+34% to Fire Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}\n<rgb(136, 136, 255)>{75% increased Armour}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nBulwark Greaves}}\n\n<rgb(136, 136, 255)>{30% increased Movement Speed}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+34% to Cold Resistance}\n<rgb(136, 136, 255)>{+34% to Lightning Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Life Flask}}\n",
       "inventory_id":"Flask1",
       "slot_x":0
     },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Ashcaller\nSearing Wand}}\n\n<rgb(184, 218, 241)>{Gain 16% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Burning Effigy}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spirits of Ngamahu}\n<rgb(136, 136, 255)>{Gain 50% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted}\n<rgb(136, 136, 255)>{Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu}\n<rgb(136, 136, 255)>{+1 to maximum Fire Infusions}",
-      "inventory_id":"Weapon1",
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+90 to maximum Life}\n<rgb(136, 136, 255)>{+25 to Strength}\n<rgb(136, 136, 255)>{+34% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Chaos Resistance}",
+      "inventory_id":"Belt1",
       "slot_x":0
     },{
       "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Mana Flask}}\n",
@@ -42,21 +54,9 @@
       "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
       "inventory_id":"Flask1",
       "slot_x":2
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{12% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{35% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 100 Fire Damage when you Ignite an Enemy}",
-      "inventory_id":"Amulet1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{80% increased Evasion Rating}\n<rgb(136, 136, 255)>{+31 to maximum Life}\n<rgb(136, 136, 255)>{+32% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}\nItem skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L20. Helmet; walk across pack edges; circle back if not ignited.\n#1: Ignite III; Uncut Support Gem V.\n#2: Eternal Flame II; Uncut Support Gem III.\n#3: Searing Flame III; Uncut Support Gem IV.\n#4: Magnified Area II; Uncut Support Gem III.",
-      "inventory_id":"Helm1",
-      "slot_x":0
-    },{
-      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Bulwark\nCrucible Tower Shield}}\n\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{27% increased Block chance}\n<rgb(136, 136, 255)>{65% increased Armour}\n<rgb(136, 136, 255)>{+98 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+22% to Chaos Resistance}",
-      "inventory_id":"Offhand1",
-      "slot_x":0
     }],
   "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
-  "name":"Kitava RF v2.4 / L080",
+  "name":"Kitava RF v2.5 / L080",
   "passives":[{
       "additional_text":"Allocate Intelligence",
       "id":"attributes15",
@@ -463,63 +463,43 @@
       "additional_text":"Item skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L20. Helmet; walk across pack edges; circle back if not ignited.",
       "id":"Metadata/Items/Gems/SkillGemRadiance",
       "support_skills":[{
-          "additional_text":"#1: Ignite III; Uncut Support Gem V.",
+          "additional_text":"#1: Ignite III; Uncut Support Gem V. More Flammability and faster damage, not raw Ignite magnitude.",
           "id":"Metadata/Items/Gems/SupportGemIgnitionThree"
         },{
-          "additional_text":"#2: Eternal Flame II; Uncut Support Gem III.",
+          "additional_text":"#2: Eternal Flame II; Uncut Support Gem III. Longer Ignite; no critical hit needed.",
           "id":"Metadata/Items/Gems/SupportGemEternalFlameTwo"
         },{
           "additional_text":"#3: Searing Flame III; Uncut Support Gem IV.",
           "id":"Metadata/Items/Gems/SupportGemSearingFlameThree"
         },{
-          "additional_text":"#4: Magnified Area II; Uncut Support Gem III.",
+          "additional_text":"#4: Magnified Area II; Uncut Support Gem III. More area; does not assume permanent uptime.",
           "id":"Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
         }]
     },{
-      "additional_text":"Recommended gem L11; min Uncut Skill Gem L5. Character level 41+. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned.",
+      "additional_text":"Recommended gem L11; min Uncut Skill Gem L5. Character level 41+. Manual fire hits; release several Embers, then move. Swap Fire Attunement for Rapid Casting I if movement or startup time matters more; do not add any Bolt or Ignite without its condition.",
       "id":"Metadata/Items/Gems/SkillGemEmberFusillade",
       "support_skills":[{
-          "additional_text":"#1: Controlled Destruction; Uncut Support Gem I.",
+          "additional_text":"#1: Controlled Destruction; Uncut Support Gem I. Direct spell hits, no critical strikes; not generic Ignite scaling.",
           "id":"Metadata/Items/Gems/SupportGemControlledDestruction"
         },{
-          "additional_text":"#2: Rapid Casting I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemArcaneTempo"
+          "additional_text":"#2: Fire Attunement; Uncut Support Gem I. Extra fire; penalizes cold and lightning damage.",
+          "id":"Metadata/Items/Gems/SupportGemFireInfusion"
         }]
     },{
-      "additional_text":"Recommended gem L7; min Uncut Skill Gem L1. Character level 22+. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.",
-      "id":"Metadata/Items/Gems/SkillGemFrostBomb",
-      "support_skills":[{
-          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
-        },{
-          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemInspiration"
-        }]
-    },{
-      "additional_text":"Recommended gem L6; min Uncut Skill Gem L5. Character level 18+. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.",
-      "id":"Metadata/Items/Gems/SkillGemOrbOfStorms",
-      "support_skills":[{
-          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
-        },{
-          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
-          "id":"Metadata/Items/Gems/SupportGemInspiration"
-        }]
-    },{
-      "additional_text":"Recommended gem L7; min Uncut Spirit Gem L4. Character level 22+. Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS.",
+      "additional_text":"Recommended gem L7; min Uncut Spirit Gem L4. Character level 22+. 1.0 Wither increases all damage over time taken, even without Blackflame. Ramp in range; zero stacks assumed when comparing pure Radiance. Blackflame preserves Wither while the target remains Ignited.",
       "id":"Metadata/Items/Gem/SkillGemWitheringPresence",
       "support_skills":[{
-          "additional_text":"#1: Vitality I; Uncut Support Gem I.",
+          "additional_text":"#1: Vitality I; Uncut Support Gem I. 20 additional Spirit; life recovery support.",
           "id":"Metadata/Items/Gems/SupportGemVitality"
         },{
-          "additional_text":"#2: Clarity I; Uncut Support Gem I.",
+          "additional_text":"#2: Clarity I; Uncut Support Gem I. 10 additional Spirit; mana recovery support.",
           "id":"Metadata/Items/Gems/SupportGemClarity"
         }]
     },{
       "additional_text":"Recommended gem L9; min Uncut Skill Gem L9. Character level 31+. Manual boss curse when using Blackflame; not assumed permanently active.",
       "id":"Metadata/Items/Gems/SkillGemDespair",
       "support_skills":[{
-          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I. More area; does not assume permanent uptime.",
           "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
         },{
           "additional_text":"#2: Efficiency I; Uncut Support Gem I.",

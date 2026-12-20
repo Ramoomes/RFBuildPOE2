@@ -3,6 +3,7 @@ import sys,json,glob,copy,re,base64,zlib,math
 import xml.etree.ElementTree as E
 from pathlib import Path
 repo=Path(sys.argv[1]).resolve()
+released=Path(sys.argv[4]).resolve() if len(sys.argv)>4 else None
 out=Path(sys.argv[2]).resolve()
 probe=Path(sys.argv[3])
 data={}; nodes={}
@@ -56,6 +57,8 @@ def ggroup(x,name,lv,supports,role):
   info=f'Min Uncut {typ} Gem L{g["tier"]}; recommended L{lv}.'
  a=E.SubElement(x.find('Skills/SkillSet'),'Skill',meta); a.append(gem(name,lv,info+' '+role))
  if name=='Solar Orb': a[0].set('gemId',g['gameId'])
+ if name=='Rolling Slam':
+  for k in ('StatSetIndex','StatSetCalcsIndex'): E.SubElement(a[0],k,{'grantedEffect':'RollingSlamPlayer','index':'2'})
  for i,n in enumerate(supports,1): a.append(gem(n,1,support_text(n,i)))
 def trim_tree(x, lv, points, asc_cap, current_prev):
  sp=x.find('Tree/Spec');raw=[int(v) for v in sp.get('nodes').split(',') if v]
@@ -135,7 +138,7 @@ stages=[
 for current_lv,lv0,area,books,paid,spirit in stages:
  lv=current_lv;x=byrec(lv0)
  nm=f'L{lv:03}'
- title=f'{lv:03} | Public v2.4'
+ title=f'{lv:03} | Public v2.5'
  x.find('Build').set('level',str(lv)); x.find('Build').set('characterLevelAutoMode','false');x.find('Build').set('mainSocketGroup','1')
  for section,tag,index in S:x.find(f'{section}/{tag}').set('title',title)
  current_prev=trim_tree(x,lv,lv-1+books,paid,current_prev)
@@ -148,8 +151,8 @@ for current_lv,lv0,area,books,paid,spirit in stages:
   skills.append({'name':name,'level':level,'supports':sups,'role':role})
  if lv<16:
   basic_gear(x,lv)
-  g('Rolling Slam',glvl('Rolling Slam',3),([] if lv==1 else ['Brutality I','Rage I']), 'Primary starter until the Radiant Grief swap.')
-  if lv>=6:g('Boneshatter',glvl('Boneshatter',3),['Brutality I'],'Only when the target is primed for Heavy Stun; do not spam.')
+  g('Rolling Slam',glvl('Rolling Slam',3),([] if lv==1 else ['Fire Attunement','Rage I']), 'Primary starter with mixed physical/fire Smithing Hammer; first damaging slam stat set in PoB. Rage needs melee hits.')
+  if lv>=6:g('Boneshatter',glvl('Boneshatter',3),['Fire Attunement'],'Only when the target is primed for Heavy Stun; do not spam.')
  else:
   cur=item_el(x,'Helmet')
   cur.text=re.sub(r'^\d+% increased Evasion Rating$', '85% increased Evasion Rating',cur.text,flags=re.M) if lv<=35 else cur.text
@@ -170,21 +173,26 @@ for current_lv,lv0,area,books,paid,spirit in stages:
   if lv>=95 and rcap>=20:supports+=['Fire Mastery']
   g('Radiance',rlevel,supports,'Helmet; walk across pack edges; circle back if not ignited.')
   emax=5 if lv<30 else 7 if lv<45 else 8 if lv<60 else 10 if lv<75 else 11
-  g('Ember Fusillade',glvl('Ember Fusillade',emax),['Controlled Destruction','Rapid Casting I'], 'Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned.')
-  maximum=3 if lv<30 else 5 if lv<55 else 7
-  g('Frost Bomb',glvl('Frost Bomb',maximum),['Magnified Area I','Efficiency I'],'Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.')
-  if lv>=20:
+  has_black=any('Blackflame\n' in (z.text or '') for z in x.findall('Items/Item'))
+  g('Ember Fusillade',glvl('Ember Fusillade',emax),['Controlled Destruction','Fire Attunement'], 'Manual fire hits; release several Embers, then move. Swap Fire Attunement for Rapid Casting I if movement or startup time matters more; do not add any Bolt or Ignite without its condition.')
+  if not has_black:
+   # Each number is the first enemy-level cap for the current Frost Bomb statset.
+   limits=(0,20,23,25,29,32,36,39,43,47,52,56,61,66,72,74,76,78,100,100,100)
+   need=next(i for i,m in enumerate(limits) if m>=area+2)
+   avail=glvl('Frost Bomb',need)
+   if limits[avail]>=area:
+    g('Frost Bomb',avail,['Magnified Area I','Efficiency I'],f'Optional for fire route: Elemental Exposure at enemy L{limits[avail]} or below, Cold Infusion on detonation. Never anti-recovery or Chaos Exposure.')
+  if 20<=lv<=52:
    g('Orb of Storms',glvl('Orb of Storms',6),['Magnified Area I','Efficiency I'],'Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.')
   staff=item_el(x,'Weapon 1')
   so=re.search(r'Grants Skill: Level (\d+) Solar Orb',staff.text or '') if staff is not None else None
-  if so:g('Solar Orb',glvl('Solar Orb',int(so.group(1))),['Magnified Area I','Efficiency I'],'Item skill; cast only for slow targets; standalone hits are separate from Radiance.')
-  black=any('Blackflame\n' in (z.text or '') for z in x.findall('Items/Item'))
+  if so:g('Solar Orb',glvl('Solar Orb',int(so.group(1))),['Controlled Destruction','Magnified Area I'],'Item skill; the measured pulse hit is separate from Radiance. Efficiency was neutral at zero native ManaCost. Swap Magnified Area for Fire Attunement only on stationary boss if desired.')
+  black=has_black
   if spirit>=30:
-   if not black and lv<30 and len(supports)<3:
-    # Before Uncut Spirit L8, two natural Radiance slots remain devoted to Ignite and Eternal Flame.
-    pass
-   if black:g('Withering Presence',glvl('Withering Presence',4 if lv<40 else 7),([] if spirit<50 else ['Vitality I','Clarity I']),'Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS.')
-   elif lv>=30:g('Time of Need',8,([] if spirit<50 else ['Vitality I','Clarity I']),'Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent.')
+   if black or lv<30:
+    wrole=('1.0 Wither increases all damage over time taken, even without Blackflame. Ramp in range; zero stacks assumed when comparing pure Radiance. Blackflame preserves Wither while the target remains Ignited.' if black else 'Early offensive alternative once Gembloom +30 and Uncut Spirit L4 are in hand. Wither affects Fire or Chaos DoT in 1.0; requires ramp, not assumed in base DPS.')
+    g('Withering Presence',glvl('Withering Presence',4 if lv<40 else 7),([] if spirit<60 else ['Vitality I','Clarity I']),wrole)
+   elif lv>=30:g('Time of Need',8,([] if spirit<60 else ['Vitality I','Clarity I']),'Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent.')
   if black and area>=33 and lv>=40:g('Despair',9,['Magnified Area I','Efficiency I'],'Manual boss curse when using Blackflame; not assumed permanently active.')
   if lv>=90:
    # Native L13 Flameblast has 92 INT; the example Lapis Amulet needs a +5 INT improvement over REC.
@@ -193,7 +201,7 @@ for current_lv,lv0,area,books,paid,spirit in stages:
    if 'Blackflame\n' in rtext: ring=item_el(x,'Ring 2')
    ring.text=re.sub(r'^\+(\d+) to Intelligence$', lambda m:'+'+str(int(m[1])+5)+' to Intelligence',ring.text or '',count=1,flags=re.M)
    g('Flameblast',13,['Controlled Destruction','Elemental Focus'],'Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins.')
- note(x,f'Kitava RF v2.4 Public Edition • Level {lv}\nExpected area level {area}, not equivalent to character level.\nSee Progression.md, Campaign_Bonuses.md and the stage Planner.\nNo owner snapshot or research-only modifiers. Keep REC v1.3 separate.')
+ note(x,f'Kitava RF v2.5 Public Edition • Level {lv}\nExpected area level {area}, not equivalent to character level.\nSee Progression.md, Campaign_Bonuses.md and the stage Planner.\nNo owner snapshot or research-only modifiers. Keep REC v1.3 separate.')
  docs.append((nm,title,x))
  rows.append(dict(id=nm,level=lv,area=area,template=lv0,book_points=books,asc_paid_cap=paid,completed_spirit=spirit,selected_nodes=current_prev,skills=skills))
 # Additional route categories preserve exact item/tree fixture inputs; only attach previously verified source profiles.
@@ -201,16 +209,22 @@ for ident,rel,label in [
  ('MapsStarter','previous/Market/Progression/Replay/Route-D10_reuse_final-L70.xml','Entry maps progression fixture; prices are historical incremental estimates.'),
  ('BudgetEndgame','previous/Market/Progression/Replay/Route-Gold100-L100.xml','Gold100 route, historical incremental quote only.'),
  ('MidbudgetEndgame','previous/Market/Progression/Replay/Route-D10_reuse_final-L100.xml','Reuse route; no claim of complete current budget.'),
- ('AdvancedBalanced','new/Builds/Q048.xml','Practical wide Q048: protect Mana/ES, no validated current basket.'),
- ('HighDefense','new/Builds/S024.xml','High defence S024; verify equipment cost before purchases.'),
- ('TechnicalOnly','new/Builds/Late/T018.xml','Exhibition T018 only; not a progression recommendation.'),
+ ('AdvancedBalanced','new/Builds/Q048.xml','Practical wide D018 fallback when published v2.4 file is available; protect Mana/ES, no validated current basket.'),
+ ('HighDefense','new/Builds/S024.xml','High defence F013 fallback when published v2.4 file is available; verify equipment cost before purchases.'),
+ ('TechnicalOnly','new/Builds/Late/T018.xml','Exhibition E009 fallback when published v2.4 file is available; not a progression recommendation.'),
 ]:
- x=E.parse(repo/rel).getroot()
- lv=int(x.find('Build').get('level')); title=f'{lv:03} | Public v2.4 {ident}'
+ src=repo/rel
+ pick={'AdvancedBalanced':'D018','HighDefense':'F013','TechnicalOnly':'E009'}.get(ident)
+ if released and pick:
+  src=released/'Research/v2.4/Builds/Standalone'/f'{pick}.xml'
+  rel=f'Research/v2.4/Builds/Standalone/{pick}.xml'
+  label=label.replace(' fallback when published v2.4 file is available','')
+ x=E.parse(src).getroot()
+ lv=int(x.find('Build').get('level')); title=f'{lv:03} | Public v2.5 {ident}'
  for section,tag,index in S:
   assert len(x.findall(f'{section}/{tag}'))==1
   x.find(f'{section}/{tag}').set('title',title)
- note(x,'Kitava RF v2.4 Public Edition: '+label+' No private character data. See READMEs and the price limitations.')
+ note(x,'Kitava RF v2.5 Public Edition: '+label+' No private character data. See READMEs and the price limitations.')
  docs.append((ident,title,x))
  rows.append(dict(id=ident,level=lv,source=rel,note=label))
 for ident,title,x in docs: write_xml(out/'PoB'/f'{ident}.xml',x)
@@ -235,6 +249,6 @@ for ix,(ident,title,x) in enumerate(docs,1):
     a,b,c=v.split(':',2)
     if int(b) in rename:e.set('source',f'{a}:{rename[int(b)]}:{c}')
   m.find(section).append(n)
-note(m,'Public v2.4 only. Open the matching stage by Loadout, or import its independent level XML/code. Manual level if your PoB version does not update on Loadout switch. Historical REC remains separate and unchanged.')
-write_xml(out/'Kitava_RF_v2.4_Public.xml',m)
+note(m,'Public v2.5 only. Open the matching stage by Loadout, or import its independent level XML/code. Manual level if your PoB version does not update on Loadout switch. Historical REC remains separate and unchanged.')
+write_xml(out/'Kitava_RF_v2.5_Public.xml',m)
 (out/'Source'/'stage_manifest.json').write_text(json.dumps({'metadata':data,'stages':rows},ensure_ascii=False,indent=2)+'\n')

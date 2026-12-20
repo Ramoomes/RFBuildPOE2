@@ -1,0 +1,24 @@
+test_blind_time_not_application (test_clear_efficiency.Clear.test_blind_time_not_application) ... ok
+test_chaos_states_never_fire (test_clear_efficiency.Clear.test_chaos_states_never_fire) ... ok
+test_delay_and_miss (test_clear_efficiency.Clear.test_delay_and_miss) ... ok
+test_external_eligible_hit_advances_threshold (test_clear_efficiency.Clear.test_external_eligible_hit_advances_threshold) ... ok
+test_guaranteed_contact_kill (test_clear_efficiency.Clear.test_guaranteed_contact_kill) ... ok
+test_known_probability_of_random_phase (test_clear_efficiency.Clear.test_known_probability_of_random_phase) ... ok
+test_mobless_boss_has_no_spread (test_clear_efficiency.Clear.test_mobless_boss_has_no_spread) ... ok
+test_no_competing_ignite_sum (test_clear_efficiency.Clear.test_no_competing_ignite_sum) ... ok
+test_nonhit_threshold_requires_distinct_checks (test_clear_efficiency.Clear.test_nonhit_threshold_requires_distinct_checks) ... ok
+test_persistent_uncertainty (test_clear_efficiency.Clear.test_persistent_uncertainty) ... ok
+test_reproducibility_seed (test_clear_efficiency.Clear.test_reproducibility_seed) ... ok
+test_resistance (test_clear_efficiency.Clear.test_resistance) ... ok
+test_single_window_oracle (test_clear_efficiency.Clear.test_single_window_oracle) ... ok
+test_snapshots_strongest_vs_expiry (test_clear_efficiency.Clear.test_snapshots_strongest_vs_expiry) ... ok
+test_spread_is_not_infinite_inside_chain (test_clear_efficiency.Clear.test_spread_is_not_infinite_inside_chain) ... ok
+test_stacks_expire_strictly (test_clear_efficiency.Clear.test_stacks_expire_strictly) ... ok
+test_wither_amplifies_fire_and_chaos_dot (test_clear_efficiency.Clear.test_wither_amplifies_fire_and_chaos_dot) ... ok
+test_zero_chance (test_clear_efficiency.Clear.test_zero_chance) ... ok
+test_zero_radius (test_clear_efficiency.Clear.test_zero_radius) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.005s
+
+OK

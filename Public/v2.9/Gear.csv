@@ -1,0 +1,142 @@
+profile,slot,id,rarity,item,base_if_named,minimum_tier_or_exact_gear,state
+Campaign_Incendiary_Fast,Body Armour,1,NORMAL,Full Plate,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Belt,7,RARE,Ember Cord,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Fast,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Body Armour,1,NORMAL,Full Plate,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Belt,7,RARE,Ember Cord,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_Incendiary_Flam,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / point swap
+Campaign_White_Incendiary_Fast,Body Armour,1,NORMAL,Vaal Cuirass,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Belt,7,RARE,Ember Cord,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Fast,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Body Armour,1,NORMAL,Vaal Cuirass,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Belt,7,RARE,Ember Cord,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Incendiary_Flam,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Body Armour,1,NORMAL,Vaal Cuirass,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Belt,7,RARE,Ember Cord,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Coal,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Body Armour,1,NORMAL,Vaal Cuirass,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Belt,7,RARE,Ember Cord,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Campaign_White_Paid4_Flex,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / project gear
+Endgame_Budget_Rules,Body Armour,1,NORMAL,Ornate Plate,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Boots,2,RARE,Ember Track,Carved Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Gloves,3,RARE,Corpse Paw,Massive Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Weapon 1,5,UNIQUE,Ashcaller,Searing Wand,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Belt,7,RARE,Demon Snare,Long Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Ring 1,8,RARE,Dread Circle,Prismatic Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Budget_Rules,Weapon 2,13,RARE,Grim Mark,Tawhoan Tower Shield,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Body Armour,1,UNIQUE,Cloak of Flame,Silk Robe,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Boots,2,RARE,Ember Track v29,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Gloves,3,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Weapon 1,5,UNIQUE,Runeseeker's Call,Runic Fork,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Belt,7,RARE,Ember Bind v29,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Ring 1,8,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Weapon 2,13,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_ColdCap,Charm 2,14,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Body Armour,1,UNIQUE,Cloak of Flame,Silk Robe,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Boots,2,RARE,Ember Track v29,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Gloves,3,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Weapon 1,5,UNIQUE,Runeseeker's Call,Runic Fork,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Belt,7,RARE,Ember Bind v29,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Ring 1,8,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Weapon 2,13,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Ordinary,Charm 2,14,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Body Armour,1,UNIQUE,Cloak of Flame,Silk Robe,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Boots,2,RARE,Ember Track v29,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Gloves,3,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Weapon 1,5,RARE,Ember Wand v29,Volatile Wand,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Belt,7,RARE,Ember Bind v29,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Ring 1,8,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Weapon 2,13,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Deep_Wand,Charm 2,14,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Body Armour,1426,NORMAL,Warlord Cuirass,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Boots,1427,RARE,Vigil's March,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Gloves,1428,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Helmet,1429,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Weapon 1,1430,UNIQUE,Ashcaller,Searing Wand,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Amulet,1431,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Belt,1432,RARE,Vigil's Girdle,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Ring 1,1433,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Ring 2,1434,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Charm 1,1435,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Flask 1,1436,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Flask 2,1437,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Weapon 2,1438,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown
+Endgame_Ordinary_Fire4,Charm 2,1439,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES-PASS / market unknown

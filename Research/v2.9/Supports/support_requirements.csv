@@ -1,0 +1,17 @@
+support,uncut_tier,attribute_budget_per_support,PoB_skill_id,data_id
+Eternal Flame I,1,+5 STR,SupportIgniteDurationPlayer,Metadata/Items/Gems/SkillGemIgniteDurationSupport
+Eternal Flame II,3,+5 STR,SupportIgniteDurationPlayerTwo,Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo
+Fiery Death,2,+5 INT,SupportFieryDeathPlayer,Metadata/Items/Gems/SkillGemFieryDeathSupport
+Fire Attunement,1,+5 STR,SupportAddedFireDamagePlayer,Metadata/Items/Gems/SkillGemAddedFireDamageSupport
+Fire Mastery,5,+5 INT,SupportFireMasteryPlayer,Metadata/Items/Gems/SkillGemFireMasterySupport
+Ignite I,1,+5 STR,SupportIgnitePlayer,Metadata/Items/Gems/SkillGemIgniteSupport
+Ignite II,3,+5 STR,SupportIgnitePlayerTwo,Metadata/Items/Gems/SkillGemIgniteSupportTwo
+Ignite III,5,+5 STR,SupportIgnitePlayerThree,Metadata/Items/Gems/SkillGemIgniteSupportThree
+Magnified Area I,1,+5 INT,SupportMagnifiedAreaPlayer,Metadata/Items/Gems/SkillGemMagnifiedAreaSupport
+Magnified Area II,3,+5 INT,SupportMagnifiedAreaPlayerTwo,Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo
+Scouring Flame,0,+5 -,SupportScouringFlamePlayer,Metadata/Items/Gems/SkillGemScouringFlame
+Searing Flame I,2,+5 STR,SupportDeadlyIgnitesPlayer,Metadata/Items/Gems/SkillGemDeadlyIgnitesSupport
+Searing Flame II,3,+5 STR,SupportDeadlyIgnitesPlayerTwo,Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo
+Searing Flame III,4,+5 STR,SupportDeadlyIgnitesPlayerThree,Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree
+Swift Affliction II,3,+5 DEX,SupportSwiftAfflictionPlayerTwo,Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo
+Wildfire,2,+5 INT,SupportWildfirePlayer,Metadata/Items/Gems/SkillGemWildfireSupport

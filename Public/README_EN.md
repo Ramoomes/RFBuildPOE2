@@ -60,3 +60,6 @@ Campaign, skill recommendations and Public Build Planner are unchanged. [New con
 
 ### Jewel Progression v2.7
 [When to allocate a socket and which affixes to keep](Jewel_Progression.md). Previous campaign versions are unchanged; see the v2.6 glove legality correction.
+
+## v2.9 addendum
+[Campaign, white armour, Incendiary and maps](v2.9/README_EN.md). Older profiles are kept unchanged.

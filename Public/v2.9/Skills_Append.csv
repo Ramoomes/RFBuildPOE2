@@ -1,0 +1,106 @@
+stage,skill_en,skill_type,parent_skill,slot_order,min_Uncut_Skill_Gem,min_Uncut_Spirit_Gem,Uncut_Support_level,suggested_gem_level,effective_native_level,min_character_level_for_suggested_level,gem_min_Str,gem_min_Dex,gem_min_Int,global_support_budget_increment,additional_spirit,area_drop_gate,verified_compatibility,obtain_replace_or_using_note
+Campaign_Incendiary_Fast,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_Incendiary_Fast,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Fast,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Fast,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_Incendiary_Fast,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Fast,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Fast,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_Incendiary_Fast,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_Incendiary_Fast,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Fast,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_Incendiary_Fast,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Flam,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_Incendiary_Flam,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Flam,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Flam,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_Incendiary_Flam,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Flam,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Flam,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_Incendiary_Flam,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_Incendiary_Flam,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_Incendiary_Flam,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_Incendiary_Flam,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Fast,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Incendiary_Fast,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Fast,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Fast,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Incendiary_Fast,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Fast,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Fast,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Incendiary_Fast,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Incendiary_Fast,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Fast,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Incendiary_Fast,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Flam,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Incendiary_Flam,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Flam,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Flam,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Incendiary_Flam,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Flam,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Flam,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Incendiary_Flam,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Incendiary_Flam,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Incendiary_Flam,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Incendiary_Flam,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Coal,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Paid4_Coal,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Coal,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Coal,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Paid4_Coal,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Coal,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Coal,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Paid4_Coal,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Paid4_Coal,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Coal,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Paid4_Coal,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Flex,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Paid4_Flex,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Flex,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Flex,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Paid4_Flex,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Flex,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Flex,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Campaign_White_Paid4_Flex,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Paid4_Flex,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Campaign_White_Paid4_Flex,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Campaign_White_Paid4_Flex,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Budget_Rules,Radiance,Item,,,,,,19,21,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Endgame_Budget_Rules,Ignite III,Support,Radiance,1,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Budget_Rules,Searing Flame III,Support,Radiance,2,,,4,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Budget_Rules,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Budget_Rules,Eternal Flame II,Support,Radiance,4,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Budget_Rules,Time of Need,Spirit,,,,8,,8,8,26,38,0,17,,30,,True,Tested L8 requires corresponding L8 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Budget_Rules,Vitality I,Support,Time of Need,1,,,1,1,1,,,,,+5 STR,20,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_ColdCap,Radiance,Item,,,,,,19,24,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Endgame_Deep_ColdCap,Ignite III,Support,Radiance,2,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_ColdCap,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_ColdCap,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_ColdCap,Fire Mastery,Support,Radiance,5,,,5,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_ColdCap,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Deep_ColdCap,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_ColdCap,Withering Presence,Spirit,,,,4,,13,13,52,0,0,92,,30,,True,Tested L13 requires corresponding L13 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Deep_Ordinary,Radiance,Item,,,,,,19,24,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Endgame_Deep_Ordinary,Ignite III,Support,Radiance,2,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Ordinary,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Ordinary,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Ordinary,Fire Mastery,Support,Radiance,5,,,5,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Ordinary,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Deep_Ordinary,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Ordinary,Withering Presence,Spirit,,,,4,,13,13,52,0,0,92,,30,,True,Tested L13 requires corresponding L13 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Deep_Wand,Radiance,Item,,,,,,19,24,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Endgame_Deep_Wand,Ignite III,Support,Radiance,2,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Wand,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Wand,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Wand,Fire Mastery,Support,Radiance,5,,,5,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Wand,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Deep_Wand,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Deep_Wand,Withering Presence,Spirit,,,,4,,13,13,52,0,0,92,,30,,True,Tested L13 requires corresponding L13 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Ordinary_Fire4,Radiance,Item,,,,,,19,23,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Endgame_Ordinary_Fire4,Ignite III,Support,Radiance,1,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Ordinary_Fire4,Searing Flame III,Support,Radiance,2,,,4,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Ordinary_Fire4,Eternal Flame II,Support,Radiance,3,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Ordinary_Fire4,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Ordinary_Fire4,Magnified Area II,Support,Radiance,5,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Endgame_Ordinary_Fire4,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Endgame_Ordinary_Fire4,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."

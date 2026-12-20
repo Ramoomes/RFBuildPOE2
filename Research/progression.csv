@@ -57,3 +57,38 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.3,T006_AuraWither13_Vit1,Stable 0.27.0 native,L83 Pinnacle conditional curse/Wither,2441037.13,7486365.465,3.0668789808917,1.7,16738.236,2991,conditional; not sustained or client verified
 2.3,T006_AuraWither13_Vit1,Dev fe64d19 native,L83 Pinnacle conditional curse/Wither,2441037.13,7486365.465,3.0668789808917,1.7,16738.236,2991,conditional; not sustained or client verified
 2.3,T006_AuraWither13_Vit1,external Light model,L83 Pinnacle conditional curse/Wither,2816899.023,8639088.405,3.0668789808917,2.4,16738.236,2991,conditional; not sustained or client verified
+2.1-recheck-2.4,E0027,0.27.0 native,L83 neutral pinned A/B,241234.56396,,5.529850746,2.9,,,historical value 290036 was corrected Light; preserve original row
+2.4,D018,Stable 0.27.0 native,L83 Pinnacle neutral,416269.779744,2115728.3224935057,5.0825892857143,2.9,51487.227321545,11588,post-ignite; full basket unknown
+2.4,D018,Dev fe64d19 native,L83 Pinnacle neutral,416269.779744,2115728.3224935057,5.0825892857143,2.9,51487.227321545,11588,post-ignite; full basket unknown
+2.4,D018,external Light model,L83 Pinnacle neutral,493106.595072,2506258.296828007,5.0825892857143,3.7,51487.227321545,11588,post-ignite; full basket unknown
+2.4,A022,Stable 0.27.0 native,L83 Pinnacle neutral,465151.043292,2350392.453922493,5.0529661016949,2.9,45529.873228343,9302,post-ignite; full basket unknown
+2.4,A022,Dev fe64d19 native,L83 Pinnacle neutral,465151.043292,2350392.453922493,5.0529661016949,2.9,45529.873228343,9302,post-ignite; full basket unknown
+2.4,A022,external Light model,L83 Pinnacle neutral,551010.566496,2784237.7141799917,5.0529661016949,3.7,45529.873228343,9302,post-ignite; full basket unknown
+2.4,A033,Stable 0.27.0 native,L83 Pinnacle neutral,438569.946516,2216079.0729674934,5.0529661016949,2.9,49940.707289231,11253,post-ignite; full basket unknown
+2.4,A033,Dev fe64d19 native,L83 Pinnacle neutral,438569.946516,2216079.0729674934,5.0529661016949,2.9,49940.707289231,11253,post-ignite; full basket unknown
+2.4,A033,external Light model,L83 Pinnacle neutral,519523.019808,2625132.2081399923,5.0529661016949,3.7,49940.707289231,11253,post-ignite; full basket unknown
+2.4,E053,Stable 0.27.0 native,L83 Pinnacle neutral,365815.055424,1859287.6812510053,5.0825892857143,3.3,51487.227321545,11588,post-ignite; full basket unknown
+2.4,E053,Dev fe64d19 native,L83 Pinnacle neutral,365815.055424,1859287.6812510053,5.0825892857143,3.3,51487.227321545,11588,post-ignite; full basket unknown
+2.4,E053,external Light model,L83 Pinnacle neutral,433338.726912,2202482.770488006,5.0825892857143,4,51487.227321545,11588,post-ignite; full basket unknown
+2.4,F013,Stable 0.27.0 native,L83 Pinnacle neutral,231320.411712,1198167.4450395,5.1796875,2.9,72633.493168547,18441,post-ignite; full basket unknown
+2.4,F013,Dev fe64d19 native,L83 Pinnacle neutral,231320.411712,1198167.4450395,5.1796875,2.9,72633.493168547,18441,post-ignite; full basket unknown
+2.4,F013,external Light model,L83 Pinnacle neutral,286425.535968,1483594.76833425,5.1796875,3.7,72633.493168547,18441,post-ignite; full basket unknown
+2.4,F007,Stable 0.27.0 native,L83 Pinnacle neutral,249486.936192,1409211.3661469999,5.6484375,2.9,74891.758461259,17830,post-ignite; full basket unknown
+2.4,F007,Dev fe64d19 native,L83 Pinnacle neutral,249486.936192,1409211.3661469999,5.6484375,2.9,74891.758461259,17830,post-ignite; full basket unknown
+2.4,F007,external Light model,L83 Pinnacle neutral,304592.060448,1720469.2164367498,5.6484375,3.7,74891.758461259,17830,post-ignite; full basket unknown
+2.4,E009,Stable 0.27.0 native,L83 Pinnacle neutral,1529518.027908,4099010.893263024,2.6799363057325,1.7,15305.786068317,2724,post-ignite; full basket unknown
+2.4,E009,Dev fe64d19 native,L83 Pinnacle neutral,1529518.027908,4099010.893263024,2.6799363057325,1.7,15305.786068317,2724,post-ignite; full basket unknown
+2.4,E009,external Light model,L83 Pinnacle neutral,1757318.585256,4709501.877366028,2.6799363057325,2.4,15305.786068317,2724,post-ignite; full basket unknown
+2.4,E019,Stable 0.27.0 native,L83 Pinnacle neutral,1780762.639929,4772330.450637778,2.6799363057325,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E019,Dev fe64d19 native,L83 Pinnacle neutral,1780762.639929,4772330.450637778,2.6799363057325,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E019,external Light model,L83 Pinnacle neutral,2045982.607578,5483103.070945532,2.6799363057325,2.4,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E018,Stable 0.27.0 native,L83 Pinnacle neutral,1772596.108023,5335396.894678434,3.0099337748344,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E018,Dev fe64d19 native,L83 Pinnacle neutral,1772596.108023,5335396.894678434,3.0099337748344,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E018,external Light model,L83 Pinnacle neutral,2036599.783686,6130030.474736924,3.0099337748344,2.4,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,C020,Stable 0.27.0 native,L83 Pinnacle neutral,1122965.534808,5920710.077178009,5.2723880597015,2.9,16738.236201461,2991,technical; double Fireflower exact roll unverified
+2.4,C020,Dev fe64d19 native,L83 Pinnacle neutral,1122965.534808,5920710.077178009,5.2723880597015,2.9,16738.236201461,2991,technical; double Fireflower exact roll unverified
+2.4,C020,external Light model,L83 Pinnacle neutral,1295875.625616,6832359.17535601,5.2723880597015,3.7,16738.236201461,2991,technical; double Fireflower exact roll unverified
+2.4,E044,Stable 0.27.0 native,L83 Pinnacle neutral,749399.51268,3781791.1122030215,5.0464285714286,3.6,16738.236201461,2991,post-ignite; full basket unknown
+2.4,E044,Dev fe64d19 native,L83 Pinnacle neutral,749399.51268,3781791.1122030215,5.0464285714286,3.6,16738.236201461,2991,post-ignite; full basket unknown
+2.4,E044,external Light model,L83 Pinnacle neutral,864789.28536,4364097.357906025,5.0464285714286,4.2,16738.236201461,2991,post-ignite; full basket unknown
+2.4,E019_manual,external Light model,manual Despair/Heightened + ten Wither,4327253,,,,,2724,"conditional, not sustained; exact item unverified"

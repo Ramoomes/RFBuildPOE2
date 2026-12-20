@@ -1,0 +1,5443 @@
+[
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "raw_sha256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 291,
+   "itemId": "Blackflame Amethyst Ring",
+   "detailsId": "blackflame-amethyst-ring",
+   "name": "Blackflame",
+   "baseType": "Amethyst Ring",
+   "levelRequired": 20,
+   "category": "Ring",
+   "primaryValue": 0.3138,
+   "listingCount": 2623,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "+(7-13)% to [Resistances|Chaos Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_chaos_damage_resistance_%"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(15-30)% increased Mana Regeneration Rate",
+     "optional": false,
+     "statIds": [
+      "mana_regeneration_rate_+%"
+     ]
+    },
+    {
+     "text": "[Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]",
+     "optional": false,
+     "statIds": [
+      "base_ignite_deals_chaos_instead"
+     ]
+    },
+    {
+     "text": "(80-100)% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+     "optional": false,
+     "statIds": [
+      "base_ignite_effect_+%"
+     ]
+    },
+    {
+     "text": "(60-75)% reduced Ignite Duration on Enemies",
+     "optional": false,
+     "statIds": [
+      "ignite_duration_+%"
+     ]
+    },
+    {
+     "text": "[Withered] you inflict also increases [Fire] [Hit] Damage Taken",
+     "optional": false,
+     "statIds": [
+      "wither_inflicted_also_does_fire_hits"
+     ]
+    },
+    {
+     "text": "[Withered] does not expire on Enemies [Ignite|Ignited] by you",
+     "optional": false,
+     "statIds": [
+      "enemies_you_ignite_wither_does_not_expire"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 20",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "raw_sha256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 835,
+   "itemId": "Solerai's Radiance Plate Belt",
+   "detailsId": "solerais-radiance-plate-belt",
+   "name": "Solerai's Radiance",
+   "baseType": "Plate Belt",
+   "levelRequired": 45,
+   "category": "Belt",
+   "primaryValue": 0.3138,
+   "listingCount": 3895,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "+(140-180) to [Armour]",
+     "optional": false,
+     "statIds": [
+      "base_physical_damage_reduction_rating"
+     ]
+    },
+    {
+     "text": "Has (1-2) [Charm] Slots",
+     "optional": false,
+     "statIds": [
+      "local_charm_slots"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(30-49)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "(10-20)% increased [LightRadius|Light Radius]",
+     "optional": false,
+     "statIds": [
+      "light_radius_+%"
+     ]
+    },
+    {
+     "text": "[Ignite|Ignites] you inflict on [Blind|Blinded] targets deal Damage (80-99)% faster",
+     "optional": false,
+     "statIds": [
+      "ignites_you_inflict_on_blinded_targets_deal_damage_+%_faster"
+     ]
+    },
+    {
+     "text": "Targets [Blind|Blinded] by you cannot inflict [DamagingAilments|Damaging Ailments]",
+     "optional": false,
+     "statIds": [
+      "enemies_blinded_by_you_cannot_inflict_damaging_ailments"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 45",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (12-19) Blazing Glare",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "raw_sha256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 348,
+   "itemId": "Fireflower Solar Amulet",
+   "detailsId": "fireflower-solar-amulet",
+   "name": "Fireflower",
+   "baseType": "Solar Amulet",
+   "levelRequired": 52,
+   "category": "Amulet",
+   "primaryValue": 0.2242,
+   "listingCount": 1061,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "+(10-15) to [Spirit|Spirit]",
+     "optional": false,
+     "statIds": [
+      "base_spirit_from_equipment"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(10-15)% increased [ItemRarity|Rarity of Items] found",
+     "optional": false,
+     "statIds": [
+      "base_item_found_rarity_+%"
+     ]
+    },
+    {
+     "text": "+(1-3) to Level of all [Fire] Skills",
+     "optional": false,
+     "statIds": [
+      "fire_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "(30-40)% increased Mana Regeneration Rate",
+     "optional": false,
+     "statIds": [
+      "mana_regeneration_rate_+%"
+     ]
+    },
+    {
+     "text": "Take 100 [Fire] Damage when you [Ignite] an Enemy",
+     "optional": false,
+     "statIds": [
+      "fire_damage_taken_when_enemy_ignited"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 52",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "raw_sha256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 343,
+   "itemId": "Cracklecreep Ruby Ring",
+   "detailsId": "cracklecreep-ruby-ring",
+   "name": "Cracklecreep",
+   "baseType": "Ruby Ring",
+   "levelRequired": 8,
+   "category": "Ring",
+   "primaryValue": 0.01348,
+   "listingCount": 8629,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "+(20-30)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "(20-30)% increased [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "fire_damage_+%"
+     ]
+    },
+    {
+     "text": "(3.1-6) Life Regeneration per second",
+     "optional": false,
+     "statIds": [
+      "base_life_regeneration_rate_per_minute"
+     ]
+    },
+    {
+     "text": "(20-30)% increased Mana Regeneration Rate",
+     "optional": false,
+     "statIds": [
+      "mana_regeneration_rate_+%"
+     ]
+    },
+    {
+     "text": "[Ignite|Ignites] you inflict [AilmentSpread|spread] to other Enemies that\nstay within 1.5 metres for 0.5 seconds",
+     "optional": false,
+     "statIds": [
+      "ignite_proliferation_radius_15"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 8",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "raw_sha256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 299,
+   "itemId": "Igniferis Crimson Amulet",
+   "detailsId": "igniferis-crimson-amulet",
+   "name": "Igniferis",
+   "baseType": "Crimson Amulet",
+   "levelRequired": 0,
+   "category": "Amulet",
+   "primaryValue": 0.00337,
+   "listingCount": 6971,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "(2-4) Life Regeneration per second",
+     "optional": false,
+     "statIds": [
+      "base_life_regeneration_rate_per_minute"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(10-20)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "(20-30)% increased Mana Regeneration Rate",
+     "optional": false,
+     "statIds": [
+      "mana_regeneration_rate_+%"
+     ]
+    },
+    {
+     "text": "25% increased [LightRadius|Light Radius]",
+     "optional": false,
+     "statIds": [
+      "light_radius_+%"
+     ]
+    },
+    {
+     "text": "Life Recovery from Regeneration is not applied",
+     "optional": false,
+     "statIds": [
+      "life_recovery_from_regeneration_is_not_applied"
+     ]
+    },
+    {
+     "text": "Every 4 seconds, Recover 4 Life for every (0.2-0.5) Life Recovery per second from Regeneration",
+     "optional": false,
+     "statIds": [
+      "recover_4_life_per_30_life_regeneration_per_minute_every_4_seconds"
+     ]
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (2-18) Warmth",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "raw_sha256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 347,
+   "itemId": "Beacon of Azis Solar Amulet",
+   "detailsId": "beacon-of-azis-solar-amulet",
+   "name": "Beacon of Azis",
+   "baseType": "Solar Amulet",
+   "levelRequired": 30,
+   "category": "Amulet",
+   "primaryValue": 0.00337,
+   "listingCount": 6416,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "+(10-15) to [Spirit|Spirit]",
+     "optional": false,
+     "statIds": [
+      "base_spirit_from_equipment"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(60-100) to maximum Mana",
+     "optional": false,
+     "statIds": [
+      "base_maximum_mana"
+     ]
+    },
+    {
+     "text": "+30 to [Spirit|Spirit]",
+     "optional": false,
+     "statIds": [
+      "base_spirit_from_equipment"
+     ]
+    },
+    {
+     "text": "30% increased [LightRadius|Light Radius]",
+     "optional": false,
+     "statIds": [
+      "light_radius_+%"
+     ]
+    },
+    {
+     "text": "[Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]",
+     "optional": false,
+     "statIds": [
+      "critical_strikes_ignore_elemental_resistances"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 30",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 572,
+   "itemId": "Tabula Rasa Runeforged Garment",
+   "detailsId": "tabula-rasa-runeforged-garment",
+   "name": "Tabula Rasa",
+   "baseType": "Runeforged Garment",
+   "levelRequired": 0,
+   "category": "Body Armour",
+   "primaryValue": 12.0,
+   "listingCount": 3,
+   "corrupted": false,
+   "propertyModifiers": [
+    {
+     "text": "[Ward|Runic Ward]: 100",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 685,
+   "itemId": "Svalinn Runemastered Crucible Tower Shield",
+   "detailsId": "svalinn-runemastered-crucible-tower-shield",
+   "name": "Svalinn",
+   "baseType": "Runemastered Crucible Tower Shield",
+   "levelRequired": 78,
+   "category": "[TowerShield|Tower Shield]",
+   "primaryValue": 3.0,
+   "listingCount": 234,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "(15-25)% of Damage is taken from Mana before Life",
+     "optional": true,
+     "statIds": [
+      "base_damage_removed_from_mana_before_life_%"
+     ]
+    },
+    {
+     "text": "Recover (15-25) [Ward|Runic Ward] when you [Block]",
+     "optional": true,
+     "statIds": [
+      "recover_X_ward_on_block"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "+(50-100) to maximum [Ward|Runic Ward]",
+     "optional": false,
+     "statIds": [
+      "local_ward"
+     ]
+    },
+    {
+     "text": "(200-298)% increased [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_physical_damage_reduction_rating_+%"
+     ]
+    },
+    {
+     "text": "Chance to [Block] [Hit|Damage] is [Lucky]",
+     "optional": false,
+     "statIds": [
+      "base_block_chance_luck"
+     ]
+    },
+    {
+     "text": "You take (1-20)% of damage from [Block|Blocked] [Hit|Hits]",
+     "optional": true,
+     "statIds": [
+      "base_block_%_damage_taken"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Block] chance: (26-29)%",
+     "optional": false
+    },
+    {
+     "text": "[Evasion|Evasion Rating]: (148-175)",
+     "optional": true
+    },
+    {
+     "text": "[Ward|Runic Ward]: (85-346)",
+     "optional": false
+    },
+    {
+     "text": "[Armour]: (300-638)",
+     "optional": true
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 65",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 91",
+     "optional": true
+    },
+    {
+     "text": "[Dexterity|Dex]: 91",
+     "optional": true
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (14-19) Cast on Block",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 670,
+   "itemId": "Chernobog's Pillar Runemastered Blacksteel Tower Shield",
+   "detailsId": "chernobogs-pillar-runemastered-blacksteel-tower-shield",
+   "name": "Chernobog's Pillar",
+   "baseType": "Runemastered Blacksteel Tower Shield",
+   "levelRequired": 65,
+   "category": "[TowerShield|Tower Shield]",
+   "primaryValue": 2.68,
+   "listingCount": 25,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(100-149)% increased [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_physical_damage_reduction_rating_+%"
+     ]
+    },
+    {
+     "text": "[Gain] 1% of damage as [Fire] damage per 1% [ChanceToBlock|Chance to Block]",
+     "optional": false,
+     "statIds": [
+      "non_skill_all_damage_%_to_gain_as_fire_+_per_1%_attack_block_chance"
+     ]
+    },
+    {
+     "text": "+(30-40)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(23-29)% to [Resistances|Chaos Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_chaos_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(151-199) to [StunThreshold|Stun Threshold]",
+     "optional": false,
+     "statIds": [
+      "stun_threshold_+"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Block] chance: (26-31)%",
+     "optional": false
+    },
+    {
+     "text": "[Armour]: (204-261)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: (88-113)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 65",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 91",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 680,
+   "itemId": "Sunsplinter Runemastered Array Buckler",
+   "detailsId": "sunsplinter-runemastered-array-buckler",
+   "name": "Sunsplinter",
+   "baseType": "Runemastered Array Buckler",
+   "levelRequired": 60,
+   "category": "[Buckler]",
+   "primaryValue": 2.0,
+   "listingCount": 8,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(102-269)% increased [Evasion|Evasion] Rating",
+     "optional": false,
+     "statIds": [
+      "local_evasion_rating_+%"
+     ]
+    },
+    {
+     "text": "+(1-2) to Level of all [Fire] Skills",
+     "optional": false,
+     "statIds": [
+      "fire_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "+(1-2) to Level of all [Cold] Skills",
+     "optional": false,
+     "statIds": [
+      "cold_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "+(1-2) to Level of all [Lightning] Skills",
+     "optional": false,
+     "statIds": [
+      "lightning_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "+(1-3)% to [MaximumResistances|Maximum Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_maximum_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(1-3)% to [MaximumResistances|Maximum Cold Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_maximum_cold_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(1-3)% to [MaximumResistances|Maximum Lightning Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_maximum_lightning_damage_resistance_%"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Block] chance: 20%",
+     "optional": false
+    },
+    {
+     "text": "[Evasion|Evasion Rating]: (208-380)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 33",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 60",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: (51-85)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 34",
+     "optional": true
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 855,
+   "itemId": "Thunderstep Runemastered Studded Boots",
+   "detailsId": "thunderstep-runemastered-studded-boots",
+   "name": "Thunderstep",
+   "baseType": "Runemastered Studded Boots",
+   "levelRequired": 48,
+   "category": "Boots",
+   "primaryValue": 1.0,
+   "listingCount": 17,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(15-25)% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "(80-100)% increased [Evasion|Evasion] Rating",
+     "optional": false,
+     "statIds": [
+      "local_evasion_rating_+%"
+     ]
+    },
+    {
+     "text": "+(10-15) to [Dexterity|Dexterity]",
+     "optional": false,
+     "statIds": [
+      "additional_dexterity"
+     ]
+    },
+    {
+     "text": "+(30-50)% to [Resistances|Lightning Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_lightning_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "Skills which leap into the air [Trigger] Thunderous Impact when you land",
+     "optional": false,
+     "statIds": [
+      "unique_trigger_thunderous_impact_on_landing"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Evasion|Evasion Rating]: (239-288)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 33",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (48-50)",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: 65",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (14-20) Thunderous Impact",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 632,
+   "itemId": "Cloak of Flame Runemastered Silk Robe",
+   "detailsId": "cloak-of-flame-runemastered-silk-robe",
+   "name": "Cloak of Flame",
+   "baseType": "Runemastered Silk Robe",
+   "levelRequired": 38,
+   "category": "Body Armour",
+   "primaryValue": 0.9698,
+   "listingCount": 8,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "+(30-46) to maximum [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield"
+     ]
+    },
+    {
+     "text": "+(31-50)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "(30-48)% reduced [Ignite|Ignite] Duration on you",
+     "optional": false,
+     "statIds": [
+      "base_self_ignite_duration_-%"
+     ]
+    },
+    {
+     "text": "50% of [Physical|Physical] Damage taken as [Fire|Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "physical_hit_and_dot_damage_%_taken_as_fire"
+     ]
+    },
+    {
+     "text": "25 to 35 [Fire|Fire] [Thorns|Thorns] damage",
+     "optional": false,
+     "statIds": [
+      "thorns_minimum_base_fire_damage",
+      "thorns_maximum_base_fire_damage"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (57-73)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 110",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (38-50)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 61",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 710,
+   "itemId": "Candlemaker Runemastered Sombre Gloves",
+   "detailsId": "candlemaker-runemastered-sombre-gloves",
+   "name": "Candlemaker",
+   "baseType": "Runemastered Sombre Gloves",
+   "levelRequired": 39,
+   "category": "Gloves",
+   "primaryValue": 0.9349,
+   "listingCount": 29,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(50-78)% increased [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield_+%"
+     ]
+    },
+    {
+     "text": "(30-50)% increased [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "fire_damage_+%"
+     ]
+    },
+    {
+     "text": "(10-20)% reduced [Cold] Damage",
+     "optional": false,
+     "statIds": [
+      "cold_damage_+%"
+     ]
+    },
+    {
+     "text": "+(20-40)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "-(20-10)% to [Resistances|Cold Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_cold_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "[Flammability] [BuffMagnitude|Magnitude] is doubled",
+     "optional": false,
+     "statIds": [
+      "chance_to_ignite_is_doubled"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (36-43)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 18",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (39-50)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 49",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (9-20) Candlemaker's Incinerate",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 797,
+   "itemId": "Seven-League Step Featherweight Boots",
+   "detailsId": "seven-league-step-featherweight-boots",
+   "name": "Seven-League Step",
+   "baseType": "Featherweight Boots",
+   "levelRequired": 0,
+   "category": "Socketless Boots",
+   "primaryValue": 0.8093,
+   "listingCount": 377,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "40% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 810,
+   "itemId": "Radiant Grief Runemastered Lace Hood",
+   "detailsId": "radiant-grief-runemastered-lace-hood",
+   "name": "Radiant Grief",
+   "baseType": "Runemastered Lace Hood",
+   "levelRequired": 38,
+   "category": "Helmet",
+   "primaryValue": 0.58,
+   "listingCount": 81,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(80-100)% increased [Evasion|Evasion] Rating",
+     "optional": false,
+     "statIds": [
+      "local_evasion_rating_+%"
+     ]
+    },
+    {
+     "text": "+(30-50) to maximum Life",
+     "optional": false,
+     "statIds": [
+      "base_maximum_life"
+     ]
+    },
+    {
+     "text": "+(25-35)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "30% increased [LightRadius|Light Radius]",
+     "optional": false,
+     "statIds": [
+      "light_radius_+%"
+     ]
+    },
+    {
+     "text": "Increases and Reductions to [LightRadius|Light Radius] also\napply to [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+     "optional": false,
+     "statIds": [
+      "additive_modifiers_to_light_radius_also_apply_to_ignite_magnitude"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Evasion|Evasion Rating]: (162-196)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 72",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (38-50)",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: 54",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (7-20) Radiance",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 506,
+   "itemId": "Birth of Fury Runemastered Stone Greaves",
+   "detailsId": "birth-of-fury-runemastered-stone-greaves",
+   "name": "Birth of Fury",
+   "baseType": "Runemastered Stone Greaves",
+   "levelRequired": 55,
+   "category": "Boots",
+   "primaryValue": 0.4496,
+   "listingCount": 74,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "20% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "+(40-60) to [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_base_physical_damage_reduction_rating"
+     ]
+    },
+    {
+     "text": "+(40-60) to maximum Life",
+     "optional": false,
+     "statIds": [
+      "base_maximum_life"
+     ]
+    },
+    {
+     "text": "+(20-30)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+25% of [Armour] also applies to [Fire|Fire Damage]",
+     "optional": false,
+     "statIds": [
+      "base_armour_%_applies_to_fire_damage"
+     ]
+    },
+    {
+     "text": "[Flammability] cannot be inflicted on you",
+     "optional": false,
+     "statIds": [
+      "cannot_gain_flammability"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Armour]: (197-251)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: (46-55)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 55",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: (43-73)",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: 29",
+     "optional": true
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (10-19) Flamewalker",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 459,
+   "itemId": "Blackbraid Runeforged Fur Plate",
+   "detailsId": "blackbraid-runeforged-fur-plate",
+   "name": "Blackbraid",
+   "baseType": "Runeforged Fur Plate",
+   "levelRequired": 38,
+   "category": "Body Armour",
+   "primaryValue": 0.4316,
+   "listingCount": 37,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "+(40-60) to [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_base_physical_damage_reduction_rating"
+     ]
+    },
+    {
+     "text": "+(5-15) to [Strength|Strength]",
+     "optional": false,
+     "statIds": [
+      "additional_strength"
+     ]
+    },
+    {
+     "text": "+(5-15) to [Intelligence|Intelligence]",
+     "optional": false,
+     "statIds": [
+      "additional_intelligence"
+     ]
+    },
+    {
+     "text": "+10% to all [ElementalDamage|Elemental] [Resistances]",
+     "optional": false,
+     "statIds": [
+      "base_resist_all_elements_%"
+     ]
+    },
+    {
+     "text": "+(100-150)% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]",
+     "optional": false,
+     "statIds": [
+      "armour_%_applies_to_fire_cold_lightning_damage"
+     ]
+    },
+    {
+     "text": "+(40-60) to [StunThreshold|Stun Threshold]",
+     "optional": false,
+     "statIds": [
+      "stun_threshold_+"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Armour]: (315-453)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 69",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (38-50)",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 61",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 111,
+   "itemId": "Svalinn Crucible Tower Shield",
+   "detailsId": "svalinn-crucible-tower-shield",
+   "name": "Svalinn",
+   "baseType": "Crucible Tower Shield",
+   "levelRequired": 72,
+   "category": "[TowerShield|Tower Shield]",
+   "primaryValue": 0.4046,
+   "listingCount": 3832,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "+(50-100) to maximum [Ward|Runic Ward]",
+     "optional": false,
+     "statIds": [
+      "local_ward"
+     ]
+    },
+    {
+     "text": "(200-300)% increased [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_physical_damage_reduction_rating_+%"
+     ]
+    },
+    {
+     "text": "Chance to [Block] [Hit|Damage] is [Lucky]",
+     "optional": false,
+     "statIds": [
+      "base_block_chance_luck"
+     ]
+    },
+    {
+     "text": "You take (4-20)% of damage from [Block|Blocked] [Hit|Hits]",
+     "optional": true,
+     "statIds": [
+      "base_block_%_damage_taken"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Block] chance: 26%",
+     "optional": false
+    },
+    {
+     "text": "[Armour]: (435-580)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: (50-100)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 60",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 64",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (14-19) Cast on Block",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 139,
+   "itemId": "Tabula Rasa Garment",
+   "detailsId": "tabula-rasa-garment",
+   "name": "Tabula Rasa",
+   "baseType": "Garment",
+   "levelRequired": 0,
+   "category": "Body Armour",
+   "primaryValue": 0.4001,
+   "listingCount": 212,
+   "corrupted": false
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 592,
+   "itemId": "Windscream Runemastered Feathered Sandals",
+   "detailsId": "windscream-runemastered-feathered-sandals",
+   "name": "Windscream",
+   "baseType": "Runemastered Feathered Sandals",
+   "levelRequired": 40,
+   "category": "Boots",
+   "primaryValue": 0.3327,
+   "listingCount": 13,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(15-20)% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "(52-99)% increased [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield_+%"
+     ]
+    },
+    {
+     "text": "+(10-20) to [Intelligence|Intelligence]",
+     "optional": false,
+     "statIds": [
+      "additional_intelligence"
+     ]
+    },
+    {
+     "text": "[Curse] Skills have (10-20)% increased Cast Speed",
+     "optional": false,
+     "statIds": [
+      "curse_cast_speed_+%"
+     ]
+    },
+    {
+     "text": "[Curse|Curses] have no Activation Delay",
+     "optional": false,
+     "statIds": [
+      "unique_no_curse_delay"
+     ]
+    },
+    {
+     "text": "[HexMaster|Whispers of Doom]",
+     "optional": false,
+     "statIds": [
+      "keystone_hex_master"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (50-66)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 42",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (40-50)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 54",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 86,
+   "itemId": "Chernobog's Pillar Blacksteel Tower Shield",
+   "detailsId": "chernobogs-pillar-blacksteel-tower-shield",
+   "name": "Chernobog's Pillar",
+   "baseType": "Blacksteel Tower Shield",
+   "levelRequired": 65,
+   "category": "[TowerShield|Tower Shield]",
+   "primaryValue": 0.2248,
+   "listingCount": 5144,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(100-149)% increased [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_physical_damage_reduction_rating_+%"
+     ]
+    },
+    {
+     "text": "[Gain] 1% of damage as [Fire] damage per 1% [ChanceToBlock|Chance to Block]",
+     "optional": false,
+     "statIds": [
+      "non_skill_all_damage_%_to_gain_as_fire_+_per_1%_attack_block_chance"
+     ]
+    },
+    {
+     "text": "+(30-40)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(23-29)% to [Resistances|Chaos Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_chaos_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(150-200) to [StunThreshold|Stun Threshold]",
+     "optional": false,
+     "statIds": [
+      "stun_threshold_+"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Block] chance: (26-29)%",
+     "optional": false
+    },
+    {
+     "text": "[Armour]: (384-493)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 61",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 86",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 237,
+   "itemId": "Candlemaker Sombre Gloves",
+   "detailsId": "candlemaker-sombre-gloves",
+   "name": "Candlemaker",
+   "baseType": "Sombre Gloves",
+   "levelRequired": 12,
+   "category": "Gloves",
+   "primaryValue": 0.2248,
+   "listingCount": 3558,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(50-80)% increased [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield_+%"
+     ]
+    },
+    {
+     "text": "(30-50)% increased [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "fire_damage_+%"
+     ]
+    },
+    {
+     "text": "(10-20)% reduced [Cold] Damage",
+     "optional": false,
+     "statIds": [
+      "cold_damage_+%"
+     ]
+    },
+    {
+     "text": "+(20-40)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "-(20-10)% to [Resistances|Cold Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_cold_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "[Flammability] [BuffMagnitude|Magnitude] is doubled",
+     "optional": false,
+     "statIds": [
+      "chance_to_ignite_is_doubled"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (22-30)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (12-30)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 17",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (4-19) Candlemaker's Incinerate",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 82,
+   "itemId": "Sunsplinter Array Buckler",
+   "detailsId": "sunsplinter-array-buckler",
+   "name": "Sunsplinter",
+   "baseType": "Array Buckler",
+   "levelRequired": 55,
+   "category": "[Buckler]",
+   "primaryValue": 0.1798,
+   "listingCount": 2173,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(100-298)% increased [Evasion|Evasion] Rating",
+     "optional": false,
+     "statIds": [
+      "local_evasion_rating_+%"
+     ]
+    },
+    {
+     "text": "+(1-2) to Level of all [Fire] Skills",
+     "optional": false,
+     "statIds": [
+      "fire_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "+(1-2) to Level of all [Cold] Skills",
+     "optional": false,
+     "statIds": [
+      "cold_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "+(1-2) to Level of all [Lightning] Skills",
+     "optional": false,
+     "statIds": [
+      "lightning_skill_gem_level_+"
+     ]
+    },
+    {
+     "text": "+(1-3)% to [MaximumResistances|Maximum Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_maximum_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(1-3)% to [MaximumResistances|Maximum Cold Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_maximum_cold_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+(1-3)% to [MaximumResistances|Maximum Lightning Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_maximum_lightning_damage_resistance_%"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Block] chance: 20%",
+     "optional": false
+    },
+    {
+     "text": "[Evasion|Evasion Rating]: (270-537)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 59",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: 83",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 478,
+   "itemId": "Edyrn's Tusks Runemastered Iron Cuirass",
+   "detailsId": "edyrns-tusks-runemastered-iron-cuirass",
+   "name": "Edyrn's Tusks",
+   "baseType": "Runemastered Iron Cuirass",
+   "levelRequired": 38,
+   "category": "Body Armour",
+   "primaryValue": 0.1798,
+   "listingCount": 84,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(122-160)% increased [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_physical_damage_reduction_rating_+%"
+     ]
+    },
+    {
+     "text": "Cannot be [HeavyStun|Heavy Stunned] while [Sprint|Sprinting]",
+     "optional": false,
+     "statIds": [
+      "cannot_be_heavy_stunned_while_sprinting"
+     ]
+    },
+    {
+     "text": "[PlayerPossessed|Possessed] by [SpiritOfTheBoarPossessedPlayer|Spirit Of The Boar]",
+     "optional": false,
+     "statIds": [
+      "has_spirit_of_the_boar_player"
+     ]
+    },
+    {
+     "text": "(15-20) to (25-30) [Physical|Physical] [Thorns|Thorns] damage",
+     "optional": false,
+     "statIds": [
+      "thorns_minimum_base_physical_damage",
+      "thorns_maximum_base_physical_damage"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Armour]: (577-770)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 55",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (38-50)",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 61",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 519,
+   "itemId": "Wanderlust Runemastered Wrapped Sandals",
+   "detailsId": "wanderlust-runemastered-wrapped-sandals",
+   "name": "Wanderlust",
+   "baseType": "Runemastered Wrapped Sandals",
+   "levelRequired": 38,
+   "category": "Boots",
+   "primaryValue": 0.1349,
+   "listingCount": 28,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "5% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "20% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "+(10-20) to maximum [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield"
+     ]
+    },
+    {
+     "text": "+5 to [Dexterity|Dexterity]",
+     "optional": false,
+     "statIds": [
+      "additional_dexterity"
+     ]
+    },
+    {
+     "text": "Your speed is unaffected by [Slow|Slows]",
+     "optional": false,
+     "statIds": [
+      "slows_have_no_potency_on_you"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (51-72)",
+     "optional": false
+    },
+    {
+     "text": "[Ward|Runic Ward]: 41",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (38-50)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 51",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 136,
+   "itemId": "Blackbraid Fur Plate",
+   "detailsId": "blackbraid-fur-plate",
+   "name": "Blackbraid",
+   "baseType": "Fur Plate",
+   "levelRequired": 0,
+   "category": "Body Armour",
+   "primaryValue": 0.08992,
+   "listingCount": 1850,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "+(40-60) to [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_base_physical_damage_reduction_rating"
+     ]
+    },
+    {
+     "text": "+(5-15) to [Strength|Strength]",
+     "optional": false,
+     "statIds": [
+      "additional_strength"
+     ]
+    },
+    {
+     "text": "+(5-15) to [Intelligence|Intelligence]",
+     "optional": false,
+     "statIds": [
+      "additional_intelligence"
+     ]
+    },
+    {
+     "text": "+10% to all [ElementalDamage|Elemental] [Resistances]",
+     "optional": false,
+     "statIds": [
+      "base_resist_all_elements_%"
+     ]
+    },
+    {
+     "text": "+(100-149)% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]",
+     "optional": false,
+     "statIds": [
+      "armour_%_applies_to_fire_cold_lightning_damage"
+     ]
+    },
+    {
+     "text": "+(40-60) to [StunThreshold|Stun Threshold]",
+     "optional": false,
+     "statIds": [
+      "stun_threshold_+"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Armour]: (106-137)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (15-30)",
+     "optional": true
+    },
+    {
+     "text": "[Strength|Str]: 10",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 231,
+   "itemId": "Cloak of Flame Silk Robe",
+   "detailsId": "cloak-of-flame-silk-robe",
+   "name": "Cloak of Flame",
+   "baseType": "Silk Robe",
+   "levelRequired": 22,
+   "category": "Body Armour",
+   "primaryValue": 0.08992,
+   "listingCount": 1520,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "+(30-50) to maximum [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield"
+     ]
+    },
+    {
+     "text": "+(30-49)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "(30-50)% reduced [Ignite|Ignite] Duration on you",
+     "optional": false,
+     "statIds": [
+      "base_self_ignite_duration_-%"
+     ]
+    },
+    {
+     "text": "50% of [Physical|Physical] Damage taken as [Fire|Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "physical_hit_and_dot_damage_%_taken_as_fire"
+     ]
+    },
+    {
+     "text": "25 to 35 [Fire|Fire] [Thorns|Thorns] damage",
+     "optional": false,
+     "statIds": [
+      "thorns_minimum_base_fire_damage",
+      "thorns_maximum_base_fire_damage"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (94-118)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (22-30)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 37",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 128,
+   "itemId": "Windscream Feathered Sandals",
+   "detailsId": "windscream-feathered-sandals",
+   "name": "Windscream",
+   "baseType": "Feathered Sandals",
+   "levelRequired": 33,
+   "category": "Boots",
+   "primaryValue": 0.04496,
+   "listingCount": 4271,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(15-20)% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "(50-100)% increased [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield_+%"
+     ]
+    },
+    {
+     "text": "+(10-20) to [Intelligence|Intelligence]",
+     "optional": false,
+     "statIds": [
+      "additional_intelligence"
+     ]
+    },
+    {
+     "text": "[Curse] Skills have (10-20)% increased Cast Speed",
+     "optional": false,
+     "statIds": [
+      "curse_cast_speed_+%"
+     ]
+    },
+    {
+     "text": "[Curse|Curses] have no Activation Delay",
+     "optional": false,
+     "statIds": [
+      "unique_no_curse_delay"
+     ]
+    },
+    {
+     "text": "[HexMaster|Whispers of Doom]",
+     "optional": false,
+     "statIds": [
+      "keystone_hex_master"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (62-82)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (33-50)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 45",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 173,
+   "itemId": "Radiant Grief Lace Hood",
+   "detailsId": "radiant-grief-lace-hood",
+   "name": "Radiant Grief",
+   "baseType": "Lace Hood",
+   "levelRequired": 16,
+   "category": "Helmet",
+   "primaryValue": 0.04496,
+   "listingCount": 10000,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(80-100)% increased [Evasion|Evasion] Rating",
+     "optional": false,
+     "statIds": [
+      "local_evasion_rating_+%"
+     ]
+    },
+    {
+     "text": "+(30-50) to maximum Life",
+     "optional": false,
+     "statIds": [
+      "base_maximum_life"
+     ]
+    },
+    {
+     "text": "+(25-35)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "30% increased [LightRadius|Light Radius]",
+     "optional": false,
+     "statIds": [
+      "light_radius_+%"
+     ]
+    },
+    {
+     "text": "Increases and Reductions to [LightRadius|Light Radius] also\napply to [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+     "optional": false,
+     "statIds": [
+      "additive_modifiers_to_light_radius_also_apply_to_ignite_magnitude"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Evasion|Evasion Rating]: (151-175)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (16-30)",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: 25",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (6-19) Radiance",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 853,
+   "itemId": "Thunderstep Studded Boots",
+   "detailsId": "thunderstep-studded-boots",
+   "name": "Thunderstep",
+   "baseType": "Studded Boots",
+   "levelRequired": 28,
+   "category": "Boots",
+   "primaryValue": 0.04496,
+   "listingCount": 4189,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(15-23)% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "(80-100)% increased [Evasion|Evasion] Rating",
+     "optional": false,
+     "statIds": [
+      "local_evasion_rating_+%"
+     ]
+    },
+    {
+     "text": "+(10-15) to [Dexterity|Dexterity]",
+     "optional": false,
+     "statIds": [
+      "additional_dexterity"
+     ]
+    },
+    {
+     "text": "+(30-50)% to [Resistances|Lightning Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_lightning_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "Skills which leap into the air [Trigger] Thunderous Impact when you land",
+     "optional": false,
+     "statIds": [
+      "unique_trigger_thunderous_impact_on_landing"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Evasion|Evasion Rating]: (184-214)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (28-30)",
+     "optional": false
+    },
+    {
+     "text": "[Dexterity|Dex]: 39",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (14-18) Thunderous Impact",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 286,
+   "itemId": "Wanderlust Wrapped Sandals",
+   "detailsId": "wanderlust-wrapped-sandals",
+   "name": "Wanderlust",
+   "baseType": "Wrapped Sandals",
+   "levelRequired": 11,
+   "category": "Boots",
+   "primaryValue": 0.01014,
+   "listingCount": 3786,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "20% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "+(10-20) to maximum [EnergyShield|Energy Shield]",
+     "optional": false,
+     "statIds": [
+      "local_energy_shield"
+     ]
+    },
+    {
+     "text": "+5 to [Dexterity|Dexterity]",
+     "optional": false,
+     "statIds": [
+      "additional_dexterity"
+     ]
+    },
+    {
+     "text": "Your speed is unaffected by [Slow|Slows]",
+     "optional": false,
+     "statIds": [
+      "slows_have_no_potency_on_you"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[EnergyShield|Energy Shield]: (32-48)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (11-30)",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 17",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 247,
+   "itemId": "Birth of Fury Stone Greaves",
+   "detailsId": "birth-of-fury-stone-greaves",
+   "name": "Birth of Fury",
+   "baseType": "Stone Greaves",
+   "levelRequired": 33,
+   "category": "Boots",
+   "primaryValue": 0.00676,
+   "listingCount": 10000,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "20% increased Movement Speed",
+     "optional": false,
+     "statIds": [
+      "base_movement_velocity_+%"
+     ]
+    },
+    {
+     "text": "+(40-60) to [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_base_physical_damage_reduction_rating"
+     ]
+    },
+    {
+     "text": "+(40-60) to maximum Life",
+     "optional": false,
+     "statIds": [
+      "base_maximum_life"
+     ]
+    },
+    {
+     "text": "+(20-30)% to [Resistances|Fire Resistance]",
+     "optional": false,
+     "statIds": [
+      "base_fire_damage_resistance_%"
+     ]
+    },
+    {
+     "text": "+25% of [Armour] also applies to [Fire|Fire Damage]",
+     "optional": false,
+     "statIds": [
+      "base_armour_%_applies_to_fire_damage"
+     ]
+    },
+    {
+     "text": "[Flammability] cannot be inflicted on you",
+     "optional": false,
+     "statIds": [
+      "cannot_gain_flammability"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Armour]: (173-204)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 33",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 45",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (10-19) Flamewalker",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "raw_sha256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 165,
+   "itemId": "Edyrn's Tusks Iron Cuirass",
+   "detailsId": "edyrns-tusks-iron-cuirass",
+   "name": "Edyrn's Tusks",
+   "baseType": "Iron Cuirass",
+   "levelRequired": 11,
+   "category": "Body Armour",
+   "primaryValue": 0.00338,
+   "listingCount": 10000,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(120-159)% increased [Armour|Armour]",
+     "optional": false,
+     "statIds": [
+      "local_physical_damage_reduction_rating_+%"
+     ]
+    },
+    {
+     "text": "Cannot be [HeavyStun|Heavy Stunned] while [Sprint|Sprinting]",
+     "optional": false,
+     "statIds": [
+      "cannot_be_heavy_stunned_while_sprinting"
+     ]
+    },
+    {
+     "text": "[PlayerPossessed|Possessed] by [SpiritOfTheBoarPossessedPlayer|Spirit Of The Boar]",
+     "optional": false,
+     "statIds": [
+      "has_spirit_of_the_boar_player"
+     ]
+    },
+    {
+     "text": "(15-20) to (25-30) [Physical|Physical] [Thorns|Thorns] damage",
+     "optional": false,
+     "statIds": [
+      "thorns_minimum_base_physical_damage",
+      "thorns_maximum_base_physical_damage"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Armour]: (253-298)",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: (11-30)",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 21",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueJewels",
+  "raw_sha256": "148497a3c6f8898f735bb248fa32d5e58cad2909e841f32aba5d1183bf8aeb91",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 699,
+   "itemId": "Voices Sapphire",
+   "detailsId": "voices-sapphire",
+   "name": "Voices",
+   "baseType": "Sapphire",
+   "levelRequired": 0,
+   "category": "[Jewel]",
+   "limitedTo": 1,
+   "primaryValue": 333.6,
+   "listingCount": 17,
+   "corrupted": true,
+   "explicitModifiers": [
+    {
+     "text": "Allocates (2-4) [SinisterJewelSockets|Sinister] [Jewel] sockets",
+     "optional": false,
+     "statIds": [
+      "unique_jewel_grants_x_voices_jewel_sockets"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueJewels",
+  "raw_sha256": "148497a3c6f8898f735bb248fa32d5e58cad2909e841f32aba5d1183bf8aeb91",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 849,
+   "itemId": "Pale Sovereign's Demand Diamond",
+   "detailsId": "pale-sovereigns-demand-diamond",
+   "name": "Pale Sovereign's Demand",
+   "baseType": "Diamond",
+   "levelRequired": 0,
+   "category": "[Jewel]",
+   "limitedTo": 1,
+   "primaryValue": 15.24,
+   "listingCount": 10000,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "Grants [AffinityLesser::11|Lesser Aegis Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::13|Lesser Agility Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::4|Lesser Entropy Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::2|Lesser Glacial Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::9|Lesser Resilience Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::6|Lesser Leadership Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::8|Lesser Anima Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::16|Lesser Arcana Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::19|Lesser Bewitchment Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::17|Lesser Defiance Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::10|Lesser Elusion Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::3|Lesser Fulmination Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::5|Lesser Impact Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::14|Lesser Influence Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::12|Lesser Menace Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::1|Lesser Molten Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::7|Lesser Vitae Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::18|Lesser Wasting Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityLesser::15|Lesser Assault Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::20|Moderate Adjuration Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::57|Moderate Bewitchment Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::19|Moderate Bond Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::9|Moderate Charged Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::6|Moderate Gelid Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::17|Moderate Leadership Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::59|Moderate Liturgy Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::40|Moderate Morale Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::27|Moderate Satiety Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::21|Moderate Vitae Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::5|Moderate Arctic Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::7|Moderate Fulmination Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::12|Moderate Lancing Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::24|Moderate Sanguimancy Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::48|Moderate Slinger Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::22|Moderate Thirst Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::30|Moderate Aegis Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::35|Moderate Agility Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::56|Moderate Anemia Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::42|Moderate Bastion Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::44|Moderate Flow Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::4|Moderate Glacial Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::18|Moderate Horde Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::49|Moderate Idolatry Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::3|Moderate Infernal Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::31|Moderate Initiative Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::52|Moderate Insulation Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::15|Moderate Osteomancy Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::50|Moderate Principle Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::33|Moderate Reaper Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::8|Moderate Static Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::39|Moderate Vigour Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::26|Moderate Welling Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::51|Moderate Dispersion Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::11|Moderate Viscera Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::45|Moderate Boast Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::2|Moderate Scorching Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::10|Moderate Entropy Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::28|Moderate Resilience Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::47|Moderate Siege Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::13|Moderate Subdual Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::53|Moderate Conduction Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::14|Moderate Crushing Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::38|Moderate Influence Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::32|Moderate Marksman Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::54|Moderate Order Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::16|Moderate Root Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::34|Moderate Skulking Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::55|Moderate Virulence Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::25|Moderate Anima Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::46|Moderate Monument Affinity]",
+     "optional": true
+    },
+    {
+     "text": "Grants [AffinityMedium::58|Moderate Ruination Affinity]",
+     "optional": true
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueJewels",
+  "raw_sha256": "148497a3c6f8898f735bb248fa32d5e58cad2909e841f32aba5d1183bf8aeb91",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 382,
+   "itemId": "Against the Darkness Time-Lost Diamond",
+   "detailsId": "against-the-darkness-time-lost-diamond",
+   "name": "Against the Darkness",
+   "baseType": "Time-Lost Diamond",
+   "levelRequired": 0,
+   "category": "[Jewel]",
+   "limitedTo": 1,
+   "radius": "Small",
+   "primaryValue": 2.02,
+   "listingCount": 1274,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant +(2-4)% to [Resistances|Fire Resistance]",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant [Gain] (2-3)% of Damage as Extra [Cold] Damage",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant [Gain] 3% of Damage as Extra [Fire] Damage",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant [Gain] (2-4)% of Damage as Extra [Lightning] Damage",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant (2-3)% increased [Dexterity]",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant (2-3)% increased [Intelligence]",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant +1% to [MaximumResistances|Maximum Lightning Resistance]",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant +(2-4)% to [Resistances|Cold Resistance]",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant +1% to [MaximumResistances|Maximum Fire Resistance]",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant [Gain] 3% of Damage as Extra [Chaos] Damage",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant +8 to maximum Life",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant +8 to maximum Mana",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant +1% to [MaximumResistances|Maximum Cold Resistance]",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant (4-6)% reduced [Ignite|Ignite] Duration on you",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant +(2-3)% to [Resistances|Chaos Resistance]",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant +(2-4)% to [Resistances|Lightning Resistance]",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant (2-3)% increased [Strength]",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant (4-6)% reduced [Freeze|Freeze] Duration on you",
+     "optional": true
+    },
+    {
+     "text": "[SmallPassive|Small Passive] Skills in Radius also grant (4-6)% reduced [Shock|Shock] duration on you",
+     "optional": true
+    },
+    {
+     "text": "Notable Passive Skills in Radius also grant +1% to [MaximumResistances|Maximum Chaos Resistance]",
+     "optional": true
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueJewels",
+  "raw_sha256": "148497a3c6f8898f735bb248fa32d5e58cad2909e841f32aba5d1183bf8aeb91",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 402,
+   "itemId": "Megalomaniac Diamond",
+   "detailsId": "megalomaniac-diamond",
+   "name": "Megalomaniac",
+   "baseType": "Diamond",
+   "levelRequired": 0,
+   "category": "[Jewel]",
+   "limitedTo": 1,
+   "primaryValue": 2.0,
+   "listingCount": 4541,
+   "corrupted": true
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueJewels",
+  "raw_sha256": "148497a3c6f8898f735bb248fa32d5e58cad2909e841f32aba5d1183bf8aeb91",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 378,
+   "itemId": "Heart of the Well Diamond",
+   "detailsId": "heart-of-the-well-diamond",
+   "name": "Heart of the Well",
+   "baseType": "Diamond",
+   "levelRequired": 0,
+   "category": "[Jewel]",
+   "limitedTo": 1,
+   "primaryValue": 0.6724,
+   "listingCount": 10000,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "[DamagingAilments|Damaging Ailments] deal damage (2-4)% faster",
+     "optional": true
+    },
+    {
+     "text": "[Gain] (9-15)% of Damage as Extra [Cold] Damage",
+     "optional": true
+    },
+    {
+     "text": "[Gain] 12% of Damage as Extra [Fire] Damage",
+     "optional": true
+    },
+    {
+     "text": "Add (4-10)% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+     "optional": true
+    },
+    {
+     "text": "Recover (1-2)% of maximum Mana on Kill",
+     "optional": true
+    },
+    {
+     "text": "(4-8)% increased [SkillSpeed|Skill Speed]",
+     "optional": true
+    },
+    {
+     "text": "(1-2)% increased Movement Speed",
+     "optional": true
+    },
+    {
+     "text": "+1% to all [MaximumResistances|Maximum Elemental Resistances]",
+     "optional": true
+    },
+    {
+     "text": "Add (4-10)% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]",
+     "optional": true
+    },
+    {
+     "text": "(4-8)% increased Mana Regeneration Rate",
+     "optional": true
+    },
+    {
+     "text": "+1% to [MaximumResistances|Maximum Lightning Resistance]",
+     "optional": true
+    },
+    {
+     "text": "(5-8)% increased [Flask|Flask] Charges gained",
+     "optional": true
+    },
+    {
+     "text": "(4-8)% increased [Critical|Critical Hit Chance] for [Spell|Spells]",
+     "optional": true
+    },
+    {
+     "text": "(2-3)% of Damage taken [Recoup|Recouped] as Life",
+     "optional": true
+    },
+    {
+     "text": "[Gain] (7-9)% of Damage as Extra [Chaos] Damage",
+     "optional": true
+    },
+    {
+     "text": "[Gain] (12-15)% of Damage as Extra [Lightning] Damage",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] have +(3-4)% to all Elemental [Resistances]",
+     "optional": true
+    },
+    {
+     "text": "(4-8)% increased [Flask|Flask] Effect Duration",
+     "optional": true
+    },
+    {
+     "text": "(3-15)% increased Skill Effect Duration",
+     "optional": true
+    },
+    {
+     "text": "+1% to [MaximumResistances|Maximum Fire Resistance]",
+     "optional": true
+    },
+    {
+     "text": "(2-3)% increased [Attack] Speed",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] gain (10-15)% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]",
+     "optional": true
+    },
+    {
+     "text": "Recover (1-2)% of maximum Life on Kill",
+     "optional": true
+    },
+    {
+     "text": "+(30-48)% [Surpassing] chance to [Pierce|Pierce] a target",
+     "optional": true
+    },
+    {
+     "text": "(15-25)% increased [Exposure] Effect",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] have (5-12)% additional [Physical] Damage Reduction",
+     "optional": true
+    },
+    {
+     "text": "Gain (1-2) [Rage] when [Hit] by an Enemy",
+     "optional": true
+    },
+    {
+     "text": "(5-10)% increased [StunThreshold|Stun Threshold]",
+     "optional": true
+    },
+    {
+     "text": "(6-12)% increased [Stun] Buildup",
+     "optional": true
+    },
+    {
+     "text": "(2-3)% of Skill Mana Costs [StatConversion|Converted] to Life Costs",
+     "optional": true
+    },
+    {
+     "text": "(7-12)% increased [AilmentThreshold|Elemental Ailment Threshold]",
+     "optional": true
+    },
+    {
+     "text": "Regenerate (1.1-1.5)% of maximum Life per Second if you've used a Life [Flask] in the past 10 seconds",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] have (2-3)% increased [Attack] and Cast Speed",
+     "optional": true
+    },
+    {
+     "text": "(2-3)% increased Cast Speed",
+     "optional": true
+    },
+    {
+     "text": "(4-8)% increased chance to inflict [Ailments]",
+     "optional": true
+    },
+    {
+     "text": "+1% to [MaximumResistances|Maximum Cold Resistance]",
+     "optional": true
+    },
+    {
+     "text": "(2-3)% of Damage is taken from Mana before Life",
+     "optional": true
+    },
+    {
+     "text": "(6-12)% increased [CriticalDamageBonus|Critical Damage Bonus]",
+     "optional": true
+    },
+    {
+     "text": "(5-10)% chance to [Aggravate] [Bleeding] on targets you [Hit] with [Attack|Attacks]",
+     "optional": true
+    },
+    {
+     "text": "(6-12)% increased Life Regeneration rate",
+     "optional": true
+    },
+    {
+     "text": "(2-17)% increased [CooldownRecovery|Cooldown Recovery Rate]",
+     "optional": true
+    },
+    {
+     "text": "+2.77% to Thorns [Critical|Critical Hit] Chance",
+     "optional": true
+    },
+    {
+     "text": "(40-57)% increased [Armour] from Equipped Body Armour",
+     "optional": true
+    },
+    {
+     "text": "Recover (5-10)% of maximum Mana when a [Charm|Charm] is used",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] have (7-12)% increased [Critical|Critical Hit Chance]",
+     "optional": true
+    },
+    {
+     "text": "(15-25)% chance for [Lightning] Damage with [Hit|Hits] to be [Lucky]",
+     "optional": true
+    },
+    {
+     "text": "(6-12)% chance for [Trigger] skills to refund half of [Energy] Spent",
+     "optional": true
+    },
+    {
+     "text": "(15-22)% increased [CullingStrike|Culling Strike] Threshold",
+     "optional": true
+    },
+    {
+     "text": "(8-16)% increased Mana Cost [Efficiency]",
+     "optional": true
+    },
+    {
+     "text": "(22-30)% increased Mana Regeneration Rate while moving",
+     "optional": true
+    },
+    {
+     "text": "(10-14)% increased speed of [Recoup] Effects",
+     "optional": true
+    },
+    {
+     "text": "(15-25)% increased Damage while your [Companion] is in your [Presence]",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] [Reviving|Revive] (6-8)% faster",
+     "optional": true
+    },
+    {
+     "text": "(10-15)% chance when a [Charm|Charm] is used to use another Charm without consuming Charges",
+     "optional": true
+    },
+    {
+     "text": "Recover (2-4)% of maximum Life on Killing a [Poison|Poisoned] Enemy",
+     "optional": true
+    },
+    {
+     "text": "(42-60)% increased [IceCrystals|Ice Crystal] Life",
+     "optional": true
+    },
+    {
+     "text": "(6-9)% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You",
+     "optional": true
+    },
+    {
+     "text": "[Charm|Charms] applied to you have (15-25)% increased Effect",
+     "optional": true
+    },
+    {
+     "text": "Gain [Physical|Physical] [Thorns|Thorns] damage equal to (4.02-4.53)% of [ItemArmour|Item Armour] on [Equipped] Body Armour",
+     "optional": true
+    },
+    {
+     "text": "(5-10)% of Physical Damage prevented [Recoup|Recouped] as Life",
+     "optional": true
+    },
+    {
+     "text": "(5-8)% increased [Attack] Speed while a [Rarity|Rare or Unique] Enemy is in your [Presence]",
+     "optional": true
+    },
+    {
+     "text": "(40-57)% increased [EnergyShield|Energy Shield] from Equipped Body Armour",
+     "optional": true
+    },
+    {
+     "text": "[Minion|Minions] Regenerate (1.1-2.9)% of maximum Life per second",
+     "optional": true
+    },
+    {
+     "text": "Gain 1 [Rage|Rage] on [Melee] [Hit]",
+     "optional": true
+    },
+    {
+     "text": "[Debuff|Debuffs] on you expire (4-8)% faster",
+     "optional": true
+    },
+    {
+     "text": "(41-60)% increased [Evasion] Rating from Equipped Body Armour",
+     "optional": true
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueJewels",
+  "raw_sha256": "148497a3c6f8898f735bb248fa32d5e58cad2909e841f32aba5d1183bf8aeb91",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 403,
+   "itemId": "Prism of Belief Diamond",
+   "detailsId": "prism-of-belief-diamond",
+   "name": "Prism of Belief",
+   "baseType": "Diamond",
+   "levelRequired": 0,
+   "category": "[Jewel]",
+   "limitedTo": 1,
+   "primaryValue": 0.00384,
+   "listingCount": 10000,
+   "corrupted": true,
+   "explicitModifiers": [
+    {
+     "text": "+(1-2) to Level of all Wind Dancer Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Barrage Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Bloodhound's Mark Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Elemental Conflux Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Shadow Extraction Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Vulnerability Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Walking Calamity Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all War Banner Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Whispers of the Damned Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Archmage Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Arctic Howl Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Comet Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Elemental Invocation Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Fangs of Frost Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Freezing Salvo Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Fury of the Mountain Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ghost Dance Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ice Strike Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Lightning Conduit Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Lingering Illusion Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Plague Bearer Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Pounce Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Savage Fury Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Shield Charge Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Skeletal Cleric Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Stormblast Bolts Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Wave of Frost Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Whirlwind Lance Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Charge Regulation Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Enfeeble Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Frost Darts Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Frozen Locus Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Rain of Steel Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Sacrifice Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Tempest Flurry Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Worldcutter Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Eclipse Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Feral Invocation Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ferocious Roar Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Herald of Ash Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Jagged Edge Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Lunar Blessing Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Projected Mirage Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Resonating Shield Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Shadow Assault Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Spell Totem Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Toxic Domain Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Arctic Armour Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Barkskin Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Lunar Assault Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Mortar Cannon Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Rake Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Rolling Magma Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Rolling Slam Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Supercharged Slam Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Tempest Bell Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Temporal Chains Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Vaulting Impact Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Pain Offering Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Thunderous Leap Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ancestral Warrior Totem Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Armour Piercing Rounds Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Cluster Grenade Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Combat Frenzy Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Convalescence Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Despair Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Electrocuting Arrow Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Fortifying Cry Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Hailstorm Rounds Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Mana Remnants Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Rapid Assault Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Siphoning Strike Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Sniper's Mark Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Thunderstorm Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Withering Presence Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Freezing Mark Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Herald of Thunder Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Living Bomb Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Raise Zombie Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Twister Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Vine Arrow Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Trinity Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ancestral Cry Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Boneshatter Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Devour Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Forge Hammer Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Grim Feast Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Leap Slam Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Rapid Shot Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Skeletal Frost Mage Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Soul Offering Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Storm Wave Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Volcanic Fissure Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Voltaic Mark Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Detonate Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Eye of Winter Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Flicker Strike Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Magma Barrier Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Molten Blast Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Profane Ritual Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Skewer Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Unearth Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Cloak of Darkness Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ethereal Knives Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Freezing Trap Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Grim Bargain Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Nightmare Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Poison Trap Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Rain of Arrows Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Seething Metal Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Spearfield Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Blood Hunt Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Disengage Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Hand of Chayula Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Killing Palm Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Mana Tempest Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Reaper's Invocation Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Staggering Palm Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Storm Lance Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Tornado Shot Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Wind Serpent's Fury Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Ball Lightning Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Bone Cage Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Cross Slash Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Cull The Weak Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Dread Banner Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Elemental Sundering Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Escape Shot Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Flash Grenade Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Seismic Cry Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Shattering Palm Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Siphon Elements Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Snap Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Artillery Ballista Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Cast on Critical Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Flame Breath Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Slicing Winds Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Barrier Invocation Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Briarpatch Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Dark Effigy Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Lightning Rod Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Primal Strikes Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Shockwave Totem Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Stormcaller Arrow Skills",
+     "optional": true
+    },
+    {
+     "text": "+2 to Level of all Whirling Slash Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Defiance Banner Skills",
+     "optional": true
+    },
+    {
+     "text": "+(1-2) to Level of all Ice Shards Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all High Velocity Rounds Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Magnetic Salvo Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Volcano Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Wind Blast Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Alchemist's Boon Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Cobra Lash Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Contagion Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Gas Grenade Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Lightning Warp Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Shockchain Arrow Skills",
+     "optional": true
+    },
+    {
+     "text": "+1 to Level of all Snipe Skills",
+     "optional": true
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueWeapons",
+  "raw_sha256": "b187712ce7e2897c55696cc217d446d76184c9391454fe58602e63cde413d5e4",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 302.6,
+    "chaos": 22.5
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 729,
+   "itemId": "Runeseeker's Call Runemastered Runic Fork",
+   "detailsId": "runeseekers-call-runemastered-runic-fork",
+   "name": "Runeseeker's Call",
+   "baseType": "Runemastered Runic Fork",
+   "levelRequired": 84,
+   "category": "[Wand]",
+   "primaryValue": 255.5,
+   "listingCount": 12,
+   "corrupted": false,
+   "implicitModifiers": [
+    {
+     "text": "+300 to maximum [Ward|Runic Ward]",
+     "optional": true,
+     "statIds": [
+      "base_maximum_ward"
+     ]
+    },
+    {
+     "text": "(30-50)% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]",
+     "optional": true,
+     "statIds": [
+      "spell_skills_fire_2_additional_projectiles_final_chance_%"
+     ]
+    },
+    {
+     "text": "(33-50)% increased Mana Regeneration Rate",
+     "optional": true,
+     "statIds": [
+      "mana_regeneration_rate_+%"
+     ]
+    }
+   ],
+   "explicitModifiers": [
+    {
+     "text": "Only [Rune|Runes] can be Socketed in this item",
+     "optional": false,
+     "statIds": [
+      "local_can_only_socket_runes"
+     ]
+    },
+    {
+     "text": "100% increased effect of Socketed [Rune|Runes]",
+     "optional": false,
+     "statIds": [
+      "local_rune_effect_+%"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 65",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 114",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (19-20) The Stars Answer",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueWeapons",
+  "raw_sha256": "b187712ce7e2897c55696cc217d446d76184c9391454fe58602e63cde413d5e4",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 302.6,
+    "chaos": 22.5
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 730,
+   "itemId": "Runeseeker's Call Runic Fork",
+   "detailsId": "runeseekers-call-runic-fork",
+   "name": "Runeseeker's Call",
+   "baseType": "Runic Fork",
+   "levelRequired": 90,
+   "category": "[Wand]",
+   "primaryValue": 240.0,
+   "listingCount": 24,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "Only [Rune|Runes] can be Socketed in this item",
+     "optional": false,
+     "statIds": [
+      "local_can_only_socket_runes"
+     ]
+    },
+    {
+     "text": "100% increased effect of Socketed [Rune|Runes]",
+     "optional": false,
+     "statIds": [
+      "local_rune_effect_+%"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 65",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 114",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (18-20) The Stars Answer",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueWeapons",
+  "raw_sha256": "b187712ce7e2897c55696cc217d446d76184c9391454fe58602e63cde413d5e4",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 302.6,
+    "chaos": 22.5
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 18,
+   "itemId": "Guiding Palm of the Heart Shrine Sceptre",
+   "detailsId": "guiding-palm-of-the-heart-shrine-sceptre",
+   "name": "Guiding Palm of the Heart",
+   "baseType": "Shrine Sceptre",
+   "levelRequired": 78,
+   "category": "[Sceptre]",
+   "primaryValue": 0.6668,
+   "listingCount": 563,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "50% reduced [Spirit|Spirit]",
+     "optional": false,
+     "statIds": [
+      "local_spirit_+%"
+     ]
+    },
+    {
+     "text": "[Gain] 25% of Damage as Extra [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "non_skill_base_all_damage_%_to_gain_as_fire"
+     ]
+    },
+    {
+     "text": "[Allies|Allies] in your [Presence|Presence] deal (15-23) to (28-35) added [Attack|Attack] [Fire|Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "allies_in_presence_attack_minimum_added_fire_damage",
+      "allies_in_presence_attack_maximum_added_fire_damage"
+     ]
+    },
+    {
+     "text": "50% of your Base Life Regeneration is granted to [Allies] in your [Presence]",
+     "optional": false,
+     "statIds": [
+      "total_base_life_regeneration_rate_per_minute_%_granted_to_allies_in_your_presence"
+     ]
+    },
+    {
+     "text": "+(20-30) to [Strength|Strength]",
+     "optional": false,
+     "statIds": [
+      "additional_strength"
+     ]
+    },
+    {
+     "text": "25% increased [LightRadius|Light Radius]",
+     "optional": false,
+     "statIds": [
+      "light_radius_+%"
+     ]
+    },
+    {
+     "text": "Grants effect of [UniqueShrineFire|Guided Meteoric Shrine]",
+     "optional": false,
+     "statIds": [
+      "has_unique_fire_shrine_effect"
+     ]
+    }
+   ],
+   "propertyModifiers": [
+    {
+     "text": "[Spirit]: 50",
+     "optional": false
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 65",
+     "optional": false
+    },
+    {
+     "text": "[Strength|Str]: 17",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 38",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (14-19) Purity of Fire",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueWeapons",
+  "raw_sha256": "b187712ce7e2897c55696cc217d446d76184c9391454fe58602e63cde413d5e4",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 302.6,
+    "chaos": 22.5
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 54,
+   "itemId": "The Searing Touch Pyrophyte Staff",
+   "detailsId": "the-searing-touch-pyrophyte-staff",
+   "name": "The Searing Touch",
+   "baseType": "Pyrophyte Staff",
+   "levelRequired": 78,
+   "category": "[Staff]",
+   "primaryValue": 0.4401,
+   "listingCount": 906,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "(51-62)% more [Spell] [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "staff_mod_fire_spell_damage_+%_final"
+     ]
+    },
+    {
+     "text": "(10-20)% increased Cast Speed",
+     "optional": false,
+     "statIds": [
+      "base_cast_speed_+%"
+     ]
+    },
+    {
+     "text": "100% increased [Flammability] [BuffMagnitude|Magnitude]",
+     "optional": false,
+     "statIds": [
+      "ignite_chance_+%"
+     ]
+    },
+    {
+     "text": "100% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+     "optional": false,
+     "statIds": [
+      "base_ignite_effect_+%"
+     ]
+    },
+    {
+     "text": "[Ignite|Ignites] you inflict [AilmentSpread|spread] to other Enemies that\nstay within 1.5 metres for 0.5 seconds",
+     "optional": false,
+     "statIds": [
+      "ignite_proliferation_radius_15"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 16",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 31",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (5-19) Solar Orb",
+     "optional": false
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueWeapons",
+  "raw_sha256": "b187712ce7e2897c55696cc217d446d76184c9391454fe58602e63cde413d5e4",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 302.6,
+    "chaos": 22.5
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "selected": {
+   "id": 829,
+   "itemId": "Ashcaller Searing Wand",
+   "detailsId": "ashcaller-searing-wand",
+   "name": "Ashcaller",
+   "baseType": "Searing Wand",
+   "levelRequired": 45,
+   "category": "[Wand]",
+   "primaryValue": 0.0889,
+   "listingCount": 1889,
+   "corrupted": false,
+   "explicitModifiers": [
+    {
+     "text": "[Gain] 50% of Damage as Extra [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "non_skill_base_all_damage_%_to_gain_as_fire"
+     ]
+    },
+    {
+     "text": "(49-59)% more [Spell] [Fire] Damage",
+     "optional": false,
+     "statIds": [
+      "wand_mod_fire_spell_damage_+%_final"
+     ]
+    },
+    {
+     "text": "The next (2-3) [Fire] [Spell|Spells] you cast after gaining a [ElementalInfusion|Fire Infusion] are [AncestralBoost|Ancestrally Boosted]",
+     "optional": false,
+     "statIds": [
+      "next_X_fire_spells_are_ancestrally_boosted_after_gaining_a_fire_infusion"
+     ]
+    },
+    {
+     "text": "[AncestralBoost|Ancestral Boost] has (15-25)% increased effect on your skills per summoned Spirit of Ngamahu",
+     "optional": false,
+     "statIds": [
+      "ancestral_boost_effect_+%_per_summoned_raging_ancestral_spirit"
+     ]
+    },
+    {
+     "text": "+1 to maximum [ElementalInfusion|Fire Infusions]",
+     "optional": false,
+     "statIds": [
+      "maximum_fire_infusion_stacks"
+     ]
+    }
+   ],
+   "requirementModifiers": [
+    {
+     "text": "Level: 45",
+     "optional": false
+    },
+    {
+     "text": "[Intelligence|Int]: 80",
+     "optional": false
+    }
+   ],
+   "grantedSkillModifiers": [
+    {
+     "text": "Level (12-19) Burning Effigy",
+     "optional": false
+    },
+    {
+     "text": "Level (12-19) Spirits of Ngamahu",
+     "optional": false
+    }
+   ]
+  }
+ }
+]

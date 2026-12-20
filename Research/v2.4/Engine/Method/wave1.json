@@ -1,0 +1,1400 @@
+[
+ {
+  "id": "A000",
+  "sha256": "67459671125286d94e6383c453c69600ecb7588aaee9e9131f7dbd60b2713a01",
+  "source": "T006",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A001",
+  "sha256": "016e1b2f5739ddb586d511ff9498f1fb82d078ee1719bf19549cc0989c77cefb",
+  "source": "T006",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A002",
+  "sha256": "214dfb963399e8f69e72f1a45d6cf88c0435a2043b2cf04e3de8ecc5482ee99a",
+  "source": "T006",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A003",
+  "sha256": "09b0baf93ddc72e85d42ff586ad48d3b22da9e4e346f7eb398d509f80f1ae844",
+  "source": "T006",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A004",
+  "sha256": "1cf21a0a413c0cd5646122d1105915dd30d8934e5b5500ca96f0ffe6d1a1d69a",
+  "source": "T006",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Vitae"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A005",
+  "sha256": "33a2c347bfb70ab742d7a6f4044f55f5b57ae0bba388f88e8835f95dbe3659a0",
+  "source": "T006",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A006",
+  "sha256": "124ec8e133b1b9046c78bc987938aca4293621d6cffd483b81c6f3d32ea8e5c6",
+  "source": "T006",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Anima"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A007",
+  "sha256": "0aa0784da1aa6204733eb1427ea0c4cfc9f9bd1f279a0ef76b42afd8b96aa5a9",
+  "source": "T006",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Aegis"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A008",
+  "sha256": "292ac52e1864c036a7e599ee02974de5175f5cb4c659b5899d36537e447f8c80",
+  "source": "T006",
+  "aff": [
+   "Wasting",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A009",
+  "sha256": "3ee023641d483f9ee813aa0adfa9a271a960139fb726d0c3c8edf5fdc5ba0623",
+  "source": "T006",
+  "aff": [
+   "Resilience",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A010",
+  "sha256": "05b2b152f747f81a2405ff1f05e17ce06be42aae613058e91925943e8c8f7584",
+  "source": "T006",
+  "aff": [
+   "Vitae",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A011",
+  "sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+  "source": "T018",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A012",
+  "sha256": "71ad71b55a941b0c451a5e42c5e8d41c91545663d1d0374dcfe11f1fd9148b45",
+  "source": "T018",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A013",
+  "sha256": "6441253e0c07a8ae4f03812e118137e19f4ef9b396f178b44bbefd405b04c72c",
+  "source": "T018",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A014",
+  "sha256": "1622c0d32671a8708397bec56369e6a468aa54c2f9898c73be4e0c0e1da6427b",
+  "source": "T018",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A015",
+  "sha256": "78d760364cf38e9615ddf2e322139feb8eeaf64bc9d36d68729a36cd34a41daa",
+  "source": "T018",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Vitae"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A016",
+  "sha256": "d2bf338c0678fcd2e9858ada6cc6f0b35a3bfa14f57a461f9e8136e40cf716bf",
+  "source": "T018",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A017",
+  "sha256": "8999a14400a037738510cbca9c24555c44b2ec0a075b16916610ffbbb223f164",
+  "source": "T018",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Anima"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A018",
+  "sha256": "ff211cab97f3d31e0cda3558e88a690cb20995ffba85162e1a61f63e0af501f9",
+  "source": "T018",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Aegis"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A019",
+  "sha256": "7143e532d637392dc2f8eef452bde7cf0cb8cd926b54879e2f5b0e8ee9e1fefd",
+  "source": "T018",
+  "aff": [
+   "Wasting",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A020",
+  "sha256": "eee6db49f3d94d491b0987f9740f0ba823ef14b750575f61f1a7219829cc0d90",
+  "source": "T018",
+  "aff": [
+   "Resilience",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A021",
+  "sha256": "05ccfd4599292044ec3bc80414a1a9890ace539757bf3e883c9aa2948493d143",
+  "source": "T018",
+  "aff": [
+   "Vitae",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A022",
+  "sha256": "615b69bcb51ae40d0194b969eb8749567a1c833cc65bd3d423f8cfb33559b7b8",
+  "source": "Q048",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A023",
+  "sha256": "7863b138d6ee3669a2ffbbf2a1facbb43194758dd6a52753d0ea273c4edc9a84",
+  "source": "Q048",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A024",
+  "sha256": "8374d12eb7ce27aabb866fc0fba8be27545be1b544f9f1ed089b928d213d78b0",
+  "source": "Q048",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A025",
+  "sha256": "8c4105f48f1497d0a74ec4ddb15a5b4ef30e49ec88267cb684b2d77a728277d7",
+  "source": "Q048",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A026",
+  "sha256": "3ff72ebb9afc45102fda66535e440ae14395f976bbff33ebf8d567070dfcee7b",
+  "source": "Q048",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Vitae"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A027",
+  "sha256": "fc99e39b24000609e3e29bec8a09944a112b04c4fa01aab42b5ff3157298b818",
+  "source": "Q048",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A028",
+  "sha256": "f6dfa3173a9616fb8818973b1dbe11637666106910b50c2891a98d07c42ce703",
+  "source": "Q048",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Anima"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A029",
+  "sha256": "94adf0a912c46306caba33e1a6a285f6268c4bc135f4e85d2df6d5e8e016edb6",
+  "source": "Q048",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Aegis"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A030",
+  "sha256": "70928d5c1cb7ca9679e2cae973b0fd87ba92d0aae98a44aa903bd5e538065e0d",
+  "source": "Q048",
+  "aff": [
+   "Wasting",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A031",
+  "sha256": "0fe4d8fce080d808179795fc36a83ed231d9e11f3c6d74343f20f310f90d712e",
+  "source": "Q048",
+  "aff": [
+   "Resilience",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A032",
+  "sha256": "28a987ebebe06e5fa005a9f766175bec9d93472433f4800f0178ddb156506d40",
+  "source": "Q048",
+  "aff": [
+   "Vitae",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A033",
+  "sha256": "a66a15a4a06fa8b828e5e1f958dabf0e8d1d7ff537affe089a460bf03cfe1443",
+  "source": "S024",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A034",
+  "sha256": "b27aff8ce3d2ad56365778248ac9f5a6ca73ff04fa16fcc43ecb8af37dacbbd7",
+  "source": "S024",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A035",
+  "sha256": "5939833dc2f6df2d788d03ad72e2f1c4f90bff14cf2fa18d3f2cc45d7fb1160d",
+  "source": "S024",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A036",
+  "sha256": "858c28e6d86ec7244a24a590e238dd506297ebcebeb611523ce8f9af0a36077a",
+  "source": "S024",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A037",
+  "sha256": "5b14bb28e9b0658e34904d19ba1680bda6f261ccd735ba666cf28399845448e5",
+  "source": "S024",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Vitae"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A038",
+  "sha256": "e284a858f1f578bda084f9b741e3d13e936d6be85b979abd7749f68233e5b765",
+  "source": "S024",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A039",
+  "sha256": "44a604e4b641bc8548e5ba250c0c38073ecee7c500975d0a5ce5f2a88717309a",
+  "source": "S024",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Anima"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A040",
+  "sha256": "736a37497b2b6bf3ab0d6ce1ca9574cd6ccf246740dfb8929a4a6ed965f092d0",
+  "source": "S024",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Aegis"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A041",
+  "sha256": "13a25e2dc18a8f3ed5c6c07c92082c9ea6f551b8ed0d9a4e137cc2aaef315d0c",
+  "source": "S024",
+  "aff": [
+   "Wasting",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A042",
+  "sha256": "8690dcc6c2bc6adf7201f074f10215af664f60d744aeb93022b8401db2932087",
+  "source": "S024",
+  "aff": [
+   "Resilience",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A043",
+  "sha256": "21c827a02b46d5f52722d51c5514df2446cf65546524650459270b4fe089964f",
+  "source": "S024",
+  "aff": [
+   "Vitae",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A044",
+  "sha256": "af33c17fbe3d0c120bce626f579c4279cfa978d4a4de715f55e3417b4c09600a",
+  "source": "T038",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A045",
+  "sha256": "072de599b7273b0b40b081e0af504cc4925f9f4453f962c26a69831cdf42090d",
+  "source": "T038",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A046",
+  "sha256": "742d9c0630668d0c47ac956886ef8bc2bf46f38cae032a9755e405e62bcda3cf",
+  "source": "T038",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A047",
+  "sha256": "e2969304e01e5986a2beb8029c30fd0040ffce15beb43e5e5d88b7c933346e19",
+  "source": "T038",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A048",
+  "sha256": "d4b96f054b3d4eb836ab42ad88e34d97eb38fffc3ae57345823166d72842f784",
+  "source": "T038",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Vitae"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A049",
+  "sha256": "e030db2e4fd8d7d90030e395d87f11d589cc5b2924ce3c6af08eca55bbdaccc7",
+  "source": "T038",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A050",
+  "sha256": "7b9cbac0bf459a01a08fc272a211bfcc46607fb7a0e5cddc2696e7c942c4740e",
+  "source": "T038",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Anima"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A051",
+  "sha256": "0e2795866f857693ab5c1dc8323e3435f99dc870c8d8f3fe9abeccd1fa87b99a",
+  "source": "T038",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Aegis"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A052",
+  "sha256": "6968e377695e9d2b7df164a481b2430946eb66445548a48fce5fe4d9380d9400",
+  "source": "T038",
+  "aff": [
+   "Wasting",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A053",
+  "sha256": "f125e1f04966834bdef2792ff2f5dd74d7bed42dc85ea967809d08ad91a8f7fb",
+  "source": "T038",
+  "aff": [
+   "Resilience",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A054",
+  "sha256": "5ee0cec7f4bff1c2f24495c789b041667cfb1114e04a755bcb910879117a5faa",
+  "source": "T038",
+  "aff": [
+   "Vitae",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A055",
+  "sha256": "7fc4037c8847c48da7933c597804bb85f4be12117f3b2c7f57ed3150a64aba07",
+  "source": "T046",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A056",
+  "sha256": "62afa21b7a61906684f31c86db38eb649e5b3458eae81835d9072522e995dc5d",
+  "source": "T046",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A057",
+  "sha256": "f628e8a7191430c23d32f923e3b4de95e5e213aa5e97a345c82bcba97bafd32b",
+  "source": "T046",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A058",
+  "sha256": "68cb7e204f39e8581a2c3389ccb2d312e48fcf37ac403fada497d61a3c3339be",
+  "source": "T046",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A059",
+  "sha256": "cde8cb732addfaeac570fd890277bfb48f5631d45848a6a2f7f99f44e9edc912",
+  "source": "T046",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Vitae"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A060",
+  "sha256": "1e8ee6726c4eb04613d79129ef14bc003b7c1acc05c4c08f34530c8004ab5325",
+  "source": "T046",
+  "aff": [
+   "Vitae",
+   "Scorching",
+   "Entropy"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A061",
+  "sha256": "188b808901457cad3b7a2ec7edbbfd07057693a076b384689dc6dbe01ef4184c",
+  "source": "T046",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Anima"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A062",
+  "sha256": "91e132b3f45e8cb89cf8ccfaa8616bed9a91f1449ef4023b3a225b15b3bfe493",
+  "source": "T046",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Aegis"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A063",
+  "sha256": "4a3bc25df51d6febb245445451951e114d3fec789b2d757de3a687cfa335c2e3",
+  "source": "T046",
+  "aff": [
+   "Wasting",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A064",
+  "sha256": "9c8d4b6ad1accdde9ff9406f5d94bba488695389d03a6c6288d5a22f86c6f15a",
+  "source": "T046",
+  "aff": [
+   "Resilience",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "A065",
+  "sha256": "790c4a2d83f3e2e516feeae1ce799333a4fb93ed59d33a2d4021028a22b914c1",
+  "source": "T046",
+  "aff": [
+   "Vitae",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true
+ },
+ {
+  "id": "B066",
+  "sha256": "bc5c92dd219ce7a22f04ed3e17985f160e88725dfa22c4c0d971641c6199fa59",
+  "source": "S024",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B067",
+  "sha256": "5a89f68be4b57b2ea8e0979993bd59500f4ec02e6b36440a73e281dc5f650cf5",
+  "source": "S024",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B068",
+  "sha256": "8d689e9a06bc7e6236d24406146bbd00804efef5f69ae9cd524f1cdafe39de71",
+  "source": "S024",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B069",
+  "sha256": "47375be773e3e036761c04e2940714920677bce872c160dbca144366f96609a8",
+  "source": "S024",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B070",
+  "sha256": "6bd59c80c0a636b69e011b49018e6724b8e2bcdbbf4ec526c5b8675b4bbaa617",
+  "source": "S024",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B071",
+  "sha256": "615208aff8ceabe3a988fe2fe89c380eec5f4396eb4d356a9be4bbf5ea1a90af",
+  "source": "S024",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B072",
+  "sha256": "b8ed7892c61de724f6846588828369bfedcb8ab87b534107c0654175bf518e1b",
+  "source": "S024",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B073",
+  "sha256": "a9e51fe85c244d4c3d43eb643723c44ef942e778e1f48bfb0a6a64b745407d61",
+  "source": "S024",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B074",
+  "sha256": "92feb49c24e6491bab44aa43b2b42853108c7e49d75266d4b9e4ec73462eb2bb",
+  "source": "S024",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B075",
+  "sha256": "970d2c00200538a5e0169d12587e21fb2fa0ca8012e60368948b639abf9efa6b",
+  "source": "S024",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B076",
+  "sha256": "c6d980f5e387ee4658ceb0c59246e8498182c2c4a1eb97b50fef96aa85b991b3",
+  "source": "S024",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B077",
+  "sha256": "23f4ecf98c1112f984e3384c3903b3afaba63048c28f40546dbb5bd61156990b",
+  "source": "S024",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B078",
+  "sha256": "95869f541aff9347ee07ddfcaaed377ad6151faafddbd92d045fc8eba2a7e5c2",
+  "source": "T038",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B079",
+  "sha256": "71bb6d8cb6ee58900fb4235c30694ff142ad239520d2bdfb1921207a0b1d3401",
+  "source": "T038",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B080",
+  "sha256": "013e9b2500e1fdd420a848ff4d0c187dfbaed3cbf0b961971eb684c3c21d1d0e",
+  "source": "T038",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B081",
+  "sha256": "e06e8db547fb96542c8e2882cc19c0a7e3f796e9eb49d59e58e10ce2b9156350",
+  "source": "T038",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B082",
+  "sha256": "f48f0f6dd421144de3290fb9e0b8f15a7495f3cefbdae5bc148d81098f8cf722",
+  "source": "T038",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B083",
+  "sha256": "34cd63bc951b4283c8fd29cc52c112df40b228f3b2a77ac79a84a95fb04561cd",
+  "source": "T038",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B084",
+  "sha256": "5b56454a9b0b9a20deb48598d65888e08d3d5c5e5af86b0d320d81f25b3149a9",
+  "source": "T038",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B085",
+  "sha256": "d60d9a908a1a82a5771a49d60b8a74f6cbd89988c2673817403ce4ebc314839a",
+  "source": "T038",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B086",
+  "sha256": "4e58ad26811a14b124e2e098401cb7a68579fda1267fc2ccb5fa67019e9897e9",
+  "source": "T038",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B087",
+  "sha256": "7dc11638e46957c5042acf4756b0f67f8cc32f36962eac0e481b436d9a5485da",
+  "source": "T038",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B088",
+  "sha256": "4a7c4b50127ae7fbe47a3844f6e3551d57d9a85b18967d74c014b19a3027fd89",
+  "source": "T038",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B089",
+  "sha256": "1392af0ad15605efb3ed3a7bf772f9b933521105fbd2232258b9de1f1eae9980",
+  "source": "T038",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B090",
+  "sha256": "e46de8777bed80a35bb60e4dcd61bef94c51f000e36543c8dcbcc9372e5adbd5",
+  "source": "T046",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B091",
+  "sha256": "11c5ccedac14d239c91ae800f704fa195d7c6a02df882ab7f510f6f793306a95",
+  "source": "T046",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B092",
+  "sha256": "444d26cda3d02c17742ede20626fdbe0271937a1de9abe8767a3dcf8191acd27",
+  "source": "T046",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B093",
+  "sha256": "78efa778acf50e4fbf0cf2407260dbb97c2a3037f028a3c5dc7b714f70232aa0",
+  "source": "T046",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B094",
+  "sha256": "0e42aa15421c1bb78ee0bf20c4b3d23ca3ade3ed28f7e6f1a6983b886253930a",
+  "source": "T046",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B095",
+  "sha256": "7fab84802684cb0b7e92f9ada4721cf50696fefcb24cd3c2ddebb61c3cd76f84",
+  "source": "T046",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B096",
+  "sha256": "c7e3dc745d1903ee6189cd84c2dc1688f6c543edb69bea4c0682095054e7be00",
+  "source": "T046",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B097",
+  "sha256": "37990a4f65d346e4e763cc6ecb40bdb371b7014a901173339ae52400dbc9810e",
+  "source": "T046",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B098",
+  "sha256": "797c2c34c951ba79cfb4af32fe5a6f514f82cad673bcd3e9651b12904862d8ad",
+  "source": "T046",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B099",
+  "sha256": "9e202b887dee861e0fafe05714e0bc5f4702ce515a2cc16075ff5bc57170ea16",
+  "source": "T046",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B100",
+  "sha256": "5862bd88c4912ca154bf74c6f736cd159a12c2e6faa324e46b560ac70380d89e",
+  "source": "T046",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B101",
+  "sha256": "9040deece18fded96db2b748c226424f8b9addb860fcc0f8eb6a9ba36d5c536f",
+  "source": "T046",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B102",
+  "sha256": "dae3f7ded5b72edb69ef57145865f434235d04913a85e9e019c9e47045934eb6",
+  "source": "Q048",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B103",
+  "sha256": "e9f9b64ff6b5cba8f2bfb9fcde90c607ea02f13ef604888356ab82ba07e62f1a",
+  "source": "Q048",
+  "body": "same",
+  "augment": "vigour",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B104",
+  "sha256": "4b9038ce48ada2cdf891432a125b317fe030729226fca8b5a847e5c7b29d19b2",
+  "source": "Q048",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B105",
+  "sha256": "6166291393ecbb41eedaa9192403632714a87376fcb6ff815a5f6219e6772e1e",
+  "source": "Q048",
+  "body": "same",
+  "augment": "vitality",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B106",
+  "sha256": "36e42ae5a6454fc057efef9131d7750110c67abe1d8a47d7c24fea3ab15e0427",
+  "source": "Q048",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B107",
+  "sha256": "1d84e1efef5d75bdb443809f332f58d85cd8f517cd6310c01b0c77f12887cd9e",
+  "source": "Q048",
+  "body": "morLD",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B108",
+  "sha256": "f8e4aa8420f7c129ba46d4aae42324489afa05d2c04aab5463c6f63faf00cf40",
+  "source": "Q048",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B109",
+  "sha256": "c2c543ea7e6d80efa3e393d645d9f5751ad0f328270bb525bece180b9a94dd44",
+  "source": "Q048",
+  "body": "morLR",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B110",
+  "sha256": "847e509820b88cf3b11e3c96dc8b772a5f83ac24927ac370cb2f41552b5513da",
+  "source": "Q048",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B111",
+  "sha256": "4f369397edf61194c92e0507aadd74c7f559856d16836ffde35dea0a0047204f",
+  "source": "Q048",
+  "body": "coil",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B112",
+  "sha256": "cc974f73c71bf8507f4d4f21c213bb53014aaa0c94c8550f7b3489d7c0351a7a",
+  "source": "Q048",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Scorching",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ },
+ {
+  "id": "B113",
+  "sha256": "7b2f6a56a571cbe1f5fece4db15482c892c37d4c40d5fe62517a7e1210c59a88",
+  "source": "Q048",
+  "body": "loyal",
+  "augment": "default",
+  "aff": [
+   "Molten",
+   "Vitae",
+   "Molten"
+  ],
+  "perfect": true,
+  "war": false
+ }
+]

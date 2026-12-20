@@ -7,3 +7,5 @@ New architecture head-to-head: Manual Despair L20 + Heightened and Withering Pre
 - Seconds-diluted cases in the CSV assume a *successful* Ignite once per interval after setup. They do not combine activation probability, curse downtime, ability range, or removal. See native replay and exact XMLs in the delivered compact evidence. Permanent 10 stacks, a further 5M threshold and the hypothetical item's availability were not demonstrated here.
 
 Inputs for Corruption research: [Fireflower item and current mod pool](https://poe2db.tw/us/Fireflower), [Amulet Mod values](https://poe2db.tw/us/Amulets), [Architect’s Orb behavior](https://poe2db.tw/us/Architects_Orb). A native PoB parser accepting a text item proves no market availability. Never assume the result or guarantee a craft.
+
+Последующий повтор Stable и Dev: E019 / E018 дают 4 327 253 / 4 307 409 модельного ручного пика и E019 3 560 010 в ауре с 10 Wither. Без второй модификации E009: 3 690 369 ручной, 3 057 734 аура. У них 2 724 сухой Phys. Всего 80 профилей Stable и 40 сопоставленных Dev; все профили и требования см. в CSV, новые расчёты не заменяют ранний C008.

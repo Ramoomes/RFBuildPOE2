@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "Gold100",
+    "source": "Market/Progression/Replay/Route-Gold100-L100.xml",
+    "baseline": "Gold100",
+    "input_sha256": "4fcbf63a7de46ce0bf64bfa25240a9f7d2e6e2f29d03f618f6bc62f8a9489250",
+    "xml_sha256": "4fcbf63a7de46ce0bf64bfa25240a9f7d2e6e2f29d03f618f6bc62f8a9489250",
+    "description": "control"
+  },
+  {
+    "id": "D2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "description": "control"
+  },
+  {
+    "id": "D5",
+    "source": "Market/Progression/Replay/Route-D10_reuse_final-L100.xml",
+    "baseline": "D5",
+    "input_sha256": "3a3ef8893db0b9f11ac444f29a23b033a2a1f854258a94012691f8c668ada8ab",
+    "xml_sha256": "3a3ef8893db0b9f11ac444f29a23b033a2a1f854258a94012691f8c668ada8ab",
+    "description": "control"
+  },
+  {
+    "id": "Q048",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "e29c655e0303e96a86b030c886467b9d7aa26bbbd751eef1c7fd818a327f6945",
+    "description": "control"
+  },
+  {
+    "id": "S024",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "e39b9ca8aeb893d8694d8b1c6c141946cb70ae130b3b4077070d5d609a1af022",
+    "description": "control"
+  },
+  {
+    "id": "S017",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "ade877c6ae75e243755534e4cec451d3baaf3957b5c1f3334c8b152bb36b6ca0",
+    "description": "control"
+  },
+  {
+    "id": "S029",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "455b6e324a918b587870819c1afb57b773bea1b8c43825f3fd7e5e1962f98dd4",
+    "description": "control"
+  },
+  {
+    "id": "T018",
+    "source": "T018.xml",
+    "baseline": "T018",
+    "input_sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+    "xml_sha256": "ab53efc098d200ad3ed1415f9484204a8b5ca3b51e80493272fb14933779c876",
+    "description": "control"
+  },
+  {
+    "id": "T006",
+    "source": "T006.xml",
+    "baseline": "T006",
+    "input_sha256": "67459671125286d94e6383c453c69600ecb7588aaee9e9131f7dbd60b2713a01",
+    "xml_sha256": "ea8c10e5607c5b35321b0ea36e37a8556b7719154a0c7ac29a65e3801a3e9747",
+    "description": "control"
+  },
+  {
+    "id": "Basic_Ash0_Cloak0_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "21fd3e5561c96a77390e6d538429379c737143054eb41fdf78d3192141cd0f1a",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash0_Cloak0_FF4",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "733ca2aeb226369770124749da24e181373b3012e4998c46bc1118f055a759e2",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash0_Cloak1_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "69e4ab8a13133786db45dfba9a4fe4ed6f74ee1da2722055149c8923795b7a5b",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash0_Cloak1_FF4",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "0d6ff22f7407b0b2160731f458e1a8a7ca6aef4539473ad40351c01b1320c257",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash1_Cloak0_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "1f00cdb83d37bbe1a31ed0d4f3281209f5bf7dadce7bfb24509206edd2323ad9",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash1_Cloak0_FF4",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "e91a23af817b5c355317bb7f8edd71d63af6b22d105ed6d9e2ad1e532e786e2e",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash1_Cloak1_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "d7f5f3901a9f4e4d50d960ab4453694472a5257ebf5677ec4f847974e2af6604",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash1_Cloak1_FF4",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "26d7f97569e2da3579e6cc8bac57ac76defacdbee3291def76bdc93f9479f1a6",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash2_Cloak0_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "7c64497a8b138ec06c4aba18c254b97dc7d4f721564190d39cfd8417721196ff",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash2_Cloak0_FF4",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "bc9875ec3a1bbaccc05876c753b3088bb0a8195d3b07e580ee662908b97e9789",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash2_Cloak1_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "2d543a38e185e032a7934186fdd5cdf076b8a79e4f8f353c53813ae43d857c50",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Basic_Ash2_Cloak1_FF4",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "99061e6a68cce3c352b8a8a2d07ccda9ffac8a3c72d73643ce4e64f43789119e",
+    "description": "Ashcaller sockets \u00d7 ordinary 50% conversion \u00d7 Fireflower levels; rare pieces unchanged from documented historical control"
+  },
+  {
+    "id": "Q048_Ash0",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "a11f49c33ca9f8bd1406fc97ddda47dd740b23ac02d20018897de06392efa13e",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "S024_Ash0",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "45c29ed78fe2e016af56e064344ee55b9dac2268b0461ece7117318898c9a10e",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "S017_Ash0",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "c5f16186efbb8cf4671a37a70535be54e7ec2cbf0bdc1d8f5e6c1f5df326fb77",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "T018_Ash0",
+    "source": "T018.xml",
+    "baseline": "T018",
+    "input_sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+    "xml_sha256": "990d8bef635932b9b32ce7b5645df25c5e00dfc0c3762c86a78e0c8842f3183b",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "Q048_Ash1",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "080e95a5d51be658b56be30f034489cd5dadbd3a593f116b9deeec62f2500b05",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "S024_Ash1",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "139d23e250d41301862ddd0b76aec997edd556d89a27e2d4f415e6e0436db19f",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "S017_Ash1",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "1cba3ae4018f178653bd42f51da5a43a97109c6b5ea09719188c595c91674cf7",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "T018_Ash1",
+    "source": "T018.xml",
+    "baseline": "T018",
+    "input_sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+    "xml_sha256": "87ba92b7fca4f0b3cc00406bd865869f40e24d97048e021f0168470c23a78bd7",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "Q048_Ash2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "f080f326ad28eb0a3b8fc9bd3295b39054ea93ea4442a85497d0f5d3db7581bd",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "S024_Ash2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "df0f8cf106b8fb2350168d08c3683bc260ac3fbbeafe50ca430f4a021f8a4202",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "S017_Ash2",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "d16d9669319a26eaa9f2be26e56352d8437b1e7df494b1f929eca542c67f8a8b",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "T018_Ash2",
+    "source": "T018.xml",
+    "baseline": "T018",
+    "input_sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+    "xml_sha256": "4a452109ca8ffaac583e9c7ae193cb64bba09c8862a1c9d02c783a0a0b6fab4c",
+    "description": "weapon only; remaining expensive pieces unchanged (not a budget basket)"
+  },
+  {
+    "id": "Q048_Ash2_FF2_Cloak0",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "36f0e0408088d11fbc65baa32445e324df66df48980b5806de74e42ca173b0e1",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "Q048_Ash2_FF4_Cloak0",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "7689d453afa10f009462f1735d71a8a830451bc792663d20a0316e6c7cabbcb5",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "Q048_Ash2_FF2_Cloak1",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "041746bbc0a2bfae04325cf28b1320cbc9fa407c9af25e8419cd7cb92bf7160a",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "Q048_Ash2_FF4_Cloak1",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "cbb6bf10c7659da59a968ee902f1a320da6a264eb7c1f1e603aff636a0d4f0bd",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S024_Ash2_FF2_Cloak0",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "c87c7c54cd55d28682a8919b99b1a872ab92a98310fcbae245578960c0e121cc",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S024_Ash2_FF4_Cloak0",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "3ab2cf8fe496e95e8e516143dde60d7dca3f36d8c2d9ddaa6ab64a6a0ec6329e",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S024_Ash2_FF2_Cloak1",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "34ea3eb10dc0a14784ae53980a1a97c7e18eba7ab46a1df691b35d75007475a0",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S024_Ash2_FF4_Cloak1",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "899d0b18bd55917f894534d45424bfb81c920fea9d9c44a358038609e463e514",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S017_Ash2_FF2_Cloak0",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "28ebe2bf6248276283685a5610703b159fdeee8222d2e42bfcbee0f9e6e45fad",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S017_Ash2_FF4_Cloak0",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "2469597af4fd2ba439ecdd0329fcd8fc93a9a3a351e94889f44f36b6d418f0ff",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S017_Ash2_FF2_Cloak1",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "242ff6fd082394281d2417d60b1d224834798989ad42f223ba5ecd3a4ccccf3c",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "S017_Ash2_FF4_Cloak1",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "89cabfec94049b7ce97c9ae4ba4b2ab17b9765c529bf57220006e7b767a5d433",
+    "description": "plain 50% Cloak optional; prioritize maximum resistances after replacing"
+  },
+  {
+    "id": "Q048_plainRing",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "6564754319816ed0c3ad23cae535d21356eceefcee80cba5668a95b951d97460",
+    "description": "one factor probe: plainRing"
+  },
+  {
+    "id": "S024_plainRing",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "9086782c1f94b8f45e0dbda5e1eeaf5f1cc8843efa7019ab9c27c8e6253dde21",
+    "description": "one factor probe: plainRing"
+  },
+  {
+    "id": "D2_plainRing",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "description": "one factor probe: plainRing"
+  },
+  {
+    "id": "Q048_plainBoots",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "c588797a7fbd16d615729853fddf3869fb50f1a1eb8e33a5ac60f9134d4ca0fd",
+    "description": "one factor probe: plainBoots"
+  },
+  {
+    "id": "S024_plainBoots",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "d8d2a040576a1a3d8ced28ab253780aa66e56467fceb619b3461de7a880deba2",
+    "description": "one factor probe: plainBoots"
+  },
+  {
+    "id": "D2_plainBoots",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "description": "one factor probe: plainBoots"
+  },
+  {
+    "id": "Q048_speedBoots",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "41a68129e5b962a116d68ea932dc4e69a520ac65ad084200eaecebd67cf3be24",
+    "description": "one factor probe: speedBoots"
+  },
+  {
+    "id": "S024_speedBoots",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "63b8edfceb54267aa623c4bd9781d5ea082fb7f5de6582624131171318f5172d",
+    "description": "one factor probe: speedBoots"
+  },
+  {
+    "id": "D2_speedBoots",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "9f7d444a65ec27f6092985268224344043deecb989b1f1c9d0a6b4cb6ee40d4f",
+    "description": "one factor probe: speedBoots"
+  },
+  {
+    "id": "Q048_plainRingBoots",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "afa92b18f06e2d6db7aa6354c125e378ea233daf1fff52096594629a26109a3e",
+    "description": "one factor probe: plainRingBoots"
+  },
+  {
+    "id": "S024_plainRingBoots",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "b2e85d74ff26a6a08c2f56eb9b7831b2ef3d8183a70771de1ca88d863ec1e527",
+    "description": "one factor probe: plainRingBoots"
+  },
+  {
+    "id": "D2_plainRingBoots",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "description": "one factor probe: plainRingBoots"
+  },
+  {
+    "id": "Q048_noVoices",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "48ce57d9fa36c06a8b528d178aa4bb5e2583f52e4dd326a1aed6eabcf559509e",
+    "description": "one factor probe: noVoices"
+  },
+  {
+    "id": "S024_noVoices",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "81cbe6230ac4fdc5637c979881c142814536b9c908038e1ee4731e57a387daf2",
+    "description": "one factor probe: noVoices"
+  },
+  {
+    "id": "Q048_nearPerfectBF",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "e29c655e0303e96a86b030c886467b9d7aa26bbbd751eef1c7fd818a327f6945",
+    "description": "one factor probe: nearPerfectBF"
+  },
+  {
+    "id": "S024_nearPerfectBF",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "e39b9ca8aeb893d8694d8b1c6c141946cb70ae130b3b4077070d5d609a1af022",
+    "description": "one factor probe: nearPerfectBF"
+  },
+  {
+    "id": "D2_nearPerfectBF",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "c3324e5e04c4718e18fe1107bf23eab6d9163f5d41d68c06719655618d55bb19",
+    "description": "one factor probe: nearPerfectBF"
+  },
+  {
+    "id": "Mid_Q048_G0_C0_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "34f752ae1599919293a8d4ee7a7e3a720eeaeb7a06d97f3d22e95bc2d1307997",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G0_C0_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "fe3afbe9c558e9b317fdaa91f7996dd5bfb3d8f8f5e106d331b2b29dd6c21a04",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G0_C1_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "b4e0d7b9bbd3339a38d49cfd8baf886f0da54dfe4686f89b9aeae154726dc59f",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G0_C1_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "7d93dc3c2507eab349d8261682b856cfb2c6c1018698b0025cd9bdbff0e29a27",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G1_C0_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "88d7481ee9394b41da34029162c4e6b5b8672ccc63acefe8715ab00e83d72454",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G1_C0_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "4f1d1a56faed1c09c0b6ecd293edafb46a1a158b12e364a5936eefd04b80b46b",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G1_C1_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "ec48bb8433eab6255c76f65c30799f850758ba73f8fd1aa649d55c526295ca32",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G1_C1_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "985c5b8d1aafaf856c2b5e499a4196b049f0dc5e07abc16a4f474b8b965238fb",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G2_C0_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "76c8c00e5f56919867524068d2cdaf222b3bcc93e4e46a4e8279d291c79a3715",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G2_C0_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "b1213e8759903612020a20c26eb373113e99293922558636d48a5f85b0181b44",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G2_C1_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "da1a82a4c36b73b346b2ecc851bb4ff85316bdfcd6616e36cd34fcbd9058913a",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_Q048_G2_C1_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "b59b3f432adbd1e2303e0861db946635c157bbfe3aa55412b7157f64522f0553",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G0_C0_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "4848d92bfa071a56760f2b67a6be451f419577ccf5fa4c23008bbbfd243f8095",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G0_C0_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "3809d84f4a2b6a1f2e0691c1e0e39edf5af87ad932f4abad1499e8c5d9c519fd",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G0_C1_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "11d8f3c58b684b09cf6c9562dea0a2ea4f0964463c08bc3ab0965e793c49b449",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G0_C1_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "486f7e106e62538f64f7de98bcc2587a6da47e6dc78389bd781fd02515f3ddda",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G1_C0_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "f63ade0aef93b22e001b1afe059fb6c8bc69b4590d533271ca8d431bdf7171bd",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G1_C0_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "91b120206297a24d051f7e6c4dd03f468167b41e981bd3afe50c452987c7c600",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G1_C1_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "899d1dd9b28d486a6efbdaef09bf4cac18a68f30cd347d898749df299dbdc274",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G1_C1_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "03efd3e797b952c40a10ac0b7ffe86bd9de015c4cc4cfb6bad6396add1d2670e",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G2_C0_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "6e4045e4b6f4bbf8217cb5d2edabed5e19411d8b4446c85dc181d77409f05954",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G2_C0_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "95e341c013a1d9e2f66544712d589c39e4aaf8b02d60769d61d17bc00fa7fc3b",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G2_C1_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "47d8f75530a61699922a4e5aa032e74c821a24ad38389745370be278d796832a",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S024_G2_C1_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "e099ee0452676a602ee4cc06d18104fd94ef2b8950834fe7f30ce155f3c37c7b",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G0_C0_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "141dd7c3bcb81073d7ffce82ae3c6817034686551b246ad09e501a05ec506c5d",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G0_C0_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "f201b0aa185ce6e3a33f8c27511d823289bc2f78c187a34ec2737282146ab10e",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G0_C1_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "85494ea80e6082e7637da0c7966461f0a842ce2903e3b2e1aeff162815c20227",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G0_C1_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "055f5af75fc043231d49262128ed3bee0883e1965834fa1e19f8fbcc9b33848f",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G1_C0_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "bd0f09bd3454ab7b00417a4870d7c65f186631741b94975badb6d02eb4a1077f",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G1_C0_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "6b920f3379a255aff70bb26c7210b279098f01f952025082e1f7681a2437b82f",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G1_C1_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "6575faeffc0a904641deb21a6007ac24d16041a145787d0a1bdc0c4125574598",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G1_C1_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "b89f54b9af1ed985c4a8bfa73d6f571f9664bce594ffc2a0d3aa77dc7fee591b",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G2_C0_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "25f89ce9471d78ee84e0dd54d8ece202b6f6dce875e8b03dd5104b985e24e138",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G2_C0_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "17cde609c386fbd8e3e28b7b043b3564fa84e5eef93952dfed4f0889098ad9db",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G2_C1_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "73f75ebeff99b2d53352bd12b11e8e8a8b1d6b23f388dee690234ed0e0d07e42",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Mid_S029_G2_C1_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "13ecd65c0173dece1de29b2f4e8ebcbcdfeb10f4140cf97679f87f483569e7b3",
+    "description": "substitute removed premium wand, helmet, gloves, and jewels; additional gearing downgrades tested against legal, resist and spirit gates"
+  },
+  {
+    "id": "Repair_Q048_G0_C0_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "e0c46611221604149818a0116135afa66b42b745ec3e6b75db0d3c180b5d1a23",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G0_C0_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "7a398e3a47bc19f47f55a5bdb18b52c86dbabe08f968ac282ea2e0c9b1a23f36",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G0_C1_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "f5aacfa5e729f36e8d3782ba2e6d4a7295d44b06c57cfc7b42ab399feeb00b6e",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G0_C1_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "78bd2cd17977f1233301b97b9117b8dbbd03a3776b3e5570690d578430b76bf6",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G2_C0_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "629eeaaba4114532a8d5679f47a2a6eed40b3c3b4ecad8842928200b1282c939",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G2_C0_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "b18ff2ee447dcc62ca06af344e1462351bf00a891dd0b4c11e95f3911d2f677a",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G2_C1_FF2",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "a1f78704d0607cc74f347c5ebe7fccf0c49de09754f62d762b2be58e3d080483",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Q048_G2_C1_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "8e5e311d9a764cee4e4c28e9cfec45c5dabf81f09fb955ef1b53a6df23ef1a07",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G0_C0_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "451390f2e33bf99a2028f695e6bcf9da63d24fff519c81bdad42203681ff1668",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G0_C0_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "5969ea2a6b7fda7309fb92663a911f96a1660f821f235dc6c49f2d5075fd5265",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G0_C1_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "9fa14a362b0d3c586d25a8c68a06746ec67faf65c0691df3842030dbdda51388",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G0_C1_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "3ae1798445805708b3ac022c6762cb85fa53715e0401a7266489e29d46ecca62",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G2_C0_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "7c62123d9402f1a110f7e9771ac5608165f1c31798fad4fb0f2d74be0114ad51",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G2_C0_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "4d8ec80b7c08ff6199efd9b802b36f16968d7b51551c8ccd0d7760caf3a52c5c",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G2_C1_FF2",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "4533d6570308f4ad40906e3a345588d974b5259fdd79e68e3141189da744abb9",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S024_G2_C1_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "c1939ffdcb78587f310564b0fbdf98b336f42272a317fb4e3ca937e2305d9487",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G0_C0_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "2e919bb15942ae6155d27a813404fadb37033b474f1b2fa6b490dc224350b2a7",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G0_C0_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "2560c38450937604d95f74ec94f76a57e0accbe72d1c99604c6fe2618a392104",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G0_C1_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "ebcf27f7c0d41d908d9fcbcce63e4899599bbb66f4d534c35f380bcb505db8b1",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G0_C1_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "51742598eaa2d085509ada602e1d263acd192950dd5686f2e951f6607f1efc26",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G2_C0_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "be72872b54671d18369a438500daf7c5f7bb7938f65356cae2fa05aa24426902",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G2_C0_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "28780d82336bc4a9671be1399f0332c82225e27fa0f85890bb923c01d940a359",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G2_C1_FF2",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "dc32f43bb5f27cc42d5e7a103f4eb8b80318717e69e93dc771075ec1ab122a30",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_S029_G2_C1_FF4",
+    "source": "S029.xml",
+    "baseline": "S029",
+    "input_sha256": "cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6",
+    "xml_sha256": "5a2acf605b9d2c3d8b6acc6fcf9536693ae0bfeb2d3f0bf715935f65d36461e2",
+    "description": "free passive attribute reassignment on cheaper kit; no paid respec model, not a new market quote"
+  },
+  {
+    "id": "Repair_Basic_Ash0_Cloak_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "e9fe1f4b1ca5df18fa1da48075e6b4ca9dfea46c592549d93d83ed92120c50ff",
+    "description": "repair ordinary Cloak fire cap with +4 roll on glove"
+  },
+  {
+    "id": "Repair_Basic_Ash1_Cloak_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "d309e8029a9c566027b644a8b6c55963e48fde34bb272e535d79e3bf9c540aaa",
+    "description": "repair ordinary Cloak fire cap with +4 roll on glove"
+  },
+  {
+    "id": "Repair_Basic_Ash2_Cloak_FF2",
+    "source": "Market/Progression/Replay/Route-D2_sockets-L100.xml",
+    "baseline": "D2",
+    "input_sha256": "35dd82c8c48642419f14840030e866c5908e862717625993fe383b47780e8a2f",
+    "xml_sha256": "b7c994e46c6af131d91209f18bcf9594dda6d3776580598c238639d3eb82a449",
+    "description": "repair ordinary Cloak fire cap with +4 roll on glove"
+  },
+  {
+    "id": "Joint_Q048_noVoices_Ash1",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "6efb54273991a2226f471d3e68334edbccf9308306fa07a4093ff91c78809729",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_Q048_noVoices_Ash1_FF4",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "0ff6d8a7eee0ac6b990ac58682df0a6fdb537156d62a48060a4dd97a004ea337",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_Q048_noVoices_Ash1_FF4_ordinaryCloak",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "3a7c6f2f97ed1a1f4ebac4e97a34154f676a6da15f703bb04a599228aa557e36",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_S024_noVoices_Ash1",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "9da0ed7d0395930e06083eebdf3a70d2457d096850e72a3662721b6dfeb3a5c0",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_S024_noVoices_Ash1_FF4",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "ecbd87a78e4ab55dcbd7abed3eb1a397fe7657c68ca2c1791ee4d24b4ffe39e5",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_S024_noVoices_Ash1_FF4_ordinaryCloak",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "c9924c677400708c5188682799b5a6ab0ca4d849756af69902f60d3e534806c1",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_S017_noVoices_Ash1",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "b00904f8e778dd74fcc10aea498e5aaaf66c7eba1e8d069dcd0aaaeaba7fac85",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_S017_noVoices_Ash1_FF4",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "12abebfe88f6af3d68363579be6791fffb08f49179fdc4cda17a676a68b8f497",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_S017_noVoices_Ash1_FF4_ordinaryCloak",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "5016bf5c148eae8d39113d1cdd1dff9f1b7971721d786ad756f8fd935d037c32",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_T018_noVoices_Ash1",
+    "source": "T018.xml",
+    "baseline": "T018",
+    "input_sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+    "xml_sha256": "a5ca54f4ba332f211e44c9e8d98095895e5824b73122eb6433ca70dfe293a2b4",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Joint_T018_noVoices_Ash1_FF4",
+    "source": "T018.xml",
+    "baseline": "T018",
+    "input_sha256": "1b7ebc829c64497cbf1b9c514d9e16929c82df2aa62732386e7a59868a409cd5",
+    "xml_sha256": "66649ec27056441201421fd2cfadb8b00824b8be8085dcd6d4a67e510ec5bed9",
+    "description": "major equipment cost omissions; test jointly, not additive"
+  },
+  {
+    "id": "Anoint_S024_Ash1_C0_noVoices",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "5cb7c6734f6ada5d51178a0430a867dbcc51a55053610476115df9b4d27ba3ff",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S024_Ash2_C0_noVoices",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "e9a5eab05e1388e96a25073804aa9e7f96c9f7f91507dc5fa1c8b8a71ade3dcd",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S024_Ash1_C1_noVoices",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "461a26d83f94b636d204799ec8a0362d5e27d1dcb6c691f34110921af8aa4ad9",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S024_Ash2_C1_noVoices",
+    "source": "S024.xml",
+    "baseline": "S024",
+    "input_sha256": "ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb",
+    "xml_sha256": "8c286f98db2906845e2fe107e220535ffbeb6edfefd476231c67f68c8a8e8b52",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S017_Ash1_C0_noVoices",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "f214ee5a47ad336b2389ba07fd10b295058ffa7a26e0e4bb5efc45895afea332",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S017_Ash2_C0_noVoices",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "791f6a73097ad1bff1056874b16e04b9e725ea031a1d75927e835ee97eb05d4d",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S017_Ash1_C1_noVoices",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "5d1990e2bda1e5f5f36f1041fe0fd520476b1f9b47175fbaf7ae54950316dbce",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_S017_Ash2_C1_noVoices",
+    "source": "S017.xml",
+    "baseline": "S017",
+    "input_sha256": "8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325",
+    "xml_sha256": "262bd3b6e71a65a0f6d16d8721aea8577ad717e77e2762f20712dc15a7242057",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_Q048_Ash1_C0_noVoices",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "18836bcdc39671723419b108876b092c8b56611b44cd3484650c35913b8c24fc",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_Q048_Ash2_C0_noVoices",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "331537c8e123852e2d5c8f3a523ffb9e6cb3c1a4878e61c7d9b2d649fc7aeb15",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_Q048_Ash1_C1_noVoices",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "b8fbff2eb091ac5ecef909ceac4d70b2a75b2087b70b970fdabf26c0420977ae",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  },
+  {
+    "id": "Anoint_Q048_Ash2_C1_noVoices",
+    "source": "Q048.xml",
+    "baseline": "Q048",
+    "input_sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+    "xml_sha256": "44fbb6201d3ca3ff1675548bef54edc258a93a149b32f22a81958e98fc174058",
+    "description": "historical exact clean +4 Fireflower, genuine Chakra recipe; no fresh specific amulet quote"
+  }
+]

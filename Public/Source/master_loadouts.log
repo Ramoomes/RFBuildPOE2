@@ -1,0 +1,48 @@
+Loading main script...
+Unicode support detected
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+MASTER_LOADOUT_REPLAY	L001	1	RollingSlamPlayer	0
+MASTER_LOADOUT_REPLAY	L006	6	RollingSlamPlayer	0
+MASTER_LOADOUT_REPLAY	L010	10	RollingSlamPlayer	0
+MASTER_LOADOUT_REPLAY	L016	16	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L020	20	RadiancePlayer	30
+MASTER_LOADOUT_REPLAY	L025	25	RadiancePlayer	30
+MASTER_LOADOUT_REPLAY	L026	26	RadiancePlayer	30
+MASTER_LOADOUT_REPLAY	L030	30	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L035	35	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L040	40	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L045	45	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L050	50	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L052	52	RadiancePlayer	0
+MASTER_LOADOUT_REPLAY	L060	60	RadiancePlayer	12
+MASTER_LOADOUT_REPLAY	L065	65	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L070	70	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L075	75	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L080	80	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L085	85	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L090	90	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L095	95	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	L100	100	RadiancePlayer	52
+MASTER_LOADOUT_REPLAY	MapsStarter	70	RadiancePlayer	62
+MASTER_LOADOUT_REPLAY	BudgetEndgame	100	RadiancePlayer	62
+MASTER_LOADOUT_REPLAY	MidbudgetEndgame	100	RadiancePlayer	64
+MASTER_LOADOUT_REPLAY	AdvancedBalanced	100	RadiancePlayer	11
+MASTER_LOADOUT_REPLAY	HighDefense	100	RadiancePlayer	11
+MASTER_LOADOUT_REPLAY	TechnicalOnly	100	RadiancePlayer	11

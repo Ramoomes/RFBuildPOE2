@@ -10,6 +10,7 @@ for df in sorted(d.glob('pressure*_dev.log')):
  a,b=rows(df),rows(sf)
  assert a and a==b,(df.name,len(a),len(b))
  all.extend(a)
+all=[x for x in all if x["build"]!="B082"] # same-family AncientAugment: failed gear diagnostics, not release table
 assert len({(d['build'],d['scenario'],d['state']) for d in all})==len(all)
 with open(sys.argv[2],'w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=['build','scenario','state','interval','crit','overwhelm','survived','native_fractional_damaging_hit_count','stun_threshold','crit_extra_reduction','native_dps_after_defence','regen','net','life_only_seconds'],extrasaction='ignore');w.writeheader();w.writerows(all)

@@ -1,0 +1,620 @@
+[
+ {
+  "id": "E000",
+  "sha256": "bed4cd8a19b2a8ac61580f8f4175088e0efa3ff01ff199dd5eeaa75780f4be48",
+  "source": "D001",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E001",
+  "sha256": "681134c221e9d4c3d31c9a2fb477ce443e2003849595e58da1ea93e641ff5914",
+  "source": "D001",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E002",
+  "sha256": "e361dcd437f2150028da15791058d369e888bba5b62b4b0f4d42182f3bce0340",
+  "source": "D001",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E003",
+  "sha256": "70ed1b798a7f385e697928be88e730f1f5d948475e091d7e82aae02bc9d174f7",
+  "source": "D001",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E004",
+  "sha256": "718dc5e34934c2d3b9adba9afaa1559bfc5ef80798d9b8f6eb2f33be94fbc06b",
+  "source": "D001",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E005",
+  "sha256": "002b614fcbc48ca535cc9bbf757f6e985413fafd78027c869e651c7ddde03ef5",
+  "source": "D001",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E006",
+  "sha256": "7cef3148f74131c4ef96edbb236badb95017ba9c1f00607db4a7710efd0ca4fe",
+  "source": "D001",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E007",
+  "sha256": "3d14ac537e7d44843700336834f14b8011090202b4e6ad00fac0a6f95a61696b",
+  "source": "D001",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E008",
+  "sha256": "2ef5b17a456601be72cb06b1a2df3aa5604a69d9a28e1943849bd437640ce6e7",
+  "source": "D001",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E009",
+  "sha256": "294e0bcd76ce31751c8878eb858d3ed5530bbf434cda9f9ac43ecd83daa6cd01",
+  "source": "D001",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E010",
+  "sha256": "de11462d825fde8cbce0b700bd8214f210e1777cab69454f6490ceb906d1dffa",
+  "source": "D003",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E011",
+  "sha256": "f512ec755f97b59a44d0efaae8a54e54e98773eb134b27823b0cc99d14cbd4c5",
+  "source": "D003",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E012",
+  "sha256": "164e2596023fbb6bba5c018aca7b462003bf028dd429050f54b9b55788469bc5",
+  "source": "D003",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E013",
+  "sha256": "7c83955a5f9e378837e4dd7d79edd8f8ff4004b8dedce384d2b5b4495a17b221",
+  "source": "D003",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E014",
+  "sha256": "fab8bd8aa5fc6bf5bba47072ce32970a41753620627419670edf13741755e024",
+  "source": "D003",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E015",
+  "sha256": "557f11b12b30950e728664a564563ef7c61e441dbd182691d0513e124ee8dd44",
+  "source": "D003",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E016",
+  "sha256": "75fdedc445a267f3da68c49594db9dd9e6c3485c4b7b415e7cfc3761d197a4a4",
+  "source": "D003",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E017",
+  "sha256": "3db4227c7c5b45d4e3adf7f09db6d0cbc99847b574853ccc60be3529848662d2",
+  "source": "D003",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E018",
+  "sha256": "2a7312bee8d97019a4dab2f034e70792923da0358e1f3c209047bfd99c88d180",
+  "source": "D003",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E019",
+  "sha256": "594b60e29724b28ddabf79a4e823f057a77884a53947f6913276ee20408367d0",
+  "source": "D003",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E020",
+  "sha256": "dff6cc9456a0342745254e88720976dde1bd6822e5e4e9eb87617f7b791411d9",
+  "source": "C042",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E021",
+  "sha256": "3618ee876977facf97c5b6c8286e418659931233702ae1711c75b9b793face2f",
+  "source": "C042",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E022",
+  "sha256": "c7c87828089eab2f098dd39aeedfbe786c349f15efffb3655db36cbec0e1226d",
+  "source": "C042",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E023",
+  "sha256": "43fd9baf8d0ee0038f0fe4d9178810c9d66c7bed46789c0c24fcc8264797e2ef",
+  "source": "C042",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E024",
+  "sha256": "cbe73d4b07b6df3cbaa9240cb0030a9bab6a62b33d781c3990f220d9ddb8f3fd",
+  "source": "C042",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E025",
+  "sha256": "70df6382387db7673272043e363714eaa866505c5b83f6c84498b965e7600f7e",
+  "source": "C042",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E026",
+  "sha256": "38bcc9b63b7d8c426ed964794f19f8d8d963a2c3f4e4692bdc20fc73d3a42e6e",
+  "source": "C042",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E027",
+  "sha256": "b1733d8a24d34e6ce3b04ee1578702c5b1fef2c2aabd711b4573e2fd64948a4d",
+  "source": "C042",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E028",
+  "sha256": "d435f865aff62f53264beeed8a750801c6768b7ee67e0bd2db51b2f992250c81",
+  "source": "C042",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E029",
+  "sha256": "ca89aef52890026030abfab4f31d1168306ca92d6f9d489e821c04ec37251cb5",
+  "source": "C042",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E030",
+  "sha256": "6c1da00dcf5457a5e975c857a738500391bdb00443e3b837ad8c4ed9906bc9b2",
+  "source": "C054",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E031",
+  "sha256": "59138eae1d400d045ce92fb67ee385add1244bc30fb550e9c43e5334a908775c",
+  "source": "C054",
+  "dex_from_str": 5,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E032",
+  "sha256": "ebc9792663896894dc1a8c1b2f3e5763fcaaadc58d5ddd9b38e19a66d41352fd",
+  "source": "C054",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E033",
+  "sha256": "c29cdef0d9614e451f2549686150b33b84045d05a6738179c5cc6423150f0461",
+  "source": "C054",
+  "dex_from_str": 9,
+  "int_from_str": 0,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E034",
+  "sha256": "e9c7b9b5e9cb567b5dbc6413052fb05ced17806d91c1f248631777f93feb715b",
+  "source": "C054",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E035",
+  "sha256": "8cf9b5138c3fc6233684cbf7ba6e0e2e97cd9bf2f1d1b133b74da604d7751fbd",
+  "source": "C054",
+  "dex_from_str": 11,
+  "int_from_str": 3,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E036",
+  "sha256": "cbbcf88492142781a58a2f7b92f72f58efb138548b8e1c667503ff88ae8e8a51",
+  "source": "C054",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E037",
+  "sha256": "8435a430d809c0acd274358adde3d1e47151b00ea96f945ab2e606da087bbb8a",
+  "source": "C054",
+  "dex_from_str": 14,
+  "int_from_str": 5,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E038",
+  "sha256": "0d8483034b047a59796114ef23a80b40f8bdf8a08c0d05fcf2f2ce7d2651acb0",
+  "source": "C054",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": null,
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E039",
+  "sha256": "b5cb41fde90726e8121b603551f95e6ce83d3912720ef9237c822d408d683f57",
+  "source": "C054",
+  "dex_from_str": 16,
+  "int_from_str": 7,
+  "mega": [
+   "Burning Nature",
+   "Fast Acting Toxins"
+  ],
+  "aoe_sapphire_count": 0
+ },
+ {
+  "id": "E040",
+  "sha256": "5ca68153e9b28d57640dc36e4ab8e90761c91f43d4a9c2ef252893e3791f5b66",
+  "source": "A011",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 2
+ },
+ {
+  "id": "E041",
+  "sha256": "3b3f9857c971c6521c51a2ff58333ef7e13bd91f0a58bcca7ec77b3ea9af3298",
+  "source": "A011",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 4
+ },
+ {
+  "id": "E042",
+  "sha256": "9ef4c98288e306f49eecc3788ac856b3c45952f7b8d04eb5e0364ca87afcee40",
+  "source": "A011",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 6
+ },
+ {
+  "id": "E043",
+  "sha256": "7a7bf9d2c39d065a682e04d867c9b2e09c322a4e2e1815f7e5b1fb577f8d4c22",
+  "source": "A011",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 9
+ },
+ {
+  "id": "E044",
+  "sha256": "4dd254a96600c05b69bea2b916d1cd636329e9995545341cffcfb64a8dac5e78",
+  "source": "A011",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 12
+ },
+ {
+  "id": "E045",
+  "sha256": "b9cf6017de0ddeeead008519932f2971fce3f4820e07ece15ca5c161084f8931",
+  "source": "A022",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 2
+ },
+ {
+  "id": "E046",
+  "sha256": "404e0a95297d4c552efac0a6dbb8aaefc1d732d806a1eb328568f70075fd53f0",
+  "source": "A022",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 4
+ },
+ {
+  "id": "E047",
+  "sha256": "1481f5dca82c7d2fd90e4f5ef53ad5a14a86c9b7f18e4560c1bddf1c4e5cd0d9",
+  "source": "A022",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 6
+ },
+ {
+  "id": "E048",
+  "sha256": "d3413007c7b0a4a88a90e089ab502ac3e877fef4f641bae83f5bc49a1b578d52",
+  "source": "A033",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 2
+ },
+ {
+  "id": "E049",
+  "sha256": "76a30560252e08dbc6e6931a679e3d94fe9795e43188dc33399f93385049e37d",
+  "source": "A033",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 4
+ },
+ {
+  "id": "E050",
+  "sha256": "87018e2ebaabd4c3282d28d4959a77924e6e4b1a2af38c797b2dc9e30496a4ba",
+  "source": "A033",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 6
+ },
+ {
+  "id": "E051",
+  "sha256": "3071294ee904492f5363e6f4e2394eb37f9e5c5f7dff0db4da2fb8e7f0162bac",
+  "source": "D018",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 2
+ },
+ {
+  "id": "E052",
+  "sha256": "6c76e511f5adcc0faa02b897d34bcf6172024a4ef99c67a7ac96ca5ed6369058",
+  "source": "D018",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 4
+ },
+ {
+  "id": "E053",
+  "sha256": "b11cd02ebcd28dc2cfd115c101ea9ade1beda3db7609a7666340dd9ccac6136d",
+  "source": "D018",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 6
+ },
+ {
+  "id": "E054",
+  "sha256": "af33c17fbe3d0c120bce626f579c4279cfa978d4a4de715f55e3417b4c09600a",
+  "source": "A044",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 2
+ },
+ {
+  "id": "E055",
+  "sha256": "0a9a55ecf0c1b58afb4bd658fad5b8f745c29e469de36c33253155897099db43",
+  "source": "A044",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 4
+ },
+ {
+  "id": "E056",
+  "sha256": "dedbb616b352b658ef4c92774938fb7e0016fc79975ca1fbf612b317ae92ab37",
+  "source": "A044",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 6
+ },
+ {
+  "id": "E057",
+  "sha256": "0c57dc2cfa443079b383421b847a6c9d635f0eecd6ae28bfc30c639bc0cb0f17",
+  "source": "D003",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 2
+ },
+ {
+  "id": "E058",
+  "sha256": "c3eafe60b054ca09684814a1055c61a2201ed9b1bbd116a4d96f8bc32812b0c1",
+  "source": "D003",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 4
+ },
+ {
+  "id": "E059",
+  "sha256": "434b8eceeb89ad159734bc4f6b651411a3da051960d8f2fbfb7c042358d749a2",
+  "source": "D003",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 6
+ },
+ {
+  "id": "E060",
+  "sha256": "ff639ec675fb02d698796e20b1ab5311f55ff7d77b1f50ea44c4b345a0cbe1c5",
+  "source": "D003",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 9
+ },
+ {
+  "id": "E061",
+  "sha256": "1a9c39a9c9fc44f2068108e42a36263604fdfc7c8ee3c3bb2d668ccbda79dd30",
+  "source": "D003",
+  "dex_from_str": 0,
+  "int_from_str": 0,
+  "mega": null,
+  "aoe_sapphire_count": 12
+ }
+]

@@ -2,6 +2,11 @@
 
 Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем автоматическую зачистку, длительность поджога и защиту раздельно. Историческая REC v1.3 не изменена.
 
+## v2.4 · Public Edition
+- [Старт, кампания и карты (RU)](Public/README_RU.md) · [Public guide (EN)](Public/README_EN.md) · [уровни и переходы](Public/Progression.md) · [Build Planner](Public/Planner/) · [постоянные бонусы](Public/Campaign_Bonuses.md).
+- [Исследовательский отчёт](Research/v2.4/REPORT.md) · [кандидаты A–O](Research/v2.4/Finalist_Categories.md) · [защита и серии](Research/v2.4/Defence_Pressure.csv) · [смета](Research/v2.4/Economy/MARKET_RU.md). D018 для баланса, E053 для ширины, F013 для физического порога. Технический E019 не является публичной рекомендацией для карт.
+- [Код исследовательского мастера](Research/v2.4/Builds/Kitava_RF_v2.4_Import.txt): 200 Loadouts, 189 прежних и 11 новых. Уровень персонажа в общем PoB меняется вручную; отдельные сборки уже имеют нужный. В нативный код не зашита внешняя поправка Light. Полный ZIP у владельца; архивные доказательства и персональный маршрут не дублируются публично.
+
 ## v2.3 · проверенные ориентиры PoB
 
 - **Q048:** 513 656 Light-model active, 3,7 м, 5,05 с, 45 530 EHP, 9 302 Phys (Ward=0), 160 реген/с. **S024:** 484 305, 49 941 EHP, 11 253 Phys в том же режиме.

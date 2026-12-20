@@ -52,3 +52,6 @@ Use low-tier appropriate runes to patch depleted resistances or defences. Respec
 [Progression](Progression.md) · [socket alternatives](Socket_Choices.md) · [verification](Source/README.md)
 
 **Economical D018 alternatives:** if the actual +6 Fireflower with Chakra can be sourced, the six-Greater alternative returned 459,679 modeled active DPS (93.22% of D018) at the same coverage and protection. Five Greater gave 415,102 (84.18%). These are tested alternatives, not the default D018 import or a confirmed full-basket price.
+
+### Endgame research v2.6
+Campaign, skill recommendations and Public Build Planner are unchanged. [New controlled endgame comparisons](../Research/v2.6/REPORT.md) cover optional defensive and high-investment builds, not mandatory trades. G000 preserves M000 active damage; G005 trades active damage for higher depleted physical tolerance.

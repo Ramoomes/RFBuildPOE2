@@ -2,6 +2,11 @@
 
 Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем автоматическую зачистку, длительность поджога и защиту раздельно. Историческая REC v1.3 не изменена.
 
+## v2.6 · самоцветы, геометрия и межсистемные механики
+- [Отчёт и воспроизведение](Research/v2.6/REPORT.md) · [лиговые механики](Research/v2.6/Registry/League_Mechanics_Registry.tsv) · [геометрия гнёзд](Research/v2.6/Registry/Socket_geometry.csv) · [граф синергий](Research/v2.6/Registry/Global_Synergy_Graph.tsv).
+- G000: прежние 493 107 модельного активного DPS, 59 401 EHP и 11 015 Physical Max Hit при пустых Ward/Mana/ES. G005: 399 741 / 61 819 / 13 244. Цена полных наборов не установлена.
+- [Public Edition](Public/README_RU.md) сохраняет проверенную кампанию; новые варианты относятся к отдельной эндгейм-лаборатории. Полный мастер и частный маршрут в поставке владельцу. [Журнал](CHANGELOG.md) · [сопоставимые цифры](Research/progression.csv).
+
 ## v2.5 · механики, экономика и устойчивая защита
 - [Публичная прогрессия RU](Public/README_RU.md) · [Public EN](Public/README_EN.md) · [таблица навыков](Public/Skills.csv) · [Build Planner](Public/Planner/) · [итоги исследования](Research/v2.5/REPORT.md).
 - M000 сохраняет 493 107 Light-model active D018 и повышает EHP 51 487 → 56 381, а depleted Phys 8 734 → 10 125. M004: 353 337 / 61 261 / 11 297 depleted. Это PoB и модель, не живой тест. K115 1 776 979 при 2,4 м без второго Fireflower; K117 выше только при гипотетическом полном +6/+1.

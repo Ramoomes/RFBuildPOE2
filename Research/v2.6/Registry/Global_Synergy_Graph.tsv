@@ -1,0 +1,34 @@
+from	relation	to	evidence	boundary	source
+item:Gloomform	applies	state:Blind	native near/far	Presence only; historical smoke cloud not current	https://poe2db.tw/us/Gloomform
+state:Blind	enables	mod:Solerai faster Ignite	native paired	speed additive, active increase trades duration	https://poe2db.tw/us/Solerais_Radiance
+state:Blind from wearer	prevents	damage:enemy ailment	data	no generic damaging ailment immunity; requires attribution	https://poe2db.tw/us/Solerais_Radiance
+item:Solerai	provides	skill:Blazing Glare	data	on being Hit and 1 sec cooldown; not unconditional DPS	https://poe2db.tw/us/Blazing_Glare
+item:The Sentry	scales	per-recently-applied-Ignite speed	native gap	10% each capped 200%; 20 verified applications in 4 sec needed	https://poe2db.tw/us/The_Sentry
+item:Duskblight	adds	stat:Light Radius	native paired	30 at tested high end; cold resistance must be recapped	https://poe2db.tw/us/Duskblight
+item:Duskblight	grants	skill:Impurity	data	separate reservation and activation, no automatic uptime credit	https://poe2db.tw/us/Duskblight
+stat:Light Radius	increases	metric:Radiance AoE and magnitude	data plus independently corrected model	not native direct conversion, don't count twice	https://poe2db.tw/us/Radiance
+item:Original Sin	sets	stat:enemy Chaos 0	native near/far	resets even when resistance is negative; also converts damage	https://poe2db.tw/us/Original_Sin
+item:Loreweave	can roll	mod:zero Chaos resistance near	native rolled-fixture	independent from full elemental conversion; exact combined item not observed	https://poe2db.tw/us/Loreweave
+item:Loreweave	can roll	mod:Ignite deals Chaos instead	native rolled-fixture	not the Blackflame ring's full stats or Wither persistence	https://poe2db.tw/us/Loreweave
+item:Loreweave	caps	stat:own max resists	data	fixed cap body based, not 90 even with added max res	https://poe2db.tw/us/Loreweave
+item:Blueflame Bracers	provides	skill:Frostflame	native availability	changes Fire formation; no assumed application	https://poe2db.tw/us/Blueflame_Bracers
+state:ignited	enables	skill:Volatile Ice	data	periodic Cold hits, NOT cold DoT	https://poe2db.tw/us/Frostflame
+skill:Volatile Ice	blocks	state:new Ignite	data	until existing Ignite ends	https://poe2db.tw/us/Volatile_Ice
+item:Saitha's Spear	requires	state:Bleed aggravated by this weapon	data plus damage ceiling	manual hit and pre-existing Ignite, sustained weapon-swap interaction not proven	https://poe2db.tw/us/Saithas_Spear
+item:Kalandra's Touch	reflects	item:other ring	native fixture	no third slot, exact partner item not quoted	https://poe2db.tw/us/Kalandras_Touch
+item:Sacred Flame	selects	stat:lowest elemental resistance	native hit only	Ignite did not respond; separate game test required	https://poe2db.tw/us/The_Sacred_Flame
+item:Coming Calamity	sets	stat:nearby elemental resistance 0	data	loses Cloak and negative Exposure advantage; Heralds not free	https://poe2db.tw/us/The_Coming_Calamity
+item:Xoph's Blood	converts	stat:Non-Fire damage taken as Fire	data plus fixture	slot conflict with Fireflower; separate recovery and shield measurements	https://poe2db.tw/us/Xophs_Blood
+item:Against the Darkness	gains	passive:per-allocated-notable effect	native geometry	physical radius and allocated nodes only	https://poe2db.tw/us/Against_the_Darkness
+passive:Ancient Aegis	adds	stat:body Armour and ES	native	new paid notable activates ATD, ES is not depleted protection	https://poe2db.tw/us/Ancient_Aegis
+item:Grand Spectrum Ruby	scales	stat:Life from count of stacked Grand Spectrum	native	three shared limit, not Sinister sockets, replaces DPS jewels	https://poe2db.tw/us/Grand_Spectrum
+mod:Vitality Soul Core	scales	stat:life per equipped corrupted item	native	sacrifices Mana before Life; useful when all pools already empty	https://poe2db.tw/us/Atziris_Soul_Core_of_Vitality
+item:Sevira belt	scales	item:left or right ring	data + native inherited	one side, not both	https://poe2db.tw/us/Bloodmarks
+item:Pale Sovereign affinity	sets	stat:Chaos res 0 in Presence	data	6 eligible distinct chaos items, affects incoming resistance axis only, exact tier co-roll unknown	https://poe2db.tw/us/Pale_Sovereigns_Demand
+state:Wither	increases	metric:all DoT taken	native prior plus new axis	5% per stack; availability and duration not guaranteed	https://pathofexile2.com/community/post/683/comment/1831
+item:Svalinn	provides	skill:Cast on Block	native reactive	zero without block; block type and phase matter	https://poe2db.tw/us/Svalinn
+skill:Cast on Block	triggers	skill:Despair	native reactive	curse presence not inferred from full-uptime flag in zero-block scenario	https://poe2db.tw/us/Cast_on_Block
+skill:Despair	provides	metric:Wasting Torment independent DoT	native with Wasting Hex	not the same ability as Abyssal Wasting	https://poe2db.tw/us/Wasting_Hex
+skill:Despair	provides	metric:Dark Consequences hits	native with Doedre	up to spawned frogs not actual boss hit rate	https://poe2db.tw/us/Doedres_Undoing
+skill:Sacrifice	makes_eligible	resource:reviving undead consumed as corpses	sourced and native	costs Spirit; timing/targeting still game-dependent	https://poe2db.tw/us/Sacrifice
+item:Corpsewade	casts	skill:Decompose	native with actual minion-life proxy	1.2 m walked and usable corpse, no default monster corpse	https://poe2db.tw/us/Corpsewade

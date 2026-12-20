@@ -22,7 +22,7 @@ for _,f in ipairs(arg) do
  if id:find('SIN') or id=='BASE_M000' or id=='BASE_FIRE' then for _,n in ipairs({-30,0,50})do tests[#tests+1]={'chaos'..n,false,n} end end
  if id=='SENTRY' then for _,n in ipairs({1,5,20})do tests[#tests+1]={'recent'..n,false,nil,n} end end
  for _,t in ipairs(tests) do
-  ci.conditionEnemyBlinded=t[2];ci.enemyChaosResist=t[3];ci.multiplierIgnitesInflictedRecently=t[4]
+  ci.conditionEnemyBlinded=t[2];ci.enemyChaosResist=t[3];ci.multiplierIgniteAppliedRecently=t[4]
   cfg.customModsList={}
   build.configTab:BuildModList();build.buildFlag=true;runCallback('OnFrame')
   local e=build.calcsTab.mainEnv;local p=e.player;local o=p.output;local sk=p.mainSkill

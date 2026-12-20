@@ -1,0 +1,48 @@
+league,hour_utc,item,payer,item_volume,payer_volume,payer_per_item,market_id
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Vaal Catalysing Infuser,Chaos,559,21878,39.13774597,Metadata/Items/Currency/CurrencyIncursionJewelleryQuality|Metadata/Items/Currency/CurrencyRerollRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Vaal Catalysing Infuser,Divine,614,1001,1.63029316,Metadata/Items/Currency/CurrencyIncursionJewelleryQuality|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Vaal Catalysing Infuser,Exalted,18,9300,516.66666667,Metadata/Items/Currency/CurrencyIncursionJewelleryQuality|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Refined Neural Catalyst,Chaos,232,39,0.16810345,Metadata/Items/Currency/CurrencyJewelQualityMana|Metadata/Items/Currency/CurrencyRerollRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Refined Neural Catalyst,Divine,82,3,0.03658537,Metadata/Items/Currency/CurrencyJewelQualityMana|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Refined Neural Catalyst,Exalted,354,836,2.36158192,Metadata/Items/Currency/CurrencyJewelQualityMana|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Oil,Chaos,443,761,1.71783296,Metadata/Items/Currency/ConquerorsReforgeJewelleryModTier|Metadata/Items/Currency/CurrencyRerollRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Oil,Divine,30,3,0.10000000,Metadata/Items/Currency/ConquerorsReforgeJewelleryModTier|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Oil,Exalted,528,10634,20.14015152,Metadata/Items/Currency/ConquerorsReforgeJewelleryModTier|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Neural Catalyst,Chaos,9265,2318,0.25018888,Metadata/Items/Currency/CurrencyJewelleryQualityMana|Metadata/Items/Currency/CurrencyRerollRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Neural Catalyst,Divine,4813,53,0.01101184,Metadata/Items/Currency/CurrencyJewelleryQualityMana|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Neural Catalyst,Exalted,4960,19374,3.90604839,Metadata/Items/Currency/CurrencyJewelleryQualityMana|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Raw Bloodstone,Chaos,1113,3597,3.23180593,Metadata/Items/Currency/ConquerorsReforgeJewel|Metadata/Items/Currency/CurrencyRerollRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Raw Bloodstone,Divine,131,22,0.16793893,Metadata/Items/Currency/ConquerorsReforgeJewel|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Raw Bloodstone,Exalted,347,14771,42.56772334,Metadata/Items/Currency/ConquerorsReforgeJewel|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Resin,Chaos,831,458,0.55114320,Metadata/Items/Currency/ConquerorsReforgeWeaponModTier|Metadata/Items/Currency/CurrencyRerollRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Resin,Divine,75,3,0.04000000,Metadata/Items/Currency/ConquerorsReforgeWeaponModTier|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Resin,Exalted,1660,8451,5.09096386,Metadata/Items/Currency/ConquerorsReforgeWeaponModTier|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Sevira,Chaos,2688,21481,7.99144345,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/ConquerorsReforgeVampireJewellery
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Thread,Chaos,472,91,0.19279661,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/ConquerorsReforgeArmourModTier
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Divine Orb,Chaos,245737,6304348,25.65485865,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Komaki,Chaos,2623,33048,12.59931376,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/ConquerorsReforgeKarui
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Eldra,Chaos,2690,19777,7.35204461,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/ConquerorsReforgeEzomyte
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Fracturing Orb,Chaos,2784,108773,39.07076149,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyFractureRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Essence of the Breach,Chaos,1073,3736,3.48182665,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyCorruptedEssenceBreach
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sovereign Alloy,Chaos,615,2164,3.51869919,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyVerisiumAlloy9
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Rithva,Chaos,1039,1155,1.11164581,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/ConquerorsReforgeMaraketh
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Flesh Catalyst,Chaos,11707,4320,0.36900999,Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyJewelleryQualityLife
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Sevira,Divine,584,186,0.31849315,Metadata/Items/Currency/ConquerorsReforgeVampireJewellery|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Sevira,Exalted,278,27807,100.02517986,Metadata/Items/Currency/ConquerorsReforgeVampireJewellery|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Thread,Divine,71,1,0.01408451,Metadata/Items/Currency/ConquerorsReforgeArmourModTier|Metadata/Items/Currency/CurrencyModValues
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sanguar Thread,Exalted,1620,1876,1.15802469,Metadata/Items/Currency/ConquerorsReforgeArmourModTier|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Komaki,Divine,855,421,0.49239766,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/ConquerorsReforgeKarui
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Eldra,Divine,324,117,0.36111111,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/ConquerorsReforgeEzomyte
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Fracturing Orb,Divine,2598,4095,1.57621247,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyFractureRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Divine Orb,Exalted,16289,5519431,338.84406655,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Essence of the Breach,Divine,134,28,0.20895522,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyCorruptedEssenceBreach
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sovereign Alloy,Divine,112,24,0.21428571,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyVerisiumAlloy9
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Rithva,Divine,107,7,0.06542056,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/ConquerorsReforgeMaraketh
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Flesh Catalyst,Divine,6815,97,0.01423331,Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyJewelleryQualityLife
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Komaki,Exalted,305,52313,171.51803279,Metadata/Items/Currency/ConquerorsReforgeKarui|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Eldra,Exalted,522,43845,83.99425287,Metadata/Items/Currency/ConquerorsReforgeEzomyte|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Fracturing Orb,Exalted,191,89726,469.76963351,Metadata/Items/Currency/CurrencyFractureRare|Metadata/Items/Currency/CurrencyAddModToRare
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Essence of the Breach,Exalted,294,13262,45.10884354,Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyCorruptedEssenceBreach
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Sovereign Alloy,Exalted,357,13947,39.06722689,Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyVerisiumAlloy9
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Bloodvial of Rithva,Exalted,588,7072,12.02721088,Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/ConquerorsReforgeMaraketh
+Conquerors of Wraeclast,2026-12-20T17:00:00Z,Flesh Catalyst,Exalted,5697,36803,6.46006670,Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyJewelleryQualityLife

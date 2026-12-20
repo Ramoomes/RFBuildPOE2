@@ -108,3 +108,25 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.5,K117,external Light model,L83 Pinnacle neutral before stack/curse,2068875.598374,5544454.828126533,2.6799363057325,2.4,15497.53136173,2760,hypothetical Fireflower +6/+1; depleted Phys 2760; exact price and game rate unconfirmed
 2.5,K121,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,1135619.38971,5987426.110672508,5.2723880597015,,16918.702359968,3024,hypothetical Fireflower +6/+1; depleted Phys 3024; exact price and game rate unconfirmed
 2.5,K121,external Light model,L83 Pinnacle neutral before stack/curse,1310477.87442,6909347.89759501,5.2723880597015,3.7,16918.702359968,3024,hypothetical Fireflower +6/+1; depleted Phys 3024; exact price and game rate unconfirmed
+2.6,R26G000,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,416269.78,2115728.322,5.082589,,59400.85,13135,new Life + attribute reroute
+2.6,R26G000,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,493106.595,2506258.297,5.082589,3.7,59400.85,13135,new Life + attribute reroute
+2.6,R26G004,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,333360.964,1645767.479,4.936893,,68341.61,15014,Ruby Grand Spectrum x3
+2.6,R26G004,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,399741.375,1973480.478,4.936893,3.7,68341.61,15014,Ruby Grand Spectrum x3
+2.6,R26G005,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,333360.964,1645767.479,4.936893,,61819.36,13645,Grand Spectrum x3 + Vitality
+2.6,R26G005,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,399741.375,1973480.478,4.936893,3.7,61819.36,13645,Grand Spectrum x3 + Vitality
+2.6,R26G008,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,333360.964,1645767.479,4.936893,,62420.77,13774,Flesh quality only ring before corruption
+2.6,R26G008,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,397553.01,1962676.753,4.936893,3.7,62420.77,13774,Flesh quality only ring before corruption
+2.6,NBT_M000_1_0,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,416269.78,2115728.322,5.082589,,59002.59,11648,Duskblight + Greater Glacial
+2.6,NBT_M000_1_0,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,518437.413,2635004.442,5.082589,3.9,59002.59,11648,Duskblight + Greater Glacial
+2.6,NBT_K115_1_2,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,1538074.045,4121940.474,2.679936,,13750.93,2317,Duskblight + rare jewel cold corruption
+2.6,NBT_K115_1_2,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1842668.086,4938233.104,2.679936,2.5,13750.93,2317,Duskblight + rare jewel cold corruption
+2.6,XOPH_FIRE,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,114453.33,719676.409,6.287946,,68737.26,15387,Xoph + reflected ring; neutral QA scenario distinct from resist axis
+2.6,XOPH_FIRE,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,137460.488,864344.186,6.287946,3.6,68737.26,15387,Xoph + reflected ring; neutral QA scenario distinct from resist axis
+2.6,Y003,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,416269.78,2115728.322,5.082589,,56833.73,12703,five-point transfer; actual gold unknown
+2.6,Y003,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,493106.595,2506258.297,5.082589,3.7,56833.73,12703,five-point transfer; actual gold unknown
+2.6,W013,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,417216.306,2139643.081,5.128378,,57698.33,12909,exact sourced Heart variant not market verified
+2.6,W013,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,494227.835,2534587.342,5.128378,3.7,57698.33,12909,exact sourced Heart variant not market verified
+2.6,Z008,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,246628.599,1297832.461,5.262295,,68257.35,16374,three Ruby Grand Spectrum and paid Ancient Aegis
+2.6,Z008,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,300064.795,1579029.495,5.262295,3.7,68257.35,16374,three Ruby Grand Spectrum and paid Ancient Aegis
+2.6,Portable_M000_five_greater_FF2,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,166356.476,852757.763,5.126087,,48826.91,11759,no CoW belt Bloodmark or Pale; not future-drop promise
+2.6,Portable_M000_five_greater_FF2,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,195345.328,1001357.136,5.126087,3.7,48826.91,11759,no CoW belt Bloodmark or Pale; not future-drop promise

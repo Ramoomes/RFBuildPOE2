@@ -1,0 +1,27 @@
+id	mechanic	scope	rule_and_Kitava_gate	source
+LG01	Warband supplies	CoW	Recruit from campaign caches; separate currency and >70 troop points are not combat passive points.	https://pathofexile2.com/en/community/post/683
+LG02	Treasury and siege	CoW	Castle conquest grants materials; native practical budget does not assume free consumables.	https://pathofexile2.com/en/community/post/12865
+LG03	Commanders and delegated Waystones	CoW	Atlas/map rewards, not character damage or Spirit.	https://pathofexile2.com/en/community/post/683
+LG04	Invading Citadel bosses	CoW	Hotfix 5 power floor 1800 and no invasion boss respawn upon map boss death.	https://pathofexile2.com/en/community/post/15409
+LG05	Upgrade Forgemarks	CoW	Sanguar Oil jewelry; existing mod family advances a tier; item lvl <=35 and not previously fractured.	https://poe2db.tw/us/Forgemarks
+LG06	Random Forgemarks	CoW	Reroll a chosen legal affix. Multiple marks before Reforge; greater/perfect item pool gates, no exact roll promise.	https://poe2db.tw/us/Forgemarks
+LG07	Raw Bloodstone	CoW	Mark and reforge one jewel line; cannot presume useful slot or affix combos.	https://poe2db.tw/us/Forgemarks
+LG08	Rithva Bloodmark	CoW	Ring reservation efficiency or elemental resistance reduction in own Storm. Neither is free Chaos penetration.	https://poe2db.tw/us/Bloodmarks
+LG09	Eldra Bloodmark	CoW	Body Withering Presence or ES and other armour choices; using alternative body replaces Cloak; ES is a depletable layer.	https://poe2db.tw/us/Bloodmarks
+LG10	Komaki Bloodmark	CoW	Wand or staff Elemental Discharge consumes Ignite; application is not consumption. Sword/talisman Flesh Chunks on kill need adds.	https://poe2db.tw/us/Bloodmarks
+LG11	Sevira Bloodmark	CoW	One Bloodmark per item; left OR right ring effect, not both. M000 already uses left 20%.	https://poe2db.tw/us/Bloodmarks
+LG12	Pale Sovereign affinities	CoW	Distinct tagged equipped items; Greater Entropy 6 zeroes Chaos Res in Presence; Scorching at 3 speeds Ignites. Exact three-affinity drop unquoted.	https://poe2db.tw/us/Pale_Sovereigns_Demand
+LG13	Genesis Tree	Breach recurring	40% regular Breach Ring and 45% Refined cap; crafting passive points not character points.	https://poe2db.tw/us/Breach
+LG14	Neural and Refined Neural	Breach recurring	Jewelry vs jewel; same item has one quality type, trade material distinct.	https://poe2db.tw/us/Catalysts
+LG15	Essence of Breach	Breach recurring	Crafted higher max quality applies on allowed jewelry and may replace an existing modifier; no automatic co-fracture.	https://poe2db.tw/us/Fractured_Modifiers
+LG16	Desecration	Abyss recurring	One mod unless explicit mechanic says otherwise; full item may lose a mod; desecrated affix not fracture target.	https://poe2db.tw/us/Desecrated_Modifiers
+LG17	Instilling and Time-Lost affixes	Delirium recurring	Do not assume normal re-instilling a corrupted item and do not assume rare/unique jewel share scopes.	https://poe2db.tw/us/Delirium
+LG18	Fracturing Orb and Nexus	current rare craft	Four fracturable mods, not four display lines; random, no success rate invented.	https://poe2db.tw/us/Fractured_Modifiers
+LG19	Kalguuran runeforging	current endgame	50 Exceptional Verisium and Olroth's Crest reference; actual socket count, +100% current explicit, no illegal bonded bonus.	https://poe2db.tw/us/Runeseekers_Call
+LG20	Aldur Legacy and augments	current endgame	Socket binding destroys opportunity to recover donor intact; limit and bonded eligibility enforced.	https://poe2db.tw/us/Socket-bound_Augments
+LG21	Vaal Catalysing Infuser	current corruption	Up to +10 above max quality and can corrupt; control not exact cost or guaranteed output.	https://poe2db.tw/us/Quality
+LG22	Sacrifice and Architect Orb	current corruption	Matching rare gear class, upgrade existing implicit and lose affix; unique routes separate, exact output not guaranteed.	https://poe2db.tw/us/Runes_of_Aldur
+LG23	Ritual recurring release changes	current recurring	Old Ritual conditions not permanent; some Chaotic Ritual omens are removed in 1.0.	https://poe2db.tw/us/Version_1.0.0
+LG24	Campaign rewards	current core	Campaign acts and relocated permanent rewards; no points/Spirit from obsolete guide stages blindly carried over.	https://pathofexile2.com/en/community/post/683
+LG25	Economy migration	future unknown	CoW Standard mode is not the permanent Standard league. Future availability of craft and item uncertain.	https://pathofexile2.com/en/community/post/93
+LG26	Sovereign Alloy	current rare craft	Upgrades explicit resistance magnitude on eligible rare jewellery as prefix or augments on eligible rare weapon as suffix; removes affix. Not free cap and not unique Runeseeker.	https://poe2db.tw/us/Sovereign_Alloy

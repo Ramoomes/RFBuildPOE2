@@ -1,0 +1,7 @@
+id,mechanic,status,minimum_replay,assembly_rule,version,source
+P01,Radiance Light into Ignite magnitude,confirmed native omission,axes26 light versus magnitude,one independent additive Light model only,fe64d19f,https://poe2db.tw/us/Radiance
+P02,Radiance Light into Area,confirmed native omission,axes26 light versus aoe,show both native and corrected radii,fe64d19f,https://poe2db.tw/us/Radiance
+P03,Radiance application cadence,client only,measure time to first successful application and repeats,never use pseudo-hit chance or spread period as delivery rate,fe64d19f,https://poe2db.tw/us/Radiance
+P04,Real trigger contact and boss movement,client only,measure activation and coverage independently,do not sum triggered rates with hit rates,fe64d19f,https://poe2db.tw/us/Cast_on_Block
+P05,Timeless seeded transformations,engine coverage to audit,validated real seed held across Dev and Stable,do not assign rolled properties from another seed,fe64d19f,https://poe2db.tw/us/Timeless_Jewel
+P06,Multiline catalyst import tag provenance,confirmed serializer dependence,catalyst26 tagged vs untagged current-value controls,calculate quality once do not reuse already scaled game text as raw,fe64d19f,https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/issues/2275

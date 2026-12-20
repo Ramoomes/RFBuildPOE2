@@ -1,0 +1,25 @@
+id,name,points,parent,stats,GGG_data_sha256
+110,Internal Layer,1,9988,Body Armour grants [Hit|Hits] against you have 100% reduced [CriticalDamageBonus|Critical Damage Bonus],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+5386,Fire Damage,1,5852,20% increased [Fire] Damage,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+5852,Smith of Kitava,0,,,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+8525,Leather Bindings,1,9988,Body Armour grants regenerate 3% of maximum Life per second,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+9988,Smith's Masterwork,0,5852,Can only use a [ItemRarity|Normal] Body Armour | +200 to [Armour] for each Connected Notable Passive Skill Allocated,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+9997,Molten Symbol,1,9988,Body Armour grants 25% of [Physical] Damage from [Hit|Hits] taken as [Fire] Damage,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+13772,Flowing Metal,1,9988,Body Armour grants +50% of [Armour] also applies to [ElementalDamage|Elemental Damage],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+14960,Fire Resistance,1,5852,+8% to [Resistances|Fire Resistance],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+16276,Kitavan Imprint,1,9988,Body Armour grants 60% increased [Glory] generation,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+20195,Spiked Plates,1,9988,Body Armour grants 100% increased [Thorns|Thorns] damage,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+20895,Strength,1,5852,5% increased [Strength],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+22541,Heat of the Forge,1,5386,Grants Skill: <underline>{Fire Spell on Hit},765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+22908,Tribute to Utula,1,9988,Body Armour grants 30% increased [Spirit],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+25438,Heatproofing,1,9988,Body Armour grants [Unaffected] by [DamagingAilments|Damaging Ailments],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+47184,Living Weapon,1,20895,Grants Skill: <underline>{Manifest Weapon},765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+47236,Melee Damage,1,5852,20% increased [Melee] Damage,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+48537,Forged in Flame,1,63401,Modifiers to [MaximumResistances|Maximum Fire Resistance] also grant [MaximumResistances|Maximum Cold and Lightning Resistance],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+49340,Support Straps,1,9988,Body Armour grants 20% increased [Strength],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+57959,Coal Stoker,1,14960,Modifiers to [Resistances|Fire Resistance] also grant [Resistances|Cold and Lightning Resistance] at 50% of their value,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+60298,Against the Anvil,1,47236,Grants Skill: <underline>{Temper Weapon},765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+60913,Kitavan Engraving,1,9988,Body Armour grants 15% increased maximum Life,765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+61039,Tantalum Alloy,1,9988,Body Armour grants +75% to [Resistances|Fire Resistance],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+63401,Fire Resistance,1,57959,+8% to [Resistances|Fire Resistance],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966
+64962,Dedication to Kitava,1,9988,Body Armour grants +100% of [Armour] also applies to [Chaos|Chaos Damage],765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966

@@ -1,0 +1,63 @@
+slot,base_id,base,normal_implicit,engine_socket_limit_ceiling,tags
+amulet,Metadata/Items/Amulets/FourAmulet1,Crimson Amulet,(2-4) Life Regeneration per second,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet2,Azure Amulet,(20-30)% increased Mana Regeneration Rate,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet3,Amber Amulet,+(10-15) to Strength,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet4,Jade Amulet,+(10-15) to Dexterity,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet5,Lapis Amulet,+(10-15) to Intelligence,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet6,Lunar Amulet,+(20-30) to maximum Energy Shield,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet7,Bloodstone Amulet,+(30-40) to maximum Life,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet8,Stellar Amulet,+(5-7) to all Attributes,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet9,Solar Amulet,+(10-15) to Spirit,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet10,Gold Amulet,(12-20)% increased Rarity of Items found,,amulet default
+amulet,Metadata/Items/Amulets/FourAmulet11,Pearlescent Amulet,+(7-10)% to all Elemental Resistances,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletUnique1,Veridical Chain,+(30-40) to maximum Runic Ward,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletUnique2,Scarlet Pendant,(15-25)% of Skill Mana Costs Converted to Life Costs,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique1,Runemastered Veridical Chain,+(30-40) to maximum Runic Ward\n+(2-3)% to Maximum Cold Resistance,,amulet default runeforged
+amulet,Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique2,Runemastered Veridical Chain,+(30-40) to maximum Runic Ward\n+(1-2) to Level of all Cold Skills,,amulet default runeforged
+amulet,Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique3,Runemastered Veridical Chain,(15-20)% increased maximum Runic Ward,,amulet default runeforged
+amulet,Metadata/Items/Amulets/FourAmuletB1a,Lament Amulet,-1 Prefix Modifier allowed\n{variant:1}Grants Skill: Level (1-20) Arctic Armour\n{variant:2}Grants Skill: Level (1-20) Herald of Ash\n{variant:3}Grants Skill: Level (1-20) Herald of Ice\n{variant:4}Grants Skill: Level (1-20) Herald of Thunder\n{variant:5}Grants Skill: Level (1-20) Plague Bearer\n{variant:6}Grants Skill: Level (1-20) Barrier Invocation\n{variant:7}Grants Skill: Level (1-20) Lingering Illusion\n{variant:8}Grants Skill: Level (1-20) Ghost Dance\n{variant:9}Grants Skill: Level (1-20) Mana Remnants\n{variant:10}Grants Skill: Level (1-20) Magma Barrier\n{variant:11}Grants Skill: Level (1-20) Arcane Parry\n{variant:12}Grants Skill: Level (1-20) Raging Spirits\n{variant:13}Grants Skill: Level (1-20) Wind Dancer\n{variant:14}Grants Skill: Level (1-20) Cast on Minion Death\n{variant:15}Grants Skill: Level (1-20) Scavenged Plating\n{variant:16}Grants Skill: Level (1-20) War Banner\n{variant:17}Grants Skill: Level (1-20) Defiance Banner\n{variant:18}Grants Skill: Level (1-20) Dread Banner\n{variant:19}Grants Skill: Level (1-20) Time of Need\n{variant:20}Grants Skill: Level (1-20) Attrition\n{variant:21}Grants Skill: Level (1-20) Charge Regulation\n{variant:22}Grants Skill: Level (1-20) Shard Scavenger\n{variant:23}Grants Skill: Level (1-20) Overwhelming Presence\n{variant:24}Grants Skill: Level (1-20) Alchemist's Boon\n{variant:25}Grants Skill: Level (1-20) Reaper's Invocation\n{variant:26}Grants Skill: Level (1-20) Berserk\n{variant:27}Grants Skill: Level (1-20) Herald of Plague\n{variant:28}Grants Skill: Level (1-20) Herald of Blood\n{variant:29}Grants Skill: Level (1-20) Withering Presence\n{variant:30}Grants Skill: Level (1-20) Ravenous Swarm\n{variant:31}Grants Skill: Level (1-20) Combat Frenzy\n{variant:32}Grants Skill: Level (1-20) Trail of Caltrops\n{variant:33}Grants Skill: Level (1-20) Convalescence\n{variant:34}Grants Skill: Level (1-20) Iron Ward\n{variant:35}Grants Skill: Level (1-20) Siphon Elements\n{variant:36}Grants Skill: Level (1-20) Briarpatch\n{variant:37}Grants Skill: Level (1-20) Savage Fury\n{variant:38}Grants Skill: Level (1-20) Barkskin\n{variant:39}Grants Skill: Level (1-20) Seething Metal\n{variant:40}Grants Skill: Level (1-20) Scrap Collector\n{variant:41}Grants Skill: Level (1-20) Jagged Edge\n{variant:42}Grants Skill: Level (1-20) Spirits of Solerai,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletB1b,Portent Amulet,-1 Suffix Modifier allowed\n{variant:1}Grants Skill: Level (1-20) Wolf Pack\n{variant:2}Grants Skill: Level (1-20) Blink\n{variant:3}Grants Skill: Level (1-20) Elemental Invocation\n{variant:4}Grants Skill: Level (1-20) Elemental Conflux\n{variant:5}Grants Skill: Level (1-20) Sacrifice\n{variant:6}Grants Skill: Level (1-20) Projected Mirage\n{variant:7}Grants Skill: Level (1-20) Feral Invocation\n{variant:8}Grants Skill: Level (1-20) Grim Bargain\n{variant:9}Grants Skill: Level (1-20) Cloak of Darkness,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletB1c,Absent Amulet,-1 Prefix Modifier allowed\n-1 Suffix Modifier allowed\n{variant:1}Grants Skill: Level (1-20) Cast on Elemental Ailment\n{variant:2}Grants Skill: Level (1-20) Cast on Critical\n{variant:3}Grants Skill: Level (1-20) Cast on Dodge\n{variant:4}Grants Skill: Level (1-20) Rhoa Mount\n{variant:5}Grants Skill: Level (1-20) Archmage\n{variant:6}Grants Skill: Level (1-20) Trinity\n{variant:7}Grants Skill: Level (1-20) Eternal Rage,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletB2,Corona Amulet,This item gains bonuses from Socketed Items as though it was a Helmet,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletLake1,Dusk Amulet,+1 Prefix Modifier allowed\n-1 Suffix Modifier allowed,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletLake2,Gloam Amulet,-1 Prefix Modifier allowed\n+1 Suffix Modifier allowed,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletLake3,Penumbra Amulet,+2 Prefix Modifiers allowed\n-2 Suffix Modifiers allowed,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletLake4,Tenebrous Amulet,-2 Prefix Modifiers allowed\n+2 Suffix Modifiers allowed,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletDelirium1,Twisted Amulet,-1 Prefix Modifier allowed,,amulet default
+amulet,Metadata/Items/Amulets/FourAmuletDelirium2,Distorted Amulet,-1 Suffix Modifier allowed,,amulet default
+body,Metadata/Items/Armours/BodyArmours/FourBodyStr10Endgame,Warlord Cuirass,+(15-25)% of Armour also applies to Elemental Damage,4,armour body_armour default karui_basetype str_armour
+boots,Metadata/Items/Armours/Boots/FourBootsStr5Endgame,Vaal Greaves,,3,armour boots default str_armour
+gloves,Metadata/Items/Armours/Gloves/FourGlovesStr4EndgameVerisium,Runeforged Ornate Mitts,,3,armour default gloves runeforged str_armour
+gloves,Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame,Blacksteel Gauntlets,,3,armour default gloves karui_basetype str_dex_armour
+helmet,Metadata/Items/Armours/Helmets/FourHelmetDex3,Lace Hood,,3,armour default dex_armour helmet maraketh_basetype
+ring,Metadata/Items/Rings/RingDemigods1,Golden Hoop,+(8-12) to all Attributes,,default demigods genesis_tree_caster genesis_tree_minion not_for_sale ring
+ring,Metadata/Items/Rings/FourRing1,Iron Ring,Adds 1 to 4 Physical Damage to Attacks,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing2,Lazuli Ring,+(20-30) to maximum Mana,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing3,Ruby Ring,+(20-30)% to Fire Resistance,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing4,Sapphire Ring,+(20-30)% to Cold Resistance,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing5,Topaz Ring,+(20-30)% to Lightning Resistance,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing6,Amethyst Ring,+(7-13)% to Chaos Resistance,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing7,Emerald Ring,+(120-160) to Accuracy Rating,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing8,Pearl Ring,(7-10)% increased Cast Speed,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing9,Prismatic Ring,+(7-10)% to all Elemental Resistances,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing10,Gold Ring,(6-15)% increased Rarity of Items found,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing11,Unset Ring,Grants 1 additional Skill Slot,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing12,Abyssal Signet,Inflict Abyssal Wasting on Hit,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing13a,Two-Stone Ring,+(12-16)% to Fire and Cold Resistances,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing13b,Two-Stone Ring,+(12-16)% to Fire and Lightning Resistances,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRing13c,Two-Stone Ring,+(12-16)% to Cold and Lightning Resistances,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingB1,Biostatic Ring,+1% to all maximum Resistances,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingB2,Vitalic Ring,(4-6)% increased maximum Life,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingB3,Mnemonic Ring,(4-6)% increased maximum Mana,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingB4,Kinetic Ring,Adds (6-9) to (11-15) Physical Damage to Attacks,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingB5,Oneiric Ring,(11-23)% increased Chaos Damage,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingB6,Grasping Ring,This item gains bonuses from Socketed Items as though it was Gloves,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingBase,Ring,,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingLake1,Dusk Ring,+1 Prefix Modifier allowed\n-1 Suffix Modifier allowed,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingLake2,Gloam Ring,-1 Prefix Modifier allowed\n+1 Suffix Modifier allowed,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingLake3,Penumbra Ring,+2 Prefix Modifiers allowed\n-2 Suffix Modifiers allowed,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingLake4,Tenebrous Ring,-2 Prefix Modifiers allowed\n+2 Suffix Modifiers allowed,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingBreach,Breach Ring,+20% to Maximum Quality,,default genesis_tree_caster genesis_tree_minion ring
+ring,Metadata/Items/Rings/FourRingBreach2,Refined Breach Ring,+25% to Maximum Quality,,default genesis_tree_caster genesis_tree_minion ring
+shield,Metadata/Items/Armours/Shields/FourShieldStr13,Blacksteel Tower Shield,Grants Skill: Raise Shield,3,armour default shield str_armour str_shield thebeast_basetype
+shield,Metadata/Items/Armours/Shields/FourShieldDex12,Array Buckler,Grants Skill: Parry,3,armour buckler default dex_armour dex_shield oriath_basetype shield

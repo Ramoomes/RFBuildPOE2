@@ -1,0 +1,184 @@
+candidate,evidence,active,duration,radius
+Compact_Cross_cloakcompact_left_30_all_observed,Wither_Ramp / wither0,754418.361411,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_30_all_observed wither10,Wither_Ramp / wither10,1131627.5421165,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_30_all_observed wither3,Wither_Ramp / wither3,867581.11562265,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_30_all_observed wither5,Wither_Ramp / wither5,943022.95176375,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_observed,Wither_Ramp / wither0,806848.4853,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_observed wither10,Wither_Ramp / wither10,1210272.72795,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_observed wither3,Wither_Ramp / wither3,927875.758095,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_observed wither5,Wither_Ramp / wither5,1008560.606625,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_perfect-model,Wither_Ramp / wither0,865530.113877,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_perfect-model wither10,Wither_Ramp / wither10,1298295.1708155,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_perfect-model wither3,Wither_Ramp / wither3,995359.63095855,4.9276859504132,2.4
+Compact_Cross_cloakcompact_left_60_drop_life_perfect-model wither5,Wither_Ramp / wither5,1081912.6423462,4.9276859504132,2.4
+Compact_Cross_compact_left_60_drop_life_perfect-model,Wither_Ramp / wither0,829958.08896,4.9276859504132,2.3
+Compact_Cross_compact_left_60_drop_life_perfect-model wither10,Wither_Ramp / wither10,1244937.13344,4.9276859504132,2.3
+Compact_Cross_compact_left_60_drop_life_perfect-model wither3,Wither_Ramp / wither3,954451.802304,4.9276859504132,2.3
+Compact_Cross_compact_left_60_drop_life_perfect-model wither5,Wither_Ramp / wither5,1037447.6112,4.9276859504132,2.3
+Crit_Cap89_Blood_None,Pressure_Clear_All / neutral,290036.038968,5.5298507462687,3.7
+Crit_Cap89_Blood_left,Pressure_Clear_All / neutral,296332.268895,5.5298507462687,3.7
+Crit_Cap89_Blood_right,Pressure_Clear_All / neutral,300572.721072,5.2611940298507,3.7
+Crit_Cap90_Blood_None,Pressure_Clear_All / neutral,290036.038968,5.5298507462687,3.7
+Crit_Cap90_Blood_left,Pressure_Clear_All / neutral,296332.268895,5.5298507462687,3.7
+Crit_Cap90_Blood_right,Pressure_Clear_All / neutral,300572.721072,5.2611940298507,3.7
+Cross_cloakcompact_left_30_all_observed,Cross_Cloak_Plus / neutral,754418.361411,4.9276859504132,2.4
+Cross_cloakcompact_left_30_all_perfect-model,Cross_Cloak_Plus / neutral,809285.697792,4.9276859504132,2.4
+Cross_cloakcompact_left_60_drop_life_observed,Cross_Cloak_Plus / neutral,806848.4853,4.9276859504132,2.4
+Cross_cloakcompact_left_60_drop_life_perfect-model,Cross_Cloak_Plus / neutral,865530.113877,4.9276859504132,2.4
+Cross_cloaklong_left_30_all_observed,Cross_Cloak_Plus / neutral,652262.301288,2.7297794117647,3.7
+Cross_cloaklong_left_30_all_perfect-model,Cross_Cloak_Plus / neutral,699700.28544,2.7297794117647,3.7
+Cross_cloaklong_left_60_drop_life_observed,Cross_Cloak_Plus / neutral,697593.568464,2.7297794117647,3.7
+Cross_cloaklong_left_60_drop_life_perfect-model,Cross_Cloak_Plus / neutral,748326.752784,2.7297794117647,3.7
+Cross_compact_left_30_all_observed,Cross_Compact / neutral,721531.3248,4.9276859504132,2.3
+Cross_compact_left_30_all_perfect-model,Cross_Compact / neutral,774005.09472,4.9276859504132,2.3
+Cross_compact_left_60_drop_fire_observed,Cross_Compact / neutral,704146.075776,4.9276859504132,2.3
+Cross_compact_left_60_drop_fire_perfect-model,Cross_Compact / neutral,755355.908736,4.9276859504132,2.3
+Cross_compact_left_60_drop_life_observed,Cross_Compact / neutral,773692.50816,4.9276859504132,2.3
+Cross_compact_left_60_drop_life_perfect-model,Cross_Compact / neutral,829958.08896,4.9276859504132,2.3
+Cross_compact_left_none_observed,Cross_Compact / neutral,669372.859584,4.9276859504132,2.3
+Cross_compact_none_30_all_observed,Cross_Compact / neutral,697596.198156,4.9276859504132,2.3
+Cross_compact_none_60_drop_fire_observed,Cross_Compact / neutral,683181.243459,4.9276859504132,2.3
+Cross_compact_none_60_drop_life_observed,Cross_Compact / neutral,740832.950286,4.9276859504132,2.3
+Cross_compact_right_30_all_observed,Cross_Compact / neutral,720727.660224,4.7045454545455,2.3
+Cross_compact_right_30_all_perfect-model,Cross_Compact / neutral,773142.084,4.7045454545455,2.3
+Cross_compact_right_60_drop_fire_observed,Cross_Compact / neutral,705834.722736,4.7045454545455,2.3
+Cross_compact_right_60_drop_fire_perfect-model,Cross_Compact / neutral,757168.004736,4.7045454545455,2.3
+Cross_compact_right_60_drop_life_observed,Cross_Compact / neutral,765398.091744,4.7045454545455,2.3
+Cross_compact_right_60_drop_life_perfect-model,Cross_Compact / neutral,821067.11544,4.7045454545455,2.3
+Cross_compact_right_none_observed,Cross_Compact / neutral,676054.435056,4.7045454545455,2.3
+Cross_map370_left_30_all_observed,Cross_Native / neutral,481161.13344,4.8326086956522,3.8
+Cross_map370_left_30_all_perfect-model,Cross_Native / neutral,516155.43564,4.8326086956522,3.8
+Cross_map370_left_60_drop_fire_observed,Cross_Native / neutral,468980.59104,4.8326086956522,3.8
+Cross_map370_left_60_drop_fire_perfect-model,Cross_Native / neutral,503086.10976,4.8326086956522,3.8
+Cross_map370_left_60_drop_life_observed,Cross_Native / neutral,517705.23636,4.8326086956522,3.8
+Cross_map370_left_60_drop_life_perfect-model,Cross_Native / neutral,555355.98612,4.8326086956522,3.8
+Cross_map370_left_none_observed,Cross_Native / neutral,444617.03052,4.8326086956522,3.8
+Cross_map370_none_30_all_observed,Cross_Native / neutral,464412.72618,4.8326086956522,3.7
+Cross_map370_none_60_drop_fire_observed,Cross_Native / neutral,454317.43968,4.8326086956522,3.7
+Cross_map370_none_60_drop_life_observed,Cross_Native / neutral,494698.58568,4.8326086956522,3.7
+Cross_map370_right_30_all_observed,Cross_Native / neutral,480485.29776,4.5978260869565,3.7
+Cross_map370_right_30_all_perfect-model,Cross_Native / neutral,515426.53344,4.5978260869565,3.7
+Cross_map370_right_60_drop_fire_observed,Cross_Native / neutral,470040.62976,4.5978260869565,3.7
+Cross_map370_right_60_drop_fire_perfect-model,Cross_Native / neutral,504222.7164,4.5978260869565,3.7
+Cross_map370_right_60_drop_life_observed,Cross_Native / neutral,511819.30176,4.5978260869565,3.7
+Cross_map370_right_60_drop_life_perfect-model,Cross_Native / neutral,549043.07952,4.5978260869565,3.7
+Cross_map370_right_none_observed,Cross_Native / neutral,449146.1988,4.5978260869565,3.7
+Cross_phyoff_left_30_all_observed,Cross_Armour_Plus / neutral,477881.94636,5.098623853211,3.7
+Cross_phyoff_left_30_all_perfect-model,Cross_Armour_Plus / neutral,512636.868315,5.098623853211,3.7
+Cross_phyoff_left_60_drop_fire_observed,Cross_Armour_Plus / neutral,466274.16576,5.098623853211,3.7
+Cross_phyoff_left_60_drop_fire_perfect-model,Cross_Armour_Plus / neutral,500184.456525,5.098623853211,3.7
+Cross_phyoff_left_60_drop_life_observed,Cross_Armour_Plus / neutral,512707.647465,5.098623853211,3.7
+Cross_phyoff_left_60_drop_life_perfect-model,Cross_Armour_Plus / neutral,549996.46299,5.098623853211,3.7
+Cross_physical_left_30_all_observed,Cross_Native / neutral,383016.651615,5.098623853211,3.7
+Cross_physical_left_30_all_perfect-model,Cross_Native / neutral,409355.932635,5.098623853211,3.7
+Cross_physical_left_60_drop_fire_observed,Cross_Native / neutral,373933.327365,5.098623853211,3.7
+Cross_physical_left_60_drop_fire_perfect-model,Cross_Native / neutral,399647.39256,5.098623853211,3.7
+Cross_physical_left_60_drop_life_observed,Cross_Native / neutral,410266.624365,5.098623853211,3.7
+Cross_physical_left_60_drop_life_perfect-model,Cross_Native / neutral,438479.193555,5.098623853211,3.7
+Cross_physical_left_none_observed,Cross_Native / neutral,355766.678865,5.098623853211,3.7
+Cross_physical_none_30_all_observed,Cross_Native / neutral,370405.579752,5.098623853211,3.7
+Cross_physical_none_60_drop_fire_observed,Cross_Native / neutral,362877.840936,5.098623853211,3.7
+Cross_physical_none_60_drop_life_observed,Cross_Native / neutral,392991.142752,5.098623853211,3.7
+Cross_physical_right_30_all_observed,Cross_Native / neutral,383155.047171,4.8509174311927,3.7
+Cross_physical_right_30_all_perfect-model,Cross_Native / neutral,409503.616626,4.8509174311927,3.7
+Cross_physical_right_60_drop_fire_observed,Cross_Native / neutral,375368.201403,4.8509174311927,3.7
+Cross_physical_right_60_drop_fire_perfect-model,Cross_Native / neutral,401180.332917,4.8509174311927,3.7
+Cross_physical_right_60_drop_life_observed,Cross_Native / neutral,406518.011796,4.8509174311927,3.7
+Cross_physical_right_60_drop_life_perfect-model,Cross_Native / neutral,434473.467753,4.8509174311927,3.7
+Cross_physical_right_none_observed,Cross_Native / neutral,359792.082546,4.8509174311927,3.7
+D009-BeforeHit,Multi_engine-live / neutral,264513.9941808,3.2910447761194,2.1
+D009-Full,Multi_engine-live / neutral,526121.2411728,3.2910447761194,2.1
+D_Cloak_Wide,Finalists_CurrentDev / neutral,697593.568464,2.7297794117647,3.7
+D_FireTravel_90,Finalists_CurrentDev / neutral,303339.880233,5.5298507462687,3.7
+D_Flow_90,Finalists_CurrentDev / neutral,290036.038968,5.5298507462687,3.7
+E-FF2-OwnedStaff_exact_v22,Multi_engine-live / neutral,38504.49408,4.3235294117647,3.4
+E-FF2Bare_exact_v22,Multi_engine-live / neutral,62480.70231,4.3235294117647,3.6
+E-FF2_exact_v22,Multi_engine-live / neutral,66064.68141,4.3235294117647,3.8
+E-FF4-OwnedStaff_exact_v22,Multi_engine-live / neutral,54232.06074,4.3235294117647,3.7
+E0031,Multi_engine-live / neutral,309981.551373,5.5298507462687,3.7
+E_Gloam_30,Finalists_CurrentDev / neutral,481161.13344,4.8326086956522,3.8
+E_Gloam_60,Finalists_CurrentDev / neutral,517705.23636,4.8326086956522,3.8
+FireTravel_Cap89_Blood_None,Pressure_Clear_All / neutral,303190.2376425,5.5298507462687,3.7
+FireTravel_Cap89_Blood_left,Pressure_Clear_All / neutral,309559.860207,5.5298507462687,3.7
+FireTravel_Cap89_Blood_right,Pressure_Clear_All / neutral,314204.796945,5.2611940298507,3.7
+FireTravel_Cap90_Blood_None,Pressure_Clear_All / neutral,303190.2376425,5.5298507462687,3.7
+FireTravel_Cap90_Blood_left,Pressure_Clear_All / neutral,309559.860207,5.5298507462687,3.7
+FireTravel_Cap90_Blood_right,Pressure_Clear_All / neutral,314204.796945,5.2611940298507,3.7
+Flow_Cap89_Blood_None,Pressure_Clear_All / neutral,290036.038968,5.5298507462687,3.7
+Flow_Cap89_Blood_left,Pressure_Clear_All / neutral,296332.268895,5.5298507462687,3.7
+Flow_Cap89_Blood_right,Pressure_Clear_All / neutral,300572.721072,5.2611940298507,3.7
+Flow_Cap90_Blood_None,Pressure_Clear_All / neutral,290036.038968,5.5298507462687,3.7
+Flow_Cap90_Blood_left,Pressure_Clear_All / neutral,296332.268895,5.5298507462687,3.7
+Flow_Cap90_Blood_right,Pressure_Clear_All / neutral,300572.721072,5.2611940298507,3.7
+G-FF2-NoLegacy_exact_v22,Multi_engine-live / neutral,69102.2904,4.2452830188679,3.8
+G-FF4-NoLegacy-Body-Scouring_exact_v22,Multi_engine-live / neutral,92744.371824,4.2452830188679,3.8
+G-FF4-OwnedStaff_exact_v22,Multi_engine-live / neutral,58685.39586,4.2452830188679,3.7
+H019,Multi_engine-live / neutral,230303.50798,4.3761467889908,3.7
+H019_E0027,Multi_engine-live / neutral,290036.038968,5.5298507462687,3.7
+H_Converted_Physical,Finalists_CurrentDev / neutral,347820.016752,5.098623853211,3.7
+H_Crit_Hybrid,Finalists_CurrentDev / neutral,432967.002624,5.098623853211,3.7
+I_Capped_Compact,Finalists_CurrentDev / neutral,906871.0248,2.7297794117647,2.4
+I_Ceiling_6_Perfect,Finalists_CurrentDev / neutral,1026593.162088,2.7297794117647,2.4
+Ingenuity30_Cross_map370_left_30_all_observed,Ingenuity_Native / neutral,441865.568235,4.4804347826087,3.8
+Ingenuity30_Cross_map370_left_60_drop_life_observed,Ingenuity_Native / neutral,477695.111985,4.4804347826087,3.8
+Ingenuity30_Cross_physical_left_30_all_observed,Ingenuity_Native / neutral,409305.685815,4.7270642201835,3.7
+Ingenuity30_H019_E0027,Ingenuity_Native / neutral,272198.22201,5.1268656716418,3.7
+Ingenuity30_L0036,Ingenuity_Native / neutral,406038.63027,4.4804347826087,3.8
+Ingenuity30_N0002,Ingenuity_Native / neutral,378187.91946,4.7270642201835,3.7
+K22R001,Ring_Native_Multi / neutral,320142.345588,5.5298507462687,3.7
+K22R002,Ring_Native_Multi / neutral,343954.483938,5.5298507462687,3.7
+K22R003,Ring_Native_Multi / neutral,343956.545595,5.5298507462687,3.7
+K22R004,Ring_Native_Multi / neutral,367607.874699,5.5298507462687,3.7
+K22R005,Ring_Native_Multi / neutral,367607.18748,5.5298507462687,3.7
+K22R006,Ring_Native_Multi / neutral,321019.772697,5.2611940298507,3.7
+K22R007,Ring_Native_Multi / neutral,341468.948691,5.2611940298507,3.7
+K22R008,Ring_Native_Multi / neutral,341467.532445,5.2611940298507,3.7
+K22R009,Ring_Native_Multi / neutral,364949.599248,5.2611940298507,3.7
+K22R010,Ring_Native_Multi / neutral,364948.891125,5.2611940298507,3.7
+K22R011,Ring_Native_Multi / neutral,320142.345588,5.5298507462687,3.7
+K22R012,Ring_Native_Multi / neutral,343954.483938,5.5298507462687,3.7
+K22R013,Ring_Native_Multi / neutral,367607.874699,5.5298507462687,3.7
+K22R014,Ring_Native_Multi / neutral,321019.772697,5.2611940298507,3.7
+K22R015,Ring_Native_Multi / neutral,341468.948691,5.2611940298507,3.7
+K22R016,Ring_Native_Multi / neutral,364949.599248,5.2611940298507,3.7
+K22R017,Ring_Native_Multi / neutral,333371.998557,5.5298507462687,3.7
+K22R018,Ring_Native_Multi / neutral,357186.198564,5.5298507462687,3.7
+K22R019,Ring_Native_Multi / neutral,357185.511345,5.5298507462687,3.7
+K22R020,Ring_Native_Multi / neutral,381746.718405,5.5298507462687,3.7
+K22R021,Ring_Native_Multi / neutral,381746.718405,5.5298507462687,3.7
+K22R022,Ring_Native_Multi / neutral,334653.972939,5.2611940298507,3.7
+K22R023,Ring_Native_Multi / neutral,355101.024564,5.2611940298507,3.7
+K22R024,Ring_Native_Multi / neutral,355098.900195,5.2611940298507,3.7
+K22R025,Ring_Native_Multi / neutral,379518.52185,5.2611940298507,3.7
+K22R026,Ring_Native_Multi / neutral,379518.52185,5.2611940298507,3.7
+K22R027,Ring_Native_Multi / neutral,343954.483938,5.5298507462687,3.7
+K22R028,Ring_Native_Multi / neutral,341468.948691,5.2611940298507,3.7
+L0036,Cross_Native / neutral,434121.94215,4.8326086956522,3.7
+L0061,Cross_Armour_Plus / neutral,654356.742039,4.9276859504132,2.3
+N0002,Cross_Native / neutral,347820.016752,5.098623853211,3.7
+N0006,Cross_Armour_Plus / neutral,432967.002624,5.098623853211,3.7
+N0012,Cross_Armour_Plus / neutral,432967.002624,5.098623853211,3.7
+N0066,Cross_Cloak_Plus / neutral,686758.108608,4.9276859504132,2.3
+N0068,Cross_Cloak_Plus / neutral,593765.572608,2.7297794117647,3.7
+Straps_Cap89_Blood_None,Pressure_Clear_All / neutral,290036.038968,5.5298507462687,3.7
+Straps_Cap89_Blood_left,Pressure_Clear_All / neutral,296332.268895,5.5298507462687,3.7
+Straps_Cap89_Blood_right,Pressure_Clear_All / neutral,300572.721072,5.2611940298507,3.7
+Straps_Cap90_Blood_None,Pressure_Clear_All / neutral,290036.038968,5.5298507462687,3.7
+Straps_Cap90_Blood_left,Pressure_Clear_All / neutral,296332.268895,5.5298507462687,3.7
+Straps_Cap90_Blood_right,Pressure_Clear_All / neutral,300572.721072,5.2611940298507,3.7
+WideLong_Cross_cloakcompact_left_30_all_observed,Wither_Ramp / wither0,580321.606293,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_30_all_observed wither10,Wither_Ramp / wither10,870482.4094395,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_30_all_observed wither3,Wither_Ramp / wither3,667369.84723695,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_30_all_observed wither5,Wither_Ramp / wither5,725402.00786625,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_observed,Wither_Ramp / wither0,620653.101354,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_observed wither10,Wither_Ramp / wither10,930979.652031,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_observed wither3,Wither_Ramp / wither3,713751.0665571,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_observed wither5,Wither_Ramp / wither5,775816.3766925,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_perfect-model,Wither_Ramp / wither0,665790.713874,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_perfect-model wither10,Wither_Ramp / wither10,998686.070811,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_perfect-model wither3,Wither_Ramp / wither3,765659.3209551,4.9276859504132,3.7
+WideLong_Cross_cloakcompact_left_60_drop_life_perfect-model wither5,Wither_Ramp / wither5,832238.3923425,4.9276859504132,3.7
+WideLong_Cross_compact_left_60_drop_life_perfect-model,Wither_Ramp / wither0,638429.508288,4.9276859504132,3.7
+WideLong_Cross_compact_left_60_drop_life_perfect-model wither10,Wither_Ramp / wither10,957644.262432,4.9276859504132,3.7
+WideLong_Cross_compact_left_60_drop_life_perfect-model wither3,Wither_Ramp / wither3,734193.9345312,4.9276859504132,3.7
+WideLong_Cross_compact_left_60_drop_life_perfect-model wither5,Wither_Ramp / wither5,798036.88536,4.9276859504132,3.7

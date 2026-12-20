@@ -1,0 +1,15 @@
+{
+  "measured": 489,
+  "generated": 492,
+  "unique_xml_sha": 487,
+  "passed": 420,
+  "pareto": 133,
+  "rejects": {
+    "Dex": 48,
+    "legacy_pair": 5,
+    "Dex;Chaos<75": 4,
+    "Int": 12
+  },
+  "pinned": 30,
+  "stack_rows": 96
+}

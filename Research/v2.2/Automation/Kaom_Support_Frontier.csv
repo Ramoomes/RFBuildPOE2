@@ -1,0 +1,21 @@
+fixture,pin,level,radius,hit,zero_mana,free_spirit,support,dry,upper_sustain_at_full_target_contact,upper_burst_at_full_target_contact_3s
+E_Kaom_ResRepair_Concentrated,0.27.0 = fe64d19,20,1.4,28901.029997126,True,41,Elemental Focus|Close Combat II|Heft|Concentrated Area,6375,64224.51110472444,144505.14998563
+E_Kaom_ResRepair_DualElemental,0.27.0 = fe64d19,21,2.4,30792.541309389,True,41,Elemental Focus|Close Combat II|Magnified Area II|Elemental Armament II|Physical Mastery,6375,68427.86957642,153962.706546945
+E_Kaom_ResRepair_Elemental,0.27.0 = fe64d19,20,2.4,26669.944945026,True,41,Elemental Focus|Close Combat II|Magnified Area II|Heft|Elemental Armament II,6375,59266.544322279995,133349.72472513
+E_Kaom_ResRepair_PhysLevel,0.27.0 = fe64d19,21,2.4,26267.289824049,True,41,Elemental Focus|Close Combat II|Magnified Area II|Heft|Physical Mastery,6375,58371.75516455333,131336.449120245
+F_Solerai_Kaom_compact_actual_Concentrated,0.27.0 = fe64d19,20,1.4,52455.482436702,True,27,Elemental Focus|Close Combat II|Heft|Concentrated Area,5274,116567.73874822666,262277.41218350996
+F_Solerai_Kaom_compact_actual_DualElemental,0.27.0 = fe64d19,21,2.4,57532.285577221,True,27,Elemental Focus|Close Combat II|Magnified Area II|Elemental Armament II|Physical Mastery,5274,127849.52350493555,287661.427886105
+F_Solerai_Kaom_compact_actual_Elemental,0.27.0 = fe64d19,20,2.4,49322.440833032,True,27,Elemental Focus|Close Combat II|Magnified Area II|Heft|Elemental Armament II,5274,109605.42407340444,246612.20416516002
+F_Solerai_Kaom_compact_actual_PhysLevel,0.27.0 = fe64d19,21,2.4,47720.943417363,True,27,Elemental Focus|Close Combat II|Magnified Area II|Heft|Physical Mastery,5274,106046.54092747332,238604.71708681498
+F_Solerai_Kaom_compact_actual_preHit_Concentrated,0.27.0 = fe64d19,20,1.4,34597.717436702,True,27,Elemental Focus|Close Combat II|Heft|Concentrated Area,5274,76883.81652600443,172988.58718350998
+F_Solerai_Kaom_compact_actual_preHit_DualElemental,0.27.0 = fe64d19,21,2.4,37233.390477221,True,27,Elemental Focus|Close Combat II|Magnified Area II|Elemental Armament II|Physical Mastery,5274,82740.86772715778,186166.952386105
+F_Solerai_Kaom_compact_actual_preHit_Elemental,0.27.0 = fe64d19,20,2.4,32133.992933032,True,27,Elemental Focus|Close Combat II|Magnified Area II|Heft|Elemental Armament II,5274,71408.87318451556,160669.96466516
+F_Solerai_Kaom_compact_actual_preHit_PhysLevel,0.27.0 = fe64d19,21,2.4,31455.948317363,True,27,Elemental Focus|Close Combat II|Magnified Area II|Heft|Physical Mastery,5274,69902.10737191778,157279.74158681498
+F_Solerai_Kaom_compact_modeledTop_Concentrated,0.27.0 = fe64d19,20,1.4,54918.622436702,True,27,Elemental Focus|Close Combat II|Heft|Concentrated Area,5274,122041.3831926711,274593.11218351
+F_Solerai_Kaom_compact_modeledTop_DualElemental,0.27.0 = fe64d19,21,2.4,60332.133177221,True,27,Elemental Focus|Close Combat II|Magnified Area II|Elemental Armament II|Physical Mastery,5274,134071.40706049112,301660.66588610504
+F_Solerai_Kaom_compact_modeledTop_Elemental,0.27.0 = fe64d19,20,2.4,51693.261233031,True,27,Elemental Focus|Close Combat II|Magnified Area II|Heft|Elemental Armament II,5274,114873.91385118,258466.306165155
+F_Solerai_Kaom_compact_modeledTop_PhysLevel,0.27.0 = fe64d19,21,2.4,49964.391017363,True,27,Elemental Focus|Close Combat II|Magnified Area II|Heft|Physical Mastery,5274,111031.98003858444,249821.955086815
+E_Kaom_ResRepair_DualNarrow,0.27.0 = fe64d19,21,1.4,40112.375650363,True,41,Elemental Focus|Close Combat II|Elemental Armament II|Physical Mastery|Concentrated Area,6375,89138.61255636222,200561.87825181498
+F_Solerai_Kaom_compact_actual_DualNarrow,0.27.0 = fe64d19,21,1.4,74783.13553396,True,27,Elemental Focus|Close Combat II|Elemental Armament II|Physical Mastery|Concentrated Area,5274,166184.7456310222,373915.6776698
+F_Solerai_Kaom_compact_actual_preHit_DualNarrow,0.27.0 = fe64d19,21,1.4,48463.48953396,True,27,Elemental Focus|Close Combat II|Elemental Armament II|Physical Mastery|Concentrated Area,5274,107696.6434088,242317.4476698
+F_Solerai_Kaom_compact_modeledTop_DualNarrow,0.27.0 = fe64d19,21,1.4,78413.43153396,True,27,Elemental Focus|Close Combat II|Elemental Armament II|Physical Mastery|Concentrated Area,5274,174252.07007546668,392067.1576698

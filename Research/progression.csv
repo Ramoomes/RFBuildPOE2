@@ -4,3 +4,17 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.1,E0027,Stable,L83 Pinnacle,222992,,,,,5974,reported model
 2.1,D0049,Dev,L83 Pinnacle,273079,1284968,4.705,3.7,47698,6338,reported model
 2.1,E0031,Dev,L83 Pinnacle,309982,1714152,5.530,3.7,46482,6430,hypothetical gear
+2.2,N0002,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,292370.449,1490686.945,5.098623853211,,37991.111,9311,technical; cost unverified
+2.2,N0002,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,347820.017,1773403.434,5.098623853211,3.7,37991.111,9311,technical; cost unverified
+2.2,Y001,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,663835.494,1773013.864,2.6708633093525,,26123.12,6495,technical; cost unverified
+2.2,Y001,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,787624.49,2103637.351,2.6708633093525,3.7,26123.12,6495,technical; cost unverified
+2.2,Y005,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,862987.465,2304921.556,2.6708633093525,,26123.12,6495,technical; cost unverified
+2.2,Y005,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1023913.406,2734732.748,2.6708633093525,2.4,26123.12,6495,technical; cost unverified
+2.2,Y009,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,925748.073,2472546.562,2.6708633093525,,26123.12,6495,technical; cost unverified
+2.2,Y009,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1098377.324,2933615.696,2.6708633093525,2.4,26123.12,6495,technical; cost unverified
+2.2,Y017,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,986452.865,2634680.763,2.6708633093525,,23775.97,6219,technical; cost unverified
+2.2,Y017,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1159082.116,3095749.897,2.6708633093525,2.4,23775.97,6219,technical; cost unverified
+2.2,Y021,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,1000646.431,2634680.763,2.6329787234043,,23775.97,6219,seasonal diagnostic
+2.2,Y021,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1175759.557,3095749.897,2.6329787234043,2.4,23775.97,6219,seasonal diagnostic
+2.2,Ancient Aegis,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,290036.039,1603856.007,5.52985,3.7,48847,6492,existing E0027 gear; no new purchase
+2.2,WideLong,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,620653.101,3058383.673,4.927686,3.7,26123,6495,technical; cost unverified

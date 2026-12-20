@@ -1,0 +1,110 @@
+[
+  {
+    "id": "A_Edyrn_L16",
+    "path": "root/Guide/Replay/L16_Edyrn120_v22.xml",
+    "title": "REC+ • свои RG19, Searing Touch, Edyrn",
+    "evidence": "Known owned rolls. Edyrn armour sample; 2 empty sockets. Separate from REC"
+  },
+  {
+    "id": "A_L45_Fast",
+    "path": "root/Guide/Replay/L45_Swap_Swift_Affliction_II_v22.xml",
+    "title": "REC+ • быстрая аппликация",
+    "evidence": "Native compatible; old REC preserved"
+  },
+  {
+    "id": "A_L45_Long",
+    "path": "root/Guide/Replay/L45_Swap_Eternal_Flame_II_v22.xml",
+    "title": "REC+ • длинный поджог",
+    "evidence": "Native compatible conditional alternative; no guarantee of application"
+  },
+  {
+    "id": "A_L65_Long",
+    "path": "root/Guide/Replay/L65_Swap_Eternal_Flame_II_v22.xml",
+    "title": "REC+ • длинный поджог",
+    "evidence": "Known owned staff; native legal and distinct from REC"
+  },
+  {
+    "id": "B_FF2_noLegacy",
+    "path": "root/Engine/Replay/G-FF2-NoLegacy_exact_v22.xml",
+    "title": "FF+2 / без Legacy • цена неполная",
+    "evidence": "Native ready as a simulation. Historical partial basket, no all-in budget claim"
+  },
+  {
+    "id": "D_Flow_90",
+    "path": "ascend/Replay/Y_B00_control_5728.xml",
+    "title": "Wide • 90×3 без покупки для E0027",
+    "evidence": "Same 123 points and E0027 gear; terminal 30704 -> Ancient Aegis 5728; no purchase or custom"
+  },
+  {
+    "id": "D_Kamasa_Wide",
+    "path": "root/Engine/Ring_Replay/K22R018.xml",
+    "title": "Wide • Ruby/Kamasa и Heat travel",
+    "evidence": "Current wand sourced; belt/ring modeled, not quoted"
+  },
+  {
+    "id": "E_Gloam_30",
+    "path": "root/Engine/Cross_Replay/Cross_map370_left_30_all_observed.xml",
+    "title": "Gloam • обычная коррупция +30",
+    "evidence": "Modeled gear; native calculations, nonbudget, no stacking or uptime claim"
+  },
+  {
+    "id": "E_Gloam_60",
+    "path": "root/Engine/Cross_Replay/Cross_map370_left_60_drop_life_observed.xml",
+    "title": "Gloam • max active / без Perfect",
+    "evidence": "Modeled +60 corruption after losing Life prefix; not current listing or live DPS"
+  },
+  {
+    "id": "F_Kaom_Automation",
+    "path": "auto/Finalists/F_Solerai_Kaom_compact_actual.xml",
+    "title": "Kaom • условная автоматика",
+    "evidence": "Conditional research. Positive triggered hit needed; no provable sustained output"
+  },
+  {
+    "id": "G_Firestorm",
+    "path": "auto/Finalists/G_Firestorm_Long.xml",
+    "title": "Firestorm • боссовый вариант",
+    "evidence": "Native direct bolt measured independently; contact/uptime uncertain"
+  },
+  {
+    "id": "H_Converted_Physical",
+    "path": "gear/xml/N0002.xml",
+    "title": "Cloak • высокий dry Phys",
+    "evidence": "Native import of modeled chassis using actual published Cloak; no Masterwork"
+  },
+  {
+    "id": "H_Crit_Hybrid",
+    "path": "gear/xml/N0012.xml",
+    "title": "Cloak • компромисс anti-crit",
+    "evidence": "Actual donor shield, modeled complete chassis; not exact price"
+  },
+  {
+    "id": "D_FireTravel_90",
+    "path": "ascend/Replay/Y_B13_Fire_small_5728.xml",
+    "title": "Wide • +20 Fire travel и Ancient Aegis",
+    "evidence": "123 points; current native controls; E0027 equipment unchanged"
+  },
+  {
+    "id": "D_Cloak_Wide",
+    "path": "gear/xml/U002.xml",
+    "title": "Cloak / Gloam • 90×3, wide",
+    "evidence": "Joint modeled current items; reference wand has 6 Greater, price not confirmed"
+  },
+  {
+    "id": "F_Kaom_Wide_Refit",
+    "path": "auto/KaomSupports/E_Kaom_ResRepair_DualElemental.xml",
+    "title": "Kaom • wide и защита",
+    "evidence": "0-input at computer, but requires sprint/walking rhythm and enemy hits; secondary direct separately"
+  },
+  {
+    "id": "I_Capped_Compact",
+    "path": "gear/xml/U010.xml",
+    "title": "Техника • compact 90×3",
+    "evidence": "Genuine 6-Greater source, rest not a single market itemset; native and Light-corrected separately"
+  },
+  {
+    "id": "I_Ceiling_6_Perfect",
+    "path": "gear/xml/U015.xml",
+    "title": "Техника • 1M active, 6 Perfect",
+    "evidence": "Unpriced modeled item package, not sustained DPS; subcap elemental max 87/88/89"
+  }
+]

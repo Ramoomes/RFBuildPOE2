@@ -1,0 +1,61 @@
+neutral_overcap,scenario,raw_debuff,max_drop,pen_hit_only,uncapped_resist,max_resist,pre_pen_resist,effective_hit_resist,damage_taken_pct_before_armour,multiplier_vs_clean_90_unarmoured,evidence
+0,clean,0,0,0,90,90,90,90,10,1.0,baseline
+0,ordinary15,15,0,0,75,90,75,75,25,2.5,sensitivity
+0,ordinary25,25,0,0,65,90,65,65,35,3.5,sensitivity
+0,exposure30,30,0,0,60,90,60,60,40,4.0,default GGG 1.0 when unspecified; single matching element
+0,exposure_plus10,40,0,0,50,90,50,50,50,5.0,hypothetical additive ordinary penalty
+0,exposure_plus20,50,0,0,40,90,40,40,60,6.0,hypothetical additive ordinary penalty
+0,penetration15,0,0,15,90,90,90,75,25,2.5,"example penetration, hits only"
+0,max_res_minus10,0,10,0,90,80,80,80,20,2.0,PoB 1.0 ModMap of Exposure high tier 9–12
+0,max_res_minus12,0,12,0,90,78,78,78,22,2.2,PoB 1.0 ModMap of Exposure high tier 9–12
+0,compound,50,10,15,40,80,40,25,75,7.5,illustrative ordinary+maximum+penetration combo
+15,clean,0,0,0,105,90,90,90,10,1.0,baseline
+15,ordinary15,15,0,0,90,90,90,90,10,1.0,sensitivity
+15,ordinary25,25,0,0,80,90,80,80,20,2.0,sensitivity
+15,exposure30,30,0,0,75,90,75,75,25,2.5,default GGG 1.0 when unspecified; single matching element
+15,exposure_plus10,40,0,0,65,90,65,65,35,3.5,hypothetical additive ordinary penalty
+15,exposure_plus20,50,0,0,55,90,55,55,45,4.5,hypothetical additive ordinary penalty
+15,penetration15,0,0,15,105,90,90,75,25,2.5,"example penetration, hits only"
+15,max_res_minus10,0,10,0,105,80,80,80,20,2.0,PoB 1.0 ModMap of Exposure high tier 9–12
+15,max_res_minus12,0,12,0,105,78,78,78,22,2.2,PoB 1.0 ModMap of Exposure high tier 9–12
+15,compound,50,10,15,55,80,55,40,60,6.0,illustrative ordinary+maximum+penetration combo
+25,clean,0,0,0,115,90,90,90,10,1.0,baseline
+25,ordinary15,15,0,0,100,90,90,90,10,1.0,sensitivity
+25,ordinary25,25,0,0,90,90,90,90,10,1.0,sensitivity
+25,exposure30,30,0,0,85,90,85,85,15,1.5,default GGG 1.0 when unspecified; single matching element
+25,exposure_plus10,40,0,0,75,90,75,75,25,2.5,hypothetical additive ordinary penalty
+25,exposure_plus20,50,0,0,65,90,65,65,35,3.5,hypothetical additive ordinary penalty
+25,penetration15,0,0,15,115,90,90,75,25,2.5,"example penetration, hits only"
+25,max_res_minus10,0,10,0,115,80,80,80,20,2.0,PoB 1.0 ModMap of Exposure high tier 9–12
+25,max_res_minus12,0,12,0,115,78,78,78,22,2.2,PoB 1.0 ModMap of Exposure high tier 9–12
+25,compound,50,10,15,65,80,65,50,50,5.0,illustrative ordinary+maximum+penetration combo
+30,clean,0,0,0,120,90,90,90,10,1.0,baseline
+30,ordinary15,15,0,0,105,90,90,90,10,1.0,sensitivity
+30,ordinary25,25,0,0,95,90,90,90,10,1.0,sensitivity
+30,exposure30,30,0,0,90,90,90,90,10,1.0,default GGG 1.0 when unspecified; single matching element
+30,exposure_plus10,40,0,0,80,90,80,80,20,2.0,hypothetical additive ordinary penalty
+30,exposure_plus20,50,0,0,70,90,70,70,30,3.0,hypothetical additive ordinary penalty
+30,penetration15,0,0,15,120,90,90,75,25,2.5,"example penetration, hits only"
+30,max_res_minus10,0,10,0,120,80,80,80,20,2.0,PoB 1.0 ModMap of Exposure high tier 9–12
+30,max_res_minus12,0,12,0,120,78,78,78,22,2.2,PoB 1.0 ModMap of Exposure high tier 9–12
+30,compound,50,10,15,70,80,70,55,45,4.5,illustrative ordinary+maximum+penetration combo
+40,clean,0,0,0,130,90,90,90,10,1.0,baseline
+40,ordinary15,15,0,0,115,90,90,90,10,1.0,sensitivity
+40,ordinary25,25,0,0,105,90,90,90,10,1.0,sensitivity
+40,exposure30,30,0,0,100,90,90,90,10,1.0,default GGG 1.0 when unspecified; single matching element
+40,exposure_plus10,40,0,0,90,90,90,90,10,1.0,hypothetical additive ordinary penalty
+40,exposure_plus20,50,0,0,80,90,80,80,20,2.0,hypothetical additive ordinary penalty
+40,penetration15,0,0,15,130,90,90,75,25,2.5,"example penetration, hits only"
+40,max_res_minus10,0,10,0,130,80,80,80,20,2.0,PoB 1.0 ModMap of Exposure high tier 9–12
+40,max_res_minus12,0,12,0,130,78,78,78,22,2.2,PoB 1.0 ModMap of Exposure high tier 9–12
+40,compound,50,10,15,80,80,80,65,35,3.5,illustrative ordinary+maximum+penetration combo
+50,clean,0,0,0,140,90,90,90,10,1.0,baseline
+50,ordinary15,15,0,0,125,90,90,90,10,1.0,sensitivity
+50,ordinary25,25,0,0,115,90,90,90,10,1.0,sensitivity
+50,exposure30,30,0,0,110,90,90,90,10,1.0,default GGG 1.0 when unspecified; single matching element
+50,exposure_plus10,40,0,0,100,90,90,90,10,1.0,hypothetical additive ordinary penalty
+50,exposure_plus20,50,0,0,90,90,90,90,10,1.0,hypothetical additive ordinary penalty
+50,penetration15,0,0,15,140,90,90,75,25,2.5,"example penetration, hits only"
+50,max_res_minus10,0,10,0,140,80,80,80,20,2.0,PoB 1.0 ModMap of Exposure high tier 9–12
+50,max_res_minus12,0,12,0,140,78,78,78,22,2.2,PoB 1.0 ModMap of Exposure high tier 9–12
+50,compound,50,10,15,90,80,80,65,35,3.5,illustrative ordinary+maximum+penetration combo

@@ -1,0 +1,409 @@
+<PathOfBuilding2>
+  <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="100 | v1.8 &#8226; &#1057;&#1074;&#1086;&#1081; 19 &#8226; &#1079;&#1072; 100k, &#1096;&#1080;&#1088;&#1086;&#1082;&#1086;" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,8600,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14926,14960,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,30704,31290,31746,31903,32194,32474,32764,32845,33397,34570,35265,35426,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49231,49256,49308,49938,50609,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61490,61534,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="54232,41646,51048" intNodes="28510,35426,8406,48305,38876,61490,8600,37629,55933,32194,28002,1200,2847" strNodes="49938,30494,11741,39131,47931,32474,37258,28304,21762,28175,64471,8493,54099,55802,58814,29611,41768,28982,20874,52125,54282,1207,6015,13397,38323,16168,25374,53589,48670,51299,35265,31903,45969" />
+      </Overrides>
+      <Sockets>
+        <Socket nodeId="20785" itemId="15" />
+        <Socket nodeId="2491" itemId="16" />
+        <Socket nodeId="7960" itemId="17" />
+        <Socket nodeId="11753" itemId="18" />
+        <Socket nodeId="19598" itemId="19" />
+        <Socket nodeId="23788" itemId="20" />
+        <Socket nodeId="24912" itemId="21" />
+      <Socket nodeId="62152" itemId="22" /><Socket nodeId="26178" itemId="23" /><Socket nodeId="16878" itemId="24" /><Socket nodeId="23960" itemId="30" /><Socket nodeId="39087" itemId="31" /></Sockets>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+			Rarity: UNIQUE
+Cloak of Flame
+Silk Robe
+Energy Shield: 120
+Unique ID: c3467d02f827b54cd43fb54003dd1042b6b5de4e62530cb0e1fda8913dac89e4
+Item Level: 81
+Quality: 20
+Sockets: S S
+Rune: Emergent Possibility
+Rune: Craiceann's Rune of Warding
+LevelReq: 60
+Implicits: 5
+{enchant}{rune}Bonded: +13% to Chaos Resistance
+{enchant}{rune}50% reduced effect of Curses on you
+{enchant}{rune}15% of Chaos Damage from Hits taken as Damage of a random Element
+{enchant}{rune}Bonded: 8% increased Curse Magnitudes
+{enchant}+38 to maximum Life
++36 to maximum Energy Shield
+{tags:fire}+47% to Fire Resistance
+{tags:fire}40% reduced Ignite Duration on you
+60% of Physical Damage taken as Fire Damage
+{tags:fire}25 to 35 Fire Thorns damage
+Twice Corrupted
+			
+</Item>
+    <Item id="2">
+Rarity: RARE
+Vigil's March
+Vaal Greaves
+Quality: 20
+Sockets: S S
+Rune: Perfect Body Rune
+Rune: Perfect Body Rune
+Implicits: 1
+{enchant}{rune}+180 to maximum Life
+{tags:life,resource}+155 to maximum Life
+{tags:speed}35% increased Movement Speed
+98% increased Armour
+{tags:cold,cold_resistance,elemental,elemental_resistance,resistance}+38% to Cold Resistance
+{tags:elemental,elemental_resistance,lightning,lightning_resistance,resistance}+37% to Lightning Resistance
+{tags:chaos,chaos_resistance,resistance}+26% to Chaos Resistance
+Corrupted
+</Item>
+    <Item id="3">
+			Rarity: RARE
+Vengeance Vise
+Blacksteel Gauntlets
+Armour: 124
+Evasion: 113
+Item Level: 83
+Quality: 20
+Sockets: S S
+Rune: Katla's Gloom
+Rune: Soul Core of Puhuarte
+LevelReq: 80
+Implicits: 3
+{enchant}{rune}+3% to Maximum Fire Resistance
+{enchant}{rune}Bonded: 40% reduced Effect of Non-Damaging Ailments on you
+{enchant}{rune}Can roll Decay modifiers
+{fractured}49% increased Exposure Effect
+{tags:fire}49% increased Ignite Magnitude
+27% increased Curse Magnitudes
+32% increased Magnitude of Ailments you inflict
+{desecrated}Damaging Ailments deal damage 17% faster
+{crafted}60% increased effect of Socketed Augment Items
+			
+</Item>
+    <Item id="4">
+			Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+Evasion: 190
+Item Level: 82
+Quality: 20
+Sockets: S S
+Rune: Raven-Touched Shard
+Rune: Legacy of Greymake
+LevelReq: 60
+Implicits: 4
+{enchant}{rune}Raven-Touched
+{enchant}Allocates Fast Acting Toxins
+{enchant}{rune}+50 to all Attributes
+Grants Skill: Level 20 Radiance
+88% increased Evasion Rating
++43 to maximum Life
+{tags:fire}+28% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+			
+</Item>
+    <Item id="5">
+			Rarity: UNIQUE
+Runeseeker's Call
+Runemastered Runic Fork
+Base Type Id: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3
+Unique ID: 3db1b32ab201d5d25c84eb6838be6c4c619a05cda24c18accca2668af26e6530
+Item Level: 86
+Quality: 20
+Sockets: S S S S S S
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+LevelReq: 65
+Implicits: 4
+{enchant}{rune}Gain 192% of Damage as Extra Fire Damage
+{enchant}{rune}Bonded: 360% increased Ignite Magnitude
+{tags:runic_ward}+300 to maximum Runic Ward
+Grants Skill: Level 20 The Stars Answer
+Only Runes can be Socketed in this item
+100% increased effect of Socketed Runes
+Corrupted
+			
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+Item Level: 80
+LevelReq: 52
+Implicits: 2
+{enchant}Allocates Chakra of Sight
++11 to Spirit
+10% increased Rarity of Items found
+{tags:elemental,fire}+6 to Level of all Fire Skills
+{tags:mana,resource}32% increased Mana Regeneration Rate
+{tags:damage,elemental,elemental_damage,fire}Take 102 Fire Damage when you Ignite an Enemy
+Corrupted
+</Item>
+    <Item id="7">
+Rarity: RARE
+Vigil's Girdle
+Rawhide Belt
+Implicits: 3
+{corrupted}+3% to Maximum Fire Resistance
+{tags:charm}Has 1 Charm Slot
+{tags:flask,life,resource}34% increased Life Recovery from Flasks
+{tags:life,resource}+175 to maximum Life
+{tags:armour,defences}+318 to Armour
+{tags:attribute}+35 to Strength
+{tags:chaos,chaos_resistance,resistance}+27% to Chaos Resistance
+{tags:elemental,elemental_resistance,fire,fire_resistance,resistance}+39% to Fire Resistance
+Corrupted
+</Item>
+    <Item id="8">
+Rarity: RARE
+Modeled resistance bank gloam
+Gloam Ring
+Item Level: 82
+Catalyst: Neural
+CatalystQuality: 20
+Implicits: 2
+-1 Prefix Modifier allowed
++1 Suffix Modifier allowed
++125 to maximum Life
+{tags:fire}40% increased Fire Damage
+{tags:fire}+16% to all Elemental Resistances
++27% to Chaos Resistance
+{tags:fire}+45% to Fire Resistance
+{tags:resource,mana}15% increased Light Radius
+{tags:resource,mana}22% increased Mana Regeneration Rate
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+Implicits: 1
+{tags:chaos,chaos_resistance,resistance}+13% to Chaos Resistance
+{tags:ailment,elemental,fire}Ignite you inflict deals Chaos Damage instead of Fire Damage
+{tags:ailment,elemental,fire}95% increased Ignite Magnitude
+{tags:ailment,elemental,fire}60% reduced Ignite Duration on Enemies
+{tags:ailment,elemental,fire}Withered does not expire on Enemies Ignited by you
+{tags:chaos,elemental,fire}Withered you inflict also increases Fire Hit Damage Taken
+{tags:mana,resource}25% increased Mana Regeneration Rate
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="13">
+			Rarity: UNIQUE
+Sunsplinter
+Array Buckler
+Evasion: 627
+Item Level: 82
+Quality: 20
+Sockets: S S
+Rune: Soul Core of Atmohua
+Rune: Soul Core of Atmohua
+LevelReq: 59
+Implicits: 2
+{enchant}{rune}Convert 80% of Requirements to Strength
+Grants Skill: Parry
+287% increased Evasion Rating
+{tags:fire}+2 to Level of all Fire Skills
+{tags:fire}+1 to Level of all Cold Skills
++1 to Level of all Lightning Skills
+{tags:fire}+3% to Maximum Fire Resistance
++1% to Maximum Cold Resistance
++2% to Maximum Lightning Resistance
+Corrupted
+			
+</Item>
+    <Item id="14">
+Rarity: NORMAL
+Grounding Charm
+</Item>
+    <Item id="15">
+Rarity: UNIQUE
+Heart of the Well
+Diamond
+Limited to: 1
+Implicits: 0
+{desecrated}Gain 15% of Damage as Extra Fire Damage
+{desecrated}60% increased Armour from Equipped Body Armour
+{desecrated}+1% to Maximum Fire Resistance
+{desecrated}10% increased Life Regeneration rate
+</Item>
+    <Item id="16">
+Rarity: UNIQUE
+Megalomaniac
+Diamond
+Limited to: 1
+Implicits: 3
+{enchant}Allocates Lasting Trauma
+{enchant}Allocates Burnout
+{enchant}Allocates Burning Nature
+Corrupted
+</Item>
+    <Item id="17">
+Rarity: UNIQUE
+Against the Darkness
+Time-Lost Diamond
+Limited to: 1
+Radius: Small
+Implicits: 0
+Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage
+Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance
+</Item>
+    <Item id="18">
+Rarity: UNIQUE
+Pale Sovereign's Demand
+Diamond
+Limited to: 1
+Implicits: 0
+Grants Lesser Molten Affinity
+Grants Moderate Scorching Affinity
+Grants Greater Molten Affinity
+Corrupted
+</Item>
+    <Item id="19">
+Rarity: RARE
+Kitava Jewel
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item>
+    <Item id="20">
+Rarity: RARE
+Kitava Jewel
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item>
+    <Item id="21">
+			Rarity: UNIQUE
+Voices
+Sapphire
+Item Level: 80
+LevelReq: 0
+Limited to: 1
+Implicits: 0
+Allocates 4 Sinister Jewel sockets
+Corrupted
+			</Item>
+    <ItemSet id="1" title="100 | v1.8 &#8226; &#1057;&#1074;&#1086;&#1081; 19 &#8226; &#1079;&#1072; 100k, &#1096;&#1080;&#1088;&#1086;&#1082;&#1086;">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="13" active="false" />
+      <Slot name="Charm 2" itemId="14" active="false" />
+    </ItemSet>
+  <Item id="22">
+Rarity: RARE
+Test green
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item><Item id="23">
+Rarity: RARE
+Test green
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item><Item id="24">
+Rarity: RARE
+Test green
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item><Item id="30">
+Rarity: RARE
+Test green
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item><Item id="31">
+Rarity: RARE
+Test green
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item></Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="100 | v1.8 &#8226; &#1057;&#1074;&#1086;&#1081; 19 &#8226; &#1079;&#1072; 100k, &#1096;&#1080;&#1088;&#1086;&#1082;&#1086;">
+      <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Scouring Flame" skillId="SupportScouringFlamePlayer" gemId="Metadata/Items/Gems/SupportGemScouringFlame" variantId="ScouringFlame" level="1" quality="0" enabled="true" /><Gem nameSpec="Eternal Flame II" skillId="SupportIgniteDurationPlayerTwo" gemId="Metadata/Items/Gems/SupportGemEternalFlameTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Concentrated Area" skillId="SupportConcentratedAreaPlayer" gemId="Metadata/Items/Gems/SupportGemConcentratedEffect" variantId="ConcentratedAreaSupport" level="1" quality="0" enabled="true" /><Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gem/SupportGemSwiftAfflictionTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Fire Mastery" skillId="SupportFireMasteryPlayer" gemId="Metadata/Items/Gems/SupportGemFireMastery" variantId="FireMasterySupport" level="1" quality="0" enabled="true" /></Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="14" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality II" gemId="Metadata/Items/Gems/SupportGemVitalityTwo" skillId="SupportVitalityPlayerTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gem/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="13" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="false" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Despair" gemId="Metadata/Items/Gems/SkillGemDespair" skillId="DespairPlayer" variantId="Despair" level="7" quality="0" enabled="true" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="100 | v1.8 &#8226; &#1057;&#1074;&#1086;&#1081; 19 &#8226; &#1079;&#1072; 100k, &#1096;&#1080;&#1088;&#1086;&#1082;&#1086;">
+      <Input name="resistancePenalty" number="-60" />
+      <Input name="enemyLevel" number="83" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
+      <Input name="questInterlude 2Khari CrossingMolten Shrine" boolean="true" />
+      <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v1.8. &#1057;&#1074;&#1086;&#1081; 19 &#8226; &#1079;&#1072; 100k, &#1096;&#1080;&#1088;&#1086;&#1082;&#1086;. &#1055;&#1088;&#1077;&#1076;&#1087;&#1086;&#1095;&#1090;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1081; &#1086;&#1089;&#1085;&#1086;&#1074;&#1085;&#1086;&#1081; &#1074;&#1072;&#1088;&#1080;&#1072;&#1085;&#1090;: &#1089;&#1074;&#1086;&#1081; &#1090;&#1086;&#1095;&#1085;&#1099;&#1081; &#1096;&#1083;&#1077;&#1084;, 3,8 &#1084;, &#1089;&#1091;&#1093;&#1072;&#1103; &#1079;&#1072;&#1097;&#1080;&#1090;&#1072; ~6,4k. &#1055;&#1077;&#1088;&#1077;&#1074;&#1077;&#1076;&#1077;&#1085;&#1099; &#1076;&#1074;&#1077; &#1086;&#1073;&#1099;&#1095;&#1085;&#1099;&#1077; Ruby &#1080;&#1079; &#1083;&#1080;&#1096;&#1085;&#1077;&#1075;&#1086; &#1073;&#1083;&#1086;&#1082;&#1072; &#1074; Fire+Ignite &#1080; &#1079;&#1072;&#1084;&#1077;&#1085;&#1105;&#1085; &#1086;&#1076;&#1080;&#1085; &#1089;&#1086;&#1089;&#1077;&#1076;&#1085;&#1080;&#1081; &#1087;&#1072;&#1089;&#1089;&#1080;&#1074;. &#1044;&#1086;&#1088;&#1086;&#1075;&#1080;&#1077; &#1087;&#1088;&#1077;&#1076;&#1084;&#1077;&#1090;&#1099; v1.7 &#1085;&#1077; &#1087;&#1088;&#1080;&#1086;&#1073;&#1088;&#1077;&#1090;&#1072;&#1102;&#1090;&#1089;&#1103; &#1079;&#1072;&#1085;&#1086;&#1074;&#1086;, &#1087;&#1086;&#1083;&#1085;&#1072;&#1103; &#1082;&#1086;&#1088;&#1079;&#1080;&#1085;&#1072; &#1085;&#1077; &#1087;&#1086;&#1076;&#1090;&#1074;&#1077;&#1088;&#1078;&#1076;&#1077;&#1085;&#1072;. &#1048;&#1089;&#1087;&#1088;&#1072;&#1074;&#1083;&#1077;&#1085;&#1085;&#1099;&#1081; Active &#1087;&#1088;&#1077;&#1076;&#1087;&#1086;&#1083;&#1072;&#1075;&#1072;&#1077;&#1090; &#1091;&#1078;&#1077; &#1076;&#1077;&#1081;&#1089;&#1090;&#1074;&#1091;&#1102;&#1097;&#1077;&#1077; &#1074;&#1086;&#1089;&#1087;&#1083;&#1072;&#1084;&#1077;&#1085;&#1077;&#1085;&#1080;&#1077;. &#1053;&#1080; &#1087;&#1086;&#1089;&#1090;&#1086;&#1103;&#1085;&#1085;&#1099;&#1081; Wither/Blind, &#1085;&#1080; &#1072;&#1087;&#1090;&#1072;&#1081;&#1084; &#1080;&#1075;&#1088;&#1099; &#1085;&#1077; &#1079;&#1072;&#1103;&#1074;&#1083;&#1077;&#1085;&#1099;. &#1055;&#1077;&#1088;&#1074;&#1086;&#1085;&#1072;&#1095;&#1072;&#1083;&#1100;&#1085;&#1099;&#1081; REC &#1085;&#1077; &#1080;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;.</Notes>
+</PathOfBuilding2>

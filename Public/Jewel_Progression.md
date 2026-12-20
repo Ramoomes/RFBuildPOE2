@@ -1,5 +1,7 @@
 # Jewel Progression · v2.7
 
+**v2.8:** добавочный показатель Flammability полезен, если сокращает число проверок до порога 50%. Прежний PoB proxy не означает игровой шанс Radiance. Сначала проверяйте дешёвые двух-/трёхмодовые jewels и сравнивайте ширину, длительность и защиту. [Метод](../Research/v2.8/Model_RU.md) · [Public v2.8](v2.8/README_RU.md).
+
 Деревья кампании, Skills.csv, PoB, Build Planner и REC v1.3 оставлены как есть. Это новый способ выбора предмета/маршрута, не обязательный перенос дерева.
 
 - **До первых хороших самоцветов** держите обычные Fire Damage, Elemental Damage, Ignite Magnitude и общую Magnitude of Ailments. Один полезный мод имеет смысл в уже открытом сокете; не перераспределяйте пять и больше очков ради него. Bleeding и бонус Crit не усиливают чистый Radiance; Flammability относится к вероятности/условию нового поджога, не активному DPS. Использование Blackflame не убирает Fire Damage из формирования Ignite, но Fire Penetration не заменяет Chaos resistance цели.

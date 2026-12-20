@@ -1,5 +1,7 @@
 # Kitava RF v2.5 Public Edition
 
+[v2.8 progression fixes: area-level affixes, Time of Need and four PoB/Planner checkpoints](v2.8/README_EN.md).
+
 **The standalone XML/import code holds the exact stage level.** Switching Loadouts in the master does not change the global level; set it manually in that file.
 
 **Path of Exile 2, Conquerors of Wraeclast · Warrior → Smith of Kitava.** Radiant Grief grants Radiance, an automated Ignite engine while you move near enemies. It is not PoE 1 Righteous Fire, a purchasable skill gem, or guaranteed instantaneous damage. Use a separate manual spell on tough single targets.

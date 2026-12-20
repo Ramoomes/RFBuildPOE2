@@ -1,0 +1,156 @@
+{
+  "author":"Kitava RF Public",
+  "description":"Area-tier rare affix alternative. Named uniques still require independent acquisition.",
+  "inventory_slots":[{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Medium Life Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Medium Mana Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":1
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":2
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nRiveted Mitts}}\n\n<rgb(136, 136, 255)>{+25 to maximum Life}\n<rgb(136, 136, 255)>{+14% to Lightning Resistance}\n<rgb(136, 136, 255)>{+14% to Fire Resistance}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nIron Greaves}}\n\n<rgb(136, 136, 255)>{10% increased Movement Speed}\n<rgb(136, 136, 255)>{+25 to maximum Life}\n<rgb(136, 136, 255)>{+14% to Cold Resistance}\n<rgb(136, 136, 255)>{+14% to Lightning Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Loop\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{10% increased Fire Damage}\n<rgb(136, 136, 255)>{+25 to maximum Life}\n<rgb(136, 136, 255)>{+13% to Lightning Resistance}\n<rgb(136, 136, 255)>{+12 to Intelligence}",
+      "inventory_id":"Ring1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Signet\nRuby Ring}}\n\n<rgb(136, 136, 255)>{+27% to Fire Resistance}\n<rgb(136, 136, 255)>{10% increased Fire Damage}\n<rgb(136, 136, 255)>{+25 to maximum Life}\n<rgb(136, 136, 255)>{+13% to Lightning Resistance}\n<rgb(136, 136, 255)>{+12 to Intelligence}",
+      "inventory_id":"Ring2",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Iron Cuirass}}\n",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{The Searing Touch\nPyrophyte Staff}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Solar Orb}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{20% increased Cast Speed}\n<rgb(136, 136, 255)>{100% increased Flammability Magnitude}\n<rgb(136, 136, 255)>{100% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Ignites you inflict spread to other Enemies that}\n<rgb(136, 136, 255)>{stay within 1.5 metres for 0.5 seconds}",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{85% increased Evasion Rating}\n<rgb(136, 136, 255)>{+30 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}\nRadiant Grief item skill. Effective native level 5. Ignite I → Eternal Flame I",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Thread\nLapis Amulet}}\n\n<rgb(136, 136, 255)>{+15 to Intelligence}\n<rgb(136, 136, 255)>{+25 to maximum Life}\n<rgb(136, 136, 255)>{+10 to Intelligence}\n<rgb(136, 136, 255)>{+14% to Lightning Resistance}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+25 to maximum Life}\n<rgb(136, 136, 255)>{+8 to Strength}\n<rgb(136, 136, 255)>{+14% to Cold Resistance}",
+      "inventory_id":"Belt1",
+      "slot_x":0
+    }],
+  "name":"Kitava RF • v2.8 Public L016_AreaAffixes_v28",
+  "passives":[{
+      "additional_text":"Allocate Strength",
+      "id":"strength24_",
+      "weapon_set":0
+    },{
+      "id":"marauder_brute_notable2",
+      "weapon_set":0
+    },{
+      "id":"armour7",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration19",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration20",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength27",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength3",
+      "weapon_set":0
+    },{
+      "id":"marauder594",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength16",
+      "weapon_set":0
+    },{
+      "id":"fire_penetration1",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set":0
+    },{
+      "id":"melee17",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength17",
+      "weapon_set":0
+    },{
+      "id":"fire33",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength18",
+      "weapon_set":0
+    },{
+      "id":"armour6",
+      "weapon_set":0
+    },{
+      "id":"fire27",
+      "weapon_set":0
+    }],
+  "skills":[{
+      "additional_text":"Radiant Grief item skill. Effective native level 5. Ignite I → Eternal Flame I",
+      "id":"Metadata/Items/Gems/SkillGemRadiance",
+      "support_skills":[{
+          "additional_text":"Ignite I",
+          "id":"Metadata/Items/Gems/SupportGemIgnition"
+        },{
+          "additional_text":"Eternal Flame I",
+          "id":"Metadata/Items/Gems/SupportGemEternalFlame"
+        }]
+    },{
+      "additional_text":"Min Uncut Skill Gem L5; recommended L5. Manual fire hits; release several Embers, then move. Swap Fire Attunement for Rapid Casting I if movement or startup time matters more; do not add any Bolt or Ignite without its condition.",
+      "id":"Metadata/Items/Gems/SkillGemEmberFusillade",
+      "support_skills":[{
+          "additional_text":"#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity",
+          "id":"Metadata/Items/Gems/SupportGemControlledDestruction"
+        },{
+          "additional_text":"#2 Fire Attunement: Uncut Support Gem I (area level 4+) / +5 Str capacity",
+          "id":"Metadata/Items/Gems/SupportGemFireInfusion"
+        }]
+    },{
+      "additional_text":"Min Uncut Skill Gem L1; recommended L1. Optional for fire route: Elemental Exposure at enemy L20 or below, Cold Infusion on detonation. Never anti-recovery or Chaos Exposure.",
+      "id":"Metadata/Items/Gems/SkillGemFrostBomb",
+      "support_skills":[{
+          "additional_text":"#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    },{
+      "additional_text":"Item skill, effective PoB level 5; no Uncut Gem. Item skill; the measured pulse hit is separate from Radiance. Efficiency was neutral at zero native ManaCost. Swap Magnified Area for Fire Attunement only on stationary boss if desired.",
+      "id":"Metadata/Items/Gem/SkillGemSolarOrb",
+      "support_skills":[{
+          "additional_text":"#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity",
+          "id":"Metadata/Items/Gems/SupportGemControlledDestruction"
+        },{
+          "additional_text":"#2 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        }]
+    }]
+}

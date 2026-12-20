@@ -1,0 +1,59 @@
+{
+  "author":"Kitava RF Public",
+  "description":"Character level 6; area 5+ gem access; up to 0 quest passive points assumed. PoB: STR 15 / DEX 27 / INT 7. Spirit 0 used of 0.. See Progression/Campaign_Bonuses for timing and fallback. Next planned step: L010.",
+  "inventory_slots":[{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Fur Plate}}\n",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Smithing Hammer}}\n",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    }],
+  "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
+  "name":"Kitava RF v2.4 / L006",
+  "passives":[{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength17",
+      "weapon_set":0
+    },{
+      "id":"melee17",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set":0
+    },{
+      "id":"marauder594",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength16",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength18",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength3",
+      "weapon_set":0
+    }],
+  "skills":[{
+      "additional_text":"Recommended gem L2; min Uncut Skill Gem L1. Character level 3+. Primary starter until the Radiant Grief swap.",
+      "id":"Metadata/Items/Gems/SkillGemRollingSlam",
+      "support_skills":[{
+          "additional_text":"#1: Brutality I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemBrutality"
+        },{
+          "additional_text":"#2: Rage I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemRage"
+        }]
+    },{
+      "additional_text":"Recommended gem L2; min Uncut Skill Gem L1. Character level 3+. Only when the target is primed for Heavy Stun; do not spam.",
+      "id":"Metadata/Items/Gems/SkillGemBoneshatter",
+      "support_skills":[{
+          "additional_text":"#1: Brutality I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemBrutality"
+        }]
+    }]
+}

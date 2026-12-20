@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="90" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="090 | Public v2.4" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,18448,30141,20874,1200,2617,13326,55188,52669,17517,13233,19873,28950,6872,33939,62034,28982,41768,29611,32474,31290,32764,21213,52125,2847,55802,58814,26952,59661,12245,47931,53329,64724,11525,53030,38876,61490,8600,27439,22975,49023,12817,22967,38707,49734,20115,51821,65509,41384,51672,31955,37258,28304,21762,32314,27256,29453,52880,5852,14960,57959,9988,61039,9997,8525,60913,13772,110,34570,17386,46213,49308,14354,49123,9654,55625,48343" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="56608,54282,48631,22616,14654,58295,47263,18448,30141,20874,1200" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,37612,13279,2864,54818,15182,28982,41768,29611,32474,52125,2847,55802,58814,47931,38876,61490,8600,27439,22975,38707,49734,20115,51821,37258,28304,21762" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Ornate Plate
+Quality: 20
+Sockets: S
+Rune: Greater Body Rune
+Implicits: 2
+{enchant}{rune}+75 to maximum Life
+Regenerate 2.3% of maximum Life per second
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track
+Bulwark Greaves
+Implicits: 0
+30% increased Movement Speed
++90 to maximum Life
++34% to Cold Resistance
++34% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Ember Grip
+Knightly Mitts
+Implicits: 0
++90 to maximum Life
++34% to Lightning Resistance
++34% to Fire Resistance
++18% to Chaos Resistance
+75% increased Armour
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+80% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+Ashcaller
+Searing Wand
+LevelReq: 45
+Sockets: S
+Rune: Greater Desert Rune
+Implicits: 3
+{enchant}{rune}Gain 16% of Damage as Extra Fire Damage
+Grants Skill: Level 16 Burning Effigy
+Grants Skill: Level 16 Spirits of Ngamahu
+Gain 50% of Damage as Extra Fire Damage
+54% more Spell Fire Damage
+The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted
+Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu
++1 to maximum Fire Infusions
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+LevelReq: 52
+Implicits: 1
++12 to Spirit
+12% increased Rarity of Items found
++2 to Level of all Fire Skills
+35% increased Mana Regeneration Rate
+Take 100 Fire Damage when you Ignite an Enemy
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Cord
+Rawhide Belt
+Implicits: 2
+Has 1 Charm Slot
+35% increased Life Recovery from Flasks
++90 to maximum Life
++25 to Strength
++34% to Cold Resistance
++18% to Chaos Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Kitava Ember Loop
+Sapphire Ring
+Implicits: 1
++25% to Cold Resistance
+33% increased Fire Damage
++98 to maximum Life
++33% to Lightning Resistance
++21 to Intelligence
+21% increased Mana Regeneration Rate
+15% increased Light Radius
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+LevelReq: 25
+Implicits: 1
++12% to Chaos Resistance
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+88% increased Ignite Magnitude
+63% reduced Ignite Duration on Enemies
+Withered does not expire on Enemies Ignited by you
+Withered you inflict also increases Fire Hit Damage Taken
+25% increased Mana Regeneration Rate
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="13">
+Rarity: RARE
+Kitava Ember Bulwark
+Crucible Tower Shield
+Sockets: S
+Rune: Ox Idol
+Implicits: 2
+{enchant}{rune}15% increased Block chance
+Grants Skill: Raise Shield
+27% increased Block chance
+65% increased Armour
++98 to maximum Life
++33% to Fire Resistance
++22% to Chaos Resistance
+</Item>
+    <ItemSet id="1" title="090 | Public v2.4">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="13" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="090 | Public v2.4">
+      <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 19; no Uncut Gem. Helmet; walk across pack edges; circle back if not ignited." />
+        <Gem nameSpec="Ignite III" gemId="Metadata/Items/Gems/SkillGemIgniteSupportThree" skillId="SupportIgnitePlayerThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Ignite III: Uncut Support Gem V (area level 55+) / +5 Str capacity" />
+        <Gem nameSpec="Eternal Flame II" gemId="Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo" skillId="SupportIgniteDurationPlayerTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Eternal Flame II: Uncut Support Gem III (area level 33+) / +5 Str capacity" />
+        <Gem nameSpec="Searing Flame III" gemId="Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree" skillId="SupportDeadlyIgnitesPlayerThree" variantId="DeadlyIgnitesSupportThree" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#3 Searing Flame III: Uncut Support Gem IV (area level 45+) / +5 Str capacity" />
+        <Gem nameSpec="Magnified Area II" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" skillId="SupportMagnifiedAreaPlayerTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#4 Magnified Area II: Uncut Support Gem III (area level 33+) / +5 Int capacity" />
+      </Skill>
+      <Skill enabled="true" label="Ember Fusillade" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="11" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L11. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned." />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Rapid Casting I" gemId="Metadata/Items/Gems/SkillGemRapidCastingSupport" skillId="SupportRapidCastingPlayer" variantId="RapidCastingSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Rapid Casting I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+      </Skill>
+      <Skill enabled="true" label="Frost Bomb" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Frost Bomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" skillId="FrostBombPlayer" variantId="FrostBomb" level="7" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L7. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Orb of Storms" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Orb of Storms" gemId="Metadata/Items/Gems/SkillGemOrbOfStorms" skillId="OrbOfStormsPlayer" variantId="OrbOfStorms" level="6" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L6. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Withering Presence" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="7" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Spirit Gem L4; recommended L7. Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS." />
+        <Gem nameSpec="Vitality I" gemId="Metadata/Items/Gems/SkillGemVitalitySupport" skillId="SupportVitalityPlayer" variantId="VitalitySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Vitality I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Clarity I" gemId="Metadata/Items/Gems/SkillGemClaritySupport" skillId="SupportClarityPlayer" variantId="ClaritySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Clarity I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+      </Skill>
+      <Skill enabled="true" label="Despair" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Despair" gemId="Metadata/Items/Gems/SkillGemDespair" skillId="DespairPlayer" variantId="Despair" level="9" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L9; recommended L9. Manual boss curse when using Blackflame; not assumed permanently active." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Flameblast" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Flameblast" gemId="Metadata/Items/Gems/SkillGemFlameblast" skillId="FlameblastPlayer" variantId="Flameblast" level="13" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L13; recommended L13. Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins." />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Elemental Focus" gemId="Metadata/Items/Gems/SkillGemElementalFocusSupport" skillId="SupportElementalFocusPlayer" variantId="ElementalFocusSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Elemental Focus: Uncut Support Gem III (area level 33+) / +5 Int capacity" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="090 | Public v2.4">
+      <Input name="resistancePenalty" number="-60" />
+      <Input name="enemyLevel" number="78" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.4 Public Edition • Level 90
+Expected area level 78, not equivalent to character level.
+See Progression.md, Campaign_Bonuses.md and the stage Planner.
+No owner snapshot or research-only modifiers. Keep REC v1.3 separate.</Notes>
+</PathOfBuilding2>

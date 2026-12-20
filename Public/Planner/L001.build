@@ -1,0 +1,23 @@
+{
+  "author":"Kitava RF Public",
+  "description":"Character level 1; area 1+ gem access; up to 0 quest passive points assumed. PoB: STR 15 / DEX 7 / INT 7. Spirit 0 used of 0.. See Progression/Campaign_Bonuses for timing and fallback. Next planned step: L006.",
+  "inventory_slots":[{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Rusted Cuirass}}\n",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Wooden Club}}\n",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    }],
+  "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
+  "name":"Kitava RF v2.4 / L001",
+  "passives":[{
+      "id":"marauder594",
+      "weapon_set":0
+    }],
+  "skills":[{
+      "additional_text":"Recommended gem L1; min Uncut Skill Gem L1. Primary starter until the Radiant Grief swap.",
+      "id":"Metadata/Items/Gems/SkillGemRollingSlam"
+    }]
+}

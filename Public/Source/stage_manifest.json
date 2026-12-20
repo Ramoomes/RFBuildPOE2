@@ -1,0 +1,5378 @@
+{
+  "metadata": {
+    "Time of Need": {
+      "color": [
+        75,
+        0,
+        25
+      ],
+      "effect": "TimeOfNeedPlayer",
+      "gameId": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "gemType": "Buff",
+      "id": "Metadata/Items/Gems/SkillGemTimeOfNeed",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Time of Need",
+      "tags": {
+        "buff": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "persistent": true,
+        "strength": true
+      },
+      "tier": 8,
+      "variant": "TimeOfNeed"
+    },
+    "Orb of Storms": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "OrbOfStormsPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemOrbOfStorms",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemOrbOfStorms",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Orb of Storms",
+      "tags": {
+        "area": true,
+        "chaining": true,
+        "duration": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "lightning": true,
+        "orb": true,
+        "remnant": true,
+        "repeatable": true,
+        "spell": true,
+        "sustained": true
+      },
+      "tier": 5,
+      "variant": "OrbOfStorms"
+    },
+    "Ember Fusillade": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "EmberFusilladePlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemEmberFusillade",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Ember Fusillade",
+      "tags": {
+        "area": true,
+        "duration": true,
+        "fire": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "projectile": true,
+        "repeatable": true,
+        "spell": true
+      },
+      "tier": 5,
+      "variant": "EmberFusillade"
+    },
+    "Controlled Destruction": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportControlledDestructionPlayer",
+      "family": "Controlled Destruction",
+      "gameId": "Metadata/Items/Gems/SupportGemControlledDestruction",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemControlledDestructionSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Controlled Destruction",
+      "tags": {
+        "spell": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "ControlledDestructionSupport"
+    },
+    "Brutality I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportBrutalityPlayer",
+      "family": "Brutality",
+      "gameId": "Metadata/Items/Gems/SupportGemBrutality",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemBrutalitySupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Brutality I",
+      "tags": {
+        "physical": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "BrutalitySupport"
+    },
+    "Mace Strike": {
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "effect": "Melee2HMacePlayer",
+      "gameId": "Metadata/Items/Gem/SkillGemPlayerDefault2HMace",
+      "gemType": "Attack",
+      "id": "Metadata/Items/Gems/SkillGemPlayerDefault2HMace",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Mace Strike",
+      "tags": {
+        "area": true,
+        "attack": true,
+        "grants_active_skill": true,
+        "melee": true,
+        "strike": true
+      },
+      "tier": 0,
+      "variant": "PlayerDefault2HMace",
+      "weapon": "Two Hand Mace"
+    },
+    "Rage I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportRagePlayer",
+      "family": "Rage",
+      "gameId": "Metadata/Items/Gems/SupportGemRage",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemRageSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Rage I",
+      "tags": {
+        "attack": true,
+        "melee": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "RageSupport"
+    },
+    "Rage II": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportRagePlayerTwo",
+      "family": "Rage",
+      "gameId": "Metadata/Items/Gems/SupportGemRageTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemRageSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Rage II",
+      "tags": {
+        "attack": true,
+        "melee": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "RageSupportTwo"
+    },
+    "Fire Attunement": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportAddedFireDamagePlayer",
+      "family": "Fire Attunement",
+      "gameId": "Metadata/Items/Gems/SupportGemFireInfusion",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Fire Attunement",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "AddedFireDamageSupport"
+    },
+    "Rolling Slam": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "RollingSlamPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemRollingSlam",
+      "gemType": "Attack",
+      "id": "Metadata/Items/Gems/SkillGemRollingSlam",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Rolling Slam",
+      "tags": {
+        "area": true,
+        "attack": true,
+        "grants_active_skill": true,
+        "melee": true,
+        "slam": true,
+        "strength": true
+      },
+      "tier": 1,
+      "variant": "RollingSlam",
+      "weapon": "One Hand Mace, Two Hand Mace"
+    },
+    "Wind Dancer": {
+      "color": [
+        0,
+        100,
+        0
+      ],
+      "effect": "WindDancerPlayer",
+      "gameId": "Metadata/Items/Gem/SkillGemWindDancer",
+      "gemType": "Buff",
+      "id": "Metadata/Items/Gems/SkillGemWindDancer",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Wind Dancer",
+      "tags": {
+        "area": true,
+        "attack": true,
+        "buff": true,
+        "dexterity": true,
+        "grants_active_skill": true,
+        "persistent": true,
+        "stages": true,
+        "trigger": true
+      },
+      "tier": 4,
+      "variant": "WindDancer",
+      "weapon": "Any Martial Weapon"
+    },
+    "Stun I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportStunPlayer",
+      "family": "Stun",
+      "gameId": "Metadata/Items/Gems/SupportGemOverpower",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemStunSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Stun I",
+      "tags": {
+        "support": true
+      },
+      "tier": 2,
+      "variant": "StunSupport"
+    },
+    "Swift Affliction I": {
+      "color": [
+        0,
+        100,
+        0
+      ],
+      "effect": "SupportSwiftAfflictionPlayer",
+      "family": "Swift Affliction",
+      "gameId": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemSwiftAfflictionSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Swift Affliction I",
+      "tags": {
+        "duration": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "SwiftAfflictionSupport"
+    },
+    "Clarity I": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportClarityPlayer",
+      "family": "Clarity",
+      "gameId": "Metadata/Items/Gems/SupportGemClarity",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemClaritySupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Clarity I",
+      "tags": {
+        "buff": true,
+        "persistent": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "ClaritySupport"
+    },
+    "Clarity II": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportClarityPlayerTwo",
+      "family": "Clarity",
+      "gameId": "Metadata/Items/Gems/SupportGemClarityTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemClaritySupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Clarity II",
+      "tags": {
+        "buff": true,
+        "persistent": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "ClaritySupportTwo"
+    },
+    "Vitality I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportVitalityPlayer",
+      "family": "Vitality",
+      "gameId": "Metadata/Items/Gems/SupportGemVitality",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemVitalitySupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Vitality I",
+      "tags": {
+        "buff": true,
+        "persistent": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "VitalitySupport"
+    },
+    "Vitality II": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportVitalityPlayerTwo",
+      "family": "Vitality",
+      "gameId": "Metadata/Items/Gems/SupportGemVitalityTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemVitalitySupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Vitality II",
+      "tags": {
+        "buff": true,
+        "persistent": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "VitalitySupportTwo"
+    },
+    "Rapid Casting II": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportRapidCastingPlayerTwo",
+      "family": "Rapid Casting",
+      "gameId": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemRapidCastingSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Rapid Casting II",
+      "tags": {
+        "spell": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "RapidCastingSupportTwo"
+    },
+    "Enfeeble": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "EnfeeblePlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemEnfeeble",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemEnfeeble",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Enfeeble",
+      "tags": {
+        "area": true,
+        "curse": true,
+        "duration": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "repeatable": true,
+        "spell": true
+      },
+      "tier": 3,
+      "variant": "Enfeeble"
+    },
+    "Despair": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "DespairPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemDespair",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Despair",
+      "tags": {
+        "area": true,
+        "chaos": true,
+        "curse": true,
+        "duration": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "repeatable": true,
+        "spell": true
+      },
+      "tier": 9,
+      "variant": "Despair"
+    },
+    "Elemental Weakness": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "ElementalWeaknessPlayer",
+      "gameId": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemElementalWeakness",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Elemental Weakness",
+      "tags": {
+        "area": true,
+        "cold": true,
+        "curse": true,
+        "duration": true,
+        "fire": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "lightning": true,
+        "repeatable": true,
+        "spell": true
+      },
+      "tier": 7,
+      "variant": "ElementalWeakness"
+    },
+    "Flameblast": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "FlameblastPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemFlameblast",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemFlameblast",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Flameblast",
+      "tags": {
+        "area": true,
+        "channelling": true,
+        "fire": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "nova": true,
+        "spell": true,
+        "stages": true
+      },
+      "tier": 13,
+      "variant": "Flameblast"
+    },
+    "Herald of Ash": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "HeraldOfAshPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+      "gemType": "Attack",
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Herald of Ash",
+      "tags": {
+        "area": true,
+        "attack": true,
+        "buff": true,
+        "fire": true,
+        "grants_active_skill": true,
+        "herald": true,
+        "persistent": true,
+        "strength": true
+      },
+      "tier": 4,
+      "variant": "HeraldOfAsh",
+      "weapon": "Any Martial Weapon"
+    },
+    "Ignite III": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportIgnitePlayerThree",
+      "family": "Ignite",
+      "gameId": "Metadata/Items/Gems/SupportGemIgnitionThree",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemIgniteSupportThree",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Ignite III",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 5,
+      "variant": "IgniteSupportThree"
+    },
+    "Searing Flame II": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportDeadlyIgnitesPlayerTwo",
+      "family": "Searing Flame",
+      "gameId": "Metadata/Items/Gems/SupportGemSearingFlameTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Searing Flame II",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 3,
+      "variant": "DeadlyIgnitesSupportTwo"
+    },
+    "Searing Flame III": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportDeadlyIgnitesPlayerThree",
+      "family": "Searing Flame",
+      "gameId": "Metadata/Items/Gems/SupportGemSearingFlameThree",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Searing Flame III",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "DeadlyIgnitesSupportThree"
+    },
+    "Eternal Flame I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportIgniteDurationPlayer",
+      "family": "Eternal Flame",
+      "gameId": "Metadata/Items/Gems/SupportGemEternalFlame",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemIgniteDurationSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Eternal Flame I",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "IgniteDurationSupport"
+    },
+    "Eternal Flame II": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportIgniteDurationPlayerTwo",
+      "family": "Eternal Flame",
+      "gameId": "Metadata/Items/Gems/SupportGemEternalFlameTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Eternal Flame II",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 3,
+      "variant": "IgniteDurationSupportTwo"
+    },
+    "Heavy Swing": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportMeleePhysicalDamagePlayer",
+      "family": "Heavy Swing",
+      "gameId": "Metadata/Items/Gems/SupportGemHeavySwing",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Heavy Swing",
+      "tags": {
+        "attack": true,
+        "melee": true,
+        "physical": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "MeleePhysicalDamageSupport"
+    },
+    "Frost Bomb": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "FrostBombPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemFrostBomb",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemFrostBomb",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Frost Bomb",
+      "tags": {
+        "area": true,
+        "cold": true,
+        "duration": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "orb": true,
+        "remnant": true,
+        "spell": true
+      },
+      "tier": 1,
+      "variant": "FrostBomb"
+    },
+    "Rapid Casting I": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportRapidCastingPlayer",
+      "family": "Rapid Casting",
+      "gameId": "Metadata/Items/Gems/SupportGemArcaneTempo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemRapidCastingSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Rapid Casting I",
+      "tags": {
+        "spell": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "RapidCastingSupport"
+    },
+    "Radiance": {
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "effect": "RadiancePlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemRadiance",
+      "gemType": "Buff",
+      "id": "Metadata/Items/Gems/SkillGemRadiance",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Radiance",
+      "tags": {
+        "area": true,
+        "buff": true,
+        "fire": true,
+        "grants_active_skill": true,
+        "persistent": true
+      },
+      "tier": 0,
+      "variant": "Radiance",
+      "sourceKind": "Item"
+    },
+    "Magnified Area I": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportMagnifiedAreaPlayer",
+      "family": "Increased Area of Effect",
+      "gameId": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Magnified Area I",
+      "tags": {
+        "area": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "MagnifiedAreaSupport"
+    },
+    "Magnified Area II": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportMagnifiedAreaPlayerTwo",
+      "family": "Increased Area of Effect",
+      "gameId": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Magnified Area II",
+      "tags": {
+        "area": true,
+        "support": true
+      },
+      "tier": 3,
+      "variant": "MagnifiedAreaSupportTwo"
+    },
+    "Efficiency II": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportEfficiencyPlayerTwo",
+      "family": "Efficiency",
+      "gameId": "Metadata/Items/Gems/SupportGemInspirationTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemEfficiencySupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Efficiency II",
+      "tags": {
+        "support": true
+      },
+      "tier": 4,
+      "variant": "EfficiencySupportTwo"
+    },
+    "Scouring Flame": {
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "effect": "SupportScouringFlamePlayer",
+      "family": "Searing Flame",
+      "gameId": "Metadata/Items/Gems/SupportGemScouringFlame",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemScouringFlame",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Scouring Flame",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 0,
+      "variant": "ScouringFlame"
+    },
+    "Wildfire": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportWildfirePlayer",
+      "family": "Wildfire",
+      "gameId": "Metadata/Items/Gems/SupportGemWildfire",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemWildfireSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Wildfire",
+      "tags": {
+        "area": true,
+        "fire": true,
+        "support": true
+      },
+      "tier": 2,
+      "variant": "WildfireSupport"
+    },
+    "Elemental Focus": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportElementalFocusPlayer",
+      "family": "Elemental Focus",
+      "gameId": "Metadata/Items/Gems/SupportGemElementalFocus",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemElementalFocusSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Elemental Focus",
+      "tags": {
+        "support": true
+      },
+      "tier": 3,
+      "variant": "ElementalFocusSupport"
+    },
+    "Ignite II": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportIgnitePlayerTwo",
+      "family": "Ignite",
+      "gameId": "Metadata/Items/Gems/SupportGemIgnitionTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemIgniteSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Ignite II",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 3,
+      "variant": "IgniteSupportTwo"
+    },
+    "Solar Orb": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SolarOrbPlayer",
+      "gameId": "Metadata/Items/Gem/SkillGemSolarOrb",
+      "gemType": "Spell",
+      "id": "Metadata/Items/Gems/SkillGemSolarOrb",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Solar Orb",
+      "tags": {
+        "area": true,
+        "duration": true,
+        "fire": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "orb": true,
+        "repeatable": true,
+        "spell": true,
+        "sustained": true
+      },
+      "tier": 0,
+      "variant": "SolarOrb",
+      "sourceKind": "Item"
+    },
+    "Persistent Ground I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportPersistentGroundPlayer",
+      "family": "Persistent Ground",
+      "gameId": "Metadata/Items/Gem/SupportGemDomain",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemPersistentGroundSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Persistent Ground I",
+      "tags": {
+        "support": true
+      },
+      "tier": 2,
+      "variant": "PersistentGroundSupport"
+    },
+    "Boneshatter": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "BoneshatterPlayer",
+      "gameId": "Metadata/Items/Gems/SkillGemBoneshatter",
+      "gemType": "Attack",
+      "id": "Metadata/Items/Gems/SkillGemBoneshatter",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Boneshatter",
+      "tags": {
+        "area": true,
+        "attack": true,
+        "grants_active_skill": true,
+        "melee": true,
+        "strength": true,
+        "strike": true
+      },
+      "tier": 1,
+      "variant": "Boneshatter",
+      "weapon": "One Hand Mace, Two Hand Mace"
+    },
+    "Arcane Surge": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportArcaneSurgePlayer",
+      "family": "Arcane Surge",
+      "gameId": "Metadata/Items/Gems/SupportGemArcaneSurge",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemArcaneSurgeSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Arcane Surge",
+      "tags": {
+        "duration": true,
+        "spell": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "ArcaneSurgeSupport"
+    },
+    "Withering Presence": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "WitheringPresencePlayer",
+      "gameId": "Metadata/Items/Gem/SkillGemWitheringPresence",
+      "gemType": "Buff",
+      "id": "Metadata/Items/Gems/SkillGemWitheringPresence",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        },
+        {
+          "char": 3,
+          "l": 2
+        },
+        {
+          "char": 6,
+          "l": 3
+        },
+        {
+          "char": 10,
+          "l": 4
+        },
+        {
+          "char": 14,
+          "l": 5
+        },
+        {
+          "char": 18,
+          "l": 6
+        },
+        {
+          "char": 22,
+          "l": 7
+        },
+        {
+          "char": 26,
+          "l": 8
+        },
+        {
+          "char": 31,
+          "l": 9
+        },
+        {
+          "char": 36,
+          "l": 10
+        },
+        {
+          "char": 41,
+          "l": 11
+        },
+        {
+          "char": 46,
+          "l": 12
+        },
+        {
+          "char": 52,
+          "l": 13
+        },
+        {
+          "char": 58,
+          "l": 14
+        },
+        {
+          "char": 64,
+          "l": 15
+        },
+        {
+          "char": 66,
+          "l": 16
+        },
+        {
+          "char": 72,
+          "l": 17
+        },
+        {
+          "char": 78,
+          "l": 18
+        },
+        {
+          "char": 84,
+          "l": 19
+        },
+        {
+          "char": 90,
+          "l": 20
+        }
+      ],
+      "name": "Withering Presence",
+      "tags": {
+        "aura": true,
+        "buff": true,
+        "chaos": true,
+        "duration": true,
+        "grants_active_skill": true,
+        "intelligence": true,
+        "persistent": true
+      },
+      "tier": 4,
+      "variant": "WitheringPresence"
+    },
+    "Swift Affliction II": {
+      "color": [
+        0,
+        100,
+        0
+      ],
+      "effect": "SupportSwiftAfflictionPlayerTwo",
+      "family": "Swift Affliction",
+      "gameId": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Swift Affliction II",
+      "tags": {
+        "duration": true,
+        "support": true
+      },
+      "tier": 3,
+      "variant": "SwiftAfflictionSupportTwo"
+    },
+    "Fire Mastery": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportFireMasteryPlayer",
+      "family": "Mastery",
+      "gameId": "Metadata/Items/Gems/SupportGemFireMastery",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemFireMasterySupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Fire Mastery",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 5,
+      "variant": "FireMasterySupport"
+    },
+    "Cold Exposure": {
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "effect": "SupportColdExposurePlayer",
+      "family": "Cold Exposure",
+      "gameId": "Metadata/Items/Gems/SupportGemColdExposure",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemColdExposureSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Cold Exposure",
+      "tags": {
+        "cold": true,
+        "duration": true,
+        "support": true
+      },
+      "tier": 4,
+      "variant": "ColdExposureSupport"
+    },
+    "Efficiency I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportEfficiencyPlayer",
+      "family": "Efficiency",
+      "gameId": "Metadata/Items/Gems/SupportGemInspiration",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemEfficiencySupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Efficiency I",
+      "tags": {
+        "support": true
+      },
+      "tier": 1,
+      "variant": "EfficiencySupport"
+    },
+    "Searing Flame I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportDeadlyIgnitesPlayer",
+      "family": "Searing Flame",
+      "gameId": "Metadata/Items/Gems/SupportGemSearingFlame",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Searing Flame I",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 2,
+      "variant": "DeadlyIgnitesSupport"
+    },
+    "Ignite I": {
+      "color": [
+        100,
+        0,
+        0
+      ],
+      "effect": "SupportIgnitePlayer",
+      "family": "Ignite",
+      "gameId": "Metadata/Items/Gems/SupportGemIgnition",
+      "gemType": "Support",
+      "id": "Metadata/Items/Gems/SkillGemIgniteSupport",
+      "levels": [
+        {
+          "char": 0,
+          "l": 1
+        }
+      ],
+      "name": "Ignite I",
+      "tags": {
+        "fire": true,
+        "support": true
+      },
+      "tier": 1,
+      "variant": "IgniteSupport"
+    }
+  },
+  "stages": [
+    {
+      "id": "L001",
+      "level": 1,
+      "area": 1,
+      "template": 16,
+      "book_points": 0,
+      "asc_paid_cap": 0,
+      "completed_spirit": 0,
+      "selected_nodes": [
+        47175
+      ],
+      "skills": [
+        {
+          "name": "Rolling Slam",
+          "level": 1,
+          "supports": [],
+          "role": "Primary starter until the Radiant Grief swap."
+        }
+      ]
+    },
+    {
+      "id": "L006",
+      "level": 6,
+      "area": 5,
+      "template": 16,
+      "book_points": 0,
+      "asc_paid_cap": 0,
+      "completed_spirit": 0,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015
+      ],
+      "skills": [
+        {
+          "name": "Rolling Slam",
+          "level": 2,
+          "supports": [
+            "Brutality I",
+            "Rage I"
+          ],
+          "role": "Primary starter until the Radiant Grief swap."
+        },
+        {
+          "name": "Boneshatter",
+          "level": 2,
+          "supports": [
+            "Brutality I"
+          ],
+          "role": "Only when the target is primed for Heavy Stun; do not spam."
+        }
+      ]
+    },
+    {
+      "id": "L010",
+      "level": 10,
+      "area": 9,
+      "template": 16,
+      "book_points": 0,
+      "asc_paid_cap": 0,
+      "completed_spirit": 0,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646
+      ],
+      "skills": [
+        {
+          "name": "Rolling Slam",
+          "level": 3,
+          "supports": [
+            "Brutality I",
+            "Rage I"
+          ],
+          "role": "Primary starter until the Radiant Grief swap."
+        },
+        {
+          "name": "Boneshatter",
+          "level": 3,
+          "supports": [
+            "Brutality I"
+          ],
+          "role": "Only when the target is primed for Heavy Stun; do not spam."
+        }
+      ]
+    },
+    {
+      "id": "L016",
+      "level": 16,
+      "area": 15,
+      "template": 16,
+      "book_points": 0,
+      "asc_paid_cap": 0,
+      "completed_spirit": 0,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 5,
+          "supports": [
+            "Ignite I",
+            "Eternal Flame I"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 5,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 3,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        }
+      ]
+    },
+    {
+      "id": "L020",
+      "level": 20,
+      "area": 17,
+      "template": 20,
+      "book_points": 4,
+      "asc_paid_cap": 0,
+      "completed_spirit": 30,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 6,
+          "supports": [
+            "Ignite I",
+            "Eternal Flame I"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 5,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 3,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        }
+      ]
+    },
+    {
+      "id": "L025",
+      "level": 25,
+      "area": 22,
+      "template": 25,
+      "book_points": 4,
+      "asc_paid_cap": 0,
+      "completed_spirit": 30,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 7,
+          "supports": [
+            "Ignite I",
+            "Eternal Flame I"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 5,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 3,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        }
+      ]
+    },
+    {
+      "id": "L026",
+      "level": 26,
+      "area": 23,
+      "template": 25,
+      "book_points": 4,
+      "asc_paid_cap": 0,
+      "completed_spirit": 30,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 8,
+          "supports": [
+            "Ignite I",
+            "Eternal Flame I"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 5,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 3,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 8,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        }
+      ]
+    },
+    {
+      "id": "L030",
+      "level": 30,
+      "area": 27,
+      "template": 30,
+      "book_points": 6,
+      "asc_paid_cap": 2,
+      "completed_spirit": 30,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        5852,
+        14960,
+        57959
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 8,
+          "supports": [
+            "Ignite I",
+            "Eternal Flame I"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 7,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 8,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        },
+        {
+          "name": "Time of Need",
+          "level": 8,
+          "supports": [],
+          "role": "Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent."
+        }
+      ]
+    },
+    {
+      "id": "L035",
+      "level": 35,
+      "area": 32,
+      "template": 35,
+      "book_points": 8,
+      "asc_paid_cap": 2,
+      "completed_spirit": 30,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        5852,
+        14960,
+        57959,
+        9988
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 9,
+          "supports": [
+            "Ignite I",
+            "Eternal Flame I"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 7,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        },
+        {
+          "name": "Time of Need",
+          "level": 8,
+          "supports": [],
+          "role": "Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent."
+        }
+      ]
+    },
+    {
+      "id": "L040",
+      "level": 40,
+      "area": 38,
+      "template": 40,
+      "book_points": 10,
+      "asc_paid_cap": 2,
+      "completed_spirit": 30,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        5852,
+        14960,
+        57959,
+        9988
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 10,
+          "supports": [
+            "Ignite II",
+            "Eternal Flame II",
+            "Searing Flame II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 7,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Solar Orb",
+          "level": 10,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Item skill; cast only for slow targets; standalone hits are separate from Radiance."
+        },
+        {
+          "name": "Time of Need",
+          "level": 8,
+          "supports": [],
+          "role": "Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent."
+        }
+      ]
+    },
+    {
+      "id": "L045",
+      "level": 45,
+      "area": 43,
+      "template": 45,
+      "book_points": 10,
+      "asc_paid_cap": 2,
+      "completed_spirit": 60,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        5852,
+        14960,
+        57959,
+        9988
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 11,
+          "supports": [
+            "Ignite II",
+            "Eternal Flame II",
+            "Searing Flame II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 8,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L050",
+      "level": 50,
+      "area": 48,
+      "template": 50,
+      "book_points": 12,
+      "asc_paid_cap": 4,
+      "completed_spirit": 60,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 12,
+          "supports": [
+            "Ignite II",
+            "Eternal Flame II",
+            "Searing Flame III"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 8,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L052",
+      "level": 52,
+      "area": 50,
+      "template": 50,
+      "book_points": 12,
+      "asc_paid_cap": 4,
+      "completed_spirit": 60,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 13,
+          "supports": [
+            "Ignite II",
+            "Eternal Flame II",
+            "Searing Flame III"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 8,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 5,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L060",
+      "level": 60,
+      "area": 56,
+      "template": 60,
+      "book_points": 16,
+      "asc_paid_cap": 4,
+      "completed_spirit": 60,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 14,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 10,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L065",
+      "level": 65,
+      "area": 61,
+      "template": 65,
+      "book_points": 18,
+      "asc_paid_cap": 6,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 15,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 10,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L070",
+      "level": 70,
+      "area": 68,
+      "template": 65,
+      "book_points": 24,
+      "asc_paid_cap": 6,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 16,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 10,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L075",
+      "level": 75,
+      "area": 68,
+      "template": 75,
+      "book_points": 24,
+      "asc_paid_cap": 6,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        53329,
+        64724,
+        11525,
+        53030,
+        38876,
+        61490,
+        8600,
+        27439,
+        22975,
+        49023,
+        12817,
+        22967,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 17,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L080",
+      "level": 80,
+      "area": 70,
+      "template": 75,
+      "book_points": 24,
+      "asc_paid_cap": 8,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        53329,
+        64724,
+        11525,
+        53030,
+        38876,
+        61490,
+        8600,
+        27439,
+        22975,
+        49023,
+        12817,
+        22967,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913,
+        13772,
+        110
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 18,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L085",
+      "level": 85,
+      "area": 75,
+      "template": 85,
+      "book_points": 24,
+      "asc_paid_cap": 8,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        53329,
+        64724,
+        11525,
+        53030,
+        38876,
+        61490,
+        8600,
+        27439,
+        22975,
+        49023,
+        12817,
+        22967,
+        38707,
+        49734,
+        20115,
+        51821,
+        65509,
+        41384,
+        51672,
+        31955,
+        37258,
+        28304,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913,
+        13772,
+        110
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 19,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        }
+      ]
+    },
+    {
+      "id": "L090",
+      "level": 90,
+      "area": 78,
+      "template": 90,
+      "book_points": 24,
+      "asc_paid_cap": 8,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        53329,
+        64724,
+        11525,
+        53030,
+        38876,
+        61490,
+        8600,
+        27439,
+        22975,
+        49023,
+        12817,
+        22967,
+        38707,
+        49734,
+        20115,
+        51821,
+        65509,
+        41384,
+        51672,
+        31955,
+        37258,
+        28304,
+        21762,
+        32314,
+        27256,
+        29453,
+        52880,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913,
+        13772,
+        110
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 19,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        },
+        {
+          "name": "Flameblast",
+          "level": 13,
+          "supports": [
+            "Controlled Destruction",
+            "Elemental Focus"
+          ],
+          "role": "Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins."
+        }
+      ]
+    },
+    {
+      "id": "L095",
+      "level": 95,
+      "area": 81,
+      "template": 95,
+      "book_points": 24,
+      "asc_paid_cap": 8,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        53329,
+        64724,
+        11525,
+        53030,
+        38876,
+        61490,
+        8600,
+        27439,
+        22975,
+        49023,
+        12817,
+        22967,
+        38707,
+        49734,
+        20115,
+        51821,
+        65509,
+        41384,
+        51672,
+        31955,
+        37258,
+        28304,
+        21762,
+        32314,
+        27256,
+        29453,
+        52880,
+        16845,
+        52298,
+        52126,
+        21885,
+        1352,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913,
+        13772,
+        110
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 19,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        },
+        {
+          "name": "Flameblast",
+          "level": 13,
+          "supports": [
+            "Controlled Destruction",
+            "Elemental Focus"
+          ],
+          "role": "Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins."
+        }
+      ]
+    },
+    {
+      "id": "L100",
+      "level": 100,
+      "area": 83,
+      "template": 100,
+      "book_points": 24,
+      "asc_paid_cap": 8,
+      "completed_spirit": 100,
+      "selected_nodes": [
+        47175,
+        3936,
+        13397,
+        1207,
+        38323,
+        6015,
+        51248,
+        39594,
+        53294,
+        38646,
+        1913,
+        4665,
+        61534,
+        7721,
+        54232,
+        16168,
+        25374,
+        53589,
+        48670,
+        51299,
+        35265,
+        31903,
+        45137,
+        44487,
+        39884,
+        45969,
+        28510,
+        56910,
+        14926,
+        50609,
+        35426,
+        8406,
+        48305,
+        6898,
+        30704,
+        22045,
+        13505,
+        37612,
+        13279,
+        2864,
+        54818,
+        15182,
+        56608,
+        54282,
+        52746,
+        54148,
+        48631,
+        22616,
+        14654,
+        58295,
+        23930,
+        50629,
+        24430,
+        3601,
+        47191,
+        8554,
+        47263,
+        18448,
+        30141,
+        20874,
+        1200,
+        2617,
+        13326,
+        55188,
+        52669,
+        17517,
+        13233,
+        19873,
+        28950,
+        6872,
+        33939,
+        62034,
+        28982,
+        41768,
+        29611,
+        32474,
+        31290,
+        32764,
+        21213,
+        52125,
+        2847,
+        55802,
+        58814,
+        26952,
+        59661,
+        12245,
+        47931,
+        53329,
+        64724,
+        11525,
+        53030,
+        38876,
+        61490,
+        8600,
+        27439,
+        22975,
+        49023,
+        12817,
+        22967,
+        38707,
+        49734,
+        20115,
+        51821,
+        65509,
+        41384,
+        51672,
+        31955,
+        37258,
+        28304,
+        21762,
+        32314,
+        27256,
+        29453,
+        52880,
+        16845,
+        52298,
+        52126,
+        21885,
+        1352,
+        64870,
+        34090,
+        14655,
+        372,
+        11916,
+        5852,
+        14960,
+        57959,
+        9988,
+        61039,
+        9997,
+        8525,
+        60913,
+        13772,
+        110
+      ],
+      "skills": [
+        {
+          "name": "Radiance",
+          "level": 19,
+          "supports": [
+            "Ignite III",
+            "Eternal Flame II",
+            "Searing Flame III",
+            "Magnified Area II"
+          ],
+          "role": "Helmet; walk across pack edges; circle back if not ignited."
+        },
+        {
+          "name": "Ember Fusillade",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "role": "Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned."
+        },
+        {
+          "name": "Frost Bomb",
+          "level": 7,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame."
+        },
+        {
+          "name": "Orb of Storms",
+          "level": 6,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains."
+        },
+        {
+          "name": "Withering Presence",
+          "level": 7,
+          "supports": [
+            "Vitality I",
+            "Clarity I"
+          ],
+          "role": "Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS."
+        },
+        {
+          "name": "Despair",
+          "level": 9,
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "role": "Manual boss curse when using Blackflame; not assumed permanently active."
+        },
+        {
+          "name": "Flameblast",
+          "level": 13,
+          "supports": [
+            "Controlled Destruction",
+            "Elemental Focus"
+          ],
+          "role": "Alternative single-target button; only with L13 uncut, adequate INT and Mana. Replace Ember on boss when it wins."
+        }
+      ]
+    },
+    {
+      "id": "MapsStarter",
+      "level": 70,
+      "source": "previous/Market/Progression/Replay/Route-D10_reuse_final-L70.xml",
+      "note": "Entry maps progression fixture; prices are historical incremental estimates."
+    },
+    {
+      "id": "BudgetEndgame",
+      "level": 100,
+      "source": "previous/Market/Progression/Replay/Route-Gold100-L100.xml",
+      "note": "Gold100 route, historical incremental quote only."
+    },
+    {
+      "id": "MidbudgetEndgame",
+      "level": 100,
+      "source": "previous/Market/Progression/Replay/Route-D10_reuse_final-L100.xml",
+      "note": "Reuse route; no claim of complete current budget."
+    },
+    {
+      "id": "AdvancedBalanced",
+      "level": 100,
+      "source": "new/Builds/Q048.xml",
+      "note": "Practical wide Q048: protect Mana/ES, no validated current basket."
+    },
+    {
+      "id": "HighDefense",
+      "level": 100,
+      "source": "new/Builds/S024.xml",
+      "note": "High defence S024; verify equipment cost before purchases."
+    },
+    {
+      "id": "TechnicalOnly",
+      "level": 100,
+      "source": "new/Builds/Late/T018.xml",
+      "note": "Exhibition T018 only; not a progression recommendation."
+    }
+  ]
+}

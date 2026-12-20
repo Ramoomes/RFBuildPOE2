@@ -1,0 +1,383 @@
+{
+  "ascendancy":"Warrior3",
+  "author":"Kitava RF Public",
+  "description":"Character level 52; area 50+ gem access; up to 12 quest passive points assumed. PoB: STR 145 / DEX 32 / INT 108. Spirit 60 used of 60.. See Progression/Campaign_Bonuses for timing and fallback. Next planned step: L060.",
+  "inventory_slots":[{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nMoulded Mitts}}\n\n<rgb(136, 136, 255)>{+45 to maximum Life}\n<rgb(136, 136, 255)>{+23% to Lightning Resistance}\n<rgb(136, 136, 255)>{+23% to Fire Resistance}\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}\n<rgb(136, 136, 255)>{40% increased Armour}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nTrimmed Greaves}}\n\n<rgb(136, 136, 255)>{20% increased Movement Speed}\n<rgb(136, 136, 255)>{+45 to maximum Life}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{+23% to Lightning Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Loop\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{25% increased Fire Damage}\n<rgb(136, 136, 255)>{+50 to maximum Life}\n<rgb(136, 136, 255)>{+26% to Lightning Resistance}\n<rgb(136, 136, 255)>{+16 to Intelligence}\n<rgb(136, 136, 255)>{21% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{15% increased Light Radius}",
+      "inventory_id":"Ring1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Blackflame\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+12% to Chaos Resistance}\n<rgb(136, 136, 255)>{Ignite you inflict deals Chaos Damage instead of Fire Damage}\n<rgb(136, 136, 255)>{88% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{63% reduced Ignite Duration on Enemies}\n<rgb(136, 136, 255)>{Withered does not expire on Enemies Ignited by you}\n<rgb(136, 136, 255)>{Withered you inflict also increases Fire Hit Damage Taken}\n<rgb(136, 136, 255)>{25% increased Mana Regeneration Rate}",
+      "inventory_id":"Ring2",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+45 to maximum Life}\n<rgb(136, 136, 255)>{+20 to Strength}\n<rgb(136, 136, 255)>{+23% to Cold Resistance}\n<rgb(136, 136, 255)>{+10% to Chaos Resistance}",
+      "inventory_id":"Belt1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Full Plate}}\n\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Gargantuan Life Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Ashcaller\nSearing Wand}}\n\n<rgb(184, 218, 241)>{Gain 16% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Burning Effigy}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spirits of Ngamahu}\n<rgb(136, 136, 255)>{Gain 50% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted}\n<rgb(136, 136, 255)>{Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu}\n<rgb(136, 136, 255)>{+1 to maximum Fire Infusions}",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Gargantuan Mana Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":1
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":2
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Thread\nLapis Amulet}}\n\n<rgb(136, 136, 255)>{+15 to Intelligence}\n<rgb(136, 136, 255)>{+45 to maximum Life}\n<rgb(136, 136, 255)>{+10 to Intelligence}\n<rgb(136, 136, 255)>{+23% to Lightning Resistance}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{80% increased Evasion Rating}\n<rgb(136, 136, 255)>{+31 to maximum Life}\n<rgb(136, 136, 255)>{+32% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}\nItem skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L13. Helmet; walk across pack edges; circle back if not ignited.\n#1: Ignite II; Uncut Support Gem III.\n#2: Eternal Flame II; Uncut Support Gem III.\n#3: Searing Flame III; Uncut Support Gem IV.",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Bulwark\nCrucible Tower Shield}}\n\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{22% increased Block chance}\n<rgb(136, 136, 255)>{65% increased Armour}\n<rgb(136, 136, 255)>{+50 to maximum Life}\n<rgb(136, 136, 255)>{+26% to Fire Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}",
+      "inventory_id":"Offhand1",
+      "slot_x":0
+    }],
+  "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
+  "name":"Kitava RF v2.4 / L052",
+  "passives":[{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes15",
+      "weapon_set":0
+    },{
+      "id":"armour7",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration10",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength2",
+      "weapon_set":0
+    },{
+      "id":"marauder594",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration15_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength16",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Small4",
+      "weapon_set":0
+    },{
+      "id":"elemental3",
+      "weapon_set":0
+    },{
+      "id":"fire66",
+      "weapon_set":0
+    },{
+      "id":"duelist_mercenary_notable1",
+      "weapon_set":0
+    },{
+      "id":"melee17",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength11",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable4",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes72",
+      "weapon_set":0
+    },{
+      "id":"marauder_brute_notable2",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength12",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength76",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength3",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength80",
+      "weapon_set":0
+    },{
+      "id":"fire1_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength18",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes42",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable6_1",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveSoulCoreConsumableUsed",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength45_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength54",
+      "weapon_set":0
+    },{
+      "id":"fire27",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes16",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength78_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes44",
+      "weapon_set":0
+    },{
+      "id":"fire30",
+      "weapon_set":0
+    },{
+      "id":"fire33",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration12",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes64",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength86",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Start",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration20",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength6",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength82",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable6_9",
+      "weapon_set":0
+    },{
+      "id":"fire68",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength24_",
+      "weapon_set":0
+    },{
+      "id":"fire_penetration25",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes84",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable6_0",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration24",
+      "weapon_set":0
+    },{
+      "id":"fire65",
+      "weapon_set":0
+    },{
+      "id":"elemental8_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength50",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration19",
+      "weapon_set":0
+    },{
+      "id":"fire14",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes65",
+      "weapon_set":0
+    },{
+      "id":"fire64_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength27",
+      "weapon_set":0
+    },{
+      "id":"elemental9",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration17_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength32",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveNavaliCorpseActivated",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength79",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength89",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength40_",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set":0
+    },{
+      "id":"armour6",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes70",
+      "weapon_set":0
+    },{
+      "id":"fire_penetration1",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength17",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength31",
+      "weapon_set":0
+    },{
+      "id":"fire2",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes45",
+      "weapon_set":0
+    },{
+      "id":"templar_druid_notable1",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set":0
+    }],
+  "skills":[{
+      "additional_text":"Item skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L13. Helmet; walk across pack edges; circle back if not ignited.",
+      "id":"Metadata/Items/Gems/SkillGemRadiance",
+      "support_skills":[{
+          "additional_text":"#1: Ignite II; Uncut Support Gem III.",
+          "id":"Metadata/Items/Gems/SupportGemIgnitionTwo"
+        },{
+          "additional_text":"#2: Eternal Flame II; Uncut Support Gem III.",
+          "id":"Metadata/Items/Gems/SupportGemEternalFlameTwo"
+        },{
+          "additional_text":"#3: Searing Flame III; Uncut Support Gem IV.",
+          "id":"Metadata/Items/Gems/SupportGemSearingFlameThree"
+        }]
+    },{
+      "additional_text":"Recommended gem L8; min Uncut Skill Gem L5. Character level 26+. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned.",
+      "id":"Metadata/Items/Gems/SkillGemEmberFusillade",
+      "support_skills":[{
+          "additional_text":"#1: Controlled Destruction; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemControlledDestruction"
+        },{
+          "additional_text":"#2: Rapid Casting I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemArcaneTempo"
+        }]
+    },{
+      "additional_text":"Recommended gem L5; min Uncut Skill Gem L1. Character level 14+. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.",
+      "id":"Metadata/Items/Gems/SkillGemFrostBomb",
+      "support_skills":[{
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    },{
+      "additional_text":"Recommended gem L6; min Uncut Skill Gem L5. Character level 18+. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.",
+      "id":"Metadata/Items/Gems/SkillGemOrbOfStorms",
+      "support_skills":[{
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    },{
+      "additional_text":"Recommended gem L7; min Uncut Spirit Gem L4. Character level 22+. Optional before Blackflame; Wither affects Chaos taken, needs ramp, not assumed in base DPS.",
+      "id":"Metadata/Items/Gem/SkillGemWitheringPresence",
+      "support_skills":[{
+          "additional_text":"#1: Vitality I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemVitality"
+        },{
+          "additional_text":"#2: Clarity I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemClarity"
+        }]
+    },{
+      "additional_text":"Recommended gem L9; min Uncut Skill Gem L9. Character level 31+. Manual boss curse when using Blackflame; not assumed permanently active.",
+      "id":"Metadata/Items/Gems/SkillGemDespair",
+      "support_skills":[{
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    }]
+}

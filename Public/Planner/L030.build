@@ -1,0 +1,254 @@
+{
+  "ascendancy":"Warrior3",
+  "author":"Kitava RF Public",
+  "description":"Character level 30; area 27+ gem access; up to 6 quest passive points assumed. PoB: STR 114 / DEX 32 / INT 69. Spirit 30 used of 30.. See Progression/Campaign_Bonuses for timing and fallback. Next planned step: L035.",
+  "inventory_slots":[{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nTempered Mitts}}\n\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(184, 218, 241)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{+38 to maximum Life}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}\n<rgb(136, 136, 255)>{+18% to Fire Resistance}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nBronze Greaves}}\n\n<rgb(136, 136, 255)>{15% increased Movement Speed}\n<rgb(136, 136, 255)>{+38 to maximum Life}\n<rgb(136, 136, 255)>{+18% to Cold Resistance}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Loop\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+25% to Cold Resistance}\n<rgb(136, 136, 255)>{17% increased Fire Damage}\n<rgb(136, 136, 255)>{+38 to maximum Life}\n<rgb(136, 136, 255)>{+20% to Lightning Resistance}\n<rgb(136, 136, 255)>{+16 to Intelligence}\n<rgb(136, 136, 255)>{16% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{10% increased Light Radius}",
+      "inventory_id":"Ring1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Signet\nRuby Ring}}\n\n<rgb(136, 136, 255)>{+27% to Fire Resistance}\n<rgb(136, 136, 255)>{17% increased Fire Damage}\n<rgb(136, 136, 255)>{+38 to maximum Life}\n<rgb(136, 136, 255)>{+20% to Lightning Resistance}\n<rgb(136, 136, 255)>{+16 to Intelligence}\n<rgb(136, 136, 255)>{16% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{10% increased Light Radius}",
+      "inventory_id":"Ring2",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+38 to maximum Life}\n<rgb(136, 136, 255)>{+14 to Strength}\n<rgb(136, 136, 255)>{+18% to Cold Resistance}",
+      "inventory_id":"Belt1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Maraketh Cuirass}}\n",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Giant Life Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{The Searing Touch\nPyrophyte Staff}}\n\n<rgb(184, 218, 241)>{Gain 14% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Solar Orb}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{20% increased Cast Speed}\n<rgb(136, 136, 255)>{100% increased Flammability Magnitude}\n<rgb(136, 136, 255)>{100% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Ignites you inflict spread to other Enemies that}\n<rgb(136, 136, 255)>{stay within 1.5 metres for 0.5 seconds}\nItem skill: The Searing Touch weapon; no separate Uncut Gem. Effective native L8. Item skill; cast only for slow targets; standalone hits are separate from Radiance.\n#1: Magnified Area I; Uncut Support Gem I.\n#2: Efficiency I; Uncut Support Gem I.",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Giant Mana Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":1
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":2
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Thread\nLapis Amulet}}\n\n<rgb(136, 136, 255)>{+15 to Intelligence}\n<rgb(136, 136, 255)>{+38 to maximum Life}\n<rgb(136, 136, 255)>{+10 to Intelligence}\n<rgb(136, 136, 255)>{+18% to Lightning Resistance}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{85% increased Evasion Rating}\n<rgb(136, 136, 255)>{+30 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}\nItem skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L8. Helmet; walk across pack edges; circle back if not ignited.\n#1: Ignite I; Uncut Support Gem I.\n#2: Eternal Flame I; Uncut Support Gem I.",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    }],
+  "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
+  "name":"Kitava RF v2.4 / L030",
+  "passives":[{
+      "id":"fire27",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration24",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength79",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength89",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength17",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength31",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength16",
+      "weapon_set":0
+    },{
+      "id":"fire65",
+      "weapon_set":0
+    },{
+      "id":"fire66",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes64",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength86",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Start",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength6",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable4",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength24_",
+      "weapon_set":0
+    },{
+      "id":"marauder_brute_notable2",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength12",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration19",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration20",
+      "weapon_set":0
+    },{
+      "id":"fire64_",
+      "weapon_set":0
+    },{
+      "id":"duelist_mercenary_notable1",
+      "weapon_set":0
+    },{
+      "id":"fire33",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength27",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength50",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength3",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength32",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration17_",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration12",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Small4",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength40_",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength18",
+      "weapon_set":0
+    },{
+      "id":"armour7",
+      "weapon_set":0
+    },{
+      "id":"melee17",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength76",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set":0
+    },{
+      "id":"marauder594",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration10",
+      "weapon_set":0
+    },{
+      "id":"armour6",
+      "weapon_set":0
+    },{
+      "id":"templar_druid_notable1",
+      "weapon_set":0
+    },{
+      "id":"fire_penetration1",
+      "weapon_set":0
+    }],
+  "skills":[{
+      "additional_text":"Item skill: Radiant Grief Helmet; no separate Uncut Gem. Effective native L8. Helmet; walk across pack edges; circle back if not ignited.",
+      "id":"Metadata/Items/Gems/SkillGemRadiance",
+      "support_skills":[{
+          "additional_text":"#1: Ignite I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemIgnition"
+        },{
+          "additional_text":"#2: Eternal Flame I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemEternalFlame"
+        }]
+    },{
+      "additional_text":"Recommended gem L7; min Uncut Skill Gem L5. Character level 22+. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned.",
+      "id":"Metadata/Items/Gems/SkillGemEmberFusillade",
+      "support_skills":[{
+          "additional_text":"#1: Controlled Destruction; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemControlledDestruction"
+        },{
+          "additional_text":"#2: Rapid Casting I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemArcaneTempo"
+        }]
+    },{
+      "additional_text":"Recommended gem L5; min Uncut Skill Gem L1. Character level 14+. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame.",
+      "id":"Metadata/Items/Gems/SkillGemFrostBomb",
+      "support_skills":[{
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    },{
+      "additional_text":"Recommended gem L6; min Uncut Skill Gem L5. Character level 18+. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains.",
+      "id":"Metadata/Items/Gems/SkillGemOrbOfStorms",
+      "support_skills":[{
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    },{
+      "additional_text":"Item skill: The Searing Touch weapon; no separate Uncut Gem. Effective native L8. Item skill; cast only for slow targets; standalone hits are separate from Radiance.",
+      "id":"Metadata/Items/Gem/SkillGemSolarOrb",
+      "support_skills":[{
+          "additional_text":"#1: Magnified Area I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        },{
+          "additional_text":"#2: Efficiency I; Uncut Support Gem I.",
+          "id":"Metadata/Items/Gems/SupportGemInspiration"
+        }]
+    },{
+      "additional_text":"Recommended gem L8; min Uncut Spirit Gem L8. Character level 26+. Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent.",
+      "id":"Metadata/Items/Gem/SkillGemTimeOfNeed"
+    }]
+}

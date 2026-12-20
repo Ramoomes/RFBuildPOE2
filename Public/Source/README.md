@@ -1,0 +1,21 @@
+# Public Edition regeneration and verification
+
+- Public v2.4 derives from unchanged published REC v1.3 fixtures and vetted v2.3 PoB samples. Research/owner branches remain separate. The 22 checkpoints are level 1–100; six endgame comparison presets are deliberately outside the main route.
+- Use installed pinned PoB headless host from v2.3 (`primary/tools/pob.py` in the original execution; the released v2.3 source and binary-release notes describe reproducing the Lupa/LuaJIT host). Use the exact Stable `v0.27.0` or Dev `fe64d19f40608af7595d4a737441c7651aa33e2f` baseline; verifying them separately is a replay, not two independent damage implementations. Current game effects and actual client visuals remain unmeasured here.
+- Unpack v2.3 and prepare the previous container layout: `previous/` points at the archived v2.2 root (contains `Campaign-REC-v1.3` plus `Market/Progression/Replay`); `new/` points at the v2.3 `Research/v2.3` content (contains Builds). Pass that directory as BASE. Never regenerate data into the historical directory.
+
+```sh
+export KITAVA_POB_SOURCE=/absolute/path/to/pinned/Poe2
+POB_HOST=/absolute/path/to/v23/tools/pob.py
+BASE=/absolute/path/to/archived/base/layout
+python "$POB_HOST" Source/probe.lua "$BASE/previous/Campaign-REC-v1.3/Kitava-L016-rec.xml" > public-probe.log
+python Source/generate_public.py "$BASE" . public-probe.log
+python "$POB_HOST" Source/verify_export.lua "$(pwd)/Planner" "$(pwd)/Source/stage_manifest.json" "$(pwd)"/PoB/*.xml "$(pwd)/Kitava_RF_v2.4_Public.xml" > stable-output.log
+python Source/render_and_validate.py . stable-output.log public-probe.log
+```
+
+- Generator makes independent stage XML/code plus explicit clean loadout IDs. The exact stages' global levels stay in their standalone XMLs, unlike a single shared master level. Raw equipment-driven skill levels and applied support data are checked through native PoB, using native campaign reward nodes for Spirit; no custom Spirit or Light Radius line is inserted into the public campaign route. Supports are accepted only if the expected support effect is actually present on the intended skill. Third/fourth/fifth sockets are bounded by the expected level and explicitly require a real socket; ordinary skills in primary samples remain at 2 sockets.
+- Assembly generates exact item-source groups for the helm and staff, without duplicate fake manual skills. For item-backed Radiance and Solar Orb, keep both structured recommendation using actual PoB game IDs and inventory-slot fallback. Official [GGG Build Planner client schema](https://www.pathofexile.com/developer/docs/game#buildplanner) documents `skills` as Uncut-accessible, so don't infer UI claims from successfully parsing the IDs. No game client/account access, file subscription, official upload, or actual character run. Some auxiliary skills from endgame fixture exports are auto-granted; the owner doesn't need them all on the hotbar. Frame detection/previous-late dependency cooldown checks are outside the file validation.
+- Native build attribute totals include support capacity and requirements of equipped items and gems. Ordinary route is checked with an upper bound on passive points: level minus one plus listed available Books. Included nodes for unspent awards can remain unallocated until your actual progress catches up. Check the individual character's quest ring.
+- Numeric drop thresholds are cross-referenced directly to mirrored GGG game-data item metadata ([Uncut Skill](https://poe2db.tw/us/Uncut_Skill_Gems), [Uncut Spirit](https://poe2db.tw/us/Uncut_Spirit_Gems), [Uncut Support](https://poe2db.tw/us/Uncut_Support_Gems)) and [1.0 official notes](https://pathofexile2.com/community/post/683/comment/1831). A natural area threshold does not guarantee that a gem has already dropped. Rewards, trading, and specific progression routes can differ; if no gem, carry the earlier setup.
+- If you regenerate a newer patch, reread the linked official schema and display restrictions. Re-run both native log files and strict CSV/gate render; verify that all public marked stages have nonnegative Spirit, equipped item levels, supported effects, no unknown IDs, and that values do not silently depend on the global master level. Increment route version when changing recommendations; historical REC never changes.

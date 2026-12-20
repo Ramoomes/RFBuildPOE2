@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="26" targetVersion="0_1" className="Warrior" ascendClassName="None" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="026 | Public v2.4" treeVersion="1_0" classInternalId="6" ascendancyInternalId="" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,34570,17386,46213" ascendClassId="0" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Iron Cuirass
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track
+Iron Greaves
+Implicits: 0
+15% increased Movement Speed
++25 to maximum Life
++14% to Cold Resistance
++14% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Ember Grip
+Riveted Mitts
+Sockets: S
+Rune: Glacial Rune
+Implicits: 1
+{enchant}{rune}+14% to Cold Resistance
++25 to maximum Life
++14% to Lightning Resistance
++14% to Fire Resistance
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+85% increased Evasion Rating
++30 to maximum Life
++30% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+The Searing Touch
+Pyrophyte Staff
+LevelReq: 16
+Sockets: S
+Rune: Desert Rune
+Implicits: 2
+{enchant}{rune}Gain 14% of Damage as Extra Fire Damage
+Grants Skill: Level 18 Solar Orb
+54% more Spell Fire Damage
+20% increased Cast Speed
+100% increased Flammability Magnitude
+100% increased Ignite Magnitude
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+</Item>
+    <Item id="6">
+Rarity: RARE
+Ember Thread
+Lapis Amulet
+Implicits: 1
++15 to Intelligence
++25 to maximum Life
++10 to Intelligence
++14% to Lightning Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Cord
+Rawhide Belt
+Implicits: 2
+Has 1 Charm Slot
+35% increased Life Recovery from Flasks
++25 to maximum Life
++8 to Strength
++14% to Cold Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Kitava Ember Loop
+Sapphire Ring
+Implicits: 1
++25% to Cold Resistance
+17% increased Fire Damage
++25 to maximum Life
++13% to Lightning Resistance
++13 to Intelligence
+16% increased Mana Regeneration Rate
+10% increased Light Radius
+</Item>
+    <Item id="9">
+Rarity: RARE
+Kitava Ember Signet
+Ruby Ring
+Implicits: 1
++27% to Fire Resistance
+17% increased Fire Damage
++25 to maximum Life
++13% to Lightning Resistance
++13 to Intelligence
+16% increased Mana Regeneration Rate
+10% increased Light Radius
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Grand Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Grand Mana Flask
+</Item>
+    <ItemSet id="1" title="026 | Public v2.4">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="026 | Public v2.4">
+      <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Helmet; walk across pack edges; circle back if not ignited." />
+        <Gem nameSpec="Ignite I" gemId="Metadata/Items/Gems/SkillGemIgniteSupport" skillId="SupportIgnitePlayer" variantId="IgniteSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Ignite I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Eternal Flame I" gemId="Metadata/Items/Gems/SkillGemIgniteDurationSupport" skillId="SupportIgniteDurationPlayer" variantId="IgniteDurationSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Eternal Flame I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Ember Fusillade" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="5" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L5. Manual single-target fallback; release several embers, then move. Prefer 2 supports until sockets are earned." />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Rapid Casting I" gemId="Metadata/Items/Gems/SkillGemRapidCastingSupport" skillId="SupportRapidCastingPlayer" variantId="RapidCastingSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Rapid Casting I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+      </Skill>
+      <Skill enabled="true" label="Frost Bomb" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Frost Bomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" skillId="FrostBombPlayer" variantId="FrostBomb" level="3" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L3. Optional Frost Infusion/anti-recovery; no automatic Chaos Exposure with Blackflame." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Orb of Storms" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Orb of Storms" gemId="Metadata/Items/Gems/SkillGemOrbOfStorms" skillId="OrbOfStormsPlayer" variantId="OrbOfStorms" level="6" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L6. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Solar Orb" mainActiveSkill="1" set1="true" set2="false" set3="false" slot="Weapon 1" source="Item:5:The Searing Touch, Pyrophyte Staff">
+        <Gem nameSpec="Solar Orb" gemId="Metadata/Items/Gem/SkillGemSolarOrb" skillId="SolarOrbPlayer" variantId="SolarOrb" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Item skill; cast only for slow targets; standalone hits are separate from Radiance." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="026 | Public v2.4">
+      <Input name="resistancePenalty" number="-10" />
+      <Input name="enemyLevel" number="23" />
+      <Input name="enemyIsBoss" string="Boss" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.4 Public Edition • Level 26
+Expected area level 23, not equivalent to character level.
+See Progression.md, Campaign_Bonuses.md and the stage Planner.
+No owner snapshot or research-only modifiers. Keep REC v1.3 separate.</Notes>
+</PathOfBuilding2>

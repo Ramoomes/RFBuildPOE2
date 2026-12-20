@@ -166,3 +166,9 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.8,SixP_LONG_DnFerSL_o2n6,Stable+Dev,L83 Pinnacle neutral,1082424,14053765,12.9836,2.5,13751,2317,technical HOLD separate one-ignite
 2.8,V28_PEAK_Contact20,Stable+Dev,L83 Despair20 plus 10 actually achieved Wither,4243079,6384888,1.505,2.5,13751,2317,conditional HOLD model
 2.8,V28_LONG_Contact20,Stable+Dev,L83 Despair20 plus 10 actually achieved Wither,2546916,22796981,8.9508,2.5,13751,2317,conditional HOLD separate one-ignite
+2.9,Deep_618K,PoB 0.27.0 / fe64d19f external Light,neutral L83 Pinnacle while ignited,618758.040303,1409828.446260,2.278481013,3.7,56201.630286,12057,LAB HOLD actual cadence unverified
+2.9,Deep_618K,PoB 0.27.0 / fe64d19f native,neutral L83 Pinnacle active native,532465.318359,1213212.117780,2.278481013,2.9,56201.630286,12057,LAB HOLD native radius and active
+2.9,K29_manual_18_armor_reg,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle already affected by Despair18 no Wither,780709.749598,1778832.340857,2.278481013,3.7,54766.945015,12104,LAB HOLD applied manual curse not neutral
+2.9,K29_aura_18_armorVT_reg,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle inside active Blasphemy and Despair18,675319.361916,1346364.550655,1.993670886,3.7,54766.945015,12104,LAB HOLD aura contact range not neutral
+2.9,Wide__Five_Petals,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle neutral radius test,158356.014336,686621.780910,4.335937500,5.1,61368.760000,10022,LAB HOLD full caps while ignited
+2.9,Masterwork_Recovery_Paid8,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle white Ornate with 663.7 regen,391018.000000,,,3.7,55315,8158,LAB HOLD

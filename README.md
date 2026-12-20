@@ -1,5 +1,8 @@
 # Kitava RF — Path of Exile 2
 
+## v2.9 · Practical endgame and first Ignite
+[Отчёт / Report](Research/v2.9/REPORT.md) · [Public RU](Public/v2.9/README_RU.md) · [Public EN](Public/v2.9/README_EN.md) · [Воспроизведение](Research/v2.9/REPRODUCE.md). Deep: 618 758 neutral active model /12 057 depleted /329,1 HP/с /3,7 м; whole-gear HOLD. Практическая доступность, первый контакт и исторический максимум раздельны.
+
 Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем автоматическую зачистку, длительность поджога и защиту раздельно. Историческая REC v1.3 не изменена.
 
 ## v2.8 · законность, полный Ignite и время первого поджога

@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="Market_Deep_Five_R7_Plain" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14960,15580,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,31290,31746,31903,32194,32474,32764,32845,34570,35265,35426,36325,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49153,49231,49256,49308,49938,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61471,61490,61534,61977,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="49938,30494,11741" intNodes="35426,8406,48305,38876,61490,37629,55933,32194,28002,1200,2847,39131,47931,32474,37258,28304,21762,28175,64471,8493,54099" strNodes="55802,58814,29611,41768,28982,20874,52125,54282,1207,6015,13397,38323,16168,25374,53589,48670,51299,35265,31903,45969,54232,41646,51048,28510" />
+      </Overrides>
+      <Sockets>
+        <Socket nodeId="20785" itemId="15" />
+        <Socket nodeId="2491" itemId="16" />
+        <Socket nodeId="7960" itemId="17" />
+        <Socket nodeId="11753" itemId="18" />
+        <Socket nodeId="19598" itemId="19" />
+        <Socket nodeId="23788" itemId="20" />
+        <Socket nodeId="24912" itemId="21" />
+      <Socket nodeId="62152" itemId="22" /><Socket nodeId="26178" itemId="23" /><Socket nodeId="16878" itemId="24" /><Socket nodeId="23960" itemId="30" /><Socket nodeId="39087" itemId="31" /></Sockets>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: UNIQUE
+Cloak of Flame
+Silk Robe
+Item Level: 81
+Quality: 20
+Sockets: S S
+Rune: Greater Body Rune
+Rune: Greater Body Rune
+Implicits: 1
+{enchant}{rune}+150 to maximum Life
++36 to maximum Energy Shield
++47% to Fire Resistance
+40% reduced Ignite Duration on you
+50% of Physical Damage taken as Fire Damage
+25 to 35 Fire Thorns damage
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track v29
+Vaal Greaves
+Item Level: 83
+Quality: 20
+Sockets: S S
+Rune: Greater Body Rune
+Rune: Greater Body Rune
+Implicits: 1
+{enchant}{rune}+150 to maximum Life
+30% increased Movement Speed
++140 to maximum Life
++36% to Cold Resistance
++35% to Lightning Resistance
+18 Life Regeneration per second
+</Item>
+    <Item id="3">
+Rarity: RARE
+Ember Grasp v29
+Vaal Mitts
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Soul Core of Puhuarte
+Implicits: 1
+{enchant}{rune}+2% to Maximum Fire Resistance
++130 to maximum Life
+84% increased Armour
++180 to Armour
++34% to Fire Resistance
++23% to Chaos Resistance
++34% to Lightning Resistance
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+98% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+			Rarity: UNIQUE
+Runeseeker's Call
+Runic Fork
+Item Level: 86
+Quality: 20
+Sockets: S S S S S
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+LevelReq: 65
+Implicits: 3
+{enchant}{rune}Gain 160% of Damage as Extra Fire Damage
+{enchant}{rune}Bonded: 380% increased Ignite Magnitude
+Grants Skill: Level 20 The Stars Answer
+Only Runes can be Socketed in this item
+100% increased effect of Socketed Runes
+			
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+LevelReq: 52
+Implicits: 1
++12 to Spirit
+12% increased Rarity of Items found
++4 to Level of all Fire Skills
+35% increased Mana Regeneration Rate
+Take 100 Fire Damage when you Ignite an Enemy
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Bind v29
+Rawhide Belt
+Item Level: 83
+Implicits: 1
+34% increased Life Recovery from Flasks
++170 to maximum Life
++265 to Armour
++38% to Fire Resistance
++34% to Lightning Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Ember Loop v29
+Ruby Ring
+Item Level: 82
+Implicits: 1
++29% to Fire Resistance
++130 to maximum Life
+36% increased Fire Damage
++34% to Fire Resistance
++27% to Chaos Resistance
+15% increased Light Radius
+22% increased Mana Regeneration Rate
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+LevelReq: 25
+Implicits: 1
++12% to Chaos Resistance
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+88% increased Ignite Magnitude
+63% reduced Ignite Duration on Enemies
+Withered does not expire on Enemies Ignited by you
+Withered you inflict also increases Fire Hit Damage Taken
+25% increased Mana Regeneration Rate
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="13">
+Rarity: RARE
+Ember Ward v29
+Vaal Tower Shield
+Item Level: 83
+Quality: 20
+Sockets: S S
+Rune: Greater Body Rune
+Rune: Greater Body Rune
+Implicits: 2
+{enchant}{rune}+150 to maximum Life
+Grants Skill: Raise Shield
++155 to maximum Life
+84% increased Armour
++220 to Armour
++3% to Maximum Fire Resistance
+7% additional Physical Damage Reduction
++32% to Lightning Resistance
+</Item>
+    <Item id="14">
+Rarity: NORMAL
+Grounding Charm
+</Item>
+    <Item id="15">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="16">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="17">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="18">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="19">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="20">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="21">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
+</Item>
+    <ItemSet id="1" title="Market_Deep_Five_R7_Plain">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="13" active="false" />
+      <Slot name="Charm 2" itemId="14" active="false" />
+    </ItemSet>
+  <Item id="22">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
+</Item><Item id="23">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
+</Item><Item id="24">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
++1% to Maximum Fire Resistance
+</Item><Item id="30">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
+</Item><Item id="31">
+Rarity: RARE
+Ember Droplet v29
+Ruby
+Item Level: 78
+Implicits: 0
+10% increased Fire Damage
+10% increased Ignite Magnitude
+8% increased Life Regeneration rate
+</Item></Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="Market_Deep_Five_R7_Plain">
+      <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Scouring Flame" skillId="SupportScouringFlamePlayer" gemId="Metadata/Items/Gems/SupportGemScouringFlame" variantId="ScouringFlame" level="1" quality="0" enabled="true" /><Gem nameSpec="Ignite III" gemId="Metadata/Items/Gems/SkillGemIgniteSupportThree" skillId="SupportIgnitePlayerThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" /><Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Swift Affliction II" gemId="Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo" skillId="SupportSwiftAfflictionPlayerTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Fire Mastery" skillId="SupportFireMasteryPlayer" gemId="Metadata/Items/Gems/SupportGemFireMastery" variantId="FireMasterySupport" level="1" quality="0" enabled="true" /></Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="14" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality II" gemId="Metadata/Items/Gems/SupportGemVitalityTwo" skillId="SupportVitalityPlayerTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gem/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="13" quality="0" enabled="true" />
+      </Skill>
+      </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="Market_Deep_Five_R7_Plain">
+      <Input name="resistancePenalty" number="-60" />
+      <Input name="enemyLevel" number="83" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
+      <Input name="questInterlude 2Khari CrossingMolten Shrine" boolean="true" />
+      <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.8. L83 Pinnacle. External Light correction is NOT written to this XML. Active and full Ignite are model outputs, not guaranteed cadence. Gear price unknown. See bundle for evidence, rules, exclusions.</Notes>
+</PathOfBuilding2>

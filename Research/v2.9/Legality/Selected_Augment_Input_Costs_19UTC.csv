@@ -1,0 +1,22 @@
+profile,input,quantity,unit_volume,Chaos_volume,mean_Chaos_per_unit,subtot_Chaos,subtot_Divine,source,method
+Market_Deep_Five_R7_Plain,Greater Body Rune,6,490,321,0.65510204,3.93061224,0.16192001,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Plain,Greater Desert Rune,5,535,100,0.18691589,0.93457944,0.03849963,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Plain,Soul Core of Puhuarte,1,315,810,2.57142857,2.57142857,0.10592898,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Plain,"Augment subtotal, coverage above",12,,,,7.43662026,0.30634863,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,not whole-basket cost; all gear/skills/craft/Gold excluded
+Market_H117_GreaterBody_v29,Greater Body Rune,6,490,321,0.65510204,3.93061224,0.16192001,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_GreaterBody_v29,Greater Desert Rune,2,535,100,0.18691589,0.37383178,0.01539985,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_GreaterBody_v29,Soul Core of Puhuarte,1,315,810,2.57142857,2.57142857,0.10592898,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_GreaterBody_v29,"Augment subtotal, coverage above",9,,,,6.87587259,0.28324885,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,not whole-basket cost; all gear/skills/craft/Gold excluded
+Market_BudgetEndgame_v29,Greater Body Rune,1,490,321,0.65510204,0.65510204,0.02698667,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_BudgetEndgame_v29,Greater Desert Rune,1,535,100,0.18691589,0.18691589,0.00769993,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_BudgetEndgame_v29,"Augment subtotal, coverage above",2,,,,0.84201793,0.03468660,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,not whole-basket cost; all gear/skills/craft/Gold excluded
+Market_Deep_Five_R7_Tecrod,Greater Body Rune,5,490,321,0.65510204,3.27551020,0.13493335,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Tecrod,Greater Desert Rune,5,535,100,0.18691589,0.93457944,0.03849963,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Tecrod,Soul Core of Puhuarte,1,315,810,2.57142857,2.57142857,0.10592898,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Tecrod,Tecrod's Gaze,1,7,2957,422.42857143,422.42857143,17.40177766,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_Deep_Five_R7_Tecrod,"Augment subtotal, coverage above",12,,,,429.21008964,17.68113962,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,not whole-basket cost; all gear/skills/craft/Gold excluded
+Market_H117_Fire4_v29,Greater Body Rune,2,490,321,0.65510204,1.31020408,0.05397334,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_Fire4_v29,Greater Desert Rune,2,535,100,0.18691589,0.37383178,0.01539985,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_Fire4_v29,Perfect Body Rune,4,171,5129,29.99415205,119.97660819,4.94238885,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_Fire4_v29,Soul Core of Puhuarte,1,315,810,2.57142857,2.57142857,0.10592898,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,"settled aggregate, not asks or Gold"
+Market_H117_Fire4_v29,"Augment subtotal, coverage above",9,,,,124.23207262,5.11769102,https://web.poecdn.com/api/currency-exchange/poe2/1797793200,not whole-basket cost; all gear/skills/craft/Gold excluded

@@ -1,0 +1,51 @@
+{
+  "routes": {
+    "stable": 55,
+    "dev": 0,
+    "matched_exact": 0,
+    "missing_from_stable": 0,
+    "missing_from_dev": 55
+  },
+  "cast": {
+    "stable": 73,
+    "dev": 0,
+    "matched_exact": 0,
+    "missing_from_stable": 0,
+    "missing_from_dev": 73
+  },
+  "source": {
+    "stable": 42,
+    "dev": 0,
+    "matched_exact": 0,
+    "missing_from_stable": 0,
+    "missing_from_dev": 42
+  },
+  "same_points_attributes": {
+    "stable": 8,
+    "dev": 8,
+    "matched_exact": 8,
+    "missing_from_stable": 0,
+    "missing_from_dev": 0
+  },
+  "same_points_casts": {
+    "stable": 16,
+    "dev": 16,
+    "matched_exact": 16,
+    "missing_from_stable": 0,
+    "missing_from_dev": 0
+  },
+  "support": {
+    "stable": 6,
+    "dev": 6,
+    "matched_exact": 6,
+    "missing_from_stable": 0,
+    "missing_from_dev": 0
+  },
+  "candlemaker_same_points": {
+    "stable": 3,
+    "dev": 0,
+    "matched_exact": 0,
+    "missing_from_stable": 0,
+    "missing_from_dev": 3
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "per_log": {
+    "affinity_stable.log": 32,
+    "contact_dev.log": 40,
+    "donor_dev.log": 43,
+    "extension_stable.log": 7,
+    "genuine_stable.log": 12,
+    "selected_dev.log": 15,
+    "selected_stable.log": 34,
+    "stable.log": 98,
+    "windows_stable.log": 6
+  },
+  "complete_native_return_records": 287,
+  "distinct_xml_names": 268,
+  "distinct_content_sha": 268,
+  "distinct_semantic_sha_exclude_titles_notes": 253,
+  "stable_distinct": 189,
+  "dev_distinct": 98,
+  "cross_engine_exact": 19,
+  "engine_disagreements": [],
+  "native_char_gate_pass": 254,
+  "native_char_gate_reject": [
+    "C29_004_aura18_II",
+    "C29_004_aura20_II",
+    "C29_010_aura18_II",
+    "C29_010_aura20_II",
+    "C29_011_aura18_II",
+    "C29_011_aura20_II",
+    "C29_016_aura18_II",
+    "C29_016_aura20_II",
+    "C29_020_aura18_II",
+    "C29_020_aura20_II",
+    "M29_2_61real_candleglove_None",
+    "R29_036",
+    "R29_039",
+    "R29_042"
+  ],
+  "generated_files_not_reported_as_measured": 242,
+  "live_tests": 0,
+  "priced_complete_baskets": 0,
+  "technical_records_not_live": true
+}

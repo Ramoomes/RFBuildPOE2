@@ -1,0 +1,179 @@
+item,pay,volume_ratio_pay_per_item,hourly_endpoint_low,hourly_endpoint_high,volume_units,historical_divine_equivalent,gold_each_receive_if_known,id
+Adaptive Catalyst,Divine Orb,0.01152827543231033,0.01098901098901099,0.0125,6419,0.01152827543231033,,Metadata/Items/Currency/CurrencyJewelleryQualityAttribute
+Adaptive Catalyst,Chaos Orb,0.3145035522439785,0.2,0.5,11542,0.011899620807445043,,Metadata/Items/Currency/CurrencyJewelleryQualityAttribute
+Adaptive Catalyst,Exalted Orb,4.4010437575270975,3.0,6.0,4982,0.012727323511273305,,Metadata/Items/Currency/CurrencyJewelleryQualityAttribute
+Armourer's Scrap,Divine Orb,0.007677012417534665,0.006666666666666667,0.07692307692307693,75941,0.007677012417534665,250,Metadata/Items/Currency/CurrencyArmourQuality
+Armourer's Scrap,Chaos Orb,0.15999671602579413,0.14285714285714285,0.25,133984,0.0060536685120378235,250,Metadata/Items/Currency/CurrencyArmourQuality
+Armourer's Scrap,Exalted Orb,2.3151177680896677,2.0,3.0,69501,0.0066950601776635,250,Metadata/Items/Currency/CurrencyArmourQuality
+Artificer's Orb,Divine Orb,0.009201077199281867,0.006666666666666667,0.016666666666666666,4456,0.009201077199281867,1000,Metadata/Items/Currency/CurrencyAddEquipmentSocket
+Artificer's Orb,Chaos Orb,0.07764797507788163,0.03333333333333333,0.5,12840,0.0029379046859729857,1000,Metadata/Items/Currency/CurrencyAddEquipmentSocket
+Artificer's Orb,Exalted Orb,1.1694628029147602,0.5,3.0,11802,0.0033819548832343016,1000,Metadata/Items/Currency/CurrencyAddEquipmentSocket
+Bloodvial of Sevira,Divine Orb,0.3298097251585624,0.25,1.0,473,0.3298097251585624,2500,Metadata/Items/Currency/ConquerorsReforgeVampireJewellery
+Bloodvial of Sevira,Chaos Orb,7.786963434022257,6.0,10.0,2516,0.2946291431214798,2500,Metadata/Items/Currency/ConquerorsReforgeVampireJewellery
+Bloodvial of Sevira,Exalted Orb,109.36153846153846,72.0,150.0,260,0.3162612680935128,2500,Metadata/Items/Currency/ConquerorsReforgeVampireJewellery
+Body Rune,Chaos Orb,1.0,1.0,1.0,22,0.037836204782239855,350,Metadata/Items/SoulCores/RuneLife
+Body Rune,Exalted Orb,12.991304347826087,5.0,46.0,115,0.03756939089401363,350,Metadata/Items/SoulCores/RuneLife
+Carapace Catalyst,Divine Orb,0.010781025395304265,0.00909090909090909,0.012195121951219513,4174,0.010781025395304265,,Metadata/Items/Currency/CurrencyJewelleryQualityDefences
+Carapace Catalyst,Chaos Orb,0.23657132068347023,0.2,1.0,10593,0.008950960934984714,,Metadata/Items/Currency/CurrencyJewelleryQualityDefences
+Carapace Catalyst,Exalted Orb,3.734119782214156,1.5,5.0,4408,0.010798654391200372,,Metadata/Items/Currency/CurrencyJewelleryQualityDefences
+Chaos Orb,Divine Orb,0.037836204782239855,0.037037037037037035,0.041666666666666664,6894719,0.037836204782239855,160,Metadata/Items/Currency/CurrencyRerollRare
+Chaos Orb,Exalted Orb,14.161214232176711,10.0,15.0,136086,0.04095263868647211,160,Metadata/Items/Currency/CurrencyRerollRare
+Chayula's Catalyst,Divine Orb,0.035742035742035744,0.02857142857142857,0.038461538461538464,2574,0.035742035742035744,,Metadata/Items/Currency/CurrencyJewelleryQualityChaos
+Chayula's Catalyst,Chaos Orb,0.6690279417552145,0.3333333333333333,1.0,5082,0.025313478209290734,,Metadata/Items/Currency/CurrencyJewelleryQualityChaos
+Chayula's Catalyst,Exalted Orb,9.228070175438596,6.0,12.0,2223,0.026686540961258887,,Metadata/Items/Currency/CurrencyJewelleryQualityChaos
+Concentrated Liquid Fear,Divine Orb,0.9415584415584416,0.5,1.0,462,0.9415584415584416,700,Metadata/Items/Currency/DistilledEmotion8
+Concentrated Liquid Fear,Chaos Orb,21.923196678775298,20.0,24.0,1927,0.8294905590194628,700,Metadata/Items/Currency/DistilledEmotion8
+Concentrated Liquid Fear,Exalted Orb,258.0751879699248,185.0,315.0,266,0.7463244149545764,700,Metadata/Items/Currency/DistilledEmotion8
+Concentrated Liquid Isolation,Divine Orb,7.937404580152672,7.0,9.0,655,7.937404580152672,1000,Metadata/Items/Currency/DistilledEmotion10
+Concentrated Liquid Isolation,Chaos Orb,191.01498127340824,180.0,198.0,534,7.227281947936385,1000,Metadata/Items/Currency/DistilledEmotion10
+Concentrated Liquid Isolation,Exalted Orb,1701.4,1500.0,1801.0,5,4.920257424172424,1000,Metadata/Items/Currency/DistilledEmotion10
+Concentrated Liquid Suffering,Divine Orb,2.6139240506329116,2.0,3.0,316,2.6139240506329116,920,Metadata/Items/Currency/DistilledEmotion9
+Concentrated Liquid Suffering,Chaos Orb,61.31700288184438,59.0,64.0,1041,2.3200026776706553,920,Metadata/Items/Currency/DistilledEmotion9
+Concentrated Liquid Suffering,Exalted Orb,735.1904761904761,650.0,834.0,42,2.126088161900229,920,Metadata/Items/Currency/DistilledEmotion9
+Desert Rune,Chaos Orb,2.740740740740741,1.0,10.0,27,0.10369922792169442,250,Metadata/Items/SoulCores/RuneFire
+Desert Rune,Exalted Orb,1.7253521126760563,0.25,12.0,142,0.004989524239864783,250,Metadata/Items/SoulCores/RuneFire
+Diluted Liquid Greed,Divine Orb,0.03225806451612903,0.03125,0.03333333333333333,62,0.03225806451612903,180,Metadata/Items/Currency/DistilledEmotion3
+Diluted Liquid Greed,Chaos Orb,0.31666666666666665,0.125,1.0,540,0.011981464847709287,180,Metadata/Items/Currency/DistilledEmotion3
+Diluted Liquid Greed,Exalted Orb,2.5378061767838127,1.0,4.0,939,0.007339050007306447,180,Metadata/Items/Currency/DistilledEmotion3
+Diluted Liquid Guilt,Chaos Orb,0.21981424148606812,0.1111111111111111,1.0,646,0.008316936654919596,140,Metadata/Items/Currency/DistilledEmotion2
+Diluted Liquid Guilt,Exalted Orb,1.2022556390977444,0.3333333333333333,3.0,1330,0.0034767880768918763,140,Metadata/Items/Currency/DistilledEmotion2
+Diluted Liquid Ire,Chaos Orb,0.07443682664054849,0.012658227848101266,1.0,1021,0.0028164070161118796,100,Metadata/Items/Currency/DistilledEmotion1
+Diluted Liquid Ire,Exalted Orb,0.6051020408163266,0.2,1.0,1960,0.0017498870393255058,100,Metadata/Items/Currency/DistilledEmotion1
+Divine Orb,Chaos Orb,26.429712117146472,24.0,27.0,260870,1.0,800,Metadata/Items/Currency/CurrencyModValues
+Divine Orb,Exalted Orb,345.7949154532644,300.0,360.0,17032,0.9999999999999999,800,Metadata/Items/Currency/CurrencyModValues
+Esh's Catalyst,Divine Orb,0.050726832222895216,0.043478260869565216,0.058823529411764705,6604,0.050726832222895216,,Metadata/Items/Currency/CurrencyJewelleryQualityLightning
+Esh's Catalyst,Chaos Orb,1.2631530452409472,1.0,2.0,10853,0.04779291729104636,,Metadata/Items/Currency/CurrencyJewelleryQualityLightning
+Esh's Catalyst,Exalted Orb,15.980070339976553,13.0,21.0,3412,0.04621256596277606,,Metadata/Items/Currency/CurrencyJewelleryQualityLightning
+Exalted Orb,Divine Orb,0.002891887518615507,0.002777777777777778,0.0033333333333333335,5889579,0.002891887518615507,120,Metadata/Items/Currency/CurrencyAddModToRare
+Exalted Orb,Chaos Orb,0.07061541359411315,0.06666666666666667,0.1,1927143,0.002671819249529429,120,Metadata/Items/Currency/CurrencyAddModToRare
+Flesh Catalyst,Divine Orb,0.016658167601563828,0.014492753623188406,0.01818181818181818,5883,0.016658167601563828,,Metadata/Items/Currency/CurrencyJewelleryQualityLife
+Flesh Catalyst,Chaos Orb,0.41033042623756294,0.25,1.0,16282,0.015525346035508196,,Metadata/Items/Currency/CurrencyJewelleryQualityLife
+Flesh Catalyst,Exalted Orb,7.297238765565782,3.0,10.0,5541,0.021102793706496915,,Metadata/Items/Currency/CurrencyJewelleryQualityLife
+Greater Body Rune,Divine Orb,0.03333333333333333,0.03333333333333333,0.03333333333333333,30,0.03333333333333333,1000,Metadata/Items/SoulCores/RuneLifeGreater
+Greater Body Rune,Chaos Orb,0.851063829787234,0.05263157894736842,1.0,470,0.03220102534658711,1000,Metadata/Items/SoulCores/RuneLifeGreater
+Greater Body Rune,Exalted Orb,3.3927152317880793,2.0,6.0,1510,0.009811350833024663,1000,Metadata/Items/SoulCores/RuneLifeGreater
+Greater Desert Rune,Chaos Orb,0.1898989898989899,0.03333333333333333,1.0,495,0.00718505706975868,750,Metadata/Items/SoulCores/RuneFireGreater
+Greater Desert Rune,Exalted Orb,1.1247625079164028,0.0625,2.0,1579,0.0032526866580501203,750,Metadata/Items/SoulCores/RuneFireGreater
+Greater Exalted Orb,Divine Orb,0.02818745427240171,0.02,0.03225806451612903,25969,0.02818745427240171,,Metadata/Items/Currency/CurrencyAddModToRare2
+Greater Exalted Orb,Chaos Orb,0.5661304634706833,0.3333333333333333,1.0,43951,0.021420228149341133,,Metadata/Items/Currency/CurrencyAddModToRare2
+Greater Exalted Orb,Exalted Orb,12.303110010830883,9.0,15.0,12926,0.035579210280475324,,Metadata/Items/Currency/CurrencyAddModToRare2
+Greater Iron Rune,Divine Orb,0.019398258115597783,0.012987012987012988,0.05,2526,0.019398258115597783,750,Metadata/Items/SoulCores/RuneEnhanceGreater
+Greater Iron Rune,Chaos Orb,0.3352941176470588,0.25,1.0,9350,0.012686256897574539,750,Metadata/Items/SoulCores/RuneEnhanceGreater
+Greater Iron Rune,Exalted Orb,4.458944863149544,2.0,6.0,7563,0.012894766995936896,750,Metadata/Items/SoulCores/RuneEnhanceGreater
+Greater Jeweller's Orb,Divine Orb,0.022035676810073453,0.01020408163265306,0.3333333333333333,1906,0.022035676810073453,600,Metadata/Items/Currency/CurrencyAddSkillGemSocket4
+Greater Jeweller's Orb,Chaos Orb,0.18305006890215894,0.14285714285714285,1.0,13062,0.006925919892385201,600,Metadata/Items/Currency/CurrencyAddSkillGemSocket4
+Greater Jeweller's Orb,Exalted Orb,3.8842672413793102,3.0,6.0,9280,0.011232863954311913,600,Metadata/Items/Currency/CurrencyAddSkillGemSocket4
+Iron Rune,Divine Orb,0.15789473684210525,0.14285714285714285,0.16666666666666666,38,0.15789473684210525,250,Metadata/Items/SoulCores/RuneEnhance
+Iron Rune,Chaos Orb,2.3112582781456954,1.0,3.0,302,0.08744924151656762,250,Metadata/Items/SoulCores/RuneEnhance
+Iron Rune,Exalted Orb,19.184905660377357,15.0,25.0,265,0.05548058922506127,250,Metadata/Items/SoulCores/RuneEnhance
+Kamasa's Orb of Sacrifice,Divine Orb,0.6666666666666666,0.3333333333333333,1.0,12,0.6666666666666666,250,Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery
+Kamasa's Orb of Sacrifice,Chaos Orb,3.9714285714285715,3.0,5.0,105,0.1502637847066097,250,Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery
+Kamasa's Orb of Sacrifice,Exalted Orb,49.72222222222222,42.0,84.0,18,0.14379107384227105,250,Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery
+Lesser Jeweller's Orb,Divine Orb,0.005383580080753701,0.0051813471502590676,0.005555555555555556,743,0.005383580080753701,200,Metadata/Items/Currency/CurrencyAddSkillGemSocket3
+Lesser Jeweller's Orb,Chaos Orb,0.02973977695167286,0.022727272727272728,1.0,269,0.0011252402909216314,200,Metadata/Items/Currency/CurrencyAddSkillGemSocket3
+Lesser Jeweller's Orb,Exalted Orb,0.06130030959752322,0.023255813953488372,1.0,8075,0.00017727360021234378,200,Metadata/Items/Currency/CurrencyAddSkillGemSocket3
+Liquid Despair,Divine Orb,0.27380952380952384,0.25,1.0,168,0.27380952380952384,520,Metadata/Items/Currency/DistilledEmotion7
+Liquid Despair,Chaos Orb,6.663173652694611,6.0,8.0,2004,0.25210920282297844,520,Metadata/Items/Currency/DistilledEmotion7
+Liquid Despair,Exalted Orb,67.75389948006932,32.0,97.0,577,0.19593665624394216,520,Metadata/Items/Currency/DistilledEmotion7
+Liquid Disgust,Divine Orb,0.07692307692307693,0.07142857142857142,0.08333333333333333,65,0.07692307692307693,400,Metadata/Items/Currency/DistilledEmotion6
+Liquid Disgust,Chaos Orb,2.199066355451817,1.0,4.0,2999,0.0832043249546088,400,Metadata/Items/Currency/DistilledEmotion6
+Liquid Disgust,Exalted Orb,29.295506473724295,22.0,37.0,1313,0.08471930952288308,400,Metadata/Items/Currency/DistilledEmotion6
+Liquid Paranoia,Divine Orb,0.04878048780487805,0.037037037037037035,0.07142857142857142,41,0.04878048780487805,220,Metadata/Items/Currency/DistilledEmotion4
+Liquid Paranoia,Chaos Orb,0.6858710562414266,0.3333333333333333,1.0,729,0.025950757738161766,220,Metadata/Items/Currency/DistilledEmotion4
+Liquid Paranoia,Exalted Orb,8.574040219378428,4.0,12.0,1094,0.02479515989452784,220,Metadata/Items/Currency/DistilledEmotion4
+Masterwork Rune,Divine Orb,0.4517066085693537,0.3333333333333333,0.5,1377,0.4517066085693537,1500,Metadata/Items/SoulCores/RuneUpgrade
+Masterwork Rune,Chaos Orb,10.902286135693215,10.0,12.0,5424,0.4125011308246629,1500,Metadata/Items/SoulCores/RuneUpgrade
+Masterwork Rune,Exalted Orb,113.52165543792108,97.0,130.0,1039,0.3282918584534942,1500,Metadata/Items/SoulCores/RuneUpgrade
+Necrotic Catalyst,Divine Orb,0.030142885104717167,0.027777777777777776,0.03225806451612903,5109,0.030142885104717167,,Metadata/Items/Currency/CurrencyJewelleryQualityMinion
+Necrotic Catalyst,Chaos Orb,0.8517964071856288,0.5,2.0,5344,0.03222874329505161,,Metadata/Items/Currency/CurrencyJewelleryQualityMinion
+Necrotic Catalyst,Exalted Orb,9.01500857632933,5.0,13.0,2332,0.026070390782098544,,Metadata/Items/Currency/CurrencyJewelleryQualityMinion
+Neural Catalyst,Divine Orb,0.01101871101871102,0.009900990099009901,0.0125,4810,0.01101871101871102,100,Metadata/Items/Currency/CurrencyJewelleryQualityMana
+Neural Catalyst,Chaos Orb,0.24276964954066008,0.16666666666666666,0.3333333333333333,11756,0.009185482174933016,100,Metadata/Items/Currency/CurrencyJewelleryQualityMana
+Neural Catalyst,Exalted Orb,3.855294929285961,2.0,6.0,5798,0.011149079286583723,100,Metadata/Items/Currency/CurrencyJewelleryQualityMana
+Ox Idol,Chaos Orb,1.5114854517611025,0.5,2.0,653,0.05718887307820939,500,Metadata/Items/SoulCores/TalismanOx
+Ox Idol,Exalted Orb,21.3540197461213,15.0,28.0,709,0.06175342317607726,500,Metadata/Items/SoulCores/TalismanOx
+Perfect Body Rune,Divine Orb,1.3157894736842106,1.0,2.0,114,1.3157894736842106,1500,Metadata/Items/SoulCores/RuneLifePerfect
+Perfect Body Rune,Chaos Orb,26.8503937007874,20.0,28.0,254,1.015916994546755,1500,Metadata/Items/SoulCores/RuneLifePerfect
+Perfect Chaos Orb,Divine Orb,1.8465193141912828,1.0,2.0,4841,1.8465193141912828,,Metadata/Items/Currency/CurrencyRerollRare3
+Perfect Chaos Orb,Chaos Orb,46.29145966406435,43.0,49.0,4227,1.7514931475183348,,Metadata/Items/Currency/CurrencyRerollRare3
+Perfect Chaos Orb,Exalted Orb,507.7962962962963,468.0,597.0,216,1.468489771258441,,Metadata/Items/Currency/CurrencyRerollRare3
+Perfect Desert Rune,Divine Orb,1.3908045977011494,1.0,2.0,87,1.3908045977011494,1500,Metadata/Items/SoulCores/RuneFirePerfect
+Perfect Desert Rune,Chaos Orb,26.152941176470588,23.0,28.0,85,0.989528038010814,1500,Metadata/Items/SoulCores/RuneFirePerfect
+Perfect Desert Rune,Exalted Orb,357.5,165.0,550.0,2,1.0338497879050437,1500,Metadata/Items/SoulCores/RuneFirePerfect
+Perfect Exalted Orb,Divine Orb,1.7764764104256021,1.0,2.0,6062,1.7764764104256021,,Metadata/Items/Currency/CurrencyAddModToRare3
+Perfect Exalted Orb,Chaos Orb,45.39748953974895,43.0,47.0,7170,1.717668710825533,,Metadata/Items/Currency/CurrencyAddModToRare3
+Perfect Exalted Orb,Exalted Orb,566.6092896174863,510.0,600.0,366,1.6385703325764076,,Metadata/Items/Currency/CurrencyAddModToRare3
+Perfect Flux,Divine Orb,16.158512720156555,13.0,17.0,511,16.158512720156555,,Metadata/Items/Currency/CurrencyUpgradeInherentTo20
+Perfect Flux,Chaos Orb,406.55172413793105,379.0,470.0,58,15.382374289055445,,Metadata/Items/Currency/CurrencyUpgradeInherentTo20
+Perfect Iron Rune,Divine Orb,1.1382113821138211,1.0,2.0,492,1.1382113821138211,1500,Metadata/Items/SoulCores/RuneEnhancePerfect
+Perfect Iron Rune,Chaos Orb,25.67549668874172,24.0,26.5,453,0.971463350600953,1500,Metadata/Items/SoulCores/RuneEnhancePerfect
+Perfect Iron Rune,Exalted Orb,442.3,321.0,455.0,20,1.2790818494836387,1500,Metadata/Items/SoulCores/RuneEnhancePerfect
+Perfect Jeweller's Orb,Divine Orb,0.6197963655110195,0.5,1.0,7759,0.6197963655110195,1000,Metadata/Items/Currency/CurrencyAddSkillGemSocket5
+Perfect Jeweller's Orb,Chaos Orb,14.33661266568483,13.0,15.0,16975,0.5424430127025048,1000,Metadata/Items/Currency/CurrencyAddSkillGemSocket5
+Perfect Jeweller's Orb,Exalted Orb,193.17776554760596,180.0,210.0,1817,0.5586483690611543,1000,Metadata/Items/Currency/CurrencyAddSkillGemSocket5
+Perfect Regal Orb,Divine Orb,0.0701574264202601,0.04,0.08333333333333333,2922,0.0701574264202601,,Metadata/Items/Currency/CurrencyUpgradeMagicToRare3
+Perfect Regal Orb,Chaos Orb,1.7349010319742852,1.0,3.0,5911,0.06564207072269831,,Metadata/Items/Currency/CurrencyUpgradeMagicToRare3
+Perfect Regal Orb,Exalted Orb,28.50385423966363,18.0,38.0,1427,0.08242994030811895,,Metadata/Items/Currency/CurrencyUpgradeMagicToRare3
+Reaver Catalyst,Divine Orb,0.3035661365207942,0.25,0.3333333333333333,10123,0.3035661365207942,,Metadata/Items/Currency/CurrencyJewelleryQualityAttack
+Reaver Catalyst,Chaos Orb,7.293221539914974,1.0,8.0,8468,0.27594782370646564,,Metadata/Items/Currency/CurrencyJewelleryQualityAttack
+Reaver Catalyst,Exalted Orb,85.82382671480144,71.0,105.0,1385,0.2481928532763544,,Metadata/Items/Currency/CurrencyJewelleryQualityAttack
+Refined Adaptive Catalyst,Divine Orb,0.009966777408637873,0.008928571428571428,0.010638297872340425,301,0.009966777408637873,,Metadata/Items/Currency/CurrencyJewelQualityAttribute
+Refined Adaptive Catalyst,Chaos Orb,0.11904761904761904,0.1111111111111111,0.125,84,0.004504310093123792,,Metadata/Items/Currency/CurrencyJewelQualityAttribute
+Refined Adaptive Catalyst,Exalted Orb,2.9285714285714284,0.25,4.0,14,0.008469099161659699,,Metadata/Items/Currency/CurrencyJewelQualityAttribute
+Refined Carapace Catalyst,Divine Orb,0.08518518518518518,0.058823529411764705,0.1,270,0.08518518518518518,,Metadata/Items/Currency/CurrencyJewelQualityDefences
+Refined Carapace Catalyst,Chaos Orb,1.3858156028368793,1.0,2.5,705,0.05243400293935934,,Metadata/Items/Currency/CurrencyJewelQualityDefences
+Refined Carapace Catalyst,Exalted Orb,12.816666666666666,8.0,24.0,240,0.03706435836358875,,Metadata/Items/Currency/CurrencyJewelQualityDefences
+Refined Chayula's Catalyst,Divine Orb,0.1640625,0.1,0.25,128,0.1640625,,Metadata/Items/Currency/CurrencyJewelQualityChaos
+Refined Chayula's Catalyst,Chaos Orb,1.8770949720670391,1.0,3.0,179,0.07102214975884129,,Metadata/Items/Currency/CurrencyJewelQualityChaos
+Refined Chayula's Catalyst,Exalted Orb,22.025974025974026,16.0,38.0,77,0.06369663937106364,,Metadata/Items/Currency/CurrencyJewelQualityChaos
+Refined Esh's Catalyst,Divine Orb,0.11258278145695365,0.06666666666666667,0.125,302,0.11258278145695365,,Metadata/Items/Currency/CurrencyJewelQualityLightning
+Refined Esh's Catalyst,Chaos Orb,2.22,1.0,4.0,500,0.08399637461657249,,Metadata/Items/Currency/CurrencyJewelQualityLightning
+Refined Esh's Catalyst,Exalted Orb,26.87727272727273,22.0,38.0,220,0.07772604953442497,,Metadata/Items/Currency/CurrencyJewelQualityLightning
+Refined Flesh Catalyst,Divine Orb,0.007537688442211055,0.006711409395973154,0.01,398,0.007537688442211055,,Metadata/Items/Currency/CurrencyJewelQualityLife
+Refined Flesh Catalyst,Chaos Orb,0.23461538461538461,0.2,0.3333333333333333,260,0.008876955737371657,,Metadata/Items/Currency/CurrencyJewelQualityLife
+Refined Flesh Catalyst,Exalted Orb,2.4785478547854787,2.0,3.0,303,0.007167681605545366,,Metadata/Items/Currency/CurrencyJewelQualityLife
+Refined Necrotic Catalyst,Divine Orb,0.13368983957219252,0.07142857142857142,0.16666666666666666,187,0.13368983957219252,,Metadata/Items/Currency/CurrencyJewelQualityMinion
+Refined Necrotic Catalyst,Chaos Orb,3.1363636363636362,2.0,4.0,264,0.11866809681702499,,Metadata/Items/Currency/CurrencyJewelQualityMinion
+Refined Necrotic Catalyst,Exalted Orb,30.723076923076924,26.0,44.0,130,0.08884768268731028,,Metadata/Items/Currency/CurrencyJewelQualityMinion
+Refined Neural Catalyst,Divine Orb,0.03636363636363636,0.03571428571428571,0.037037037037037035,110,0.03636363636363636,500,Metadata/Items/Currency/CurrencyJewelQualityMana
+Refined Neural Catalyst,Chaos Orb,0.18208955223880596,0.14285714285714285,0.25,335,0.006889577587213824,500,Metadata/Items/Currency/CurrencyJewelQualityMana
+Refined Neural Catalyst,Exalted Orb,2.589171974522293,2.0,5.0,314,0.007487594116670086,500,Metadata/Items/Currency/CurrencyJewelQualityMana
+Refined Reaver Catalyst,Divine Orb,0.11764705882352941,0.1,0.14285714285714285,85,0.11764705882352941,,Metadata/Items/Currency/CurrencyJewelQualityAttack
+Refined Reaver Catalyst,Chaos Orb,2.915942028985507,2.0,4.0,345,0.11032817974183563,,Metadata/Items/Currency/CurrencyJewelQualityAttack
+Refined Reaver Catalyst,Exalted Orb,22.98181818181818,20.0,27.0,110,0.06646083315509092,,Metadata/Items/Currency/CurrencyJewelQualityAttack
+Refined Sibilant Catalyst,Divine Orb,0.08860759493670886,0.07692307692307693,0.1111111111111111,79,0.08860759493670886,,Metadata/Items/Currency/CurrencyJewelQualityCaster
+Refined Sibilant Catalyst,Chaos Orb,1.8262295081967213,1.0,5.0,305,0.06909759365150032,,Metadata/Items/Currency/CurrencyJewelQualityCaster
+Refined Sibilant Catalyst,Exalted Orb,21.19672131147541,17.0,33.0,122,0.06129853379622706,,Metadata/Items/Currency/CurrencyJewelQualityCaster
+Refined Skittering Catalyst,Divine Orb,0.14285714285714285,0.14285714285714285,0.14285714285714285,21,0.14285714285714285,,Metadata/Items/Currency/CurrencyJewelQualitySpeed
+Refined Skittering Catalyst,Chaos Orb,1.2105263157894737,0.2,2.5,19,0.045801721578500876,,Metadata/Items/Currency/CurrencyJewelQualitySpeed
+Refined Skittering Catalyst,Exalted Orb,3.0789473684210527,2.0,3.5,114,0.008903969465210904,,Metadata/Items/Currency/CurrencyJewelQualitySpeed
+Refined Tul's Catalyst,Divine Orb,0.10303030303030303,0.06666666666666667,0.125,165,0.10303030303030303,,Metadata/Items/Currency/CurrencyJewelQualityCold
+Refined Tul's Catalyst,Chaos Orb,2.371559633027523,1.0,4.0,436,0.08973081592852296,,Metadata/Items/Currency/CurrencyJewelQualityCold
+Refined Tul's Catalyst,Exalted Orb,34.27319587628866,29.0,47.0,194,0.09911422737770365,,Metadata/Items/Currency/CurrencyJewelQualityCold
+Refined Uul-Netol's Catalyst,Divine Orb,0.047619047619047616,0.047619047619047616,0.047619047619047616,21,0.047619047619047616,,Metadata/Items/Currency/CurrencyJewelQualityPhysical
+Refined Uul-Netol's Catalyst,Chaos Orb,0.3358208955223881,0.2,0.5,134,0.01270618817314025,,Metadata/Items/Currency/CurrencyJewelQualityPhysical
+Refined Uul-Netol's Catalyst,Exalted Orb,2.6029411764705883,0.5,7.0,136,0.007527413099925658,,Metadata/Items/Currency/CurrencyJewelQualityPhysical
+Refined Xoph's Catalyst,Divine Orb,0.13333333333333333,0.1,0.15384615384615385,165,0.13333333333333333,,Metadata/Items/Currency/CurrencyJewelQualityFire
+Refined Xoph's Catalyst,Chaos Orb,2.884297520661157,2.0,4.0,484,0.10913087164464222,,Metadata/Items/Currency/CurrencyJewelQualityFire
+Refined Xoph's Catalyst,Exalted Orb,29.580645161290324,27.0,38.0,155,0.08554389853452968,,Metadata/Items/Currency/CurrencyJewelQualityFire
+Serle's Triumph,Divine Orb,0.8,0.5,1.0,15,0.8,,Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix
+Serle's Triumph,Chaos Orb,9.235294117647058,4.0,12.0,102,0.3494284794595092,,Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix
+Serle's Triumph,Exalted Orb,121.44444444444444,89.0,200.0,18,0.35120367309408324,,Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix
+Sibilant Catalyst,Divine Orb,0.10979476055397965,0.09090909090909091,0.125,5993,0.10979476055397965,,Metadata/Items/Currency/CurrencyJewelleryQualityCaster
+Sibilant Catalyst,Chaos Orb,2.6856911008926154,2.0,3.0,7394,0.10161635847521219,,Metadata/Items/Currency/CurrencyJewelleryQualityCaster
+Sibilant Catalyst,Exalted Orb,29.732018561484917,27.0,35.0,1724,0.08598165338120281,,Metadata/Items/Currency/CurrencyJewelleryQualityCaster
+Skittering Catalyst,Divine Orb,0.03263403263403263,0.027777777777777776,0.038461538461538464,1287,0.03263403263403263,,Metadata/Items/Currency/CurrencyJewelleryQualitySpeed
+Skittering Catalyst,Chaos Orb,0.6153516295025729,0.3333333333333333,1.0,2332,0.023282570266944337,,Metadata/Items/Currency/CurrencyJewelleryQualitySpeed
+Skittering Catalyst,Exalted Orb,5.453679653679654,2.0,10.0,1155,0.01577142812100353,,Metadata/Items/Currency/CurrencyJewelleryQualitySpeed
+Tul's Catalyst,Divine Orb,0.052307038060812244,0.043478260869565216,0.0625,4703,0.052307038060812244,,Metadata/Items/Currency/CurrencyJewelleryQualityCold
+Tul's Catalyst,Chaos Orb,1.2531727651690598,1.0,2.0,10795,0.04741530137046233,,Metadata/Items/Currency/CurrencyJewelleryQualityCold
+Tul's Catalyst,Exalted Orb,15.036627723397537,11.5,20.0,3167,0.043484236035361244,,Metadata/Items/Currency/CurrencyJewelleryQualityCold
+Uul-Netol's Catalyst,Divine Orb,0.01616111387369468,0.01282051282051282,0.016666666666666666,4022,0.01616111387369468,,Metadata/Items/Currency/CurrencyJewelleryQualityPhysical
+Uul-Netol's Catalyst,Chaos Orb,0.36976664378860674,0.25,1.0,5828,0.013990566456027264,,Metadata/Items/Currency/CurrencyJewelleryQualityPhysical
+Uul-Netol's Catalyst,Exalted Orb,5.3722766024628985,4.0,7.0,3167,0.015536019653212578,,Metadata/Items/Currency/CurrencyJewelleryQualityPhysical
+Vaal Orb,Divine Orb,0.016258027811511908,0.013333333333333334,0.019230769230769232,91401,0.016258027811511908,160,Metadata/Items/Currency/CurrencyCorrupt
+Vaal Orb,Chaos Orb,0.36560159929522584,0.3333333333333333,1.0,118052,0.013832976979648562,160,Metadata/Items/Currency/CurrencyCorrupt
+Vaal Orb,Exalted Orb,6.346917127071823,3.0,8.0,22625,0.018354570421465995,160,Metadata/Items/Currency/CurrencyCorrupt
+Xoph's Catalyst,Divine Orb,0.0722389774522476,0.058823529411764705,0.08333333333333333,6963,0.0722389774522476,260,Metadata/Items/Currency/CurrencyJewelleryQualityFire
+Xoph's Catalyst,Chaos Orb,1.9696807561976102,1.0,3.0,11214,0.07452524444712984,260,Metadata/Items/Currency/CurrencyJewelleryQualityFire
+Xoph's Catalyst,Exalted Orb,21.99629255139872,17.0,28.0,2967,0.06361080388520521,260,Metadata/Items/Currency/CurrencyJewelleryQualityFire

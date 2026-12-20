@@ -49,7 +49,7 @@ for _,p in ipairs(arg) do
      if pools.Life<=0 then break end
      n=n+1
     end
-    print("PRESSURE\t"..json.encode({build=label,scenario=s[1],state=state[1],enemy=s[3],crit=s[5],overwhelm=s[6],interval=s[4],post_mitigation=actual,regen=regen,mana_regen=mr,start={life,state[4] and mana or 0,state[3] and er or 0,state[2] and ward or 0},survived=n,pools=history,native_unavoided_fraction=f(o.NumberOfDamagingHits),stun_threshold=f(o.StunThreshold),crit_extra_reduction=f(o.CritExtraDamageReduction)}))
+    print("PRESSURE\t"..json.encode({build=label,scenario=s[1],state=state[1],enemy=s[3],crit=s[5],overwhelm=s[6],interval=s[4],post_mitigation=actual,regen=regen,mana_regen=mr,start={life,state[4] and mana or 0,state[3] and er or 0,state[2] and ward or 0},survived=n,pools=history,native_fractional_damaging_hit_count=f(o.NumberOfDamagingHits),stun_threshold=f(o.StunThreshold),crit_extra_reduction=f(o.CritExtraDamageReduction)}))
    end
   end
  end

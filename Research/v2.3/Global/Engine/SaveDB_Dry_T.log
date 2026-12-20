@@ -1,0 +1,23 @@
+Loading main script...
+Unicode support detected
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+CHECK	{"ES":0,"active":1402894.90224,"asc":8,"ehp":16738.236201461,"id":"T006","invalid":[],"life":2668,"mana":674,"points":123,"pools":{"drained":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"noES":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"noMana":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"reference":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991}},"regen":100.4,"runeAuditCount":14,"saveBytes":40175,"skill":"RadiancePlayer","tabulaSlots":6,"unreservedSpirit":11}
+CHECK	{"ES":0,"active":1385023.6296,"asc":8,"ehp":16738.236201461,"id":"T007","invalid":[],"life":2668,"mana":674,"points":123,"pools":{"drained":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"noES":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"noMana":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"reference":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991}},"regen":112.4,"runeAuditCount":14,"saveBytes":40175,"skill":"RadiancePlayer","tabulaSlots":6,"unreservedSpirit":11}
+CHECK	{"ES":0,"active":962298.0549,"asc":8,"ehp":16738.236201461,"id":"T018","invalid":[],"life":2668,"mana":674,"points":123,"pools":{"drained":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"noES":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"noMana":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991},"reference":{"Chaos":10669,"Cold":20565,"Fire":20565,"Lightning":20565,"Physical":2991}},"regen":112.4,"runeAuditCount":14,"saveBytes":40196,"skill":"RadiancePlayer","tabulaSlots":6,"unreservedSpirit":11}

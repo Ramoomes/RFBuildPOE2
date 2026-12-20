@@ -1,0 +1,1402 @@
+[
+ {
+  "source": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueAccessories",
+  "observedUTC": "2026-12-20T16:49:45Z",
+  "rawSHA256": "945fe66037d3836fed676cc2af13e0c2b30f4502059d556cd412b545fa6a4a19",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 296.8,
+    "chaos": 22.31
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "allLines": 98,
+  "lines": [
+   {
+    "id": 291,
+    "itemId": "Blackflame Amethyst Ring",
+    "detailsId": "blackflame-amethyst-ring",
+    "name": "Blackflame",
+    "baseType": "Amethyst Ring",
+    "levelRequired": 20,
+    "category": "Ring",
+    "primaryValue": 0.3138,
+    "listingCount": 2623,
+    "corrupted": false,
+    "implicitModifiers": [
+     {
+      "text": "+(7-13)% to [Resistances|Chaos Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_chaos_damage_resistance_%"
+      ]
+     }
+    ],
+    "explicitModifiers": [
+     {
+      "text": "(15-30)% increased Mana Regeneration Rate",
+      "optional": false,
+      "statIds": [
+       "mana_regeneration_rate_+%"
+      ]
+     },
+     {
+      "text": "[Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]",
+      "optional": false,
+      "statIds": [
+       "base_ignite_deals_chaos_instead"
+      ]
+     },
+     {
+      "text": "(80-100)% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+      "optional": false,
+      "statIds": [
+       "base_ignite_effect_+%"
+      ]
+     },
+     {
+      "text": "(60-75)% reduced Ignite Duration on Enemies",
+      "optional": false,
+      "statIds": [
+       "ignite_duration_+%"
+      ]
+     },
+     {
+      "text": "[Withered] you inflict also increases [Fire] [Hit] Damage Taken",
+      "optional": false,
+      "statIds": [
+       "wither_inflicted_also_does_fire_hits"
+      ]
+     },
+     {
+      "text": "[Withered] does not expire on Enemies [Ignite|Ignited] by you",
+      "optional": false,
+      "statIds": [
+       "enemies_you_ignite_wither_does_not_expire"
+      ]
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 20",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 348,
+    "itemId": "Fireflower Solar Amulet",
+    "detailsId": "fireflower-solar-amulet",
+    "name": "Fireflower",
+    "baseType": "Solar Amulet",
+    "levelRequired": 52,
+    "category": "Amulet",
+    "primaryValue": 0.2242,
+    "listingCount": 1061,
+    "corrupted": false,
+    "implicitModifiers": [
+     {
+      "text": "+(10-15) to [Spirit|Spirit]",
+      "optional": false,
+      "statIds": [
+       "base_spirit_from_equipment"
+      ]
+     }
+    ],
+    "explicitModifiers": [
+     {
+      "text": "(10-15)% increased [ItemRarity|Rarity of Items] found",
+      "optional": false,
+      "statIds": [
+       "base_item_found_rarity_+%"
+      ]
+     },
+     {
+      "text": "+(1-3) to Level of all [Fire] Skills",
+      "optional": false,
+      "statIds": [
+       "fire_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "(30-40)% increased Mana Regeneration Rate",
+      "optional": false,
+      "statIds": [
+       "mana_regeneration_rate_+%"
+      ]
+     },
+     {
+      "text": "Take 100 [Fire] Damage when you [Ignite] an Enemy",
+      "optional": false,
+      "statIds": [
+       "fire_damage_taken_when_enemy_ignited"
+      ]
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 52",
+      "optional": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "source": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueArmours",
+  "observedUTC": "2026-12-20T16:49:49Z",
+  "rawSHA256": "55496f8745664665e719dff51c4f064755b778f13afccc855eff47d9ecccd89f",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 295.7,
+    "chaos": 22.24
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "allLines": 447,
+  "lines": [
+   {
+    "id": 572,
+    "itemId": "Tabula Rasa Runeforged Garment",
+    "detailsId": "tabula-rasa-runeforged-garment",
+    "name": "Tabula Rasa",
+    "baseType": "Runeforged Garment",
+    "levelRequired": 0,
+    "category": "Body Armour",
+    "primaryValue": 12.0,
+    "listingCount": 3,
+    "corrupted": false,
+    "propertyModifiers": [
+     {
+      "text": "[Ward|Runic Ward]: 100",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 670,
+    "itemId": "Chernobog's Pillar Runemastered Blacksteel Tower Shield",
+    "detailsId": "chernobogs-pillar-runemastered-blacksteel-tower-shield",
+    "name": "Chernobog's Pillar",
+    "baseType": "Runemastered Blacksteel Tower Shield",
+    "levelRequired": 65,
+    "category": "[TowerShield|Tower Shield]",
+    "primaryValue": 2.68,
+    "listingCount": 25,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(100-149)% increased [Armour|Armour]",
+      "optional": false,
+      "statIds": [
+       "local_physical_damage_reduction_rating_+%"
+      ]
+     },
+     {
+      "text": "[Gain] 1% of damage as [Fire] damage per 1% [ChanceToBlock|Chance to Block]",
+      "optional": false,
+      "statIds": [
+       "non_skill_all_damage_%_to_gain_as_fire_+_per_1%_attack_block_chance"
+      ]
+     },
+     {
+      "text": "+(30-40)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(23-29)% to [Resistances|Chaos Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_chaos_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(151-199) to [StunThreshold|Stun Threshold]",
+      "optional": false,
+      "statIds": [
+       "stun_threshold_+"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Block] chance: (26-31)%",
+      "optional": false
+     },
+     {
+      "text": "[Armour]: (204-261)",
+      "optional": false
+     },
+     {
+      "text": "[Ward|Runic Ward]: (88-113)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 65",
+      "optional": false
+     },
+     {
+      "text": "[Strength|Str]: 91",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 680,
+    "itemId": "Sunsplinter Runemastered Array Buckler",
+    "detailsId": "sunsplinter-runemastered-array-buckler",
+    "name": "Sunsplinter",
+    "baseType": "Runemastered Array Buckler",
+    "levelRequired": 60,
+    "category": "[Buckler]",
+    "primaryValue": 2.0,
+    "listingCount": 8,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(102-269)% increased [Evasion|Evasion] Rating",
+      "optional": false,
+      "statIds": [
+       "local_evasion_rating_+%"
+      ]
+     },
+     {
+      "text": "+(1-2) to Level of all [Fire] Skills",
+      "optional": false,
+      "statIds": [
+       "fire_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "+(1-2) to Level of all [Cold] Skills",
+      "optional": false,
+      "statIds": [
+       "cold_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "+(1-2) to Level of all [Lightning] Skills",
+      "optional": false,
+      "statIds": [
+       "lightning_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "+(1-3)% to [MaximumResistances|Maximum Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_maximum_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(1-3)% to [MaximumResistances|Maximum Cold Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_maximum_cold_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(1-3)% to [MaximumResistances|Maximum Lightning Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_maximum_lightning_damage_resistance_%"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Block] chance: 20%",
+      "optional": false
+     },
+     {
+      "text": "[Evasion|Evasion Rating]: (208-380)",
+      "optional": false
+     },
+     {
+      "text": "[Ward|Runic Ward]: 33",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 60",
+      "optional": false
+     },
+     {
+      "text": "[Dexterity|Dex]: (51-85)",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 34",
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": 632,
+    "itemId": "Cloak of Flame Runemastered Silk Robe",
+    "detailsId": "cloak-of-flame-runemastered-silk-robe",
+    "name": "Cloak of Flame",
+    "baseType": "Runemastered Silk Robe",
+    "levelRequired": 38,
+    "category": "Body Armour",
+    "primaryValue": 0.9698,
+    "listingCount": 8,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "+(30-46) to maximum [EnergyShield|Energy Shield]",
+      "optional": false,
+      "statIds": [
+       "local_energy_shield"
+      ]
+     },
+     {
+      "text": "+(31-50)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "(30-48)% reduced [Ignite|Ignite] Duration on you",
+      "optional": false,
+      "statIds": [
+       "base_self_ignite_duration_-%"
+      ]
+     },
+     {
+      "text": "50% of [Physical|Physical] Damage taken as [Fire|Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "physical_hit_and_dot_damage_%_taken_as_fire"
+      ]
+     },
+     {
+      "text": "25 to 35 [Fire|Fire] [Thorns|Thorns] damage",
+      "optional": false,
+      "statIds": [
+       "thorns_minimum_base_fire_damage",
+       "thorns_maximum_base_fire_damage"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[EnergyShield|Energy Shield]: (57-73)",
+      "optional": false
+     },
+     {
+      "text": "[Ward|Runic Ward]: 110",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (38-50)",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 61",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 710,
+    "itemId": "Candlemaker Runemastered Sombre Gloves",
+    "detailsId": "candlemaker-runemastered-sombre-gloves",
+    "name": "Candlemaker",
+    "baseType": "Runemastered Sombre Gloves",
+    "levelRequired": 39,
+    "category": "Gloves",
+    "primaryValue": 0.9349,
+    "listingCount": 29,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(50-78)% increased [EnergyShield|Energy Shield]",
+      "optional": false,
+      "statIds": [
+       "local_energy_shield_+%"
+      ]
+     },
+     {
+      "text": "(30-50)% increased [Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "fire_damage_+%"
+      ]
+     },
+     {
+      "text": "(10-20)% reduced [Cold] Damage",
+      "optional": false,
+      "statIds": [
+       "cold_damage_+%"
+      ]
+     },
+     {
+      "text": "+(20-40)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "-(20-10)% to [Resistances|Cold Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_cold_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "[Flammability] [BuffMagnitude|Magnitude] is doubled",
+      "optional": false,
+      "statIds": [
+       "chance_to_ignite_is_doubled"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[EnergyShield|Energy Shield]: (36-43)",
+      "optional": false
+     },
+     {
+      "text": "[Ward|Runic Ward]: 18",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (39-50)",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 49",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (9-20) Candlemaker's Incinerate",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 810,
+    "itemId": "Radiant Grief Runemastered Lace Hood",
+    "detailsId": "radiant-grief-runemastered-lace-hood",
+    "name": "Radiant Grief",
+    "baseType": "Runemastered Lace Hood",
+    "levelRequired": 38,
+    "category": "Helmet",
+    "primaryValue": 0.58,
+    "listingCount": 81,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(80-100)% increased [Evasion|Evasion] Rating",
+      "optional": false,
+      "statIds": [
+       "local_evasion_rating_+%"
+      ]
+     },
+     {
+      "text": "+(30-50) to maximum Life",
+      "optional": false,
+      "statIds": [
+       "base_maximum_life"
+      ]
+     },
+     {
+      "text": "+(25-35)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "30% increased [LightRadius|Light Radius]",
+      "optional": false,
+      "statIds": [
+       "light_radius_+%"
+      ]
+     },
+     {
+      "text": "Increases and Reductions to [LightRadius|Light Radius] also\napply to [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+      "optional": false,
+      "statIds": [
+       "additive_modifiers_to_light_radius_also_apply_to_ignite_magnitude"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Evasion|Evasion Rating]: (162-196)",
+      "optional": false
+     },
+     {
+      "text": "[Ward|Runic Ward]: 72",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (38-50)",
+      "optional": false
+     },
+     {
+      "text": "[Dexterity|Dex]: 54",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (7-20) Radiance",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 139,
+    "itemId": "Tabula Rasa Garment",
+    "detailsId": "tabula-rasa-garment",
+    "name": "Tabula Rasa",
+    "baseType": "Garment",
+    "levelRequired": 0,
+    "category": "Body Armour",
+    "primaryValue": 0.4001,
+    "listingCount": 212,
+    "corrupted": false
+   },
+   {
+    "id": 86,
+    "itemId": "Chernobog's Pillar Blacksteel Tower Shield",
+    "detailsId": "chernobogs-pillar-blacksteel-tower-shield",
+    "name": "Chernobog's Pillar",
+    "baseType": "Blacksteel Tower Shield",
+    "levelRequired": 65,
+    "category": "[TowerShield|Tower Shield]",
+    "primaryValue": 0.2248,
+    "listingCount": 5144,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(100-149)% increased [Armour|Armour]",
+      "optional": false,
+      "statIds": [
+       "local_physical_damage_reduction_rating_+%"
+      ]
+     },
+     {
+      "text": "[Gain] 1% of damage as [Fire] damage per 1% [ChanceToBlock|Chance to Block]",
+      "optional": false,
+      "statIds": [
+       "non_skill_all_damage_%_to_gain_as_fire_+_per_1%_attack_block_chance"
+      ]
+     },
+     {
+      "text": "+(30-40)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(23-29)% to [Resistances|Chaos Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_chaos_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(150-200) to [StunThreshold|Stun Threshold]",
+      "optional": false,
+      "statIds": [
+       "stun_threshold_+"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Block] chance: (26-29)%",
+      "optional": false
+     },
+     {
+      "text": "[Armour]: (384-493)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 61",
+      "optional": false
+     },
+     {
+      "text": "[Strength|Str]: 86",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 237,
+    "itemId": "Candlemaker Sombre Gloves",
+    "detailsId": "candlemaker-sombre-gloves",
+    "name": "Candlemaker",
+    "baseType": "Sombre Gloves",
+    "levelRequired": 12,
+    "category": "Gloves",
+    "primaryValue": 0.2248,
+    "listingCount": 3558,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(50-80)% increased [EnergyShield|Energy Shield]",
+      "optional": false,
+      "statIds": [
+       "local_energy_shield_+%"
+      ]
+     },
+     {
+      "text": "(30-50)% increased [Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "fire_damage_+%"
+      ]
+     },
+     {
+      "text": "(10-20)% reduced [Cold] Damage",
+      "optional": false,
+      "statIds": [
+       "cold_damage_+%"
+      ]
+     },
+     {
+      "text": "+(20-40)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "-(20-10)% to [Resistances|Cold Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_cold_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "[Flammability] [BuffMagnitude|Magnitude] is doubled",
+      "optional": false,
+      "statIds": [
+       "chance_to_ignite_is_doubled"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[EnergyShield|Energy Shield]: (22-30)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (12-30)",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 17",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (4-19) Candlemaker's Incinerate",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 82,
+    "itemId": "Sunsplinter Array Buckler",
+    "detailsId": "sunsplinter-array-buckler",
+    "name": "Sunsplinter",
+    "baseType": "Array Buckler",
+    "levelRequired": 55,
+    "category": "[Buckler]",
+    "primaryValue": 0.1798,
+    "listingCount": 2173,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(100-298)% increased [Evasion|Evasion] Rating",
+      "optional": false,
+      "statIds": [
+       "local_evasion_rating_+%"
+      ]
+     },
+     {
+      "text": "+(1-2) to Level of all [Fire] Skills",
+      "optional": false,
+      "statIds": [
+       "fire_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "+(1-2) to Level of all [Cold] Skills",
+      "optional": false,
+      "statIds": [
+       "cold_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "+(1-2) to Level of all [Lightning] Skills",
+      "optional": false,
+      "statIds": [
+       "lightning_skill_gem_level_+"
+      ]
+     },
+     {
+      "text": "+(1-3)% to [MaximumResistances|Maximum Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_maximum_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(1-3)% to [MaximumResistances|Maximum Cold Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_maximum_cold_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "+(1-3)% to [MaximumResistances|Maximum Lightning Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_maximum_lightning_damage_resistance_%"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Block] chance: 20%",
+      "optional": false
+     },
+     {
+      "text": "[Evasion|Evasion Rating]: (270-537)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 59",
+      "optional": false
+     },
+     {
+      "text": "[Dexterity|Dex]: 83",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 478,
+    "itemId": "Edyrn's Tusks Runemastered Iron Cuirass",
+    "detailsId": "edyrns-tusks-runemastered-iron-cuirass",
+    "name": "Edyrn's Tusks",
+    "baseType": "Runemastered Iron Cuirass",
+    "levelRequired": 38,
+    "category": "Body Armour",
+    "primaryValue": 0.1798,
+    "listingCount": 84,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(122-160)% increased [Armour|Armour]",
+      "optional": false,
+      "statIds": [
+       "local_physical_damage_reduction_rating_+%"
+      ]
+     },
+     {
+      "text": "Cannot be [HeavyStun|Heavy Stunned] while [Sprint|Sprinting]",
+      "optional": false,
+      "statIds": [
+       "cannot_be_heavy_stunned_while_sprinting"
+      ]
+     },
+     {
+      "text": "[PlayerPossessed|Possessed] by [SpiritOfTheBoarPossessedPlayer|Spirit Of The Boar]",
+      "optional": false,
+      "statIds": [
+       "has_spirit_of_the_boar_player"
+      ]
+     },
+     {
+      "text": "(15-20) to (25-30) [Physical|Physical] [Thorns|Thorns] damage",
+      "optional": false,
+      "statIds": [
+       "thorns_minimum_base_physical_damage",
+       "thorns_maximum_base_physical_damage"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Armour]: (577-770)",
+      "optional": false
+     },
+     {
+      "text": "[Ward|Runic Ward]: 55",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (38-50)",
+      "optional": false
+     },
+     {
+      "text": "[Strength|Str]: 61",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 231,
+    "itemId": "Cloak of Flame Silk Robe",
+    "detailsId": "cloak-of-flame-silk-robe",
+    "name": "Cloak of Flame",
+    "baseType": "Silk Robe",
+    "levelRequired": 22,
+    "category": "Body Armour",
+    "primaryValue": 0.08992,
+    "listingCount": 1520,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "+(30-50) to maximum [EnergyShield|Energy Shield]",
+      "optional": false,
+      "statIds": [
+       "local_energy_shield"
+      ]
+     },
+     {
+      "text": "+(30-49)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "(30-50)% reduced [Ignite|Ignite] Duration on you",
+      "optional": false,
+      "statIds": [
+       "base_self_ignite_duration_-%"
+      ]
+     },
+     {
+      "text": "50% of [Physical|Physical] Damage taken as [Fire|Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "physical_hit_and_dot_damage_%_taken_as_fire"
+      ]
+     },
+     {
+      "text": "25 to 35 [Fire|Fire] [Thorns|Thorns] damage",
+      "optional": false,
+      "statIds": [
+       "thorns_minimum_base_fire_damage",
+       "thorns_maximum_base_fire_damage"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[EnergyShield|Energy Shield]: (94-118)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (22-30)",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 37",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 173,
+    "itemId": "Radiant Grief Lace Hood",
+    "detailsId": "radiant-grief-lace-hood",
+    "name": "Radiant Grief",
+    "baseType": "Lace Hood",
+    "levelRequired": 16,
+    "category": "Helmet",
+    "primaryValue": 0.04496,
+    "listingCount": 10000,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(80-100)% increased [Evasion|Evasion] Rating",
+      "optional": false,
+      "statIds": [
+       "local_evasion_rating_+%"
+      ]
+     },
+     {
+      "text": "+(30-50) to maximum Life",
+      "optional": false,
+      "statIds": [
+       "base_maximum_life"
+      ]
+     },
+     {
+      "text": "+(25-35)% to [Resistances|Fire Resistance]",
+      "optional": false,
+      "statIds": [
+       "base_fire_damage_resistance_%"
+      ]
+     },
+     {
+      "text": "30% increased [LightRadius|Light Radius]",
+      "optional": false,
+      "statIds": [
+       "light_radius_+%"
+      ]
+     },
+     {
+      "text": "Increases and Reductions to [LightRadius|Light Radius] also\napply to [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+      "optional": false,
+      "statIds": [
+       "additive_modifiers_to_light_radius_also_apply_to_ignite_magnitude"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Evasion|Evasion Rating]: (151-175)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (16-30)",
+      "optional": false
+     },
+     {
+      "text": "[Dexterity|Dex]: 25",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (6-19) Radiance",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 165,
+    "itemId": "Edyrn's Tusks Iron Cuirass",
+    "detailsId": "edyrns-tusks-iron-cuirass",
+    "name": "Edyrn's Tusks",
+    "baseType": "Iron Cuirass",
+    "levelRequired": 11,
+    "category": "Body Armour",
+    "primaryValue": 0.00338,
+    "listingCount": 10000,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(120-159)% increased [Armour|Armour]",
+      "optional": false,
+      "statIds": [
+       "local_physical_damage_reduction_rating_+%"
+      ]
+     },
+     {
+      "text": "Cannot be [HeavyStun|Heavy Stunned] while [Sprint|Sprinting]",
+      "optional": false,
+      "statIds": [
+       "cannot_be_heavy_stunned_while_sprinting"
+      ]
+     },
+     {
+      "text": "[PlayerPossessed|Possessed] by [SpiritOfTheBoarPossessedPlayer|Spirit Of The Boar]",
+      "optional": false,
+      "statIds": [
+       "has_spirit_of_the_boar_player"
+      ]
+     },
+     {
+      "text": "(15-20) to (25-30) [Physical|Physical] [Thorns|Thorns] damage",
+      "optional": false,
+      "statIds": [
+       "thorns_minimum_base_physical_damage",
+       "thorns_maximum_base_physical_damage"
+      ]
+     }
+    ],
+    "propertyModifiers": [
+     {
+      "text": "[Armour]: (253-298)",
+      "optional": false
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: (11-30)",
+      "optional": false
+     },
+     {
+      "text": "[Strength|Str]: 21",
+      "optional": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "source": "https://poe.ninja/poe2/api/economy/stash/current/item/overview?league=Conquerors%20of%20Wraeclast&type=UniqueWeapons",
+  "observedUTC": "2026-12-20T16:51:20Z",
+  "rawSHA256": "b187712ce7e2897c55696cc217d446d76184c9391454fe58602e63cde413d5e4",
+  "core": {
+   "items": [
+    {
+     "id": "divine",
+     "name": "Divine Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
+     "category": "Currency",
+     "detailsId": "divine-orb"
+    },
+    {
+     "id": "exalted",
+     "name": "Exalted Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
+     "category": "Currency",
+     "detailsId": "exalted-orb"
+    },
+    {
+     "id": "chaos",
+     "name": "Chaos Orb",
+     "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
+     "category": "Currency",
+     "detailsId": "chaos-orb"
+    }
+   ],
+   "rates": {
+    "exalted": 302.6,
+    "chaos": 22.5
+   },
+   "primary": "divine",
+   "secondary": "chaos"
+  },
+  "allLines": 179,
+  "lines": [
+   {
+    "id": 729,
+    "itemId": "Runeseeker's Call Runemastered Runic Fork",
+    "detailsId": "runeseekers-call-runemastered-runic-fork",
+    "name": "Runeseeker's Call",
+    "baseType": "Runemastered Runic Fork",
+    "levelRequired": 84,
+    "category": "[Wand]",
+    "primaryValue": 255.5,
+    "listingCount": 12,
+    "corrupted": false,
+    "implicitModifiers": [
+     {
+      "text": "+300 to maximum [Ward|Runic Ward]",
+      "optional": true,
+      "statIds": [
+       "base_maximum_ward"
+      ]
+     },
+     {
+      "text": "(30-50)% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]",
+      "optional": true,
+      "statIds": [
+       "spell_skills_fire_2_additional_projectiles_final_chance_%"
+      ]
+     },
+     {
+      "text": "(33-50)% increased Mana Regeneration Rate",
+      "optional": true,
+      "statIds": [
+       "mana_regeneration_rate_+%"
+      ]
+     }
+    ],
+    "explicitModifiers": [
+     {
+      "text": "Only [Rune|Runes] can be Socketed in this item",
+      "optional": false,
+      "statIds": [
+       "local_can_only_socket_runes"
+      ]
+     },
+     {
+      "text": "100% increased effect of Socketed [Rune|Runes]",
+      "optional": false,
+      "statIds": [
+       "local_rune_effect_+%"
+      ]
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 65",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 114",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (19-20) The Stars Answer",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 730,
+    "itemId": "Runeseeker's Call Runic Fork",
+    "detailsId": "runeseekers-call-runic-fork",
+    "name": "Runeseeker's Call",
+    "baseType": "Runic Fork",
+    "levelRequired": 90,
+    "category": "[Wand]",
+    "primaryValue": 240.0,
+    "listingCount": 24,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "Only [Rune|Runes] can be Socketed in this item",
+      "optional": false,
+      "statIds": [
+       "local_can_only_socket_runes"
+      ]
+     },
+     {
+      "text": "100% increased effect of Socketed [Rune|Runes]",
+      "optional": false,
+      "statIds": [
+       "local_rune_effect_+%"
+      ]
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 65",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 114",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (18-20) The Stars Answer",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 54,
+    "itemId": "The Searing Touch Pyrophyte Staff",
+    "detailsId": "the-searing-touch-pyrophyte-staff",
+    "name": "The Searing Touch",
+    "baseType": "Pyrophyte Staff",
+    "levelRequired": 78,
+    "category": "[Staff]",
+    "primaryValue": 0.4401,
+    "listingCount": 906,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "(51-62)% more [Spell] [Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "staff_mod_fire_spell_damage_+%_final"
+      ]
+     },
+     {
+      "text": "(10-20)% increased Cast Speed",
+      "optional": false,
+      "statIds": [
+       "base_cast_speed_+%"
+      ]
+     },
+     {
+      "text": "100% increased [Flammability] [BuffMagnitude|Magnitude]",
+      "optional": false,
+      "statIds": [
+       "ignite_chance_+%"
+      ]
+     },
+     {
+      "text": "100% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+      "optional": false,
+      "statIds": [
+       "base_ignite_effect_+%"
+      ]
+     },
+     {
+      "text": "[Ignite|Ignites] you inflict [AilmentSpread|spread] to other Enemies that\nstay within 1.5 metres for 0.5 seconds",
+      "optional": false,
+      "statIds": [
+       "ignite_proliferation_radius_15"
+      ]
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 16",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 31",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (5-19) Solar Orb",
+      "optional": false
+     }
+    ]
+   },
+   {
+    "id": 829,
+    "itemId": "Ashcaller Searing Wand",
+    "detailsId": "ashcaller-searing-wand",
+    "name": "Ashcaller",
+    "baseType": "Searing Wand",
+    "levelRequired": 45,
+    "category": "[Wand]",
+    "primaryValue": 0.0889,
+    "listingCount": 1889,
+    "corrupted": false,
+    "explicitModifiers": [
+     {
+      "text": "[Gain] 50% of Damage as Extra [Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "non_skill_base_all_damage_%_to_gain_as_fire"
+      ]
+     },
+     {
+      "text": "(49-59)% more [Spell] [Fire] Damage",
+      "optional": false,
+      "statIds": [
+       "wand_mod_fire_spell_damage_+%_final"
+      ]
+     },
+     {
+      "text": "The next (2-3) [Fire] [Spell|Spells] you cast after gaining a [ElementalInfusion|Fire Infusion] are [AncestralBoost|Ancestrally Boosted]",
+      "optional": false,
+      "statIds": [
+       "next_X_fire_spells_are_ancestrally_boosted_after_gaining_a_fire_infusion"
+      ]
+     },
+     {
+      "text": "[AncestralBoost|Ancestral Boost] has (15-25)% increased effect on your skills per summoned Spirit of Ngamahu",
+      "optional": false,
+      "statIds": [
+       "ancestral_boost_effect_+%_per_summoned_raging_ancestral_spirit"
+      ]
+     },
+     {
+      "text": "+1 to maximum [ElementalInfusion|Fire Infusions]",
+      "optional": false,
+      "statIds": [
+       "maximum_fire_infusion_stacks"
+      ]
+     }
+    ],
+    "requirementModifiers": [
+     {
+      "text": "Level: 45",
+      "optional": false
+     },
+     {
+      "text": "[Intelligence|Int]: 80",
+      "optional": false
+     }
+    ],
+    "grantedSkillModifiers": [
+     {
+      "text": "Level (12-19) Burning Effigy",
+      "optional": false
+     },
+     {
+      "text": "Level (12-19) Spirits of Ngamahu",
+      "optional": false
+     }
+    ]
+   }
+  ]
+ }
+]

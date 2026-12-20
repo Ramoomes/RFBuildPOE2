@@ -1,0 +1,24 @@
+Loading main script...
+Unicode support detected
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+REOPEN_JSON	{"ehp":48847.48979108,"index":162,"skill":"Radiance","spirit":41,"title":"100 | v2.2 • Wide • 90×3 без покупки для E0027","tooltip":142616.44613939}
+REOPEN_JSON	{"ehp":43160.158720897,"index":170,"skill":"Radiance","spirit":41,"title":"100 | v2.2 • Wide • +20 Fire travel и Ancient Aegis","tooltip":156000.03699024}
+REOPEN_JSON	{"ehp":25310.623411507,"index":187,"skill":"Radiance","spirit":11,"title":"100 | v2.3 • Flameblast для босса","tooltip":769859.321088}
+REOPEN_RESULT	174	13	187

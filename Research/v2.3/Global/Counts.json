@@ -1,0 +1,21 @@
+{
+  "total_measured": 258,
+  "unique_xml_sha": 258,
+  "unique_valid": 252,
+  "fullcap_valid_count": 225,
+  "all_fullcap_pareto": 84,
+  "criteria": [
+    "light_corrected_active",
+    "avg_success_6",
+    "corrected_radius",
+    "phys_dry",
+    "EHP",
+    "regen",
+    "move_mult"
+  ],
+  "new_distinct_files_vs_all_prior_disk": 258,
+  "fresh_finalists": 20,
+  "stable_tag": "v0.27.0",
+  "stable_git": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev_git": "fe64d19f40608af7595d4a737441c7651aa33e2f"
+}

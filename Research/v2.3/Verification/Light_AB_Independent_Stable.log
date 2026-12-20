@@ -1,0 +1,53 @@
+Loading main script...
+Unicode support detected
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":88,"magnitude":8.4825,"pobTooltip":142616.44613939,"radius":2.9,"rawActive":241234.56396,"skill":"RadiancePlayer","slot":"Helmet","variant":"base"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":188,"magnitude":8.4825,"pobTooltip":142616.44613939,"radius":2.9,"rawActive":241234.56396,"skill":"RadiancePlayer","slot":"Helmet","variant":"native +100 Light"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":-12,"magnitude":8.4825,"pobTooltip":142616.44613939,"radius":2.9,"rawActive":241234.56396,"skill":"RadiancePlayer","slot":"Helmet","variant":"native -100 Light"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":88,"magnitude":10.1985,"pobTooltip":171467.58926644,"radius":3.7,"rawActive":290036.038968,"skill":"RadiancePlayer","slot":"Helmet","variant":"base + missing additive mapping"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":88,"magnitude":12.1485,"pobTooltip":204252.97918354,"radius":4.4,"rawActive":345492.260568,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light+100 once, no base mapping"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":88,"magnitude":8.2485,"pobTooltip":138682.19934934,"radius":2.8,"rawActive":234579.817368,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light-100 once, no base mapping"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":88,"magnitude":12.1485,"pobTooltip":204252.97918354,"radius":4.4,"rawActive":345492.260568,"skill":"RadiancePlayer","slot":"Helmet","variant":"same total via two separate additive additions"}
+LIGHT_JSON	{"duration":5.5298507462687,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/D_Flow_90.xml","light":88,"magnitude":11.9145,"pobTooltip":200318.73239349,"radius":4.3,"rawActive":338837.513976,"skill":"RadiancePlayer","slot":"Helmet","variant":"rejected doubling check"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":88,"magnitude":9.048,"pobTooltip":181079.10214888,"radius":2.9,"rawActive":292370.448864,"skill":"RadiancePlayer","slot":"Helmet","variant":"base"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":188,"magnitude":9.048,"pobTooltip":181079.10214888,"radius":2.9,"rawActive":292370.448864,"skill":"RadiancePlayer","slot":"Helmet","variant":"native +100 Light"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":-12,"magnitude":9.048,"pobTooltip":181079.10214888,"radius":2.9,"rawActive":292370.448864,"skill":"RadiancePlayer","slot":"Helmet","variant":"native -100 Light"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":88,"magnitude":10.764,"pobTooltip":215421.69048746,"radius":3.7,"rawActive":347820.016752,"skill":"RadiancePlayer","slot":"Helmet","variant":"base + missing additive mapping"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":88,"magnitude":12.714,"pobTooltip":254447.35905403,"radius":4.4,"rawActive":410830.889352,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light+100 once, no base mapping"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":88,"magnitude":8.814,"pobTooltip":176396.02192089,"radius":2.8,"rawActive":284809.144152,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light-100 once, no base mapping"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":88,"magnitude":12.714,"pobTooltip":254447.35905403,"radius":4.4,"rawActive":410830.889352,"skill":"RadiancePlayer","slot":"Helmet","variant":"same total via two separate additive additions"}
+LIGHT_JSON	{"duration":5.098623853211,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/H_Converted_Physical.xml","light":88,"magnitude":12.48,"pobTooltip":249764.27882604,"radius":4.3,"rawActive":403269.58464,"skill":"RadiancePlayer","slot":"Helmet","variant":"rejected doubling check"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":91,"magnitude":9.516,"pobTooltip":663835.49388,"radius":2.9,"rawActive":663835.49388,"skill":"RadiancePlayer","slot":"Helmet","variant":"base"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":191,"magnitude":9.516,"pobTooltip":663835.49388,"radius":2.9,"rawActive":663835.49388,"skill":"RadiancePlayer","slot":"Helmet","variant":"native +100 Light"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":-9,"magnitude":9.516,"pobTooltip":663835.49388,"radius":2.9,"rawActive":663835.49388,"skill":"RadiancePlayer","slot":"Helmet","variant":"native -100 Light"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":91,"magnitude":11.2905,"pobTooltip":787624.489665,"radius":3.7,"rawActive":787624.489665,"skill":"RadiancePlayer","slot":"Helmet","variant":"base + missing additive mapping"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":91,"magnitude":13.2405,"pobTooltip":923656.353165,"radius":4.4,"rawActive":923656.353165,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light+100 once, no base mapping"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":91,"magnitude":9.3405,"pobTooltip":651592.626165,"radius":2.8,"rawActive":651592.626165,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light-100 once, no base mapping"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":91,"magnitude":13.2405,"pobTooltip":923656.353165,"radius":4.4,"rawActive":923656.353165,"skill":"RadiancePlayer","slot":"Helmet","variant":"same total via two separate additive additions"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y001.xml","light":91,"magnitude":13.065,"pobTooltip":911413.48545,"radius":4.3,"rawActive":911413.48545,"skill":"RadiancePlayer","slot":"Helmet","variant":"rejected doubling check"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":91,"magnitude":9.516,"pobTooltip":862987.464768,"radius":1.7,"rawActive":862987.464768,"skill":"RadiancePlayer","slot":"Helmet","variant":"base"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":191,"magnitude":9.516,"pobTooltip":862987.464768,"radius":1.7,"rawActive":862987.464768,"skill":"RadiancePlayer","slot":"Helmet","variant":"native +100 Light"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":-9,"magnitude":9.516,"pobTooltip":862987.464768,"radius":1.7,"rawActive":862987.464768,"skill":"RadiancePlayer","slot":"Helmet","variant":"native -100 Light"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":91,"magnitude":11.2905,"pobTooltip":1023913.405944,"radius":2.4,"rawActive":1023913.405944,"skill":"RadiancePlayer","slot":"Helmet","variant":"base + missing additive mapping"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":91,"magnitude":13.2405,"pobTooltip":1200755.099544,"radius":2.9,"rawActive":1200755.099544,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light+100 once, no base mapping"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":91,"magnitude":9.3405,"pobTooltip":847071.712344,"radius":1.6,"rawActive":847071.712344,"skill":"RadiancePlayer","slot":"Helmet","variant":"Light-100 once, no base mapping"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":91,"magnitude":13.2405,"pobTooltip":1200755.099544,"radius":2.9,"rawActive":1200755.099544,"skill":"RadiancePlayer","slot":"Helmet","variant":"same total via two separate additive additions"}
+LIGHT_JSON	{"duration":2.6708633093525,"helm":"Radiant Grief, Lace Hood","id":"./previous/Presets/v2.2/Peak/Y005.xml","light":91,"magnitude":13.065,"pobTooltip":1184839.34712,"radius":2.8,"rawActive":1184839.34712,"skill":"RadiancePlayer","slot":"Helmet","variant":"rejected doubling check"}
+LIGHT_CHECKS_PASS

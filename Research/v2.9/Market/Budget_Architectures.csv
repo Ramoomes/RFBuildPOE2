@@ -1,0 +1,10 @@
+target_divine,candidate,transition_gate,note
+1,Market_BudgetEndgame_v29,minimum priced starter before upgrades,best starting point if no safe exact lot substitute Aura/link/yield gear with found equivalents and rerun PoB
+2,Market_MidbudgetEndgame_v29,check full normal armour and socket costs,not historical 2D proof; skip second socket if quote fills the ceiling
+5,Market_H63_Fire2_v29,require genuine affordable +2 Fireflower with actual self-hit result,prioritize usable attr/resists and uncorrupted input if need instill
+10,Market_H63_Fire4_v29,quote exact +4 Fireflower independent of ordinary unique median,if total exceeds ceiling recompare H63_Fire2
+20,Market_H64_Fire4_v29,quote complete slotted gear and confirm PoB without conditional effects,next offensive candidate; revalidate physical max hit before changing
+50,Market_Sun_H87_Fire1_v29,check exact old strong affixes and chart differences,do not force spend or transfer Crown/market median
+100,Market_Deep_Ashcaller_v29,start Deep with replaceable weapon and actual defensive rolls,if exact snapshot HOLD do not call this complete; use licensed reachable subset
+200,Market_Deep_FiveRunes_v29,confirm exact high-socket weapon and all unusual uniques,require item-specific receipts before endgame assumption
+500,Market_Deep_FiveRunes_v29,hold spend if same native choice at 200,do not fill a ceiling without strict Pareto improvement; compare rare wand as separate control

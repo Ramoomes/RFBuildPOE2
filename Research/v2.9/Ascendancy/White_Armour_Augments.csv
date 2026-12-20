@@ -1,0 +1,122 @@
+name,level,effect,local_mod,bonded,scope
+Atmohua's Soul Core of Retreat,50,40% increased Energy Shield from Equipped Focus,False,,body armour
+Atziri's Soul Core of Vitality,50,1% increased Maximum Life for each Corrupted Item Equipped | Corrupting will always result in change,False,,body armour
+Soul Core of Tacati,0,+13% to Chaos Resistance,False,,armour
+Soul Core of Jiquani,0,5% increased maximum Life,False,,body armour
+Soul Core of Citaqualotl,0,+6% to all Elemental Resistances,False,,armour
+Soul Core of Ticaba,0,Hits against you have 50% reduced Critical Damage Bonus,False,,body armour
+Soul Core of Atmohua,0,Convert 40% of Requirements to Strength,True,,armour
+Soul Core of Cholotl,0,Convert 40% of Requirements to Dexterity,True,,armour
+Soul Core of Zantipi,0,Convert 40% of Requirements to Intelligence,True,,armour
+Guatelitzi's Thesis,60,10% of Physical Damage prevented Recouped as Life,False,,body armour
+Citaqualotl's Thesis,60,You Recoup 50% of Damage taken by your Offerings as Life,False,,body armour
+Quipolatl's Thesis,60,+75% of Armour also applies to Chaos Damage while on full Energy Shield,False,,body armour
+Amanamu's Gaze,60,+2 to Armour per 1 Spirit,False,,body armour
+Tecrod's Gaze,60,Regenerate 1.5% of maximum Life per second,False,,body armour
+Ulaman's Gaze,60,Prevent +3% of Damage from Deflected Hits,False,,body armour
+Desert Rune,15,+14% to Fire Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Glacial Rune,15,+14% to Cold Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Storm Rune,15,+14% to Lightning Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Iron Rune,15,"16% increased Armour, Evasion and Energy Shield",True,+20 to maximum Life | +20 to maximum Mana,armour
+Body Rune,15,+60 to maximum Life,False,+20 to maximum Life | +20 to maximum Mana,armour
+Mind Rune,15,+30 to maximum Mana,False,+20 to maximum Life | +20 to maximum Mana,armour
+Rebirth Rune,15,Regenerate 0.4% of maximum Life per second,False,+20 to maximum Life | +20 to maximum Mana,armour
+Inspiration Rune,15,15% increased Mana Regeneration Rate,False,+20 to maximum Life | +20 to maximum Mana,armour
+Stone Rune,15,+80 to Stun and Ailment Threshold,False,+20 to maximum Life | +20 to maximum Mana,armour
+Vision Rune,15,12% increased Life and Mana Recovery from Flasks,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Desert Rune,0,+10% to Fire Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Glacial Rune,0,+10% to Cold Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Storm Rune,0,+10% to Lightning Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Iron Rune,0,"14% increased Armour, Evasion and Energy Shield",True,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Body Rune,0,+30 to maximum Life,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Mind Rune,0,+20 to maximum Mana,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Rebirth Rune,0,Regenerate 0.35% of maximum Life per second,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Inspiration Rune,0,12% increased Mana Regeneration Rate,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Stone Rune,0,+50 to Stun and Ailment Threshold,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Vision Rune,0,8% increased Life and Mana Recovery from Flasks,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Desert Rune,30,+18% to Fire Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Glacial Rune,30,+18% to Cold Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Storm Rune,30,+18% to Lightning Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Iron Rune,30,"18% increased Armour, Evasion and Energy Shield",True,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Body Rune,30,+75 to maximum Life,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Mind Rune,30,+40 to maximum Mana,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Rebirth Rune,30,Regenerate 0.45% of maximum Life per second,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Inspiration Rune,30,18% increased Mana Regeneration Rate,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Stone Rune,30,+110 to Stun and Ailment Threshold,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Vision Rune,30,16% increased Life and Mana Recovery from Flasks,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Desert Rune,50,+22% to Fire Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Glacial Rune,50,+22% to Cold Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Storm Rune,50,+22% to Lightning Resistance,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Iron Rune,50,"20% increased Armour, Evasion and Energy Shield",True,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Body Rune,50,+90 to maximum Life,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Mind Rune,50,+50 to maximum Mana,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Rebirth Rune,50,Regenerate 0.5% of maximum Life per second,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Inspiration Rune,50,21% increased Mana Regeneration Rate,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Stone Rune,50,+140 to Stun and Ailment Threshold,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Vision Rune,50,20% increased Life and Mana Recovery from Flasks,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Robust Rune,0,+6 to Strength,False,+20 to maximum Life | +20 to maximum Mana,armour
+Robust Rune,15,+9 to Strength,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Robust Rune,30,+12 to Strength,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Robust Rune,50,+15 to Strength,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Adept Rune,0,+6 to Dexterity,False,+20 to maximum Life | +20 to maximum Mana,armour
+Adept Rune,15,+9 to Dexterity,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Adept Rune,30,+12 to Dexterity,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Adept Rune,50,+15 to Dexterity,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Resolve Rune,0,+6 to Intelligence,False,+20 to maximum Life | +20 to maximum Mana,armour
+Resolve Rune,15,+9 to Intelligence,False,+20 to maximum Life | +20 to maximum Mana,armour
+Greater Resolve Rune,30,+12 to Intelligence,False,+20 to maximum Life | +20 to maximum Mana,armour
+Perfect Resolve Rune,50,+15 to Intelligence,False,+20 to maximum Life | +20 to maximum Mana,armour
+Lesser Tempered Rune,0,6 to 9 Physical Thorns damage,False,,armour
+Tempered Rune,15,14 to 21 Physical Thorns damage,False,,armour
+Greater Tempered Rune,30,31 to 52 Physical Thorns damage,False,,armour
+Greater Rune of Leadership,0,Minions take 10% of Physical Damage as Lightning Damage,False,Minions have +10% to all Elemental Resistances,armour
+Greater Rune of Tithing,0,1 to 100 Lightning Thorns damage,False,15% increased Thorns damage,armour
+Greater Rune of Alacrity,0,Debuffs on you expire 8% faster,False,15% increased Elemental Ailment Threshold,armour
+Greater Rune of Nobility,0,10% reduced effect of Shock on you,False,10% reduced Shock duration on you,armour
+Craiceann's Rune of Warding,50,50% reduced effect of Curses on you,False,8% increased Curse Magnitudes,body armour
+Craiceann's Rune of Recovery,50,30% increased Energy Shield Recharge Rate,False,Add 50% of maximum Energy Shield to your Stun Threshold | Add 50% of maximum Energy Shield to your Ailment Threshold,body armour
+The Greatwolf's Rune of Willpower,50,15% of Damage is taken from Mana before Life,False,8% of Maximum Life Converted to Energy Shield,body armour
+Masterwork Rune,0,Upgrades a socketed Rune,False,,armour
+Lesser Ward Rune,0,+15 to maximum Runic Ward,True,"15% increased Global Armour, Evasion and Energy Shield",armour
+Ward Rune,15,+20 to maximum Runic Ward,True,"15% increased Global Armour, Evasion and Energy Shield",armour
+Greater Ward Rune,30,+25 to maximum Runic Ward,True,"15% increased Global Armour, Evasion and Energy Shield",armour
+Perfect Ward Rune,50,+30 to maximum Runic Ward,True,"15% increased Global Armour, Evasion and Energy Shield",armour
+Lesser Charging Rune,0,8% increased Runic Ward Regeneration Rate,False,Regenerate 10 Runic Ward per second,armour
+Charging Rune,15,12% increased Runic Ward Regeneration Rate,False,Regenerate 15 Runic Ward per second,armour
+Greater Charging Rune,30,16% increased Runic Ward Regeneration Rate,False,Regenerate 20 Runic Ward per second,armour
+Perfect Charging Rune,50,20% increased Runic Ward Regeneration Rate,False,Regenerate 25 Runic Ward per second,armour
+Warding Rune of Reinforcement,15,20% increased Runic Ward,True,Gain 2% of maximum Life as Extra maximum Runic Ward,armour
+Warding Rune of Protection,15,"Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds",False,8% increased Guard gained,armour
+Warding Rune of Glancing,30,+3 to Deflection Rating per 10 maximum Runic Ward,False,Prevent +1% of Damage from Deflected Hits,body armour
+Warding Rune of Heart,30,Gain 5% of maximum Life as Extra maximum Runic Ward,False,"1% more Runic Ward Regeneration rate per 2% of maximum Runic Ward lost from Hits Recently, up to 100% more",body armour
+Warding Rune of Nourishment,15,15% Life Recovery from Flasks also applies to Runic Ward,False,15% increased Life Recovery from Flasks,armour
+Rune of Foundations,15,+30 to Armour | +30 to Evasion Rating | +10 to maximum Energy Shield,True,+20 to maximum Life | +20 to maximum Mana,body armour
+Rune of the Prism,15,-10% to all Maximum Elemental Resistances | +20% to all Elemental Resistances,False,20% of Damage is taken from Mana before Life,body armour
+Rune of the Blossom,15,+50 to Spirit | -1 to Spirit per 2 Levels,False,5% increased Spirit Reservation Efficiency,body armour
+Serle's Triumph,0,+1 Suffix Modifier allowed,True,,armour
+Astrid's Creativity,0,Can have 1 additional Crafted Modifier,True,,armour
+Medved's Tending,0,Can roll Soul modifiers,True,3% increased maximum Life | 3% increased maximum Mana,body armour
+Aldur's Legacy,0,"When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power",False,,armour
+Legacy of Bramblejack,65,250% of Melee Physical Damage taken reflected to Attacker,False,Regenerate 3% of maximum Life per second while Surrounded,body armour
+Legacy of Blackbraid,65,+50% of Armour also applies to Elemental Damage,False,+15% to all Elemental Resistances,body armour
+Legacy of Edyrn's Tusks,65,120 to 160 Physical Thorns damage,False,35% increased Thorns damage,body armour
+Legacy of Kingsguard,65,Recover 5% of maximum Life for each Endurance Charge consumed,False,+30 to maximum Life,body armour
+Legacy of Bristleboar,65,Every Rage also grants 1 Life Regeneration per second | Gain 5 Rage when Hit by an Enemy,False,+3 to Maximum Rage,body armour
+Legacy of Foxshade,65,10% increased Movement Speed when on Full Life | 100% increased Evasion Rating when on Full Life,False,20% increased Evasion Rating,body armour
+Legacy of Ashrend,65,Cannot be Ignited | -10 Physical Damage taken from Attack Hits,False,+35% to Fire Resistance,body armour
+Legacy of Briskwrap,65,Gain Deflection Rating equal to 30% of Evasion Rating,False,35% increased Flask Mana Recovery rate,body armour
+Legacy of The Unleashed,65,20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half,False,20% increased Armour while Shapeshifted,body armour
+Legacy of The Fallen Formation,65,Allies in your Presence Regenerate Life equal to 2% of your maximum Life per second | Allies in your Presence Regenerate Mana equal to 2% of your maximum Mana per second,False,Banner Skills have 12% increased Aura Magnitudes,body armour
+Emergent Vigour,60,Gain Maximum Energy Shield equal to 50% of total | Strength Requirements of Equipped Armour Items,False,+20 to Strength,body armour
+Emergent Possibility,60,15% of Chaos Damage from Hits taken as Damage of a random Element,False,+13% to Chaos Resistance,body armour
+Emergent Instinct,60,Thorns Damage is Lucky against targets with Fully Broken Armour,False,30% increased Thorns damage,body armour
+Idol of Maxarius,50,+1 Charm Slot,False,Storm Skills have +1 to Limit,body armour
+Rabbit Idol,0,12% increased Rarity of Items found,False,10% increased Quantity of Gold Dropped by Slain Enemies,body armour
+Fox Idol,0,Other Idols socketed in this item gain the benefits of their Bonded modifiers,False,+5% to Quality of all Skills,body armour
+Idol of Eramir,50,Skills have 10% chance to not remove Charges but still count as consuming them,False,15% chance for Charms you use to not consume Charges,body armour
+Panther Idol,50,+10% of Armour also applies to Chaos Damage,False,+8% to Chaos Resistance,body armour
+Hawk Idol,50,10% increased Deflection Rating,False,+12% to Cold Resistance,body armour
+Stoat Idol,50,5% of Damage taken bypasses Energy Shield,False,+12% to Lightning Resistance,body armour
+Carved Cunning,60,Prevent +5% of Damage from Deflected Hits if you've | Deflected no Hits Recently,False,8% increased Deflection Rating,body armour
+Carved Majesty,60,+3 to Spirit per Idol socketed in your Equipment,False,5% increased Spirit,body armour
+Carved Mischief,60,200% increased Stun Threshold if you've been Stunned Recently,False,25% increased Stun Threshold,body armour

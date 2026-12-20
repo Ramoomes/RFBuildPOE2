@@ -130,3 +130,35 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.6,Z008,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,300064.795,1579029.495,5.262295,3.7,68257.35,16374,three Ruby Grand Spectrum and paid Ancient Aegis
 2.6,Portable_M000_five_greater_FF2,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,166356.476,852757.763,5.126087,,48826.91,11759,no CoW belt Bloodmark or Pale; not future-drop promise
 2.6,Portable_M000_five_greater_FF2,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,195345.328,1001357.136,5.126087,3.7,48826.91,11759,no CoW belt Bloodmark or Pale; not future-drop promise
+2.7,EC27_G000_gloves_dropAilment,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,389250.2403,1978399.101,5.08258929,,59400.847,13135,exact basket unobserved
+2.7,EC27_G000_gloves_dropAilment,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,466087.0556,2368929.075,5.08258929,3.7,59400.847,13135,exact basket unobserved
+2.7,F00,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,384677.8768,2115728.322,5.5,,59400.847,13135,exact basket unobserved
+2.7,F00,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,455683.3267,2506258.297,5.5,3.7,59400.847,13135,exact basket unobserved
+2.7,G000_reactive_short,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,375613.4519,2065873.985,5.5,,55506.447,12311,exact basket unobserved
+2.7,G000_reactive_short,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,457897.9403,2518438.672,5.5,3.8,55506.447,12311,exact basket unobserved
+2.7,G005_reactive_long,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,260311.8214,1860046.288,7.14545455,,58153.79,12872,exact basket unobserved
+2.7,G005_reactive_long,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,321829.7136,2299619.59,7.14545455,3.8,58153.79,12872,exact basket unobserved
+2.7,J_bal_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,425690.4969,2285772.886,5.36956522,,59400.847,13135,exact basket unobserved
+2.7,J_bal_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,500043.3476,2685015.367,5.36956522,3.7,59400.847,13135,exact basket unobserved
+2.7,J_bal_fast_1_7_0,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,457800.1561,2189479.007,4.7826087,,59400.847,13135,exact basket unobserved
+2.7,J_bal_fast_1_7_0,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,534663.2819,2557085.261,4.7826087,3.7,59400.847,13135,exact basket unobserved
+2.7,J_deep_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,340875.4147,1785537.886,5.23809524,,62243.077,13735,exact basket unobserved
+2.7,J_deep_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,404833.4821,2120556.335,5.23809524,3.7,62243.077,13735,exact basket unobserved
+2.7,TX_fast_fast,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1974961.1468,2122768.749,1.07484076,,13750.931,2317,exact basket unobserved
+2.7,TX_fast_fast,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2316835.6801,2490229.433,1.07484076,2.5,13750.931,2317,exact basket unobserved
+2.7,TX_long_long,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1509524.4434,5292770.08,3.50625,,13750.931,2317,exact basket unobserved
+2.7,TX_long_long,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,1770829.8192,6208972.054,3.50625,2.5,13750.931,2317,exact basket unobserved
+2.7,V27_G000_aegis,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,359554.1963,1977548.079,5.5,,60510.901,13267,exact basket unobserved
+2.7,V27_G000_aegis,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,425922.2122,2342572.167,5.5,3.7,60510.901,13267,exact basket unobserved
+2.7,V27_G000_reserve,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,355536.3974,1955450.185,5.5,,59517.996,13059,exact basket unobserved
+2.7,V27_G000_reserve,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,421162.7912,2316395.352,5.5,3.7,59517.996,13059,exact basket unobserved
+2.7,Width27,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,401012.7869,2452347.428,6.11538462,,60757.993,11987,exact basket unobserved
+2.7,Width27,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,494146.2749,3021894.527,6.11538462,3.9,60757.993,11987,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_ignite_sapphire_q20_n6,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,431495.6013,2193114.92,5.08258929,,59400.847,13135,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_ignite_sapphire_q20_n6,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,506004.3294,2571812.183,5.08258929,3.7,59400.847,13135,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_q20_n6,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,415614.1298,2162492.269,5.203125,,59400.847,13135,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_q20_n6,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,500988.5899,2606706.257,5.203125,3.7,59400.847,13135,exact basket unobserved
+2.7,TL27_Capped_Technical_Diamond,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1787668.2328,3356147.845,1.87738854,,13750.931,2317,exact basket unobserved
+2.7,TL27_Capped_Technical_Diamond,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2094487.8869,3932167.546,1.87738854,2.5,13750.931,2317,exact basket unobserved
+2.7,TL27_Capped_Technical_Sapphire,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1800242.1072,3173356.708,1.76273885,,14128.991,2317,exact basket unobserved
+2.7,TL27_Capped_Technical_Sapphire,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2107476.6558,3714930.984,1.76273885,2.5,14128.991,2317,exact basket unobserved

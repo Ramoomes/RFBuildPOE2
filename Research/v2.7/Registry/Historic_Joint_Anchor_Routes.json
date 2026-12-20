@@ -1,0 +1,545 @@
+[
+  {
+    "host": 60234,
+    "keystone": 37484,
+    "without_unknown_notables": false,
+    "gross_cost": 6,
+    "new_nodes": [
+      11645,
+      14391,
+      19094,
+      37484,
+      49830,
+      60234
+    ],
+    "unknown_allocated_notables": [
+      11645,
+      21213
+    ]
+  },
+  {
+    "host": 17820,
+    "keystone": 55048,
+    "without_unknown_notables": false,
+    "gross_cost": 7,
+    "new_nodes": [
+      17820,
+      27980,
+      28981,
+      33722,
+      34871,
+      52764,
+      55048
+    ],
+    "unknown_allocated_notables": [
+      52764
+    ]
+  },
+  {
+    "host": 38615,
+    "keystone": 55048,
+    "without_unknown_notables": false,
+    "gross_cost": 7,
+    "new_nodes": [
+      2672,
+      28267,
+      33722,
+      38615,
+      45569,
+      55048,
+      55596
+    ],
+    "unknown_allocated_notables": [
+      28267,
+      53030
+    ]
+  },
+  {
+    "host": 26725,
+    "keystone": 18684,
+    "without_unknown_notables": false,
+    "gross_cost": 9,
+    "new_nodes": [
+      12276,
+      13937,
+      13980,
+      14693,
+      18684,
+      26725,
+      27296,
+      59777,
+      59785
+    ],
+    "unknown_allocated_notables": [
+      13980
+    ]
+  },
+  {
+    "host": 59740,
+    "keystone": 33369,
+    "without_unknown_notables": false,
+    "gross_cost": 9,
+    "new_nodes": [
+      9290,
+      15182,
+      19129,
+      21721,
+      33369,
+      54818,
+      55066,
+      56608,
+      59740
+    ],
+    "unknown_allocated_notables": [
+      9290
+    ]
+  },
+  {
+    "host": 344,
+    "keystone": 49363,
+    "without_unknown_notables": false,
+    "gross_cost": 10,
+    "new_nodes": [
+      344,
+      11248,
+      21568,
+      32964,
+      34617,
+      40377,
+      44872,
+      46318,
+      46628,
+      49363
+    ],
+    "unknown_allocated_notables": [
+      34617
+    ]
+  },
+  {
+    "host": 36044,
+    "keystone": 33420,
+    "without_unknown_notables": false,
+    "gross_cost": 10,
+    "new_nodes": [
+      1019,
+      2843,
+      9736,
+      21274,
+      33420,
+      36044,
+      45037,
+      56608,
+      56978,
+      61318
+    ],
+    "unknown_allocated_notables": [
+      2843,
+      9736
+    ]
+  },
+  {
+    "host": 36578,
+    "keystone": 19288,
+    "without_unknown_notables": false,
+    "gross_cost": 11,
+    "new_nodes": [
+      19288,
+      21274,
+      23153,
+      23996,
+      31112,
+      36578,
+      38814,
+      39298,
+      56608,
+      56978,
+      57785
+    ],
+    "unknown_allocated_notables": [
+      57785
+    ]
+  },
+  {
+    "host": 54258,
+    "keystone": 32349,
+    "without_unknown_notables": false,
+    "gross_cost": 11,
+    "new_nodes": [
+      3446,
+      6269,
+      11178,
+      27082,
+      32349,
+      39448,
+      45990,
+      51561,
+      54258,
+      57880,
+      62498
+    ],
+    "unknown_allocated_notables": [
+      11178
+    ]
+  },
+  {
+    "host": 25970,
+    "keystone": 16498,
+    "without_unknown_notables": false,
+    "gross_cost": 14,
+    "new_nodes": [
+      1433,
+      11248,
+      15782,
+      16498,
+      21568,
+      25970,
+      31326,
+      34840,
+      38300,
+      39716,
+      44733,
+      44872,
+      46628,
+      57373
+    ],
+    "unknown_allocated_notables": [
+      31326
+    ]
+  },
+  {
+    "host": 40415,
+    "keystone": 44017,
+    "without_unknown_notables": false,
+    "gross_cost": 14,
+    "new_nodes": [
+      4527,
+      8600,
+      16845,
+      17138,
+      22975,
+      27439,
+      40415,
+      44017,
+      48014,
+      51903,
+      52298,
+      53308,
+      55058,
+      63790
+    ],
+    "unknown_allocated_notables": [
+      48014
+    ]
+  },
+  {
+    "host": 6230,
+    "keystone": 41861,
+    "without_unknown_notables": false,
+    "gross_cost": 15,
+    "new_nodes": [
+      2582,
+      6230,
+      17702,
+      20649,
+      20952,
+      24287,
+      24786,
+      30657,
+      34015,
+      38463,
+      41861,
+      48116,
+      52257,
+      57069,
+      65290
+    ],
+    "unknown_allocated_notables": [
+      52257
+    ]
+  },
+  {
+    "host": 50864,
+    "keystone": 47759,
+    "without_unknown_notables": false,
+    "gross_cost": 17,
+    "new_nodes": [
+      4140,
+      16499,
+      23382,
+      32009,
+      33722,
+      36639,
+      36814,
+      44495,
+      45885,
+      47168,
+      47759,
+      50104,
+      50864,
+      54521,
+      59093,
+      59362,
+      62677
+    ],
+    "unknown_allocated_notables": [
+      16499
+    ]
+  },
+  {
+    "host": 31683,
+    "keystone": 55208,
+    "without_unknown_notables": false,
+    "gross_cost": 20,
+    "new_nodes": [
+      144,
+      11825,
+      12611,
+      17702,
+      20952,
+      24287,
+      24786,
+      25700,
+      27500,
+      30657,
+      31683,
+      32155,
+      34015,
+      35901,
+      38463,
+      41096,
+      54984,
+      55208,
+      61246,
+      64213
+    ],
+    "unknown_allocated_notables": [
+      12611
+    ]
+  },
+  {
+    "host": 50864,
+    "keystone": 11230,
+    "without_unknown_notables": false,
+    "gross_cost": 20,
+    "new_nodes": [
+      3025,
+      3438,
+      4456,
+      8616,
+      11230,
+      14543,
+      17672,
+      18856,
+      20861,
+      34058,
+      38732,
+      38856,
+      45350,
+      46358,
+      46819,
+      49357,
+      50423,
+      50864,
+      57710,
+      59376
+    ],
+    "unknown_allocated_notables": []
+  },
+  {
+    "host": 36130,
+    "keystone": 57513,
+    "without_unknown_notables": false,
+    "gross_cost": 22,
+    "new_nodes": [
+      3025,
+      4456,
+      8616,
+      14543,
+      17672,
+      29240,
+      34058,
+      35896,
+      36130,
+      38732,
+      38856,
+      41437,
+      46358,
+      46819,
+      49357,
+      50423,
+      54425,
+      55668,
+      57424,
+      57513,
+      57710,
+      59376
+    ],
+    "unknown_allocated_notables": [
+      54425
+    ]
+  },
+  {
+    "host": 47055,
+    "keystone": 56349,
+    "without_unknown_notables": false,
+    "gross_cost": 23,
+    "new_nodes": [
+      3251,
+      4140,
+      5186,
+      6800,
+      10131,
+      14446,
+      23382,
+      32438,
+      33722,
+      44495,
+      45885,
+      46554,
+      47055,
+      47168,
+      48736,
+      50104,
+      54521,
+      56349,
+      58022,
+      59093,
+      59362,
+      61403,
+      62677
+    ],
+    "unknown_allocated_notables": []
+  },
+  {
+    "host": 15438,
+    "keystone": 33404,
+    "without_unknown_notables": false,
+    "gross_cost": 28,
+    "new_nodes": [
+      722,
+      2582,
+      12078,
+      14267,
+      15438,
+      15671,
+      15775,
+      16387,
+      17702,
+      20952,
+      24287,
+      24786,
+      24958,
+      26107,
+      27705,
+      30657,
+      30808,
+      31765,
+      33404,
+      33713,
+      34015,
+      38463,
+      41877,
+      48116,
+      48773,
+      51741,
+      57462,
+      57821
+    ],
+    "unknown_allocated_notables": [
+      26107
+    ]
+  },
+  {
+    "host": 50864,
+    "keystone": 11230,
+    "without_unknown_notables": true,
+    "gross_cost": 20,
+    "new_nodes": [
+      3025,
+      3438,
+      4456,
+      8616,
+      11230,
+      14543,
+      17672,
+      18856,
+      20861,
+      34058,
+      38732,
+      38856,
+      45350,
+      46358,
+      46819,
+      49357,
+      50423,
+      50864,
+      57710,
+      59376
+    ],
+    "unknown_allocated_notables": []
+  },
+  {
+    "host": 47055,
+    "keystone": 56349,
+    "without_unknown_notables": true,
+    "gross_cost": 23,
+    "new_nodes": [
+      3251,
+      4140,
+      5186,
+      6800,
+      10131,
+      14446,
+      23382,
+      32438,
+      33722,
+      44495,
+      45885,
+      46554,
+      47055,
+      47168,
+      48736,
+      50104,
+      54521,
+      56349,
+      58022,
+      59093,
+      59362,
+      61403,
+      62677
+    ],
+    "unknown_allocated_notables": []
+  },
+  {
+    "host": 50864,
+    "keystone": 47759,
+    "without_unknown_notables": true,
+    "gross_cost": 23,
+    "new_nodes": [
+      3025,
+      3438,
+      4140,
+      5314,
+      14543,
+      17672,
+      18856,
+      20861,
+      23382,
+      29009,
+      33722,
+      38732,
+      44495,
+      45350,
+      45885,
+      47168,
+      47759,
+      50104,
+      50864,
+      54521,
+      59093,
+      59362,
+      62677
+    ],
+    "unknown_allocated_notables": []
+  }
+]

@@ -2,6 +2,11 @@
 
 Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем автоматическую зачистку, длительность поджога и защиту раздельно. Историческая REC v1.3 не изменена.
 
+## v2.7 · самоцветы, маршруты и проверка Ferocity
+- [Отчёт и результаты](Research/v2.7/REPORT.md) · [исправление v2.6](Research/v2.7/Errata_v2.6.md) · [офлайн оценщик](Research/v2.7/Method/jewel_eval27.py) · [Jewel Progression](Public/Jewel_Progression.md).
+- Исправленный универсальный F00: 455 683 active / 59 401 EHP / 11 015 depleted. Четыре Ferocity: 500 043 active с той же защитой. Grand Spectrum + Vitality: 404 833 active / 13 336 depleted. Технический 2 316 836 короткий, практически хрупкий.
+- Public campaign и исторические импорты оставлены; отдельные исследовательские дополнения в ZIP.
+
 ## v2.6 · самоцветы, геометрия и межсистемные механики
 - [Отчёт и воспроизведение](Research/v2.6/REPORT.md) · [лиговые механики](Research/v2.6/Registry/League_Mechanics_Registry.tsv) · [геометрия гнёзд](Research/v2.6/Registry/Socket_geometry.csv) · [граф синергий](Research/v2.6/Registry/Global_Synergy_Graph.tsv).
 - G000: прежние 493 107 модельного активного DPS, 59 401 EHP и 11 015 Physical Max Hit при пустых Ward/Mana/ES. G005: 399 741 / 61 819 / 13 244. Цена полных наборов не установлена.

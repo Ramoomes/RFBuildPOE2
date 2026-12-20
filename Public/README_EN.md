@@ -55,3 +55,6 @@ Use low-tier appropriate runes to patch depleted resistances or defences. Respec
 
 ### Endgame research v2.6
 Campaign, skill recommendations and Public Build Planner are unchanged. [New controlled endgame comparisons](../Research/v2.6/REPORT.md) cover optional defensive and high-investment builds, not mandatory trades. G000 preserves M000 active damage; G005 trades active damage for higher depleted physical tolerance.
+
+### Jewel Progression v2.7
+[When to allocate a socket and which affixes to keep](Jewel_Progression.md). Previous campaign versions are unchanged; see the v2.6 glove legality correction.

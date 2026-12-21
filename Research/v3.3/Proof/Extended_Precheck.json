@@ -1,0 +1,16 @@
+[
+  {
+    "id": "V33_P_0V_Decay_Protect_life",
+    "xml_sha256": "2ca61a0458b6a23105ed86e3f0ee9cb53afc7d4d94948d97482a034b87b54aa8",
+    "code_sha256": "734bbb6d6311cf234cc411da242b99d464ee02ca3a860629b31da9a7c02e107c",
+    "status": "Model only; explore capped attainable templates; no whole-item or market claim",
+    "numerical_protection": true
+  },
+  {
+    "id": "V33_P_2V_Glove",
+    "xml_sha256": "570e5ff7e6bf79eb59b0987fda8d292a9e28a62cc6a05d7b963f2ccf69b042e9",
+    "code_sha256": "247bc0aa79c1d0d04f21bbf734aa4b9dd97bcbb75b20b655aff44c837189731d",
+    "status": "Model only; explore capped attainable templates; no whole-item or market claim",
+    "numerical_protection": true
+  }
+]

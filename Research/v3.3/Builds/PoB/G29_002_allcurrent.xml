@@ -1,0 +1,401 @@
+<PathOfBuilding2>
+  <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="G29_002_allcurrent" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="440,1200,1207,1913,2491,2617,2847,3936,4665,5049,5386,5852,6015,6133,6689,6898,7721,7960,8406,8493,9762,10783,10835,11153,11392,11525,11741,11753,12245,13326,13397,14091,14205,14342,14354,14960,15580,16168,16878,17386,17885,19598,20785,20874,20895,21213,21762,22541,23788,23940,23993,24912,25374,25753,25990,26952,28002,28175,28304,28510,28982,29611,30494,31290,31746,31903,32194,32474,32764,32845,34570,35265,35426,36325,37258,37629,38323,38564,38646,38876,39131,39594,39884,41012,41646,41768,42981,43461,44487,44707,44745,45137,45599,45824,45969,46213,47175,47184,47931,48026,48305,48343,48537,48670,49153,49231,49256,49308,49938,51048,51248,51299,51735,52125,52669,52746,53030,53294,53329,53367,53589,54099,54148,54232,54282,55188,55625,55802,55888,55933,56910,57959,58814,59661,61471,61490,61534,61977,63401,64471,64724" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="49938,30494,11741,39131,47931,32474,37258,28304,21762,28175" intNodes="35426,8406,48305,38876,61490,37629,55933,32194,28002,1200,2847,64471,8493,54099,55802,58814,29611,41768,28982,20874,52125" strNodes="54282,1207,6015,13397,38323,16168,25374,53589,48670,51299,35265,31903,45969,54232,41646,51048,28510" />
+      </Overrides>
+      <Sockets>
+        <Socket nodeId="20785" itemId="15" />
+        <Socket nodeId="2491" itemId="16" />
+        <Socket nodeId="7960" itemId="17" />
+        <Socket nodeId="11753" itemId="18" />
+        <Socket nodeId="19598" itemId="19" />
+        <Socket nodeId="23788" itemId="20" />
+        <Socket nodeId="24912" itemId="21" />
+      <Socket nodeId="62152" itemId="22" /><Socket nodeId="26178" itemId="23" /><Socket nodeId="16878" itemId="24" /></Sockets>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: UNIQUE
+Cloak of Flame
+Silk Robe
+Energy Shield: 118
+Item Level: 71
+Quality: 0
+Sockets: S S
+Rune: Tecrod's Gaze
+Rune: Soul Core of Jiquani
+LevelReq: 60
+Implicits: 2
+{enchant}{rune}5% increased maximum Life
+{enchant}{rune}Regenerate 1.5% of maximum Life per second
++54 to maximum Energy Shield
++37% to Fire Resistance
+41% reduced Ignite Duration on you
+61% of Physical Damage taken as Fire Damage
+26 to 36 Fire Thorns damage
+Corrupted
+</Item>
+    <Item id="2">
+Rarity: RARE
+Hypnotic Goad
+Tasalian Greaves
+Armour: 833
+Item Level: 82
+Quality: 24
+Sockets: S S
+Rune: Perfect Iron Rune
+Rune: Perfect Iron Rune
+LevelReq: 80
+Implicits: 3
+{enchant}{rune}40% increased Armour, Evasion and Energy Shield
+{enchant}{rune}Bonded: +40 to maximum Life
+{enchant}{rune}Bonded: +40 to maximum Mana
+{fractured}35% increased Movement Speed
++151 to maximum Life
++33 to Strength
++27% to Chaos Resistance
++42% of Armour also applies to Elemental Damage
+{desecrated}100% increased Armour
+</Item>
+    <Item id="3">
+Rarity: RARE
+Apocalypse Hold
+Blacksteel Gauntlets
+Armour: 126
+Evasion: 115
+Item Level: 80
+Quality: 22
+Sockets: S S
+Rune: Katla's Gloom
+Rune: Legacy of Candlemaker
+LevelReq: 80
+Implicits: 5
+{enchant}{rune}40% increased Fire Damage
+{enchant}{rune}Bonded: 20% increased Ignite Duration on Enemies
+{enchant}{rune}Flammability Magnitude is doubled
+{enchant}{rune}Bonded: 25% reduced Effect of Non-Damaging Ailments on you
+{enchant}{rune}Can roll Decay modifiers
+{fractured}Damaging Ailments deal damage 10% faster
++137 to maximum Life
++40% of Armour also applies to Elemental Damage
+30% increased Magnitude of Ailments you inflict
+{desecrated}+16% to Cold and Chaos Resistances
+{crafted}+35% to Cold Resistance
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+Evasion: 195
+Item Level: 81
+Quality: 20
+Sockets: S S
+Rune: Soul Core of Citaqualotl
+Rune: Soul Core of Tacati
+LevelReq: 16
+Implicits: 3
+{enchant}{rune}+6% to all Elemental Resistances
+{enchant}{rune}+13% to Chaos Resistance
+Grants Skill: Level 20 Radiance
+93% increased Evasion Rating
++50 to maximum Life
++35% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+Corrupted
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+Runeseeker's Call
+Runemastered Runic Fork
+Base Type Id: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3
+Item Level: 86
+Quality: 20
+Sockets: S S S S S S
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+LevelReq: 65
+Implicits: 4
+{enchant}{rune}Gain 216% of Damage as Extra Fire Damage
+{enchant}{rune}Bonded: 360% increased Ignite Magnitude
++300 to maximum Runic Ward
+Grants Skill: Level 20 The Stars Answer
+Only Runes can be Socketed in this item
+100% increased effect of Socketed Runes
+Corrupted
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+Item Level: 67
+LevelReq: 52
+Implicits: 2
+{enchant}Allocates Chakra of Sight
++10 to Spirit
+9% increased Rarity of Items found
++6 to Level of all Fire Skills
+32% increased Mana Regeneration Rate
+Take 107 Fire Damage when you Ignite an Enemy
+Corrupted
+</Item>
+    <Item id="7">
+Rarity: RARE
+Pain Clasp
+Sinew Belt
+Charm Slots: 1
+Item Level: 82
+LevelReq: 65
+Implicits: 2
++20 to Strength
+Has 1 Charm Slot
+{fractured}+36 to Strength
++171 to maximum Life
++45% to Fire Resistance
+{desecrated}+33% to Cold Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Dusk Spiral
+Amethyst Ring
+Item Level: 82
+LevelReq: 65
+Implicits: 1
++8% to Chaos Resistance
+{fractured}+139 to maximum Life
+{fractured}+42% to Fire Resistance
+46% increased Fire Damage
++50% to Cold Resistance
++54% to Lightning Resistance
+{crafted}21% increased Explicit Resistance Modifier magnitudes
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+Item Level: 79
+LevelReq: 20
+Implicits: 2
+{enchant}+10 to Strength
++10% to Chaos Resistance
+18% increased Mana Regeneration Rate
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+120% increased Ignite Magnitude
+75% reduced Ignite Duration on Enemies
+Withered you inflict also increases Fire Hit Damage Taken
+Withered does not expire on Enemies Ignited by you
+Corrupted
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="13">
+Rarity: UNIQUE
+Sunsplinter
+Array Buckler
+Evasion: 480
+Item Level: 80
+Quality: 20
+Sockets: S S
+Rune: Soul Core of Atmohua
+Rune: Soul Core of Atmohua
+LevelReq: 59
+Implicits: 2
+{enchant}{rune}Convert 80% of Requirements to Strength
+Grants Skill: Parry
+196% increased Evasion Rating
++2 to Level of all Fire Skills
++1 to Level of all Cold Skills
++1 to Level of all Lightning Skills
++3% to Maximum Fire Resistance
++2% to Maximum Cold Resistance
++1% to Maximum Lightning Resistance
+Corrupted
+</Item>
+    <Item id="14">
+Rarity: NORMAL
+Grounding Charm
+</Item>
+    <Item id="15">
+Rarity: UNIQUE
+Heart of the Well
+Diamond
+Item Level: 82
+LevelReq: 0
+Limited to: 1
+Implicits: 0
+{desecrated}2% increased Movement Speed
+{desecrated}Gain 14% of Damage as Extra Fire Damage
+{desecrated}+1% to all Maximum Elemental Resistances
+{desecrated}+1% to Maximum Fire Resistance
+</Item>
+    <Item id="16">
+Rarity: UNIQUE
+Megalomaniac
+Diamond
+Item Level: 80
+LevelReq: 0
+Limited to: 1
+Implicits: 2
+{enchant}Allocates Unnatural Resilience
+{enchant}Allocates Prism Guard
+Corrupted
+</Item>
+    <Item id="17">
+Rarity: UNIQUE
+Against the Darkness
+Time-Lost Diamond
+Item Level: 82
+LevelReq: 0
+Radius: Small
+Limited to: 1
+Implicits: 0
+Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage
+Notable Passive Skills in Radius also grant 3% increased Strength
+</Item>
+    <Item id="18">
+Rarity: UNIQUE
+Pale Sovereign's Demand
+Diamond
+Item Level: 82
+LevelReq: 0
+Limited to: 1
+Implicits: 0
+Grants Lesser Defiance Affinity
+Grants Moderate Scorching Affinity
+Grants Greater Molten Affinity
+</Item>
+    <Item id="19">
+Rarity: RARE
+Plague Blood
+Ruby
+Item Level: 74
+LevelReq: 0
+Implicits: 0
+18% increased Armour
++1% to Maximum Fire Resistance
+5% increased Area of Effect
+{desecrated}8% increased Life Regeneration rate
+</Item>
+    <Item id="20">
+Rarity: RARE
+Phoenix Glisten
+Sapphire
+Item Level: 80
+LevelReq: 0
+Implicits: 0
+2% increased Cast Speed
++1% to Maximum Fire Resistance
+11% increased Ignite Magnitude
+12% increased Magnitude of Ailments you inflict
+</Item>
+    <Item id="21">
+Rarity: UNIQUE
+Voices
+Sapphire
+Item Level: 80
+LevelReq: 0
+Limited to: 1
+Implicits: 0
+Allocates 2 Sinister Jewel sockets
+Corrupted
+</Item>
+    <ItemSet id="1" title="G29_002_allcurrent">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="13" active="false" />
+      <Slot name="Charm 2" itemId="14" active="false" />
+    </ItemSet>
+  <Item id="22">
+Rarity: RARE
+Dragon Glisten
+Ruby
+Item Level: 81
+LevelReq: 0
+Implicits: 0
+19% increased Fire Damage
+19% increased Ignite Magnitude
+16% increased Glory generation for Banner Skills
+{crafted}60% increased Effect of Prefixes
+</Item><Item id="23">
+Rarity: RARE
+Plague Wound
+Sapphire
+Item Level: 59
+LevelReq: 0
+Implicits: 0
+18% increased Ignite Magnitude
+18% increased Magnitude of Ailments you inflict
+{desecrated}6% of Damage is taken from Mana before Life
+{crafted}51% increased Effect of Prefixes
+</Item><Item id="24">
+Rarity: RARE
+Luminous Stone
+Ruby
+Item Level: 47
+LevelReq: 0
+Implicits: 0
++1% to Maximum Fire Resistance
+12% increased Ignite Magnitude
+6% increased Skill Effect Duration
+{crafted}8% increased Fire Damage
+</Item></Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="G29_002_allcurrent">
+      <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Scouring Flame" skillId="SupportScouringFlamePlayer" gemId="Metadata/Items/Gems/SupportGemScouringFlame" variantId="ScouringFlame" level="1" quality="0" enabled="true" /><Gem nameSpec="Ignite III" gemId="Metadata/Items/Gems/SkillGemIgniteSupportThree" skillId="SupportIgnitePlayerThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" /><Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Swift Affliction II" gemId="Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo" skillId="SupportSwiftAfflictionPlayerTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Fire Mastery" skillId="SupportFireMasteryPlayer" gemId="Metadata/Items/Gems/SupportGemFireMastery" variantId="FireMasterySupport" level="1" quality="0" enabled="true" /></Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="14" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality II" gemId="Metadata/Items/Gems/SupportGemVitalityTwo" skillId="SupportVitalityPlayerTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gem/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="9" quality="0" enabled="true" />
+      </Skill>
+      </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="G29_002_allcurrent">
+      <Input name="resistancePenalty" number="-60" />
+      <Input name="enemyLevel" number="83" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
+      <Input name="questInterlude 2Khari CrossingMolten Shrine" boolean="true" />
+      <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.9 research sidecar. OBSERVED vs model receipts documented separately. L83 Pinnacle, neutral; external Light omitted from import; neither the aura pulse nor clear time has been measured live.</Notes>
+</PathOfBuilding2>

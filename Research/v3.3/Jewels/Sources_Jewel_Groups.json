@@ -1,4 +1,10 @@
 {
+  "JewelLifeRegeneration": {
+    "group": "LifeRegenerationRate",
+    "line": "[\"JewelLifeRegeneration\"] = { type = \"Suffix\", affix = \"of Regeneration\", \"(6-9)% increased Life Regeneration rate\", statOrder = { 1216 }, level = 1, group = \"LifeRegenerationRate\", weightKey = { \"strjewel\", \"jewel\", }, weightVal = { 1, 0 }, modTags = { \"resource\", \"life\" }, tradeHashes = { [44972811] = { \"(6-9)% increased Life Regeneration rate\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L89",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
   "JewelAilmentEffect": {
     "group": "AilmentEffect",
     "line": "[\"JewelAilmentEffect\"] = { type = \"Prefix\", affix = \"Acrimonious\", \"(8-12)% increased Magnitude of Ailments you inflict\", statOrder = { 4571 }, level = 1, group = \"AilmentEffect\", weightKey = { \"dexjewel\", \"intjewel\", \"jewel\", }, weightVal = { 1, 1, 0 }, modTags = { \"damage\", \"ailment\" }, tradeHashes = { [1303248024] = { \"(8-12)% increased Magnitude of Ailments you inflict\" }, } },",

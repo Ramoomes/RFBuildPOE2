@@ -1,0 +1,3357 @@
+{
+  "V33_B0": {
+    "set": "trials",
+    "id": "V33_B0",
+    "sha256": "780a9dac41a3c8849e49d3f2ae506dca94df19bb6d9d760e7b42457cd2e78123",
+    "ops": []
+  },
+  "V33_B_2V": {
+    "set": "trials",
+    "id": "V33_B_2V",
+    "sha256": "a245455b04e872645cf43609c380cc5e9bf184f5ab2b09f3d4cd3b05dfd642e7",
+    "ops": [
+      [
+        "voice",
+        2
+      ]
+    ]
+  },
+  "V33_B_NoV": {
+    "set": "trials",
+    "id": "V33_B_NoV",
+    "sha256": "029419199af357cb56d47bd0b9fc4e8a12ea98e825142fec11a22c532b9d622e",
+    "ops": [
+      [
+        "voice",
+        0
+      ]
+    ]
+  },
+  "V33_B_6G": {
+    "set": "trials",
+    "id": "V33_B_6G",
+    "sha256": "fb140093af9f3df8d35fbd5d7222f6eed7dbc8790e969b2461d2f9b2c963d18b",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ]
+    ]
+  },
+  "V33_B_5G": {
+    "set": "trials",
+    "id": "V33_B_5G",
+    "sha256": "30c965b7aff624eea4c777459fb2dc4acdf576572b5a4e821292eafa400c43aa",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ]
+    ]
+  },
+  "V33_B_Plain5G": {
+    "set": "trials",
+    "id": "V33_B_Plain5G",
+    "sha256": "23f12f786a018667ce89f09a8324123240f21ffe25a045ef995d0f321ea2a0c3",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ]
+    ]
+  },
+  "V33_B_Natural": {
+    "set": "trials",
+    "id": "V33_B_Natural",
+    "sha256": "34639196fc1b4c59bbdf8d1d9ebdd28f74c95e8fb3dcd42133fa519517a55ebb",
+    "ops": [
+      [
+        "nats",
+        false
+      ]
+    ]
+  },
+  "V33_B_NaturalC": {
+    "set": "trials",
+    "id": "V33_B_NaturalC",
+    "sha256": "7c961b142bd732e0da1e555c5202b1a152044cb3bb06f6187bdfcea560c13bdb",
+    "ops": [
+      [
+        "nats",
+        true
+      ]
+    ]
+  },
+  "V33_B_Cloak50": {
+    "set": "trials",
+    "id": "V33_B_Cloak50",
+    "sha256": "2651e28abac727a2854dfb1c4f85e18a5863e7935b42b6f17c87934d63e47410",
+    "ops": [
+      [
+        "cloak",
+        50
+      ]
+    ]
+  },
+  "V33_B_F4": {
+    "set": "trials",
+    "id": "V33_B_F4",
+    "sha256": "b96763ec50f1be93617c8a0a31fde388b0993c540caaa3398fc63d71cb3c926d",
+    "ops": [
+      [
+        "amu",
+        4
+      ]
+    ]
+  },
+  "V33_B_GlovePlain": {
+    "set": "trials",
+    "id": "V33_B_GlovePlain",
+    "sha256": "9988445721464f02ded82ae3616ddd17e933fa55f27c3cb5c097dd96fa8e8c5b",
+    "ops": [
+      [
+        "glove"
+      ]
+    ]
+  },
+  "V33_B_RingPlain": {
+    "set": "trials",
+    "id": "V33_B_RingPlain",
+    "sha256": "a080c1a533d597c0deead8b7fb4df4b478fe0485aca6d94a14a1721f214ec985",
+    "ops": [
+      [
+        "bankring"
+      ]
+    ]
+  },
+  "V33_R_Heart": {
+    "set": "trials",
+    "id": "V33_R_Heart",
+    "sha256": "f31702a415ea85aa331ef16b4af490f634ca78b3840c20ee8b93acdbb5bd3161",
+    "ops": [
+      [
+        "rare",
+        15,
+        "sustain"
+      ]
+    ]
+  },
+  "V33_R_Mega": {
+    "set": "trials",
+    "id": "V33_R_Mega",
+    "sha256": "56475f89d4d4a8d97f0ea510140917345383d05f03c4b9b1b05b45c8fdbc9f9c",
+    "ops": [
+      [
+        "rare",
+        16,
+        "sustain"
+      ]
+    ]
+  },
+  "V33_R_Dark": {
+    "set": "trials",
+    "id": "V33_R_Dark",
+    "sha256": "ece58862f397096bbd9ba236a6621a2302d1ec413393ad1b4e7e9a5b57786626",
+    "ops": [
+      [
+        "rare",
+        17,
+        "sustain"
+      ]
+    ]
+  },
+  "V33_R_Pale": {
+    "set": "trials",
+    "id": "V33_R_Pale",
+    "sha256": "f4e3e74910d9b26899a0ae3821d9fed852dcc21f6983c7f7fa72eff73ec3b547",
+    "ops": [
+      [
+        "rare",
+        18,
+        "sustain"
+      ]
+    ]
+  },
+  "V33_2V6G_M7": {
+    "set": "trials",
+    "id": "V33_2V6G_M7",
+    "sha256": "97c6e53928fbac5d0d2623654d98556e7cfcd4d39a7db1b13d57538630aac6cf",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        2
+      ]
+    ]
+  },
+  "V33_0V6G_M7": {
+    "set": "trials",
+    "id": "V33_0V6G_M7",
+    "sha256": "6d9ddb6f2c51a4da9e3dfdaee536e5fbfc23c29f7190d9e4cddbfbfd90cc95bd",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ]
+    ]
+  },
+  "V33_2V6G_NaturalC": {
+    "set": "trials",
+    "id": "V33_2V6G_NaturalC",
+    "sha256": "7e07edcc0a418701484e8279799fee05253fcf6b1f22813ced28ecaf29002b0e",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        true
+      ]
+    ]
+  },
+  "V33_2V6G_Natural": {
+    "set": "trials",
+    "id": "V33_2V6G_Natural",
+    "sha256": "c0b35492734e7c2ae34f24b1f62b4480f194f796f6b271d2fcc6806896ecb8b2",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ]
+    ]
+  },
+  "V33_2V6G_NaturalCold": {
+    "set": "trials",
+    "id": "V33_2V6G_NaturalCold",
+    "sha256": "2e7254267873100ee2e1e8b6d5d00821980fadbbe28db9a5760addd293181e7f",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ]
+  },
+  "V33_2V6G_F4NaturalCold": {
+    "set": "trials",
+    "id": "V33_2V6G_F4NaturalCold",
+    "sha256": "9c1bea71b8adf18a47a69c958496d355b7dc03033b2237b34268cdb9f96d3df2",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ]
+  },
+  "V33_2V6G_F4GloveRing": {
+    "set": "trials",
+    "id": "V33_2V6G_F4GloveRing",
+    "sha256": "cfe2f789fca8d8a2c7a0fbc922e935a588a444ce02c019711dc9b7fef0d7b1c8",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "bankring"
+      ]
+    ]
+  },
+  "V33_0V6G_NaturalC": {
+    "set": "trials",
+    "id": "V33_0V6G_NaturalC",
+    "sha256": "0d30bd7d35d63d688b2f142ec6f8ce3dce1f1e275e6210d1885efb08aa2fa859",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        true
+      ]
+    ]
+  },
+  "V33_0V6G_Natural": {
+    "set": "trials",
+    "id": "V33_0V6G_Natural",
+    "sha256": "d1e2b0d08510e349fd63c3751f4a34d585b5878190f2f75367ff658d647e01ef",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ]
+    ]
+  },
+  "V33_0V6G_NaturalCold": {
+    "set": "trials",
+    "id": "V33_0V6G_NaturalCold",
+    "sha256": "993e12080433337afa4cde9d0a903bdfa936efe639bd8a4d1a9fed3bf797d04b",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ]
+  },
+  "V33_0V6G_F4NaturalCold": {
+    "set": "trials",
+    "id": "V33_0V6G_F4NaturalCold",
+    "sha256": "b02bbfb9934b720994202745d048409aa7ff1b4e665aa8c8a02986c1d0e33480",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ]
+  },
+  "V33_0V6G_F4GloveRing": {
+    "set": "trials",
+    "id": "V33_0V6G_F4GloveRing",
+    "sha256": "410647c3082f0f51288662c2846a57bb5c47c7b8db3c57a62d2be3134729a914",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "bankring"
+      ]
+    ]
+  },
+  "V33_0V5G_NaturalC": {
+    "set": "trials",
+    "id": "V33_0V5G_NaturalC",
+    "sha256": "3bcd1f6f1665d95e456fc55254a9fd7ad2f897d95389a6e984816de864af1453",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        true
+      ]
+    ]
+  },
+  "V33_0V5G_Natural": {
+    "set": "trials",
+    "id": "V33_0V5G_Natural",
+    "sha256": "263f49c065738a5a79da82263e84db39d9355dedfb4b065d6ecd0b6fe21f764a",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ]
+    ]
+  },
+  "V33_0V5G_NaturalCold": {
+    "set": "trials",
+    "id": "V33_0V5G_NaturalCold",
+    "sha256": "134f238e73d652e23fba1d72fd092fd582a84e903fd16b2f34e798a3ab1d8a37",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ]
+  },
+  "V33_0V5G_F4NaturalCold": {
+    "set": "trials",
+    "id": "V33_0V5G_F4NaturalCold",
+    "sha256": "3abff1734b48ba635e474916fc7e09c1d8cd98656f605696b25149caa37314c7",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ]
+  },
+  "V33_0V5G_F4GloveRing": {
+    "set": "trials",
+    "id": "V33_0V5G_F4GloveRing",
+    "sha256": "9c8f1add50f79322fad8f6087526d0ef87cc891fe5cae56c56e5e786bd73b5d8",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "bankring"
+      ]
+    ]
+  },
+  "V33_0V6G_AllNatural": {
+    "set": "trials",
+    "id": "V33_0V6G_AllNatural",
+    "sha256": "d567f158605d2b7d099f92e5c6f4f1ea64296820badee0bb7eadcf5091bee8a1",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "cloak",
+        50
+      ],
+      [
+        "rare",
+        15,
+        "sustain"
+      ],
+      [
+        "rare",
+        16,
+        "sustain"
+      ],
+      [
+        "rare",
+        17,
+        "sustain"
+      ],
+      [
+        "rare",
+        18,
+        "sustain"
+      ]
+    ]
+  },
+  "V33_0V5G_AllNatural": {
+    "set": "trials",
+    "id": "V33_0V5G_AllNatural",
+    "sha256": "c6d6c203550285e3fcdaf0c3a64380fb76fb3c35894908845ec40b2e69b822d9",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "cloak",
+        50
+      ],
+      [
+        "rare",
+        15,
+        "sustain"
+      ],
+      [
+        "rare",
+        16,
+        "sustain"
+      ],
+      [
+        "rare",
+        17,
+        "sustain"
+      ],
+      [
+        "rare",
+        18,
+        "sustain"
+      ]
+    ]
+  },
+  "V33_0V6G_AllNatural_Life": {
+    "set": "trials",
+    "id": "V33_0V6G_AllNatural_Life",
+    "sha256": "fbbe0b2c8436d8bea28c375f9974757f7d264ad5a98535a03cf131123c0179b6",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "cloak",
+        50
+      ],
+      [
+        "rare",
+        15,
+        "sustain"
+      ],
+      [
+        "rare",
+        16,
+        "sustain"
+      ],
+      [
+        "rare",
+        17,
+        "sustain"
+      ],
+      [
+        "rare",
+        18,
+        "sustain"
+      ],
+      [
+        "support_route",
+        "life"
+      ]
+    ]
+  },
+  "V33_0V5G_AllNatural_White": {
+    "set": "trials",
+    "id": "V33_0V5G_AllNatural_White",
+    "sha256": "2e6bb155810de1a634310624fb5addc0d06229a7f6c513cd93b99f5d884732db",
+    "ops": [
+      [
+        "replace_five",
+        "have"
+      ],
+      [
+        "replace_five",
+        "five"
+      ],
+      [
+        "replace_five",
+        "plain5"
+      ],
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "glove"
+      ],
+      [
+        "bodyswap"
+      ],
+      [
+        "rare",
+        15,
+        "sustain"
+      ],
+      [
+        "rare",
+        16,
+        "sustain"
+      ],
+      [
+        "rare",
+        17,
+        "sustain"
+      ],
+      [
+        "rare",
+        18,
+        "sustain"
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ]
+  },
+  "V33_W_Cloak": {
+    "set": "witness",
+    "id": "V33_W_Cloak",
+    "sha256": "ec3389febb49d485d9fe0ae90407a66033c3359415c315d53f5f910ec404d201",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      }
+    ]
+  },
+  "V33_W_MEK6": {
+    "set": "witness",
+    "id": "V33_W_MEK6",
+    "sha256": "1c2655aa51473409657db20cf0a6ea89dfd3cb8a9cd1f494bd0109d998eb1519",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_Kall6": {
+    "set": "witness",
+    "id": "V33_W_Kall6",
+    "sha256": "322c8f95ef48f18e73ecc46d9cb54585ac34a33a84d3baac30b185c851ca61c4",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 7,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "47194580f3889bd8fa27766917fa625d25ce50d915d49bd4cae7b79b681e8f09"
+      }
+    ]
+  },
+  "V33_W_Ganja5": {
+    "set": "witness",
+    "id": "V33_W_Ganja5",
+    "sha256": "04e8b7e81a81cc53cbe2d78d345a4be03492b9bde50ee0023c363d35efe010ce",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 18,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "14a43c870245366abab321a4dc97526095cdfdf37aca91d8230daa35d131a653"
+      }
+    ]
+  },
+  "V33_W_MEK6P": {
+    "set": "witness",
+    "id": "V33_W_MEK6P",
+    "sha256": "4f1b7814aad745ff7b368949bbb6584d08f127a6d21cb784e96855f559e85aaf",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      }
+    ]
+  },
+  "V33_W_Kall5P": {
+    "set": "witness",
+    "id": "V33_W_Kall5P",
+    "sha256": "5dc16663cfe6e6401f2ce4c0fb14c22816a41088d38583becc63b509e9fece1c",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      }
+    ]
+  },
+  "V33_W_6P_CA6": {
+    "set": "witness",
+    "id": "V33_W_6P_CA6",
+    "sha256": "d6c518e446b363b80405b23db625ab0bde1fd23f8b6032feb166b338aa6dd184",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6P_CA6_Hard": {
+    "set": "witness",
+    "id": "V33_W_6P_CA6_Hard",
+    "sha256": "1624f7dccac954417cb4a7eef000ba77e01294518783e6e970b0b6be9b7bac40",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6P_2V_CA6": {
+    "set": "witness",
+    "id": "V33_W_6P_2V_CA6",
+    "sha256": "4a8c93d7774e98d74733836d37d31beac4a41052a13c658712fcf38bf41ce1fa",
+    "ops": [
+      [
+        "voice",
+        2
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6P_2V_CA6_Natural": {
+    "set": "witness",
+    "id": "V33_W_6P_2V_CA6_Natural",
+    "sha256": "7a3ac1fed4ee31064e237beb142c1ff02098802d836428ccc2f93b0410844ac1",
+    "ops": [
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6P_0V_CA6": {
+    "set": "witness",
+    "id": "V33_W_6P_0V_CA6",
+    "sha256": "d5d471ea4a2552d87e02db23caed144642be6a48b51a79d6e057a892c833be38",
+    "ops": [
+      [
+        "voice",
+        0
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6P_0V_CA6_Natural": {
+    "set": "witness",
+    "id": "V33_W_6P_0V_CA6_Natural",
+    "sha256": "957539a65cbfbe82e7c50dca8c0ba172f3d40fd47f42e921e2aa6b88a98afe18",
+    "ops": [
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6G_CA6": {
+    "set": "witness",
+    "id": "V33_W_6G_CA6",
+    "sha256": "2832c1a5a8f4e58f75b33d1b72066a187d99defddb8485bae6ebab396afe5091",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6G_CA6_Hard": {
+    "set": "witness",
+    "id": "V33_W_6G_CA6_Hard",
+    "sha256": "343e7986584d3c68f91e38c08bc25a3a399eb45a9da6451208b9b9c942248959",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6G_2V_CA6": {
+    "set": "witness",
+    "id": "V33_W_6G_2V_CA6",
+    "sha256": "67f50dd3d2da22a46d3bd036f48e608fb250889dbd9c9758b7eb9950e74a81c4",
+    "ops": [
+      [
+        "voice",
+        2
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6G_2V_CA6_Natural": {
+    "set": "witness",
+    "id": "V33_W_6G_2V_CA6_Natural",
+    "sha256": "72dc9d7944ad798a43101129ea2fc7add72fe6266eca6b14a67e9b3d5483d7c0",
+    "ops": [
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6G_0V_CA6": {
+    "set": "witness",
+    "id": "V33_W_6G_0V_CA6",
+    "sha256": "c2d64e0759b4130b82ccd6755f2b0ee9451a367036b671ba0ae03408449ce83c",
+    "ops": [
+      [
+        "voice",
+        0
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_6G_0V_CA6_Natural": {
+    "set": "witness",
+    "id": "V33_W_6G_0V_CA6_Natural",
+    "sha256": "857826f1a13c9e1bff1141e3cbe5438dbebde7c2b8ee118d8322bc761f295f21",
+    "ops": [
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_5P_CA6": {
+    "set": "witness",
+    "id": "V33_W_5P_CA6",
+    "sha256": "1e031dfbfc3b760aee0a7d1b72ade4ba33a648df045ed2204522b31fc78f0b04",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_5P_CA6_Hard": {
+    "set": "witness",
+    "id": "V33_W_5P_CA6_Hard",
+    "sha256": "e677e666d0dcfb6ee5070a1ce0e5074beab6f90c7ca845814871d118b4b5fb61",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_5P_2V_CA6": {
+    "set": "witness",
+    "id": "V33_W_5P_2V_CA6",
+    "sha256": "258677d674094870ac1e4f021e80ac6da7cfb43dd4fc45b851632e2401978eaf",
+    "ops": [
+      [
+        "voice",
+        2
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_5P_2V_CA6_Natural": {
+    "set": "witness",
+    "id": "V33_W_5P_2V_CA6_Natural",
+    "sha256": "127b3901104c76b582e47789d71ce732ac0855a5647214b29b682d01b39759d3",
+    "ops": [
+      [
+        "voice",
+        2
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_5P_0V_CA6": {
+    "set": "witness",
+    "id": "V33_W_5P_0V_CA6",
+    "sha256": "54062751fc4b77a0ba1a279e85f36d7aa35214d142288abad9e40334fccff773",
+    "ops": [
+      [
+        "voice",
+        0
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_W_5P_0V_CA6_Natural": {
+    "set": "witness",
+    "id": "V33_W_5P_0V_CA6_Natural",
+    "sha256": "b314e6601792b4d4b92a9a8dcf636aef46a94d1da5cf2e7aa0cbb1fa0ecf3dc3",
+    "ops": [
+      [
+        "voice",
+        0
+      ],
+      [
+        "nats",
+        false
+      ],
+      [
+        "capbank",
+        "cold"
+      ],
+      [
+        "ringchaos"
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_D_Original": {
+    "set": "witness",
+    "id": "V33_D_Original",
+    "sha256": "6c32af4bbeb1f83a8d0f0a6fd013727be75afaa72c57b139cff43d0044478217",
+    "ops": [],
+    "exact_replacements": []
+  },
+  "V33_D_GanjaCloakMEK": {
+    "set": "witness",
+    "id": "V33_D_GanjaCloakMEK",
+    "sha256": "f76044b31202dbccac437f513996ff38a8da343630dd605c455eca005474ecf8",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      }
+    ]
+  },
+  "V33_D_MEK6P": {
+    "set": "witness",
+    "id": "V33_D_MEK6P",
+    "sha256": "5d591a8f2d119fc0069e53d2471252458ac164b4034b28385466b8780180ea34",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      },
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 15,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+      }
+    ]
+  },
+  "V33_D_Ganja6": {
+    "set": "witness",
+    "id": "V33_D_Ganja6",
+    "sha256": "b8bcf079ab5cee4f620c7ff7146f7910840e9ca96e680a21bdbbcc19b42a4667",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      },
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      }
+    ]
+  },
+  "V33_D_Kall5": {
+    "set": "witness",
+    "id": "V33_D_Kall5",
+    "sha256": "3ab70cb75475dc1cca242ba7f75f8e846914687dab6c552ccd5a2a3af5e584d9",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      },
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "Originals/KallGriefedHimself-Live.xml",
+        "item_xml_id": 8,
+        "character_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+        "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+      }
+    ]
+  },
+  "V33_D_GanjaFiveAmulet": {
+    "set": "witness",
+    "id": "V33_D_GanjaFiveAmulet",
+    "sha256": "923aa2ffc425d608bc682640d81651ba34e44415991366716b2e4bca60f4966a",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 18,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "14a43c870245366abab321a4dc97526095cdfdf37aca91d8230daa35d131a653"
+      },
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      }
+    ]
+  },
+  "V33_D_GanjaAndPinkShield": {
+    "set": "witness",
+    "id": "V33_D_GanjaAndPinkShield",
+    "sha256": "a5fef39f565778cd490f29c2941001e1665a7e3609ddec78b6db0cc281f8e25e",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      },
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 13,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "MEK_ZeroButton.13",
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "03b3f136dc04bfc8f1a92ed0d979745fff3e58fe6b5634c640626fe2b7f27fde"
+      }
+    ]
+  },
+  "V33_W_DBoots": {
+    "set": "witness",
+    "id": "V33_W_DBoots",
+    "sha256": "e9de644f6dd1305af9bdfff0e85cb5780c4a4c6c1bd7332eca5276ff493cc650",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 2,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "XAERRR.8",
+        "character_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+        "item_normalized_sha256": "3c2781fdcde8ad9084af7c4af10abdcabd9882fa34858cf0a59f0ab1de4942c6"
+      }
+    ]
+  },
+  "V33_W_DGloves": {
+    "set": "witness",
+    "id": "V33_W_DGloves",
+    "sha256": "f56462547f3ea71bcaf4a2c5a824647e9453eb93806e70fbc39e1436b9100ec4",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 3,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "PinkKitava.18",
+        "character_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+        "item_normalized_sha256": "7159ceabebec95554322099e4ca73de00387a86bbfc730a214635e2494f98892"
+      }
+    ]
+  },
+  "V33_W_DHelmet": {
+    "set": "witness",
+    "id": "V33_W_DHelmet",
+    "sha256": "6d5033e3d5c14aa77cc4e8fb612feb9d9b0a765eb7aee6ba19238e917146ecb2",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 4,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Tingsta_COW.5",
+        "character_sha256": "1821d68adc67bd9357be7e0e336dbb48908b3800389e28043252739b875731be",
+        "item_normalized_sha256": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f"
+      }
+    ]
+  },
+  "V33_W_DBelt": {
+    "set": "witness",
+    "id": "V33_W_DBelt",
+    "sha256": "cdb2d2107a6973b8ec5d592797a784a0be84650d6653f5565b1da99ae24805dc",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 7,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Froglet-Slim.12",
+        "character_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+        "item_normalized_sha256": "f11bcd4b8fdea59e37728a574f0da9f0ede7b8f3638089d3784141b78de3ea51"
+      }
+    ]
+  },
+  "V33_W_DRing": {
+    "set": "witness",
+    "id": "V33_W_DRing",
+    "sha256": "5a6e061895cc239e8907952a957e70b4b277953f8497f181a96c25a4e8d57fc5",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 8,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Runeseeker-Icarus.19",
+        "character_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+        "item_normalized_sha256": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199"
+      }
+    ]
+  },
+  "V33_W_DBlackflame": {
+    "set": "witness",
+    "id": "V33_W_DBlackflame",
+    "sha256": "8c6907e15736b70454a6c179a56efaac2b7619f1fff6ba0c60d2422d27c8f91b",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 9,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "PinkKitava.15",
+        "character_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+        "item_normalized_sha256": "0b40cf3262f79b12d7a9f097778c21e0921ed71952430c855d8743c3c5caed08"
+      }
+    ]
+  },
+  "V33_W_DHeart": {
+    "set": "witness",
+    "id": "V33_W_DHeart",
+    "sha256": "2587d57edf6feaa200a06f79cdfca72480a4949133a6bf742265d676cc08ab2c",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 15,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "MEK_ZeroButton.3",
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "6959d16668b447f28a6ee3a339532ca9c7bfd1edc566dae3ef364e309947f0e9"
+      }
+    ]
+  },
+  "V33_W_DMega": {
+    "set": "witness",
+    "id": "V33_W_DMega",
+    "sha256": "1de178f976c61428a3aab6c1a609bf072fdcb8870779e093be4edbc6f2cca7bd",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 16,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "XAERRR.4",
+        "character_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+        "item_normalized_sha256": "e1ab9d1ff95c12a598d61de5f250f153ec47c7ea4c2e2186d56d5172bb100e17"
+      }
+    ]
+  },
+  "V33_W_DDark": {
+    "set": "witness",
+    "id": "V33_W_DDark",
+    "sha256": "cb86d57acae8e6df4ae9c1b8ecbe059ebaa9dae05823568819c52a0aa1a9dfdd",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 17,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Froglet-Slim.2",
+        "character_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+        "item_normalized_sha256": "629e4915fcacb1096ccc5bbc4539a7deaaac310a8adab6fe8bff4824650f5c5f"
+      }
+    ]
+  },
+  "V33_W_DPale": {
+    "set": "witness",
+    "id": "V33_W_DPale",
+    "sha256": "3b20fdfc264796d895482aa2fa281d061724b24f09944c9a348061a2790160ee",
+    "ops": [],
+    "exact_replacements": [
+      {
+        "id": 18,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "MEK_ZeroButton.4",
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "30e3b2e811e2fca25c2ff3c6b0665499e7be3f17d82541e2a6fe670b90ed7c9a"
+      }
+    ]
+  },
+  "V33_W_2V_DNatural": {
+    "set": "witness",
+    "id": "V33_W_2V_DNatural",
+    "sha256": "4fea3fdee17b9f3fb519b9f023331b5fc42ecccd36981cf595fe78d48da9a995",
+    "ops": [
+      [
+        "voice",
+        2
+      ]
+    ],
+    "exact_replacements": [
+      {
+        "id": 5,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 11,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+      },
+      {
+        "id": 6,
+        "type": "whole historical observed item",
+        "archive": "Originals/MEK-Live.xml",
+        "item_xml_id": 6,
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+      },
+      {
+        "id": 1,
+        "type": "whole historical observed item",
+        "archive": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+        "item_xml_id": 17,
+        "character_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+        "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+      },
+      {
+        "id": 2,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "XAERRR.8",
+        "character_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+        "item_normalized_sha256": "3c2781fdcde8ad9084af7c4af10abdcabd9882fa34858cf0a59f0ab1de4942c6"
+      },
+      {
+        "id": 3,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "PinkKitava.18",
+        "character_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+        "item_normalized_sha256": "7159ceabebec95554322099e4ca73de00387a86bbfc730a214635e2494f98892"
+      },
+      {
+        "id": 4,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Tingsta_COW.5",
+        "character_sha256": "1821d68adc67bd9357be7e0e336dbb48908b3800389e28043252739b875731be",
+        "item_normalized_sha256": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f"
+      },
+      {
+        "id": 7,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Froglet-Slim.12",
+        "character_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+        "item_normalized_sha256": "f11bcd4b8fdea59e37728a574f0da9f0ede7b8f3638089d3784141b78de3ea51"
+      },
+      {
+        "id": 8,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Runeseeker-Icarus.19",
+        "character_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+        "item_normalized_sha256": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199"
+      },
+      {
+        "id": 9,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "PinkKitava.15",
+        "character_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+        "item_normalized_sha256": "0b40cf3262f79b12d7a9f097778c21e0921ed71952430c855d8743c3c5caed08"
+      },
+      {
+        "id": 15,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "MEK_ZeroButton.3",
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "6959d16668b447f28a6ee3a339532ca9c7bfd1edc566dae3ef364e309947f0e9"
+      },
+      {
+        "id": 16,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "XAERRR.4",
+        "character_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+        "item_normalized_sha256": "e1ab9d1ff95c12a598d61de5f250f153ec47c7ea4c2e2186d56d5172bb100e17"
+      },
+      {
+        "id": 17,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Froglet-Slim.2",
+        "character_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+        "item_normalized_sha256": "629e4915fcacb1096ccc5bbc4539a7deaaac310a8adab6fe8bff4824650f5c5f"
+      },
+      {
+        "id": 18,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "MEK_ZeroButton.4",
+        "character_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+        "item_normalized_sha256": "30e3b2e811e2fca25c2ff3c6b0665499e7be3f17d82541e2a6fe670b90ed7c9a"
+      },
+      {
+        "id": 19,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "XAERRR.6",
+        "character_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+        "item_normalized_sha256": "4a509d4926b13b0e91d971a597978fcf4e6afa449a51494df1728a795ce7821d"
+      },
+      {
+        "id": 20,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "MsPloy.1",
+        "character_sha256": "214ed0021214a943f601ef1062d6bae307c1eb4df64539b1ddeca7e6da5d2536",
+        "item_normalized_sha256": "66548c2407239f8f58a23d77eec2d437e9afbe7de9a80c6c0f20eb7dbdfd7586"
+      },
+      {
+        "id": 22,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "PinkKitava.4",
+        "character_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+        "item_normalized_sha256": "b5264d670b30b379805abd9619c66adfaf9b1da48566c2f48ae6e66d89e9dcef"
+      },
+      {
+        "id": 23,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "XAERRR.7",
+        "character_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+        "item_normalized_sha256": "c296ad539f321891790699029c2802135825d8a58e190d0aa7a5127f80030667"
+      },
+      {
+        "id": 24,
+        "type": "whole historical observed item",
+        "archive": "G29_002_allcurrent donor edition",
+        "G29_archive_raw_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+        "source_evidence": "Runeseeker-Icarus.5",
+        "character_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+        "item_normalized_sha256": "c5ed845105e6bdd03775bca4b048a76556157d7681ee34a670804818f75ebd5c"
+      }
+    ]
+  },
+  "V33_P_2V_Glove": {
+    "set": "repair",
+    "id": "V33_P_2V_Glove",
+    "sha256": "484bc1a61cc34099a8940eab18f81aab3772ca98e878aab19afd6be9f8fe86bf",
+    "ops": [
+      [
+        "plain_glove",
+        false
+      ]
+    ],
+    "base": "V33_2V6G_Natural"
+  },
+  "V33_P_2V_Decay": {
+    "set": "repair",
+    "id": "V33_P_2V_Decay",
+    "sha256": "ce75587709a5eb11bbdc64dc802a14814703507238309e271ef1bca453d96036",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ]
+    ],
+    "base": "V33_2V6G_Natural"
+  },
+  "V33_P_2V_Decay4": {
+    "set": "repair",
+    "id": "V33_P_2V_Decay4",
+    "sha256": "ea3005e6a581a3d5a0f95f5fd9e0f813c20712f138208ba5a74ecdfd2b1cff5f",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_2V6G_Natural"
+  },
+  "V33_P_2V_Decay4LoBelt": {
+    "set": "repair",
+    "id": "V33_P_2V_Decay4LoBelt",
+    "sha256": "9be89de56b43d196c4da449202184e5fbe08dd1e6522a5d1e21f131e867c78e3",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "gemnotes",
+        "ordinaryBelt"
+      ],
+      [
+        "rub",
+        19,
+        20
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_2V6G_Natural"
+  },
+  "V33_P_2V_Decay4PlainBelt": {
+    "set": "repair",
+    "id": "V33_P_2V_Decay4PlainBelt",
+    "sha256": "8f94650c7f74a6f093026002432fe0ffeb0e0385706a2ad1cbeeeaf85e62e288",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "gemnotes",
+        "plainBelt"
+      ],
+      [
+        "rub",
+        19,
+        20,
+        24,
+        15,
+        17
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_2V6G_Natural"
+  },
+  "V33_P_0V_Glove": {
+    "set": "repair",
+    "id": "V33_P_0V_Glove",
+    "sha256": "96d9b365d580782645cd69f882532b346cacd7dc7110c7e62ca96bd2e7354af9",
+    "ops": [
+      [
+        "plain_glove",
+        false
+      ]
+    ],
+    "base": "V33_0V6G_Natural"
+  },
+  "V33_P_0V_Decay": {
+    "set": "repair",
+    "id": "V33_P_0V_Decay",
+    "sha256": "e091c4016bbe7539849c7432d84fe9b58a47f104c584dbe4a6298e96effd75a7",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ]
+    ],
+    "base": "V33_0V6G_Natural"
+  },
+  "V33_P_0V_Decay4": {
+    "set": "repair",
+    "id": "V33_P_0V_Decay4",
+    "sha256": "a2573cce228bd7158466f396d506b978d4ea437da59cfb723855237397ec5ef2",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V6G_Natural"
+  },
+  "V33_P_0V_Decay4LoBelt": {
+    "set": "repair",
+    "id": "V33_P_0V_Decay4LoBelt",
+    "sha256": "dc0bebcf57e78002e01bf01e1136b6a3967272c2112f0eae2a8511ff09216186",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "gemnotes",
+        "ordinaryBelt"
+      ],
+      [
+        "rub",
+        19,
+        20
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V6G_Natural"
+  },
+  "V33_P_0V_Decay4PlainBelt": {
+    "set": "repair",
+    "id": "V33_P_0V_Decay4PlainBelt",
+    "sha256": "5e73c807edc34e24e19b860521cb8eff26df9bd51a77ef89c2b8ee515916e213",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "gemnotes",
+        "plainBelt"
+      ],
+      [
+        "rub",
+        19,
+        20,
+        24,
+        15,
+        17
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V6G_Natural"
+  },
+  "V33_P_5G_Glove": {
+    "set": "repair",
+    "id": "V33_P_5G_Glove",
+    "sha256": "af44ca7bf85494df5f92485bef3e0db984ec7d99fed3b5760acf1561b8ad7ed0",
+    "ops": [
+      [
+        "plain_glove",
+        false
+      ]
+    ],
+    "base": "V33_0V5G_Natural"
+  },
+  "V33_P_5G_Decay": {
+    "set": "repair",
+    "id": "V33_P_5G_Decay",
+    "sha256": "8355b77666214e89b21e3a25c97a84e5476047e9ae31a45fa02623727718cc44",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ]
+    ],
+    "base": "V33_0V5G_Natural"
+  },
+  "V33_P_5G_Decay4": {
+    "set": "repair",
+    "id": "V33_P_5G_Decay4",
+    "sha256": "db043c6b132259c6869ebceff6ce75b5bbb210e7356496e6568828ef41ef10eb",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V5G_Natural"
+  },
+  "V33_P_5G_Decay4LoBelt": {
+    "set": "repair",
+    "id": "V33_P_5G_Decay4LoBelt",
+    "sha256": "1391a0777c220cfbae05581dfcf167bf3c230b0fda9712fef705cf352aa5439a",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "gemnotes",
+        "ordinaryBelt"
+      ],
+      [
+        "rub",
+        19,
+        20
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V5G_Natural"
+  },
+  "V33_P_5G_Decay4PlainBelt": {
+    "set": "repair",
+    "id": "V33_P_5G_Decay4PlainBelt",
+    "sha256": "9ce694a8532db2aacf9202dd455d0511c9682858881ebfadd9a69c307059a67a",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "amu",
+        4
+      ],
+      [
+        "bankring"
+      ],
+      [
+        "gemnotes",
+        "plainBelt"
+      ],
+      [
+        "rub",
+        19,
+        20,
+        24,
+        15,
+        17
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V5G_Natural"
+  },
+  "V33_DF_2V6P_Exact_Shield": {
+    "set": "defence",
+    "id": "V33_DF_2V6P_Exact_Shield",
+    "sha256": "4dc53b013386185216d477574ffcaddf0f283963edc0f92b3188e61f6aa1a642",
+    "ops": [],
+    "base": "V33_W_6P_2V_CA6",
+    "whole_v31_donors": [
+      21,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_2V6P_Exact_RingShield": {
+    "set": "defence",
+    "id": "V33_DF_2V6P_Exact_RingShield",
+    "sha256": "7fc1aabe6d4a7e46dc7719cc820b45c2a6d00ae9a187a8579138023f25432ba6",
+    "ops": [
+      [
+        "support_route",
+        "area"
+      ]
+    ],
+    "base": "V33_W_6P_2V_CA6",
+    "whole_v31_donors": [
+      21,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_2V6P_Exact_BeltRingShield": {
+    "set": "defence",
+    "id": "V33_DF_2V6P_Exact_BeltRingShield",
+    "sha256": "896637a36f20552507e4095dfbf8539a5176259c3321d1d55a51aacd5f6c8cb5",
+    "ops": [
+      [
+        "support_route",
+        "area"
+      ],
+      [
+        "rub",
+        19,
+        20,
+        24
+      ]
+    ],
+    "base": "V33_W_6P_2V_CA6",
+    "whole_v31_donors": [
+      21,
+      7,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "7": "59d0089a9d42db60bbcbd8f6d4cd8cf7d7c7135002b9e98c10d203bfe7769754",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_2V6G_Exact_Shield": {
+    "set": "defence",
+    "id": "V33_DF_2V6G_Exact_Shield",
+    "sha256": "69e3b3996c821803e9da47221b201aaf88a74d2f65f69b0da7e0942ea26e7bc1",
+    "ops": [],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_v31_donors": [
+      21,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_2V6G_Exact_RingShield": {
+    "set": "defence",
+    "id": "V33_DF_2V6G_Exact_RingShield",
+    "sha256": "216ef12d9e74f7e74703ec631586e176b9b51c8336daee695cfd9d2662cc6584",
+    "ops": [
+      [
+        "support_route",
+        "area"
+      ]
+    ],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_v31_donors": [
+      21,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_2V6G_Exact_BeltRingShield": {
+    "set": "defence",
+    "id": "V33_DF_2V6G_Exact_BeltRingShield",
+    "sha256": "0f3b8ae007a1c30503b2cb496f00422d06eb93d19d48f0a15e7f32afd67dda1e",
+    "ops": [
+      [
+        "support_route",
+        "area"
+      ],
+      [
+        "rub",
+        19,
+        20,
+        24
+      ]
+    ],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_v31_donors": [
+      21,
+      7,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "7": "59d0089a9d42db60bbcbd8f6d4cd8cf7d7c7135002b9e98c10d203bfe7769754",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_0V6G_Exact_Shield": {
+    "set": "defence",
+    "id": "V33_DF_0V6G_Exact_Shield",
+    "sha256": "085af3a782f2856448952ffcea0915dc09f22d7664b45df9b95f383a120f5ed1",
+    "ops": [],
+    "base": "V33_W_6G_0V_CA6",
+    "whole_v31_donors": [
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_0V6G_Exact_RingShield": {
+    "set": "defence",
+    "id": "V33_DF_0V6G_Exact_RingShield",
+    "sha256": "2623af2c61b26a44541d257ec39f388e82d776b1263fba08d2ab5c3fe3e00c15",
+    "ops": [
+      [
+        "support_route",
+        "area"
+      ]
+    ],
+    "base": "V33_W_6G_0V_CA6",
+    "whole_v31_donors": [
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_0V6G_Exact_BeltRingShield": {
+    "set": "defence",
+    "id": "V33_DF_0V6G_Exact_BeltRingShield",
+    "sha256": "7bd7757ee42d009fe59706f7a437c0c627cbc1a8e0a26ba075b9c84b05fd09c4",
+    "ops": [
+      [
+        "support_route",
+        "area"
+      ],
+      [
+        "rub",
+        19,
+        20,
+        24
+      ]
+    ],
+    "base": "V33_W_6G_0V_CA6",
+    "whole_v31_donors": [
+      7,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "7": "59d0089a9d42db60bbcbd8f6d4cd8cf7d7c7135002b9e98c10d203bfe7769754",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_AllDonors_Shield": {
+    "set": "defence",
+    "id": "V33_DF_AllDonors_Shield",
+    "sha256": "86e7cd9ba1b7dfb675f639ee9a8aefd9599e0d0a793e18f189750e89716d5e44",
+    "ops": [],
+    "base": "V33_D_Ganja6",
+    "whole_v31_donors": [
+      21,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_AllDonors_RingShield": {
+    "set": "defence",
+    "id": "V33_DF_AllDonors_RingShield",
+    "sha256": "a24fc5d9c302911cb571e8495f3ad25d2a9288bc32fde9fd1fabde0845f7100a",
+    "ops": [],
+    "base": "V33_D_Ganja6",
+    "whole_v31_donors": [
+      21,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_AllDonors_BeltRingShield": {
+    "set": "defence",
+    "id": "V33_DF_AllDonors_BeltRingShield",
+    "sha256": "754e1982e24478a5de5711a3014cb5663812a2a79a3f69bbf6f6042dbcd7d2b1",
+    "ops": [],
+    "base": "V33_D_Ganja6",
+    "whole_v31_donors": [
+      21,
+      7,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "7": "59d0089a9d42db60bbcbd8f6d4cd8cf7d7c7135002b9e98c10d203bfe7769754",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_2V6G_RG_KeepRing": {
+    "set": "defence",
+    "id": "V33_DF_2V6G_RG_KeepRing",
+    "sha256": "2111dad63409ee2a0415358a927552be879391ab63f4f6c9f529c4470cce57d5",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "gemnotes",
+        "shieldStrInt"
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_2V6G_Natural",
+    "whole_v31_donors": [
+      21,
+      4
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "4": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f"
+      }
+    }
+  },
+  "V33_DF_2V6G_HalfDonor": {
+    "set": "defence",
+    "id": "V33_DF_2V6G_HalfDonor",
+    "sha256": "d7ca4ef4232faaa167cb05f6daaa6679cfb5872d4f21fe43a5fa1931bd5462eb",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "support_route",
+        "area"
+      ]
+    ],
+    "base": "V33_2V6G_Natural",
+    "whole_v31_donors": [
+      21,
+      4,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "21": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+        "4": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_DF_0V6G_RG_KeepRing": {
+    "set": "defence",
+    "id": "V33_DF_0V6G_RG_KeepRing",
+    "sha256": "945459cc6a619703bdbfcd9a7ab9a866e0b13d956d86751db13dfa7d969c9ce8",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "gemnotes",
+        "shieldStrInt"
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_0V6G_Natural",
+    "whole_v31_donors": [
+      4
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "4": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f"
+      }
+    }
+  },
+  "V33_DF_0V6G_HalfDonor": {
+    "set": "defence",
+    "id": "V33_DF_0V6G_HalfDonor",
+    "sha256": "23fae2ca9d42859c0703f886e12a6cc4db313f3f35e701a2d4fe9d5a6fe8c83a",
+    "ops": [
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "support_route",
+        "area"
+      ]
+    ],
+    "base": "V33_0V6G_Natural",
+    "whole_v31_donors": [
+      4,
+      8,
+      13
+    ],
+    "source_proof": {
+      "file": "Presets/v3.1/BR31_R29_Witness6G.xml",
+      "file_sha256": "5f6d736fbd0b1a7927f26703770ff7e982f179bbe9862d7635eb0ba21b38ce7c",
+      "item_ids": {
+        "4": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f",
+        "8": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+        "13": "e98763e22ac50b8a4f770b8e6d8fae81467335e559c4dadfc1d35e51548eb14c"
+      }
+    }
+  },
+  "V33_XA_6P_CA6": {
+    "set": "xaerrr",
+    "id": "V33_XA_6P_CA6",
+    "sha256": "87a9dfd1f73c058f1877268ee67423b580edbb7318281bcd2490176b261f1312",
+    "ops": [],
+    "base": "V33_W_6P_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_CA6": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_CA6",
+    "sha256": "9653ba231f67d663be3b56f831f57e854fe18cb59f2c992dc154f44c75a6ff80",
+    "ops": [],
+    "base": "V33_W_6G_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_5P_CA6": {
+    "set": "xaerrr",
+    "id": "V33_XA_5P_CA6",
+    "sha256": "35875598933192e5fb5158ea635809d86a79e9dfcbe5c26d6a30e0de9727658c",
+    "ops": [],
+    "base": "V33_W_5P_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6P_2V_CA6": {
+    "set": "xaerrr",
+    "id": "V33_XA_6P_2V_CA6",
+    "sha256": "7b04157d652c0b4a738a7565643d60516c608f536d47392856cea4bd3507e998",
+    "ops": [],
+    "base": "V33_W_6P_2V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6P_2V_CA6_Hard": {
+    "set": "xaerrr",
+    "id": "V33_XA_6P_2V_CA6_Hard",
+    "sha256": "5c47de835bd7ba568ded049dca2b80475dace2950276e6ce071b975593936b75",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_W_6P_2V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_2V_CA6": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_2V_CA6",
+    "sha256": "eec8c6d715d06a764d16f176dd3d4bd8f5d3ae820ae40f6d09ab10e490f499d1",
+    "ops": [],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_2V_CA6_Hard": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_2V_CA6_Hard",
+    "sha256": "805d5798d76346e5d7191eb0f0b1221521ac7b14a319a7e6176242e7784438cd",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_2V_CA6_Decay": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_2V_CA6_Decay",
+    "sha256": "89d1fecbee640a69f1e7ff2573e84fe3fee979a640b9449800d5ce244e4af1f3",
+    "ops": [
+      [
+        "nats",
+        false
+      ],
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_2V_CA6_Decay_LoBelt": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_2V_CA6_Decay_LoBelt",
+    "sha256": "862f2803f18042023ac9d2ca6909bad54ec3aa11440fcc6c6122db33cdce708f",
+    "ops": [
+      [
+        "nats",
+        false
+      ],
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "gemnotes",
+        "ordinaryBelt"
+      ],
+      [
+        "rub",
+        19,
+        20
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_W_6G_2V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_0V_CA6_Decay": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_0V_CA6_Decay",
+    "sha256": "c8d8f98e2605b955bd32e2396069feb0abbf1b3d20b8503c27b39e079df04c79",
+    "ops": [
+      [
+        "nats",
+        false
+      ],
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_W_6G_0V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_XA_6G_0V_CA6_Decay_LoBelt": {
+    "set": "xaerrr",
+    "id": "V33_XA_6G_0V_CA6_Decay_LoBelt",
+    "sha256": "442a9820188bd4cc939c46549008d46796221a8e2d52bf6153db8e7ac227d432",
+    "ops": [
+      [
+        "nats",
+        false
+      ],
+      [
+        "plain_glove",
+        true
+      ],
+      [
+        "gemnotes",
+        "ordinaryBelt"
+      ],
+      [
+        "rub",
+        19,
+        20
+      ],
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_W_6G_0V_CA6",
+    "whole_donor": {
+      "item_xml_id": 19,
+      "archived_record": "G29_002_allcurrent #1 → XAERRR.19",
+      "record_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    }
+  },
+  "V33_P_0V_Decay_Protect_hard": {
+    "set": "target",
+    "id": "V33_P_0V_Decay_Protect_hard",
+    "sha256": "583bf91372cfd2bb185472e1e6bf287d01d0d514396a0375298cf9a6e0b65bcf",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_P_0V_Decay"
+  },
+  "V33_P_0V_Decay_Protect_life": {
+    "set": "target",
+    "id": "V33_P_0V_Decay_Protect_life",
+    "sha256": "f9aa29684281187e67c2ce3d0eba1ee680c2d016f3ef7767e105991ffc1fe718",
+    "ops": [
+      [
+        "support_route",
+        "life"
+      ]
+    ],
+    "base": "V33_P_0V_Decay"
+  },
+  "V33_P_2V_Decay_Protect_hard": {
+    "set": "target",
+    "id": "V33_P_2V_Decay_Protect_hard",
+    "sha256": "8f615658723927f1b5b4d37d6912904d2489b1254a1705df2e34b13d9881b689",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_P_2V_Decay"
+  },
+  "V33_P_2V_Decay_Protect_life": {
+    "set": "target",
+    "id": "V33_P_2V_Decay_Protect_life",
+    "sha256": "c7e3ca319c0f56fc9226a315eb08e5040391fba24fabe9e7651c2e34507bbba3",
+    "ops": [
+      [
+        "support_route",
+        "life"
+      ]
+    ],
+    "base": "V33_P_2V_Decay"
+  },
+  "V33_P_5G_Decay_Protect_hard": {
+    "set": "target",
+    "id": "V33_P_5G_Decay_Protect_hard",
+    "sha256": "88b890c98f0b4600e392aa964788162245d1f18b9287d2c4592b4da6cb7fa9d2",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_P_5G_Decay"
+  },
+  "V33_P_5G_Decay_Protect_life": {
+    "set": "target",
+    "id": "V33_P_5G_Decay_Protect_life",
+    "sha256": "7a4e82bdf1c1de263e84c22279f03525f29f3dd1f1dac7296596317c2736b9b3",
+    "ops": [
+      [
+        "support_route",
+        "life"
+      ]
+    ],
+    "base": "V33_P_5G_Decay"
+  },
+  "V33_P_0V_Glove_Protect_hard": {
+    "set": "target",
+    "id": "V33_P_0V_Glove_Protect_hard",
+    "sha256": "a361e95fd36ac4a2216ef236c41620b0f76ba7236bad0be96b88b3646008c9fd",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_P_0V_Glove"
+  },
+  "V33_P_0V_Glove_Protect_life": {
+    "set": "target",
+    "id": "V33_P_0V_Glove_Protect_life",
+    "sha256": "450a8c92364f1c6eaca2173422e3face8b807cef559d556be2d9be6e5ccafe1a",
+    "ops": [
+      [
+        "support_route",
+        "life"
+      ]
+    ],
+    "base": "V33_P_0V_Glove"
+  },
+  "V33_P_2V_Glove_Protect_hard": {
+    "set": "target",
+    "id": "V33_P_2V_Glove_Protect_hard",
+    "sha256": "c5b8ff08577292958c91710e894adf4b5f103aab6fe91bac676ed75121bb8877",
+    "ops": [
+      [
+        "support_route",
+        "hard"
+      ]
+    ],
+    "base": "V33_P_2V_Glove"
+  },
+  "V33_P_2V_Glove_Protect_life": {
+    "set": "target",
+    "id": "V33_P_2V_Glove_Protect_life",
+    "sha256": "2e8d296ca4f93e561f3c07a9157bd603eb6462fe38a7ac3f5e4cf09edbff56d9",
+    "ops": [
+      [
+        "support_route",
+        "life"
+      ]
+    ],
+    "base": "V33_P_2V_Glove"
+  }
+}

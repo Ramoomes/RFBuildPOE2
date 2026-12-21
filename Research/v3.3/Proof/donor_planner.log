@@ -1,0 +1,24 @@
+Loading main script...
+Unicode support detected
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+[PoE2Export] skipping active gem with no id in group 'Thorns'
+PLANNER31	{"attr":[206,62,117],"disconnected":0,"id":"B29_014_KallG_t1_n0","req":[86,55,114],"spirit":10,"supports":["Scouring Flame","Ignite III","Magnified Area II","Swift Affliction II","Fire Mastery"],"unknownPassive":[],"unknownSkill":[]}
+[PoE2Export] skipping active gem with no id in group 'Thorns'
+PLANNER31	{"attr":[254,62,117],"disconnected":0,"id":"G29_002_allcurrent","req":[108,55,114],"spirit":10,"supports":["Scouring Flame","Ignite III","Magnified Area II","Swift Affliction II","Fire Mastery"],"unknownPassive":[],"unknownSkill":[]}

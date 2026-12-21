@@ -6,7 +6,7 @@ import json,csv,sys,re,hashlib,math,gzip
 src=Path(sys.argv[1]); snap=Path(sys.argv[2]); stamp=int(sys.argv[3]); out=Path(sys.argv[4]);out.mkdir(parents=True,exist_ok=True)
 rev='fe64d19f40608af7595d4a737441c7651aa33e2f'
 cases={
- 'ModJewel.lua':['JewelAilmentEffect','JewelElementalDamage','JewelFasterAilments','CraftedJewelPrefixEffect','CraftedJewelSuffixEffect','JewelMaximumFireResistance','JewelFireDamage'],
+ 'ModJewel.lua':['JewelLifeRegeneration','JewelAilmentEffect','JewelElementalDamage','JewelFasterAilments','CraftedJewelPrefixEffect','CraftedJewelSuffixEffect','JewelMaximumFireResistance','JewelFireDamage'],
  'ModVeiled.lua':['AbyssModJewelPrefixElementalDamageAilmentMagnitude','UniqueHeartPrefixDamageGainedAsFire','UniqueHeartPrefixMaximumElementalResistance','UniqueHeartSuffixMaximumFireResist','UniqueHeartSuffixLifeRegenerationRate'],
  'ModCorrupted.lua':['CorruptionJewelStrength1','CorruptionJewelLightningResist1','CorruptionJewelChaosResist1'],
  'ModItemExclusive.lua':['UniqueJewelGrantsVoicesJewelSockets1','UniqueJewelGrantsVoicesJewelSockets2','UniqueJewelGrantsVoicesJewelSockets3','UniqueJewelRadiusMaxFireResistance','UniqueJewelRadiusDamageAsFire']}

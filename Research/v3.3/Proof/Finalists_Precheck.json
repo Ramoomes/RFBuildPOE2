@@ -1,0 +1,30 @@
+[
+  {
+    "id": "V33_P_0V_Glove",
+    "xml_sha256": "9ab71f1a7786263343494e779e070bc20009bc219ceab115b169f98ef7b94d77",
+    "code_sha256": "7b1ef48c3869e839d8321759c6a453bf6eba902223c59a0695a039836596cd19",
+    "status": "Model only; explore capped attainable templates; no whole-item or market claim",
+    "numerical_protection": true
+  },
+  {
+    "id": "V33_D_Original",
+    "xml_sha256": "de31439115e99bee698a4d02c6746a7d964876543a1a112bcaa1e18dddc268e5",
+    "code_sha256": "f288bf0fca4bbd848a9ca4cc5e41c268569fc5b58be52c1eeee44003cee5e528",
+    "status": "Exact archived item mosaic; source per item, separate characters; not current full basket",
+    "numerical_protection": false
+  },
+  {
+    "id": "V33_D_Ganja6",
+    "xml_sha256": "8f07f59c37b63948521f8fb94d254880c0e9559941890d6e023942ecc7f90bd1",
+    "code_sha256": "90c2d6a0c6ca798f944393df73d9e8df62dcf08cf00a3bdf28a6613c08bed0c2",
+    "status": "Exact archived item mosaic; source per item, separate characters; not current full basket",
+    "numerical_protection": false
+  },
+  {
+    "id": "V33_D_MEK6P",
+    "xml_sha256": "64a0e2a76c06f5ac98502c2455bc24c943613c7b1daa2ac54bac4ecc8257cfcc",
+    "code_sha256": "28775b39502a2294d64ff0ea26e9e7dfdf5639ec22543021e26cb7cc688f0da0",
+    "status": "Exact archived item mosaic; source per item, separate characters; not current full basket",
+    "numerical_protection": false
+  }
+]

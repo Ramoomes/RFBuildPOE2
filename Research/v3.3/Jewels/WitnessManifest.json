@@ -252,6 +252,27 @@
       }
     ]
   },
+  "R_Natural24": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "fc5b89ae4a4235071d4422fb4052933e321ee4517d7aa5b5e8cb5d8c2b69d358",
+    "swaps": [
+      {
+        "id": 24,
+        "variant": "R_Natural24",
+        "witness_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Natural benchmark Ruby",
+          "Ruby",
+          "Implicits: 0",
+          "10% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "6% increased Life Regeneration rate"
+        ]
+      }
+    ]
+  },
   "Kall_combo": {
     "sourceTemplate": "MP_S_M7.xml",
     "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
@@ -549,6 +570,43 @@
           "Grants Lesser Molten Affinity",
           "Grants Moderate Ruination Affinity",
           "Grants Greater Molten Affinity"
+        ]
+      }
+    ]
+  },
+  "KallNatural": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "8d114a12fefb3327f291d3f78c35d34d6dfd757a9336b93ef02c5f29e5a18478",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallDec19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 1",
+          "2% increased Movement Speed",
+          "{desecrated}Gain 12% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to all Maximum Elemental Resistances",
+          "{desecrated}Damaging Ailments deal damage 4% faster"
+        ]
+      },
+      {
+        "id": 24,
+        "variant": "R_Natural24",
+        "witness_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Natural benchmark Ruby",
+          "Ruby",
+          "Implicits: 0",
+          "10% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "6% increased Life Regeneration rate"
         ]
       }
     ]

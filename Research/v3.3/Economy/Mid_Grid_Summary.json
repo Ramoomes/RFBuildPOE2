@@ -1,14 +1,14 @@
 {
   "planned": 108,
-  "stable_completed": 16,
-  "dev_completed": 16,
+  "stable_completed": 19,
+  "dev_completed": 19,
   "parallel_shortcut_stable_completed": 11,
-  "matched_dual_pin": 16,
+  "matched_dual_pin": 19,
   "matched_replay_and_shortcut": 1,
-  "unique_observed": 26,
-  "attr_valid": 23,
-  "no_runtime_rune_rejections": 26,
-  "full_named_pairs": 34,
+  "unique_observed": 29,
+  "attr_valid": 26,
+  "no_runtime_rune_rejections": 29,
+  "full_named_pairs": 41,
   "all_market_baskets_confirmed": 0,
   "game_client": false
 }

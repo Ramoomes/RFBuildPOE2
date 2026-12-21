@@ -57,6 +57,10 @@ def generate(v31,prior_arch,economy,out,late_path=None):
         'Near-400k but gear proof and market HOLD. Defence metrics alone not full provenance.')
     add(400000,'True5_DeepFast_Ordinary4Chakra_Greater','true5','Weapon_5_Greater',
         'Exactly the same true-five shell, change only tiers: 5 greater; 3.7m and 90x3/75, 11,947 dry and 51.6k EHP.','Check protection before upgrading to Perfect; a small increase in paper DPS cannot replace failed defenses.','Excludes gear, supports, price of offhand and specialist jewels. Below 12K dry and 55K EHP.')
+    add(400000,'V33_P_0V_Decay_Protect_life','late','',
+        'No Voices. Moderate Katla-glove/Decay variant with legal rare affix count in model; verify actual item and Life repair.',
+        'Compare first before searching for 2-Voices: close overloads and ensure exact real glove before buying.',
+        'Other exact Cloak/Fireflower/jewels/belt and price remain HOLD.')
     add(400000,'V33_P_2V_Glove','late','',
         'Related protective architecture with 2 Voices. Use the exact validated two-slot version, not 4 inferred.',
         'Compare steady protection and price/provenance of the actual Voices. Not a mandatory rung.',

@@ -13,8 +13,8 @@ def read(files):
     if tag in rr:assert r==rr[tag]
     rr[tag]=r
  return rr
-s=read([p/'Stable.log',p/'Ruby_stable.log',p/'Lexd_stable.log',p/'Luminous_stable.log'])
-d=read([p/'Dev.log',p/'Ruby_dev.log',p/'Lexd_dev.log',p/'Luminous_dev.log'])
+s=read([p/'Stable.log',p/'Ruby_stable.log',p/'Lexd_stable.log',p/'Luminous_stable.log',p/'Natural_stable.log'])
+d=read([p/'Dev.log',p/'Ruby_dev.log',p/'Lexd_dev.log',p/'Luminous_dev.log',p/'Natural_dev.log'])
 assert 'Base' in s
 b=s['Base'];rows=[]
 for tag,src in sorted(manifest.items()):

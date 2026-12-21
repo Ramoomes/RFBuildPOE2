@@ -3,7 +3,7 @@
   "plan_version": "1.0",
   "execution_status": "PARTIALLY_BLOCKED",
   "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
-  "last_verified_commit": "71a96fe4616993788e0c7b81a49f14f83ce6f95f",
+  "last_verified_commit": "831507280e1fe76c0b29d7e009a20e3fea2a4961",
   "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
   "current_checkpoint": "v3.4: практическая прогрессия и Human Edition 2.0; выводы v3.3 сохранены",
   "tasks_file": "TASKS.csv",
@@ -28,5 +28,6 @@
     "verified_research": 8
   },
   "report": "../v3.3/REPORT.md",
-  "practical_followup": "../v3.4/RESUME.md"
+  "practical_followup": "../v3.4/RESUME.md",
+  "practical_release_receipt": "../v3.4/QA/RELEASE.md"
 }

@@ -1,0 +1,6 @@
+NEW Kitava-HE2-L040.build
+NEW Kitava-HE2-L040.build
+BACKUP: created outside the watched directory
+IDENTICAL Kitava-HE2-L040.build
+CONFLICT-SKIP Kitava-HE2-L040.build
+PASS: dry-run, backup, exact selective copy, unchanged old file, idempotence, conflict skip

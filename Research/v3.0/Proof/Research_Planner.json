@@ -1,0 +1,259 @@
+{
+  "verified_count": 21,
+  "all_reimported_semantic_equal": true,
+  "without_unresolved_or_disconnected": true,
+  "rows": {
+    "Act3_White_Plate_Slots": [
+      "62",
+      "5",
+      "2",
+      "2",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_618K_OneSlot": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Bijou_FirestormStudy": [
+      "145",
+      "8",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Eternal_I": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Legacy_Candlemaker": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Legacy_Incendiary": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Ordinary_Candlemaker": [
+      "145",
+      "8",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_R7_Plate_Armour": [
+      "141",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_R7_Plate_MaxDry": [
+      "141",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_R7_Plate_Simple": [
+      "141",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "H117_Greater_2Slots": [
+      "142",
+      "5",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "White_Beira_Heat_Study": [
+      "146",
+      "5",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_625_Repaired_Shield": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Mageblood_FullCaps_Fast": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Mageblood_FullCaps_Radius": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_661_Long_Protection": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_661_Protected": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "R7_Plain_Neural_PlusOne": [
+      "141",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_A196_Mageblood_680": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Refined_673": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ],
+    "Deep_Refined_Long_592": [
+      "145",
+      "7",
+      "5",
+      "5",
+      {
+        "ascendancy": true,
+        "disconnected": 0,
+        "unknownPassive": [],
+        "unknownSkill": []
+      }
+    ]
+  }
+}

@@ -1,5 +1,8 @@
 # Kitava RF — Path of Exile 2
 
+## v3.0 · Deep, Candlemaker and Charm Economy
+[Отчёт](Research/v3.0/REPORT.md) · [Public RU](Public/v3.0/README_RU.md) · [Public EN](Public/v3.0/README_EN.md) · [реестр чармов](Research/v3.0/Charms/README_RU.md). Защищённая модель 679 825 active /12 098 depleted /57 979 EHP /312,3 HP/с /3,7 м: весь комплект HOLD. Условия, рынок и игровой клиент не подменяются PoB.
+
 ## v2.9 · Practical endgame and first Ignite
 [Отчёт / Report](Research/v2.9/REPORT.md) · [Public RU](Public/v2.9/README_RU.md) · [Public EN](Public/v2.9/README_EN.md) · [Воспроизведение](Research/v2.9/REPRODUCE.md). Deep: 618 758 neutral active model /12 057 depleted /329,1 HP/с /3,7 м; whole-gear HOLD. Практическая доступность, первый контакт и исторический максимум раздельны.
 

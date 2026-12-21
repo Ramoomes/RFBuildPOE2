@@ -1,0 +1,11 @@
+fixture,global_charm_effect_probe,max_armour_defense,granted_skill_magnum,CharmLimit,EmptyCharms,Armour,PhysicalMaximumHitTaken,FireResistTotal,FireResistOverCap,FireMaximumHitTaken
+ruby_flat100_magnum_probe,100,0,false,4,3,4965,11714,191,104,24451
+ruby_flat300_magnum_probe,300,0,false,4,3,4965,11714,241,154,24451
+ruby_legal_anoint_magnum_probe,0,0,true,4,3,4965,11714,166,79,24451
+ruby_magnum_scaled_magnum_probe,0,0,false,4,3,4965,11714,166,79,24451
+ruby_none_magnum_probe,0,0,false,4,3,4965,11714,166,79,24451
+utopia_flat100_magnum_probe,100,200,false,4,3,4965,13613,141,54,24675
+utopia_flat300_magnum_probe,300,400,false,4,3,4965,15114,141,54,24895
+utopia_legal_anoint_magnum_probe,0,100,true,4,3,4965,12732,141,54,24563
+utopia_magnum_scaled_magnum_probe,0,100,false,4,3,4965,12732,141,54,24563
+utopia_none_magnum_probe,0,100,false,4,3,4965,12732,141,54,24563

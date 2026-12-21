@@ -430,3 +430,46 @@ Endgame_Ordinary_Fire4,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX
 Endgame_Ordinary_Fire4,Magnified Area II,Support,Radiance,5,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
 Endgame_Ordinary_Fire4,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
 Endgame_Ordinary_Fire4,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Act3_White_Plate_Slots,Radiance,Item,,,,,,19,10,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Act3_White_Plate_Slots,Ignite II,Support,Radiance,1,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Act3_White_Plate_Slots,Eternal Flame II,Support,Radiance,2,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Act3_White_Plate_Slots,Ember Fusillade,Skill,,,5,,,7,7,22,0,0,41,,0,,True,Tested L7 requires corresponding L7 uncut to create directly; actual gem drop/reward availability can differ.
+Act3_White_Plate_Slots,Controlled Destruction,Support,Ember Fusillade,1,,,1,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Act3_White_Plate_Slots,Fire Attunement,Support,Ember Fusillade,2,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Act3_White_Plate_Slots,Solar Orb,Item,,,,,,18,10,,,,,,,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Act3_White_Plate_Slots,Time of Need,Spirit,,,,8,,10,10,36,51,0,22,,30,,True,Tested L10 requires corresponding L10 uncut to create directly; actual gem drop/reward availability can differ.
+Act3_White_Plate_Slots,Cooldown Recovery I,Support,Time of Need,1,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Act3_White_Plate_Slots,Withering Presence,Spirit,,,,4,,4,4,10,0,0,21,,30,,True,Tested L4 requires corresponding L4 uncut to create directly; actual gem drop/reward availability can differ.
+Act3_White_Plate_Slots,Prolonged Duration I,Support,Withering Presence,1,,,1,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Armour,Radiance,Item,,,,,,19,24,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Deep_R7_Plate_Armour,Ignite III,Support,Radiance,2,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Armour,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Armour,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Armour,Fire Mastery,Support,Radiance,5,,,5,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Armour,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Deep_R7_Plate_Armour,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Armour,Withering Presence,Spirit,,,,4,,13,13,52,0,0,92,,30,,True,Tested L13 requires corresponding L13 uncut to create directly; actual gem drop/reward availability can differ.
+Deep_R7_Plate_MaxDry,Radiance,Item,,,,,,19,24,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Deep_R7_Plate_MaxDry,Ignite III,Support,Radiance,2,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_MaxDry,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_MaxDry,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_MaxDry,Fire Mastery,Support,Radiance,5,,,5,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_MaxDry,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Deep_R7_Plate_MaxDry,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_MaxDry,Withering Presence,Spirit,,,,4,,13,13,52,0,0,92,,30,,True,Tested L13 requires corresponding L13 uncut to create directly; actual gem drop/reward availability can differ.
+Deep_R7_Plate_Simple,Radiance,Item,,,,,,19,24,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+Deep_R7_Plate_Simple,Ignite III,Support,Radiance,2,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Simple,Magnified Area II,Support,Radiance,3,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Simple,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Simple,Fire Mastery,Support,Radiance,5,,,5,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Simple,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+Deep_R7_Plate_Simple,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+Deep_R7_Plate_Simple,Withering Presence,Spirit,,,,4,,13,13,52,0,0,92,,30,,True,Tested L13 requires corresponding L13 uncut to create directly; actual gem drop/reward availability can differ.
+H117_Greater_2Slots,Radiance,Item,,,,,,19,23,,,,,,0,,True,Granted skill; check equipped item and item requirements. No separate Uncut.
+H117_Greater_2Slots,Ignite III,Support,Radiance,1,,,5,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+H117_Greater_2Slots,Searing Flame III,Support,Radiance,2,,,4,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+H117_Greater_2Slots,Eternal Flame II,Support,Radiance,3,,,3,1,1,,,,,+5 STR,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+H117_Greater_2Slots,Swift Affliction II,Support,Radiance,4,,,3,1,1,,,,,+5 DEX,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+H117_Greater_2Slots,Magnified Area II,Support,Radiance,5,,,3,1,1,,,,,+5 INT,0,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."
+H117_Greater_2Slots,Time of Need,Spirit,,,,8,,14,14,58,80,0,32,,30,,True,Tested L14 requires corresponding L14 uncut to create directly; actual gem drop/reward availability can differ.
+H117_Greater_2Slots,Vitality II,Support,Time of Need,1,,,4,1,1,,,,,+5 STR,40,,True,"Verified native link; exact Uncut tier, not numeral in the support name. Respect unlock and attribute budget."

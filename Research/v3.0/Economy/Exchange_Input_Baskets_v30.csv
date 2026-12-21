@@ -1,0 +1,37 @@
+label,components,currency,settled_input_subtotal,historical_divine_equiv,documented_exchange_gold,all_components_with_published_pairs,includes_exact_gear,current_ask_confirmed
+Deep Greater partial,"{""Greater Desert Rune"": 6, ""Greater Body Rune"": 4}",Chaos,4.02363782,0.16365688,8500,True,False,False
+Deep Greater partial,"{""Greater Desert Rune"": 6, ""Greater Body Rune"": 4}",Exalted,19.86461716,0.06405932,8500,True,False,False
+Deep Greater partial,"{""Greater Desert Rune"": 6, ""Greater Body Rune"": 4}",Divine,,,,False,False,False
+Deep Perfect partial,"{""Perfect Desert Rune"": 6, ""Perfect Body Rune"": 4}",Chaos,301.14411698,12.24869391,15000,True,False,False
+Deep Perfect partial,"{""Perfect Desert Rune"": 6, ""Perfect Body Rune"": 4}",Exalted,,,,False,False,False
+Deep Perfect partial,"{""Perfect Desert Rune"": 6, ""Perfect Body Rune"": 4}",Divine,14.60896930,14.60896930,15000,True,False,False
+H117 four Greater Body delta,"{""Greater Body Rune"": 4}",Chaos,2.75603216,0.11209847,4000,True,False,False
+H117 four Greater Body delta,"{""Greater Body Rune"": 4}",Exalted,13.97818180,0.04507677,4000,True,False,False
+H117 four Greater Body delta,"{""Greater Body Rune"": 4}",Divine,0.28571428,0.28571428,4000,True,False,False
+H117 four Perfect Body delta,"{""Perfect Body Rune"": 4}",Chaos,125.20863308,5.09271852,6000,True,False,False
+H117 four Perfect Body delta,"{""Perfect Body Rune"": 4}",Exalted,,,,False,False,False
+H117 four Perfect Body delta,"{""Perfect Body Rune"": 4}",Divine,5.51219512,5.51219512,6000,True,False,False
+Legacy conversion input only,"{""Aldur's Legacy"": 1}",Chaos,,,,False,False,False
+Legacy conversion input only,"{""Aldur's Legacy"": 1}",Exalted,,,,False,False,False
+Legacy conversion input only,"{""Aldur's Legacy"": 1}",Divine,94.75000000,94.75000000,1500,True,False,False
+10 Baubles conditional recipient only,"{""Glassblower's Bauble"": 10}",Chaos,2.32521400,0.09457543,7500,True,False,False
+10 Baubles conditional recipient only,"{""Glassblower's Bauble"": 10}",Exalted,29.61660280,0.09550748,7500,True,False,False
+10 Baubles conditional recipient only,"{""Glassblower's Bauble"": 10}",Divine,0.11996900,0.11996900,7500,True,False,False
+Campaign Vaal Cuirass quality or sockets only,"{""Armourer's Scrap"": 20, ""Artificer's Orb"": 2}",Chaos,4.12328956,0.16771011,7000,True,False,False
+Campaign Vaal Cuirass quality or sockets only,"{""Armourer's Scrap"": 20, ""Artificer's Orb"": 2}",Exalted,52.49139018,0.16927399,7000,True,False,False
+Campaign Vaal Cuirass quality or sockets only,"{""Armourer's Scrap"": 20, ""Artificer's Orb"": 2}",Divine,0.19154144,0.19154144,7000,True,False,False
+Body Rune campaign pair,"{""Greater Body Rune"": 2}",Chaos,1.37801608,0.05604923,2000,True,False,False
+Body Rune campaign pair,"{""Greater Body Rune"": 2}",Exalted,6.98909090,0.02253839,2000,True,False,False
+Body Rune campaign pair,"{""Greater Body Rune"": 2}",Divine,0.14285714,0.14285714,2000,True,False,False
+Iron Rune campaign pair,"{""Greater Iron Rune"": 2}",Chaos,0.61466064,0.02500062,1500,True,False,False
+Iron Rune campaign pair,"{""Greater Iron Rune"": 2}",Exalted,9.88814980,0.03188726,1500,True,False,False
+Iron Rune campaign pair,"{""Greater Iron Rune"": 2}",Divine,0.03815262,0.03815262,1500,True,False,False
+Vaal Cuirass Verisium input only,"{""Verisium"": 130}",Chaos,0.26866840,0.01092778,1300,True,False,False
+Vaal Cuirass Verisium input only,"{""Verisium"": 130}",Exalted,3.97860580,0.01283019,1300,True,False,False
+Vaal Cuirass Verisium input only,"{""Verisium"": 130}",Divine,0.01365780,0.01365780,1300,True,False,False
+Endgame Ornate Verisium input only,"{""Verisium"": 480}",Chaos,0.99200640,0.04034873,4800,True,False,False
+Endgame Ornate Verisium input only,"{""Verisium"": 480}",Exalted,14.69023680,0.04737301,4800,True,False,False
+Endgame Ornate Verisium input only,"{""Verisium"": 480}",Divine,0.05042880,0.05042880,4800,True,False,False
+Single Tecrod input only,"{""Tecrod's Gaze"": 1}",Chaos,485.44444444,19.74489979,1500,True,False,False
+Single Tecrod input only,"{""Tecrod's Gaze"": 1}",Exalted,,,,False,False,False
+Single Tecrod input only,"{""Tecrod's Gaze"": 1}",Divine,20.30337079,20.30337079,1500,True,False,False

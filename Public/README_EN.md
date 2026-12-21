@@ -63,3 +63,6 @@ Campaign, skill recommendations and Public Build Planner are unchanged. [New con
 
 ## v2.9 addendum
 [Campaign, white armour, Incendiary and maps](v2.9/README_EN.md). Older profiles are kept unchanged.
+
+## v3.0
+[Charms, belts and early maps](v3.0/README_EN.md); existing REC is kept.

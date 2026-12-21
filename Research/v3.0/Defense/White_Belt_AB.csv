@@ -1,0 +1,5 @@
+profile,level,life,life_regen_s,dry_physical,dry_fire,dry_cold,dry_lightning,dry_chaos,ehp,native_active,model_light_corrected_active,radius_m,resist_fire,resist_cold,resist_lightning,resist_chaos,spirit_free,paid_asc
+White_Campaign_Long,40,1165,30.1,1587,4657,4657,4657,1617,4108.8795736521,502.23726,547.48386,2.7,75,75,75,28,0,4
+White_Campaign_Ornate,40,1165,30.1,1587,4657,4657,4657,1617,4108.8795736521,502.23726,547.48386,2.7,75,75,75,28,0,4
+White_Campaign_Plate,40,1165,30.1,1607,4657,4657,4657,1617,4176.5822530792,502.23726,547.48386,2.7,75,75,75,28,0,4
+White_Campaign_Rawhide,40,1165,30.1,1587,4657,4657,4657,1617,4108.8795736521,502.23726,547.48386,2.7,75,75,75,28,0,4

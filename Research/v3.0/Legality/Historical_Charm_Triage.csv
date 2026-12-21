@@ -1,0 +1,266 @@
+set,status,belt,ordinary_declared,explicit_bonus,authored,active,proof_class
+01 | Старт: Rolling Slam,no static flag,,,0,,,static; no native assertion; no history changes
+08 | Старт: Rolling Slam,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+16 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+16 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+16 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+20 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+20 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+20 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+25 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+25 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+25 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+30 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+30 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+30 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+35 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+35 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+35 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+45 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+45 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+45 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+50 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+50 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+50 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+55 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+55 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+55 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+60 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+60 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+60 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+65 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+65 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+65 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+75 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+75 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+75 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+85 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+85 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+85 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+90 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+90 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+90 | Максимальный (отдельный бюджет),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+95 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+95 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"95 | Максимальный (эндгейм, отдельный бюджет)",no static flag,Ember Cord,2,0,1/2,,static; no native assertion; no history changes
+100 | Минимальный (доступный),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | Рекомендуемый (один маршрут),no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"100 | Максимальный (эндгейм, отдельный бюджет)","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 2D • четыре поддержки,no static flag,Solerai's Radiance,1,0,1,,static; no native assertion; no history changes
+100 | v1.4 • 3D • без лишних замен,no static flag,Solerai's Radiance,1,0,1,,static; no native assertion; no history changes
+100 | v1.4 • 5D • широкая ступень,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v1.4 • 10D • промежуточная ступень,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 15D • сохранить ступень 10D,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 20D • баланс,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 30D • урон со своим шлемом 19,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 40D • сохранить ступень 30D,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 60D • дорогая ступень,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • 100D • сохранить ступень 60D,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.4 • Карты • 4,2 м","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.4 • Карты • приоритет 4,6 м","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • Босс • свой точный Radiance 19,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • Босс • максимум эксперимента,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • Баланс • урон и комфорт,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • Защита • EHP ≥30 000,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.4 • Защита • 90% стихии,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • 5D • ранние карты,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v1.5 • 10D • редкий щит,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v1.5 • 20D • без дорогого жезла,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • 40D • широкий физический,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"100 | v1.5 • 100D • универсальный, свой шлем","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • Порог физики 5 000 • босс,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • Порог физики 6 000 • босс,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • Порог физики 7 500 • широкий,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • Универсальный • свой шлем 19,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • Шире • физика и Ashcaller,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.5 • Карты • Brimstone,"authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.5 • Босс • своё Radiance 19, ≥4 с","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.5 • Босс • своё Radiance 19, короче","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • баланс, 6k физ.","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • 42k EHP и 6,2k физ.","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.6 • Свой 19 • ближе к урону,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • +4 и Ashcaller, 6k физ.","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • +4 и 6,2k физ.","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • чистка, 4,0 м","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • босс, Chaos закрыт","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • 146k, поджог ≥4 с","authored > belt direct, inspect native passive/unique source",Solerai's Radiance,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • физ. 7,87k, без MoM","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Свой 19 • MoM, эксперимент","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.6 • Рынок • 2D, вещи ~0,87D",no static flag,Phoenix Lash,1,0,,,static; no native assertion; no history changes
+"100 | v1.6 • Рынок • 5D, вещи ~3,42D",no static flag,Victory Lash,1,0,,,static; no native assertion; no history changes
+100 | v1.6 • Рынок • если Blackflame уже есть,no static flag,Victory Lash,1,0,,,static; no native assertion; no history changes
+100 | v1.7 • Без сброса • 6k физ.,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.7 • Кольцо без Catalyst • 85k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.7 • Длиннее • 82k и 6,26k физ.","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.7 • Пик • 91,5k и 6k физ.","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.7 • Шире и защитнее • 90,5k","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.7 • Экономнее амулет • +5,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.7 • +4 и Brimstone • 68k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.7 • Ashcaller и +4 • 52k / 6,3k","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.7 • Ashcaller и +4 • три пассива,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.7 • Два комплекта • Ashcaller/Tower,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.7 • Рынок 2D • 3,6 м / 21k",no static flag,Demon Snare,1,0,,,static; no native assertion; no history changes
+100 | v1.7 • Рынок 5D • босс 34k,no static flag,Demon Snare,1,0,,,static; no native assertion; no history changes
+100 | v1.8 • Свой 19 • без новой экипировки,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Свой 19 • за 100k, широко","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Свой 19 • 4,42 с и 105k","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Свой 19 • 5,04 с и 107k","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Опыт • 5,34 с, ниже шанс","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.8 • Без новых предметов • поджог около 5 с,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.8 • Без новых предметов • поджог свыше 6 с,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.8 • Широкий • без дорогой Legacy,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.8 • Ashcaller +4 • больше урона,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Ashcaller +4 • 5,13 с","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.8 • Ashcaller +4 • редкий щит без Legacy,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Ashcaller +4 • Chernobog, 3,7 м","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.8 • Brimstone +4 • высокий Active,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Brimstone +4 • 3,8 м и >5 с","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.8 • Из REC • 4 поддержки, вход",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v1.8 • Из REC • Ash +4 и 5 поддержек,no static flag,Demon Snare,1,0,1,,static; no native assertion; no history changes
+100 | v1.9 • 19 без Legacy • баланс 105k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • 19 без Legacy • 110k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • 19 без Legacy • максимум 116k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.9 • Brim +4 без Legacy • 85k, прочнее","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • Brim +4 без Legacy • 87k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.9 • Brim +4 без Legacy • 5,17 с","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • Ash +4 без Legacy • 73k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • Brim +4 • наблюдавшийся щит,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • Brim +4 • наблюдавшиеся Decay,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.9 • Fireflower +5 • наблюдавшийся, 3,6 м","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v1.9 • Fireflower +5 • 3,7 м, без инстилла","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v1.9 • Fireflower +4 • Blackflame качества,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"70 | v1.9 • Из REC • карты, уровень 70",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"75 | v1.9 • Из REC • карты, уровень 75",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"80 | v1.9 • Из REC • карты, уровень 80",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"85 | v1.9 • Из REC • карты, уровень 85",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"90 | v1.9 • Из REC • карты, уровень 90",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"95 | v1.9 • Из REC • карты, уровень 95",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"100 | v1.9 • Из REC • карты, уровень 100",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+"100 | v1.9 • Из REC • порог 2D, L100",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v2.0 • RG20 • 6 Greater • широкий,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG20 • 6 Greater • короткий,"authored > belt direct, inspect native passive/unique source",Ingenuity,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG20 • 5 Perfect • Ward base,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.0 • RG20 • редкий wand • 3,8 м","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG19 • обычные самоцветы • широкий,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG19 • Fireflower +4 • Pale Anima,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG19 • Fireflower +4 • Pale Scorching,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.0 • RG19 • защита • 3,9 м","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG19 • The Adorned Magic • длительность,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.0 • RG19 • +4 Sunsplinter • 3,8 м","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.0 • RG19 • +4 Sunsplinter • узкий,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.1 • H019 Voices • долгий Scouring,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.1 • H019 Voices • широкий баланс защиты,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.1 • RG19 +4 • щит • Scouring,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.1 • RG19 +2 • щит без Legacy,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"16 | v2.2 • REC+ • свои RG19, Searing Touch, Edyrn",no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+45 | v2.2 • REC+ • быстрая аппликация,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+45 | v2.2 • REC+ • длинный поджог,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+65 | v2.2 • REC+ • длинный поджог,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v2.2 • FF+2 / без Legacy • цена неполная,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Wide • 90×3 без покупки для E0027,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Wide • Ruby/Kamasa и Heat travel,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Gloam • обычная коррупция +30,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Gloam • max active / без Perfect,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Kaom • условная автоматика,no static flag,Solerai's Radiance,2,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Firestorm • боссовый вариант,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Cloak • высокий dry Phys,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Cloak • компромисс anti-crit,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Wide • +20 Fire travel и Ancient Aegis,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.2 • Cloak / Gloam • 90×3, wide","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Kaom • wide и защита,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.2 • Техника • compact 90×3,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.2 • Техника • 1M active, 6 Perfect","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Широкий баланс 9.3k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Широкий физический щит 11k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Физическая защита 15k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Компромисс 13.4k и 45k EHP,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Широкий баланс 634k и 9.6k Phys,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Широкий длинный Tabula,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Широкий пик Tabula,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Узкий пик Tabula с полными капами,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Узкий чистый рекорд Tabula,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Узкий рекорд Tabula с полными капами,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Широкий Ignite 6.48s,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Узкий Ignite 6.48s,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Flameblast для босса,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Карты 11.3k Phys и 49.9k EHP,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.3 • Максимум защиты 15.3k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.4 • Баланс: 3.7 м, защита и реген","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Быстрые карты: дорогое улучшение Q048,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Щит и широкий Ignite,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Приоритет физической защиты,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Альтернативная усиленная защита,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Вариант Lightning Coil,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Физическая защита: длительность и EHP,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Чистый максимум без двойного коррапта,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Широкие карты: 4.0 м с защитой D018,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Пик без двойного Fireflower,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.4 • Максимальный физический порог,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Practical sustained defence,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Lower dependency on Mana and ES,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Highest depleted physical threshold,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • High depleted physical threshold,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Physical Max Hit shield,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Life and duration,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Neutral peak preserving 2.4m,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Five Greater Desert: economy,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Six Greater Desert: economy,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Lower-cost shield transition with 10k depleted threshold,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.5 • Balance with 56k EHP and 10k depleted,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.6 • Y003 • existing jewel, crit defence","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • W013 • Ancient Aegis with Heart,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • G002 • flat life from ATD,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • G004 • Grand Spectrum life + EHP,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • G005 • Grand Spectrum + Vitality,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • G008 • grand life + ring catalyst,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+"100 | v2.6 • Duskblight • wide, one socket","authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • Duskblight • technical ceiling,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • Carry-over candidate • five Greater,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • Xoph • protected pure Fire,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • Svalinn • reactive Despair layers,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.6 • G000 • balanced Life reroute,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Repaired G000 • no fourth prefix,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • G000 tradeoff • keep faster,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Ferocity • weight to active damage,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Dusk • 3.9 m plus Ferocity,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Vitality • physical all pools empty,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Voices • 2 passive points in reserve,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Voices • 1 spare and Aegis,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Technical • neutral maximum tested,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Technical • long single-application,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Solerai • greater retained dry protection,no static flag,Solerai's Radiance,2,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Solerai • full caps short,no static flag,Solerai's Radiance,2,0,1/2,,static; no native assertion; no history changes
+100 | v2.7 • Ferocity • balanced four jewels,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Technical • short active,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Technical • long single application,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Technical • ordinary Ferocity duration,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Wide • Diamond AoE tradeoff,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Wide • movement and duration,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Wide • radius envelope,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Deep • short window,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Deep • passive regeneration,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.8 • LAB/HOLD · Masterwork • regeneration but less depleted defense,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+40 | v2.9 • Act III · white Vaal · paid-4 retains Coal,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | v2.9 • Act III · white Vaal · paid-4 recovery,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | v2.9 • Act III · Incendiary FAST · two-point swap,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | v2.9 • Act III · Incendiary FLAM · two-point swap,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | v2.9 • Act III · white Vaal and Incendiary FAST,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+40 | v2.9 • Act III · white Vaal and Incendiary FLAM,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v2.9 • Endgame · low-feature item template · rules PASS,no static flag,Demon Snare,1,0,1,,static; no native assertion; no history changes
+100 | v2.9 • Endgame · +4 ordinary Fireflower · rules PASS,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • Endgame · five Greater Desert · rules PASS,"no authored base capacity, inspect native set",Ember Bind v29,,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • Endgame · ordinary rare wand · rules PASS,"no authored base capacity, inspect native set",Ember Bind v29,,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • Endgame · five Greater Desert · recovery · rules PASS,"no authored base capacity, inspect native set",Ember Bind v29,,0,1/2,,static; no native assertion; no history changes
+40 | v2.9 • Act III · original observed gloves · comparative,no static flag,Ember Cord,1,0,1,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · individually observed gear,no static flag,Entropy Twine,2,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · Deep active above 600k,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · Deep points-first,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · Deep recovery compromise,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · white Ornate permanent recovery,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · observed gear and reconstructed Pale tags,"authored > belt direct, inspect native passive/unique source",Pain Clasp,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · Duskblight 3.9m comparison,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · Wide 4.7m quicker pole,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes
+100 | v2.9 • LAB/HOLD · optional boss Flameblast 15,"authored > belt direct, inspect native passive/unique source",Vigil's Girdle,1,0,1/2,,static; no native assertion; no history changes

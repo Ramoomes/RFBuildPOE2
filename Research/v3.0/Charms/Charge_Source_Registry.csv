@@ -1,0 +1,22 @@
+source,type,exact_or_model_amount,what_is_guarded,smith_legal,verification
+Base monster kill,kill,monster Power / 2,only kills; no adds then 0,yes,https://poe2db.tw/us/Keywords
+Wells and checkpoints,external refill,full restore assumption,only if actually available; no automatic boss refill,yes,https://poe2db.tw/us/Charms
+Ancient Blooms,environment,+5 to each charm,only applicable environment; source event not fixed cadence,yes,https://poe2db.tw/us/Charms
+Ancient Vows Kabala,gained factor,+30% increased plus +1 slot,mutually exclusive with Sun; no recharge without source,yes,https://poe2db.tw/us/Valley_of_the_Titans
+Vale Shelter,base rate,0.2/s,tree or eligible instil; do not stack same named passive,yes,https://poe2db.tw/us/Vale_Shelter
+Sylvan magic suffix,local base rate,0.25/s,exclusive with charge cost/reserve/gain suffix on same magic charm,yes,https://poe2db.tw/us/Charms
+Sanguis Heroum,local base rate,0.15–0.20/s,Sanguis only not all charms,yes,https://poe2db.tw/us/Sanguis_Heroum
+Corrupted amulet,global base rate,0.08–0.17/s,requires exact eligible corruption; conflicts with other implicit alternatives,yes,https://poe2db.tw/us/Amulets
+Upgraded amulet corruption,global base rate,0.33–0.58/s,upgraded rather than adding a second identical selector; no lotted confirmation in this lab,yes,https://poe2db.tw/us/Kamasas_Orb_of_Sacrifice
+HandWraps essence drop,global base rate,0.13–0.27/s,Suffix with zero ordinary weight; exact eligible source/lot not observed; cannot use generic essence crafting assumption,source-only candidate,https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItem.lua#L2324
+Cultivated Zerphi modifier pool,global base rate,0.5/s,Mandates actual mutated modifier; not on vanilla belt or assumed together with every transplant,yes if exact,https://poe2db.tw/us/Charms
+Rune of Liberation,bonded rate,0.25/s,weapon rating is bonded; its non-bonded +1 slot does not give regen,no,https://poe2db.tw/us/Rune_of_Liberation
+Legacy of Elevore,bonded rate,0.5/s,as Smith only random charm on Deflect; not this rate,no,https://poe2db.tw/us/Legacy_of_Elevore
+Bounty I,supported kill,+5 and conditional delayed +10 per pinned data,has to be legal support and kill credited to supported skill; not represented as passive/no-add source,yes if eligible,https://poe2db.tw/us/Bounty
+Bounty II,supported kill,100% more gain from killing blow,pinned native data; only named supported hit kill; same family as I,yes if eligible,https://poe2db.tw/us/Bounty_II
+Beira/Nascent,stochastic kill,20–25% chance +1 per kill,local and stochastic,yes,https://poe2db.tw/us/Beiras_Anguish
+Thicket Warding,avoids cost,20% chance no consumption and recover 5% max Mana on use,not generation; spent=0 earns direct trigger E=0 in conservative model,yes,https://poe2db.tw/us/Thicket_Warding
+Heart of the Well,chance of another free Charm,10–15% in matching mod pool,not recharge/independent; require legitimate roll and eligible secondary event interaction,yes if exact,https://poe2db.tw/us/Heart_of_the_Well
+Zerphi's Genesis,other item expenditure,50% Life Flask expenditure to charms and 50% charm expenditure to life flasks,needs chain with actual usable/flask actions and separate charges; no 1:1 or reset assumption,yes,https://poe2db.tw/us/Zerphis_Genesis
+Protective Alloy Belt,Ward gain on charm use,recover 32–45 Runic Ward,consumes own item mod opportunity; not replenishing Charm charges and excluded in depleted Ward=0,yes if exact,https://poe2db.tw/us/Protective_Alloy
+Normal hit/block/discharge,unproven,0 in guaranteed lanes,only exact modifier can provide replenishment on this event; distinguish trigger vs recharge,no proof,https://poe2db.tw/us/Charms

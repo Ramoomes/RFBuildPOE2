@@ -1,0 +1,65 @@
+{
+  "evidence": "STATIC: raw, before catalyst; rings: PoB ModItem (matched against archived Catalog30.log) and dev base Refined Breach Ring. No complete item provenance, no quote, no guarantee.",
+  "profile": "BR31_DeepFast_Witness6G",
+  "digest": "c43b1b45010174441022a7736ef67d1f34631da2c75c02f8bbfa07e76d7e1b85",
+  "base": {
+    "name": "Refined Breach Ring",
+    "min_character_level": 40,
+    "implicit": "+25% to Maximum Quality",
+    "authored_ilvl": 82,
+    "catalyst": "Xoph's",
+    "catalyst_quality": 45,
+    "corruption": "60% increased Damage; distinct; not a normal prefix/suffix; availability not certified"
+  },
+  "constraints": [
+    [
+      "IncreasedLife8",
+      "Prefix",
+      54,
+      "120–139 Life",
+      139,
+      "ring",
+      1
+    ],
+    [
+      "FireDamagePercent6",
+      "Prefix",
+      75,
+      "35–40% Fire Damage",
+      40,
+      "ring",
+      1
+    ],
+    [
+      "ChaosResist6",
+      "Suffix",
+      81,
+      "24–27% Chaos resistance",
+      27,
+      "ring",
+      1
+    ],
+    [
+      "FireResist8",
+      "Suffix",
+      82,
+      "41–45% Fire resistance",
+      45,
+      "ring",
+      1
+    ],
+    [
+      "LightRadiusAndManaRegeneration3",
+      "Suffix",
+      30,
+      "18–22% mana regeneration + 15% Light Radius",
+      22,
+      "ring",
+      1
+    ]
+  ],
+  "interpretation": "6 rendered ordinary lines; 2 prefixes, 3 suffix groups. Paired 15% Light + 22% mana fits one hybrid suffix; do not add a fourth suffix. Matching each isolated normal line is necessary but not proof of corruption, whole-kit acquisition, market price or crafts. Ensure compatible corruption, catalyst and final cap independently; no 1/weight expected cost.",
+  "source_pin": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+  "catalog_file": "Kitava_RF_v3.0_full.zip:Proof/Legality/Proof/Catalog30.log",
+  "fetches": 0
+}

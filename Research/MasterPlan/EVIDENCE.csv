@@ -2,3 +2,11 @@ test_id,task_id,patch,pob_commit,profile,comparison,scope,evidence_type,metric,o
 MP-REC-001,1.1,,,archive,v3.0↔v3.1,ZIP entries,STATIC,identical entries,16,16,0,CRC and SHA-256,prior verified releases,Baseline_Proof.json,REVIEW
 MP-ADAPT-001,1.3,,,archive,v3.0↔v3.1,ZIP entries,STATIC,identical entries,161,161,0,CRC and SHA-256,prior verified releases,Baseline_Proof.json,REVIEW
 MP-HISTORY-001,1.1,,,archive,v3.0↔v3.1,ZIP entries,STATIC,identical entries,1,1,0,CRC and SHA-256,prior verified releases,Baseline_Proof.json,REVIEW
+MP-REPLAY-001,1.4,1.0.0c,fe64d19f;4ca8cb20,5 fixed,Stable↔Dev,fixed L83/-60,NATIVE,exact paired outputs,5,5,0,no client,archived XML,Fixed_Target_Native_Replay.csv,PASS
+MP-REPLAY-002,1.4,1.0.0c,fe64d19f;4ca8cb20,5 saved,Stable↔Dev,saved config incl Boss40/-20,NATIVE,exact paired outputs,5,5,0,independent QA,archived XML,Saved_Config_Independent_Replay.json,PASS
+MP-ECON-001,3.3,1.0.0c,,Conquerors of Wraeclast,closed hour,settled not lot,MARKET,Chaos per Divine,,25.43537346,,14–15 UTC official archive,https://web.poecdn.com/api/currency-exchange/poe2/1797861600,../v3.2/Economy/Market_Source.json,PASS (settled only)
+MP-ECON-002,3.5,1.0.0c,fe64d19f;4ca8cb20,Deep no Mageblood,6 Greater → 6 Perfect,same item slots/config,MODEL,corrected active DPS,627390.78,673020.257774,45629.48,+178.62c rune inputs; actual kit HOLD,v3.1 archived A/B plus current settled exchange,../v3.2/Economy/Rune_Marginals.csv,PASS (finite scope)
+MP-AUTO-001,8.2,1.0.0c,fe64d19f;4ca8cb20,7 fixtures,Stable↔Dev,injected event inputs,NATIVE,paired rows per pin,48,48,0,no in-game trigger measurements,fresh native replay,../v3.2/Automatic/Current_Paired_Native.csv,PASS
+MP-AUTO-002,8.5,1.0.0c,fe64d19f;4ca8cb20,R00 Firestorm,eligible events none,no charges spent,NATIVE,trigger / sec,0,0,0,no native trigger DPS,fresh native replay,../v3.2/Automatic/Native_Checks.json,PASS
+MP-CLEAR-001,6.2,1.0.0c,,18 profiles,contact start vs applied,bounded elapsed phase,MODEL,entry window rows,,12960,,no server cadence,deterministic scenario model,../v3.2/Mechanics/MECHANICS_RU.md,PASS
+MP-DEF-001,7.3,1.0.0c,,18 profiles,independent integration,180s synthetic post-defence hit and DoT,MODEL,matching scenarios,126,126,0,constant personal regen only,no boss measurement,../v3.2/Automatic/Defense_Independent_Checks.json,PASS

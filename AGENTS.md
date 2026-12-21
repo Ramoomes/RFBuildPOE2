@@ -75,3 +75,5 @@
 ## MASTER PLAN 1.0 и возобновление
 
 Сначала читать [состояние](Research/MasterPlan/STATE.json), [контрольную точку](Research/MasterPlan/CHECKPOINT.md) и целевые строки TASKS.csv/EVIDENCE.csv. Не повторять проверенные расчёты без изменения входов. Публичная и приватная поставки разделены (EDS 1.0).
+
+- Human Edition: соблюдать [PLANNER_STYLE_STANDARD.md](PLANNER_STYLE_STANDARD.md). Карточки отделять от механики, один основной пресет на уровень, максимум 450 видимых символов. Не публиковать персональные файлы.

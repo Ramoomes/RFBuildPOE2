@@ -3,13 +3,13 @@
   "plan_version": "1.0",
   "execution_status": "PARTIALLY_BLOCKED",
   "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
-  "last_verified_commit": "d7cb2639b8e01a41c5f9ec9d4860917ef3ce6559",
+  "last_verified_commit": "71a96fe4616993788e0c7b81a49f14f83ce6f95f",
   "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
-  "current_checkpoint": "v3.3: исторические целые предметы + отдельные численно защищённые варианты",
+  "current_checkpoint": "v3.4: практическая прогрессия и Human Edition 2.0; выводы v3.3 сохранены",
   "tasks_file": "TASKS.csv",
   "evidence": "EVIDENCE.csv",
   "resource_limits": "Только Dot Cloud и внутренние агенты; денежные действия не разрешены; остаток квоты неизвестен.",
-  "next_action": "Использовать альтернативы и лестницу v3.3. Возвращаться к HOLD только при новых доказательствах; см. CHECKPOINT, BLOCKERS и отчёт.",
+  "next_action": "Выбирать карточку с учётом текущей экипировки. Для следующей технической итерации нужно новое доказательство; не повторять защищённый миллион на тех же данных.",
   "blocked": [
     "Инженерный критерий №2: полный защищённый комплект с одновременным доказательством предметов не установлен.",
     "MARKET: точная текущая цена готового комплекта отсутствует.",
@@ -27,5 +27,6 @@
     "verified_practical": 45,
     "verified_research": 8
   },
-  "report": "../v3.3/REPORT.md"
+  "report": "../v3.3/REPORT.md",
+  "practical_followup": "../v3.4/RESUME.md"
 }

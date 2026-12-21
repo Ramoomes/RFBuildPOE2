@@ -1,0 +1,37 @@
+{
+  "embedded_support_tier_occurrences": 1092,
+  "distinct_named_supports": 27,
+  "tier_mismatches": 0,
+  "profiles_checked": 45,
+  "spirit_nonnegative_profiles": 45,
+  "active_groups": 181,
+  "active_support_links": 333,
+  "duplicate_families": 0,
+  "disabled_future_groups": 253,
+  "pinned_game_files_parity": {
+    "Gems.lua": true,
+    "Bases/body.lua": true,
+    "Skills/act_str.lua": true,
+    "Skills/act_int.lua": true
+  },
+  "base_requirements": {
+    "Full Plate": "level = 33, str = 54,",
+    "Vaal Cuirass": "level = 37, str = 60,",
+    "Juggernaut Plate": "level = 45, str = 72,",
+    "Colosseum Plate": "level = 54, str = 86,",
+    "Ornate Plate": "level = 70, str = 121,"
+  },
+  "TimeOfNeed_uncut8_char_reserve": [
+    26,
+    30
+  ],
+  "TimeOfNeed_uncut10_char_reserve": [
+    36,
+    30
+  ],
+  "WitheringPresence_uncut4_char_reserve": [
+    10,
+    30
+  ],
+  "no_uncut_radiance_recommendations": true
+}

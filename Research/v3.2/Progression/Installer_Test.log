@@ -1,0 +1,16 @@
+test_conflict_backup_restore (__main__.Tests.test_conflict_backup_restore) ... ok
+test_dest (__main__.Tests.test_dest) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_extra (__main__.Tests.test_extra) ... ok
+test_link (__main__.Tests.test_link) ... ok
+test_path (__main__.Tests.test_path) ... ok
+test_preview (__main__.Tests.test_preview) ... ok
+test_reserved (__main__.Tests.test_reserved) ... ok
+test_select_and_repeat (__main__.Tests.test_select_and_repeat) ... ok
+test_tamper (__main__.Tests.test_tamper) ... ok
+test_unknown (__main__.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.567s
+
+OK

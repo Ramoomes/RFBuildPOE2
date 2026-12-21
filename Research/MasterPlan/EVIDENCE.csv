@@ -1,0 +1,4 @@
+test_id,task_id,patch,pob_commit,profile,comparison,scope,evidence_type,metric,old,new,delta,conditions,source,artifact,review_status
+MP-REC-001,1.1,,,archive,v3.0↔v3.1,ZIP entries,STATIC,identical entries,16,16,0,CRC and SHA-256,prior verified releases,Baseline_Proof.json,REVIEW
+MP-ADAPT-001,1.3,,,archive,v3.0↔v3.1,ZIP entries,STATIC,identical entries,161,161,0,CRC and SHA-256,prior verified releases,Baseline_Proof.json,REVIEW
+MP-HISTORY-001,1.1,,,archive,v3.0↔v3.1,ZIP entries,STATIC,identical entries,1,1,0,CRC and SHA-256,prior verified releases,Baseline_Proof.json,REVIEW

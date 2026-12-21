@@ -1,0 +1,18 @@
+{
+  "approval": "APPROVED",
+  "plan_version": "1.0",
+  "execution_status": "IN_PROGRESS",
+  "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
+  "last_verified_commit": "b0c782b757c0fa8e3c642a258b64858cb1acd2ae",
+  "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
+  "current_checkpoint": "1.1–1.7 / параллельные блоки 2–9",
+  "tasks_file": "TASKS.csv",
+  "evidence": "EVIDENCE.csv",
+  "resource_limits": "Только Dot Cloud и внутренние агенты; денежные действия не разрешены; остаток квоты неизвестен.",
+  "next_action": "Завершить bootstrap PoB, матрицу критериев и новые проверки; интегрировать только независимо проверенные результаты.",
+  "blocked": [
+    "Точная цена полной корзины: прежний Trade2 403; не обходить.",
+    "LIVE не выполняется средствами текущего задания."
+  ],
+  "owner_manual_actions": []
+}

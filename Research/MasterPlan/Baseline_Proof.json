@@ -1,0 +1,44 @@
+{
+  "plan_original_sha256": "b586b64dddc859bb06ce8ad28f2067d573cd718a028e29d02450257053362ad8",
+  "archives": [
+    {
+      "filename": "Kitava_RF_v3.0_full.zip",
+      "entries": 771,
+      "sha256": "c0812997469f50feb64ab168986267ad685c088d9498111c3facdfb34b933938",
+      "zip_crc": "PASS"
+    },
+    {
+      "filename": "Kitava_RF_v3.0_Adaptive_Progression.zip",
+      "entries": 161,
+      "sha256": "762318f7a346c2fab68d5732e7b2ae4ab57568a16ff3bf03cddb80c7ceb3c1a3",
+      "zip_crc": "PASS"
+    },
+    {
+      "filename": "Kitava_RF_v3.1_full.zip",
+      "entries": 410,
+      "sha256": "8b66404e6a4f43582fb37329c2b0b239eb2d3bf4cb2cecf4115ae810057764c4",
+      "zip_crc": "PASS"
+    }
+  ],
+  "rec_exact": {
+    "Campaign-REC-v1.3/Kitava-L016-rec.xml": "6eccfaeec9b9505f7b5036a494cdcb84b06c6e70cb9f03c2502cf8388eb04697",
+    "Campaign-REC-v1.3/Kitava-L020-rec.xml": "9cd0714b5868d23a3ee9989b8d11a3869108d78d5f931c92d42bf6434d7121b6",
+    "Campaign-REC-v1.3/Kitava-L025-rec.xml": "1bb645f8a0a07b791904d5ebd2be0b2fc263e57eb4d0a1b5630b540ef19add1c",
+    "Campaign-REC-v1.3/Kitava-L030-rec.xml": "a9e5046034128b5bb0ce2f33fa7a3c0e30d06a28ad82b85cb329be53061e1991",
+    "Campaign-REC-v1.3/Kitava-L035-rec.xml": "df0c7cad2186584a43e2876d7646833eb2effb1e1f74652da39e40485c9b7ec5",
+    "Campaign-REC-v1.3/Kitava-L040-rec.xml": "b640f0a6785d1ea63d939f5f867ee07a6b758cf3537d63033c8209f5b9439e1c",
+    "Campaign-REC-v1.3/Kitava-L045-rec.xml": "1a8e6ee29254e4e133b92b606dd76b8ef9f80ea2e6888d213ea9580f26ac3b74",
+    "Campaign-REC-v1.3/Kitava-L050-rec.xml": "1d2278b33a723059b1dff7ee1170f48c6d673e0086c62114e837602cc66812c3",
+    "Campaign-REC-v1.3/Kitava-L055-rec.xml": "92b7426a5ffb9447fb5032d2ba1c6cc60cd3f608cb0996ae49ce0e466637781a",
+    "Campaign-REC-v1.3/Kitava-L060-rec.xml": "012dcc8ee62536908b84ce6d03d046dcaddc77c2547c9b7323660f9e5534c2de",
+    "Campaign-REC-v1.3/Kitava-L065-rec.xml": "f2415592c9f3f531bd978fda22865d346182d9a95015cc527fa55f4b7b74ba2b",
+    "Campaign-REC-v1.3/Kitava-L075-rec.xml": "897763c68c3888e1a87ec71b7ec6353bd240636bc5bea892fee52a10bc603a36",
+    "Campaign-REC-v1.3/Kitava-L085-rec.xml": "9bcea49038a70cb6504fa254c32a9d150fc48b8225cbad68557ee671889a85e3",
+    "Campaign-REC-v1.3/Kitava-L090-rec.xml": "0f553d28fda11fb57024d3674fb8ea124f83fb92cbffedb712452a872cd1f79c",
+    "Campaign-REC-v1.3/Kitava-L095-rec.xml": "0df2049b546a3d7776a3317a54fd28ff4eed8a95e9e043214168042cb2bc7554",
+    "Campaign-REC-v1.3/Kitava-L100-rec.xml": "46219dea85f811acd36155a8f55654576684a690e04bf1799aeaf1027a16f93c"
+  },
+  "adaptive_files_count": 161,
+  "adaptive_nested_byte_exact": true,
+  "historical_full_zip_nested_byte_exact": true
+}

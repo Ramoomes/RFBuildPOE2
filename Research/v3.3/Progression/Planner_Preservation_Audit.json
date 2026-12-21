@@ -1,0 +1,52 @@
+{
+  "inputs": "Kitava_RF_v3.2_MasterPlan_checkpoint.zip",
+  "adaptive_xml": 45,
+  "adaptive_peer_planners": 45,
+  "planner_install": 45,
+  "manifest_rows": 45,
+  "nested_history_inventory": {
+    "Kitava_RF_v3.2_MasterPlan_checkpoint.zip": {
+      "members": 400,
+      "named_assets": []
+    },
+    "History/Kitava_RF_v3.1_full.zip": {
+      "members": 410,
+      "named_assets": []
+    },
+    "History/Kitava_RF_v3.0_full.zip": {
+      "members": 771,
+      "named_assets": []
+    },
+    "History/Kitava_RF_v2.9_full.zip": {
+      "members": 716,
+      "named_assets": []
+    },
+    "History/Kitava_RF_v2.8_full.zip": {
+      "members": 347,
+      "named_assets": []
+    }
+  },
+  "exact_manifest_hashes": 45,
+  "exact_adaptive_codes": 45,
+  "exact_adaptive_vs_install_except_name": 45,
+  "exact_poB_notes_vs_planner_description": 45,
+  "description_inline_rgb": 0,
+  "inventory_inline_rgb": 41,
+  "skill_inline_rgb": 0,
+  "empty_descriptions": 0,
+  "future_enabled_violations": 0,
+  "radiance_as_uncut_violations": 0,
+  "planner_mentions_uncut": 45,
+  "planner_support_tier_records": 1104,
+  "descriptions_with_campaign_quest_or_reward_terms": 34,
+  "description_chars": {
+    "min": 2523,
+    "median": 6960,
+    "max": 12209
+  },
+  "description_lines": {
+    "min": 20,
+    "median": 34,
+    "max": 39
+  }
+}

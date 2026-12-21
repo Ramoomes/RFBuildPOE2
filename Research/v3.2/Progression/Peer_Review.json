@@ -1,0 +1,15 @@
+{
+  "unchanged_calculation_and_valid_skill_links": 45,
+  "exact_code_notes_flat": 45,
+  "noncut_entries_removed": 72,
+  "installer_6_checks": "preview zero writes; exact preservation of unrelated/conflict/identical; exact backup; idempotent. Local temporary Linux fixture, not Windows client.",
+  "native_exact_conditions_profiles": 5,
+  "planner_imports_per_pin": 45,
+  "unknown_skill_or_passive": 0,
+  "unmatched_gear_drops": {
+    "Kitava-MP1-L100-Deep-Mageblood": 4,
+    "Kitava-MP1-L100-Deep-Refined-Long": 4
+  },
+  "reconciled_master_deltas": 54,
+  "historical_progression_rows": 6
+}

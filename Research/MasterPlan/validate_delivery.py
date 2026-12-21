@@ -90,6 +90,23 @@ def main():
             ElementTree.fromstring(xmlbytes)
             codes['exact Adaptive triples: XML ↔ import']+=1
         assert codes.total()>=45,codes
+        prof=['Research/v3.2/Architectures/Finalists','Research/v3.2/Mechanics/Profiles']
+        for folder in prof:
+            files=[n for n in names if n.startswith(folder+'/') and n.endswith('.xml')]
+            assert files,folder
+            for xml in files:
+                prefix=xml[:-4]
+                x=z.read(xml)
+                raw=ElementTree.fromstring(x)
+                c=prefix+'.pob.txt'
+                b=prefix+'.build'
+                if '/PoB/' in xml:
+                    c=c.replace('/PoB/','/Codes/')
+                    b=b.replace('/PoB/','/Planner/')
+                code=z.read(c).decode('utf-8-sig').strip()
+                assert zlib.decompress(urlsafe_b64decode(code+'='*(-len(code)%4)))==x,c
+                assert raw.findtext('Notes')==json.loads(z.read(b))['description'],b
+                codes['exact research triples: XML ↔ import/notes']+=1
         print(json.dumps(dict(sha256=digest(open(a.archive,'rb').read()),manifest_entries=count,
                               historical_REC=matches,flat_planners=len(flat),**codes),ensure_ascii=False,indent=2))
 if __name__=='__main__': main()

@@ -3,13 +3,13 @@
   "plan_version": "1.0",
   "execution_status": "IN_PROGRESS",
   "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
-  "last_verified_commit": "d92e43fe49ef8a1bf7ee2f325f9edc68500de0c0",
+  "last_verified_commit": "eb93643c33a8d38b91abaed57fa64e230f973126",
   "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
-  "current_checkpoint": "2, 4, 6, 9: целевые A/B и независимая приёмка; 3/8 сохранены",
+  "current_checkpoint": "10.0 final integration; independent matrix 71/71",
   "tasks_file": "TASKS.csv",
   "evidence": "EVIDENCE.csv",
   "resource_limits": "Только Dot Cloud и внутренние агенты; денежные действия не разрешены; остаток квоты неизвестен.",
-  "next_action": "Подтвердить protected и бюджетные ветки, синхронизацию XML/Planner; интегрировать и собрать один ZIP",
+  "next_action": "Проверить все release triples, SHA точной выдачи, head PR и отсутствие изменения main/Live. См. CHECKPOINT.md.",
   "blocked": [
     "Точная цена полной корзины: прежний Trade2 403; не обходить.",
     "LIVE не выполняется средствами текущего задания."

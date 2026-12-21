@@ -1,0 +1,49 @@
+label,metadata_id,settled_eligible_coin_pairs,status
+Aldur's Legacy,Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy,1,SETTLED_ONLY
+Ancient Potent Liquid Melancholy,Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1,3,SETTLED_ONLY
+Armourer's Scrap,Metadata/Items/Currency/CurrencyArmourQuality,3,SETTLED_ONLY
+Artificer's Orb,Metadata/Items/Currency/CurrencyAddEquipmentSocket,3,SETTLED_ONLY
+Blessing of Xoph,Metadata/Items/Currency/CurrencyBreachUpgradeUniqueFire,0,NO_PAIR_NOT_ZERO
+Body Rune,Metadata/Items/SoulCores/RuneLife,2,SETTLED_ONLY
+Chaos,Metadata/Items/Currency/CurrencyRerollRare,2,SETTLED_ONLY
+Desert Rune,Metadata/Items/SoulCores/RuneFire,2,SETTLED_ONLY
+Divine,Metadata/Items/Currency/CurrencyModValues,2,SETTLED_ONLY
+Exalted,Metadata/Items/Currency/CurrencyAddModToRare,2,SETTLED_ONLY
+Exceptional Verisium,Metadata/Items/Currency/CurrencyVerisiumMetal2,3,SETTLED_ONLY
+Glacial Rune,Metadata/Items/SoulCores/RuneCold,2,SETTLED_ONLY
+Glassblower's Bauble,Metadata/Items/Currency/CurrencyFlaskQuality,3,SETTLED_ONLY
+Greater Body Rune,Metadata/Items/SoulCores/RuneLifeGreater,3,SETTLED_ONLY
+Greater Desert Rune,Metadata/Items/SoulCores/RuneFireGreater,2,SETTLED_ONLY
+Greater Glacial Rune,Metadata/Items/SoulCores/RuneColdGreater,3,SETTLED_ONLY
+Greater Iron Rune,Metadata/Items/SoulCores/RuneEnhanceGreater,3,SETTLED_ONLY
+Greater Jeweller's Orb,Metadata/Items/Currency/CurrencyAddSkillGemSocket4,3,SETTLED_ONLY
+Greater Orb of Transmutation,Metadata/Items/Currency/CurrencyUpgradeToMagic2,3,SETTLED_ONLY
+Greater Storm Rune,Metadata/Items/SoulCores/RuneLightningGreater,3,SETTLED_ONLY
+Iron Rune,Metadata/Items/SoulCores/RuneEnhance,3,SETTLED_ONLY
+Legacy of Candlemaker,Metadata/Items/SoulCores/RuneOlrothsLegacyCandlemaker,0,NO_PAIR_NOT_ZERO
+Lesser Body Rune,Metadata/Items/SoulCores/RuneLifeLesser,2,SETTLED_ONLY
+Lesser Desert Rune,Metadata/Items/SoulCores/RuneFireLesser,2,SETTLED_ONLY
+Lesser Glacial Rune,Metadata/Items/SoulCores/RuneColdLesser,2,SETTLED_ONLY
+Lesser Iron Rune,Metadata/Items/SoulCores/RuneEnhanceLesser,2,SETTLED_ONLY
+Lesser Jeweller's Orb,Metadata/Items/Currency/CurrencyAddSkillGemSocket3,2,SETTLED_ONLY
+Lesser Storm Rune,Metadata/Items/SoulCores/RuneLightningLesser,2,SETTLED_ONLY
+Liquid Despair,Metadata/Items/Currency/DistilledEmotion7,3,SETTLED_ONLY
+Liquid Paranoia,Metadata/Items/Currency/DistilledEmotion4,3,SETTLED_ONLY
+Neural Catalyst,Metadata/Items/Currency/CurrencyJewelleryQualityMana,3,SETTLED_ONLY
+Orb of Augmentation,Metadata/Items/Currency/CurrencyAddModToMagic,3,SETTLED_ONLY
+Orb of Chance,Metadata/Items/Currency/CurrencyUpgradeRandomly,3,SETTLED_ONLY
+Orb of Transmutation,Metadata/Items/Currency/CurrencyUpgradeToMagic,3,SETTLED_ONLY
+Perfect Body Rune,Metadata/Items/SoulCores/RuneLifePerfect,2,SETTLED_ONLY
+Perfect Desert Rune,Metadata/Items/SoulCores/RuneFirePerfect,2,SETTLED_ONLY
+Perfect Glacial Rune,Metadata/Items/SoulCores/RuneColdPerfect,2,SETTLED_ONLY
+Perfect Iron Rune,Metadata/Items/SoulCores/RuneEnhancePerfect,3,SETTLED_ONLY
+Perfect Jeweller's Orb,Metadata/Items/Currency/CurrencyAddSkillGemSocket5,3,SETTLED_ONLY
+Perfect Storm Rune,Metadata/Items/SoulCores/RuneLightningPerfect,2,SETTLED_ONLY
+Potent Liquid Ferocity,Metadata/Items/Currency/EndgameDistilledEmotion2,3,SETTLED_ONLY
+Refined Xoph's Catalyst,Metadata/Items/Currency/CurrencyJewelQualityFire,3,SETTLED_ONLY
+Splinter of Xoph,Metadata/Items/Currency/CurrencyBreachFireShard,0,NO_PAIR_NOT_ZERO
+Storm Rune,Metadata/Items/SoulCores/RuneLightning,2,SETTLED_ONLY
+Tecrod's Gaze,Metadata/Items/SoulCores/TecrodsGaze,3,SETTLED_ONLY
+Vaal Orb,Metadata/Items/Currency/CurrencyCorrupt,3,SETTLED_ONLY
+Verisium,Metadata/Items/Currency/CurrencyVerisiumMetal1,3,SETTLED_ONLY
+Xoph's Catalyst,Metadata/Items/Currency/CurrencyJewelleryQualityFire,3,SETTLED_ONLY

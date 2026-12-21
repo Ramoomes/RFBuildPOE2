@@ -1,0 +1,10 @@
+{
+  "source_rows": 38,
+  "native_distinct_profiles": 7,
+  "native_rows_per_pin": 48,
+  "native_rows_two_pins": 96,
+  "pins_exact_numeric_parity": true,
+  "independent_reconstruction_of_rates": "PASS",
+  "negative_zero_input_guard": "PASS",
+  "no_live_or_trade": true
+}

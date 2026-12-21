@@ -3,7 +3,7 @@
   "plan_version": "1.0",
   "execution_status": "PARTIALLY_BLOCKED",
   "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
-  "last_verified_commit": "ab8ff01c73e83d79bc832d05a441ef162c7075cd",
+  "last_verified_commit": "d7cb2639b8e01a41c5f9ec9d4860917ef3ce6559",
   "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
   "current_checkpoint": "v3.3: исторические целые предметы + отдельные численно защищённые варианты",
   "tasks_file": "TASKS.csv",
@@ -16,7 +16,7 @@
     "LIVE: частота применения, игра и Planner в клиенте не проверялись."
   ],
   "owner_manual_actions": [],
-  "delivery_receipt": "RELEASE_RECEIPT.md",
+  "delivery_receipt": "../v3.3/Proof/DELIVERY_RU.md",
   "outcome_gates": {
     "engineering": "9/10",
     "protected_750k_model": "v3.2 baseline passes numbers only; no new fully evidenced ≥750k build",

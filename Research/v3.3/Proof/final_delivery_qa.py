@@ -33,12 +33,20 @@ for n in f.namelist():
  if k:
   assert k not in ids[leaf[:-len(k)]],n
   ids[leaf[:-len(k)]][k]=n
+triples=pairs=0
 for id,mi in ids.items():
- assert all(x in mi for x in ('.xml','.pob.txt','.build')),(id,mi)
+ assert '.xml' in mi and '.pob.txt' in mi, (id,mi)
  raw=f.read(mi['.xml']);code=f.read(mi['.pob.txt']).strip();assert zlib.decompress(base64.urlsafe_b64decode(code+b'='*(-len(code)%4)))==raw,id
- x=ET.fromstring(raw);p=json.loads(f.read(mi['.build']));assert x.findtext('Notes')==p['description'],id
- assert p['passives'] and p['skills'],id
- for n in (mi['.xml'],mi['.build']):
+ x=ET.fromstring(raw)
+ if '.build' in mi:
+  assert mi['.xml'].startswith(('Research/v3.3/Builds/','Research/v3.3/Finalists/')),mi
+  plan=json.loads(f.read(mi['.build']));assert x.findtext('Notes')==plan['description'] and plan['passives'] and plan['skills'],id
+  triples+=1
+ else:
+  assert mi['.xml'].startswith('Research/v3.3/Economy/Selected_MidPoB/'),mi
+  pairs+=1
+ for n in mi.values():
+  if n.endswith('.pob.txt'):continue
   b=f.read(n).decode('utf-8-sig')
   assert not re.search(r'(?i)bearer [A-Za-z0-9_-]{20,}|-----BEGIN .*?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{20,}|/home/agent/|/workspace/scratch/',b),n
-print(json.dumps({'archive':a.final.name,'sha':h(a.final.read_bytes()),'bytes':a.final.stat().st_size,'entries':len(m),'preserved_practical_entries':len(stable_names),'exact_new_triplets':len(ids),'history_chain':chain,'rec_through_v28':len(rec),'testzip':'PASS','live':False},indent=2))
+print(json.dumps({'archive':a.final.name,'sha':h(a.final.read_bytes()),'bytes':a.final.stat().st_size,'entries':len(m),'preserved_practical_entries':len(stable_names),'exact_new_triplets':triples,'economy_research_pairs':pairs,'history_chain':chain,'rec_through_v28':len(rec),'testzip':'PASS','live':False},indent=2))

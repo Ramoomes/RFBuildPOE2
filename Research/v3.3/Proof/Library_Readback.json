@@ -1,0 +1,112 @@
+{
+  "file": "Kitava_RF_v3.3_full.zip",
+  "bytes": 36149077,
+  "sha256": "645cfc70ee8de420f39b5ef45d61d48c5007dfc403b94d0e73bd6b488ecd7261",
+  "valid_members": 329,
+  "manifest_verified": 328,
+  "v32_immediate_exact": true,
+  "practical_paths_preserved": 216,
+  "practical_profiles": 45,
+  "research_profiles": [
+    {
+      "id": "B29_014_KallG_t1_n0",
+      "level": 100,
+      "xml_sha256": "1af55a0abea33d6e74d1f997bb5354febcd07005750d38e9fb4d046286d06314",
+      "code_sha256": "4b0bac2a75fa33f111ef779633c019e012b728f7244dd67410d7a8478a7d1693",
+      "planner_sha256": "5586d14c1ad3b68a834fec765b1e915b849f549cb0ca048c245565be2d5a8e33",
+      "description_chars": 203
+    },
+    {
+      "id": "G29_002_allcurrent",
+      "level": 100,
+      "xml_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "code_sha256": "619afbdac9f4a3f6c959d481b793db265bfe59c393908abdccacaacf1aa73da7",
+      "planner_sha256": "4e02294ba3c9ce922e63a1c837d3bfd2bd99298d13b51917fdc9490d4620d521",
+      "description_chars": 203
+    },
+    {
+      "id": "V33_D_Ganja6",
+      "level": 100,
+      "xml_sha256": "8f07f59c37b63948521f8fb94d254880c0e9559941890d6e023942ecc7f90bd1",
+      "code_sha256": "90c2d6a0c6ca798f944393df73d9e8df62dcf08cf00a3bdf28a6613c08bed0c2",
+      "planner_sha256": "1e583c2ee842c94c2a251b0667539bc30d9cd6a53f6de684ddcc3c422e9a79bb",
+      "description_chars": 799
+    },
+    {
+      "id": "V33_D_MEK6P",
+      "level": 100,
+      "xml_sha256": "64a0e2a76c06f5ac98502c2455bc24c943613c7b1daa2ac54bac4ecc8257cfcc",
+      "code_sha256": "28775b39502a2294d64ff0ea26e9e7dfdf5639ec22543021e26cb7cc688f0da0",
+      "planner_sha256": "899e19eb595b0cd86798214acde8aa9db29471f19418d24703926ec7ef572606",
+      "description_chars": 854
+    },
+    {
+      "id": "V33_D_Original",
+      "level": 100,
+      "xml_sha256": "de31439115e99bee698a4d02c6746a7d964876543a1a112bcaa1e18dddc268e5",
+      "code_sha256": "f288bf0fca4bbd848a9ca4cc5e41c268569fc5b58be52c1eeee44003cee5e528",
+      "planner_sha256": "fbb01cc51b04567d14936a0e8514060bc5a1f89d2dde6246760dfe2e1e885028",
+      "description_chars": 767
+    },
+    {
+      "id": "V33_P_0V_Decay_Protect_life",
+      "level": 100,
+      "xml_sha256": "2ca61a0458b6a23105ed86e3f0ee9cb53afc7d4d94948d97482a034b87b54aa8",
+      "code_sha256": "734bbb6d6311cf234cc411da242b99d464ee02ca3a860629b31da9a7c02e107c",
+      "planner_sha256": "15b103671f5410b3250f53b71ec18f816aeea86fabb31844b42fea856e8a9f55",
+      "description_chars": 795
+    },
+    {
+      "id": "V33_P_0V_Glove",
+      "level": 100,
+      "xml_sha256": "9ab71f1a7786263343494e779e070bc20009bc219ceab115b169f98ef7b94d77",
+      "code_sha256": "7b1ef48c3869e839d8321759c6a453bf6eba902223c59a0695a039836596cd19",
+      "planner_sha256": "ba3042c0d3e3a4ddc49feeb1230e2ab3bcf6b96522724707fa8ba8cc7e569cb7",
+      "description_chars": 875
+    },
+    {
+      "id": "V33_P_2V_Glove",
+      "level": 100,
+      "xml_sha256": "570e5ff7e6bf79eb59b0987fda8d292a9e28a62cc6a05d7b963f2ccf69b042e9",
+      "code_sha256": "247bc0aa79c1d0d04f21bbf734aa4b9dd97bcbb75b20b655aff44c837189731d",
+      "planner_sha256": "ad2fbf1bc16cb9192c4d5b44ccd606b876f6ff44362eaba76f0359fa9c757aa3",
+      "description_chars": 782
+    }
+  ],
+  "history": {
+    "Kitava_RF_v3.2_MasterPlan_checkpoint.zip": {
+      "sha256": "7089572fab7982d8415827371d9c13b10d7a0ebc1633fd08e8d12e41a0c8e98f",
+      "manifest_entries": 399,
+      "members": 400
+    },
+    "Kitava_RF_v3.1_full.zip": {
+      "sha256": "8b66404e6a4f43582fb37329c2b0b239eb2d3bf4cb2cecf4115ae810057764c4",
+      "manifest_entries": 409,
+      "members": 410,
+      "exact_REC_files": 16
+    },
+    "Kitava_RF_v3.0_full.zip": {
+      "sha256": "c0812997469f50feb64ab168986267ad685c088d9498111c3facdfb34b933938",
+      "manifest_entries": 770,
+      "members": 771,
+      "exact_REC_files": 16
+    },
+    "Kitava_RF_v2.9_full.zip": {
+      "sha256": "94667831b2fe5ec61830f45f6767444cd8d90d7ed998c39992a65a999d4fe079",
+      "manifest_entries": 715,
+      "members": 716,
+      "exact_REC_files": 16
+    },
+    "Kitava_RF_v2.8_full.zip": {
+      "sha256": "5daf024d5049c9f89e161f526a068a616836795662144e6d0bd801249e8fe94f",
+      "manifest_entries": 346,
+      "members": 347,
+      "exact_REC_files": 16
+    }
+  },
+  "rec_path": "History/Kitava_RF_v3.2_MasterPlan_checkpoint.zip/History/Kitava_RF_v3.1_full.zip/Campaign-REC-v1.3/",
+  "deep_rec_distinct_xml": 16,
+  "deep_rec_copies_per_file": 4,
+  "direct_rec_mirror": false,
+  "check_boundary": "File and semantic parity only; does not assert item legality, actual gameplay or client display."
+}

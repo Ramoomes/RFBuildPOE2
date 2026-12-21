@@ -1,0 +1,636 @@
+{
+  "Base": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "swaps": []
+  },
+  "H_KallDec19": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "4740e4c95a8d616ef4859698de828b5daecfb0359e8334aa6e5215caef74e962",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallDec19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 1",
+          "2% increased Movement Speed",
+          "{desecrated}Gain 12% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to all Maximum Elemental Resistances",
+          "{desecrated}Damaging Ailments deal damage 4% faster"
+        ]
+      }
+    ]
+  },
+  "H_KallArchive": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "aa723c0636dc53e836c85a696f78845bcedf36de2fad71b20639f96399979c2d",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallArchive",
+        "witness_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/ab8ff01c73e83d79bc832d05a441ef162c7075cd/Research/v2.4/Economy/Comparators/Kall_L97_Archive_v23.xml",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "{desecrated}Gain 15% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to Maximum Fire Resistance",
+          "{desecrated}Recover 2% of maximum Mana on Kill",
+          "{desecrated}14% chance when a Charm is used to use another Charm without consuming Charges"
+        ]
+      }
+    ]
+  },
+  "H_Volta": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "01b1cb30f5de24bd919258093690d9b180f00209dc12b78dbefcd3e651c38150",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "{desecrated}Gain 18% of Damage as Extra Fire Damage",
+          "{desecrated}2% increased Attack Speed",
+          "{desecrated}+1% to Maximum Fire Resistance",
+          "{desecrated}6% increased Attack Speed while a Rare or Unique Enemy is in your Presence"
+        ]
+      }
+    ]
+  },
+  "A_Volta": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "e3ff96b1400ce66f8eb70f81902740ace6818d216cf46bbd13126f9ee6392ef7",
+    "swaps": [
+      {
+        "id": 17,
+        "variant": "A_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Against the Darkness",
+          "Time-Lost Diamond",
+          "Limited to: 1",
+          "Radius: Small",
+          "Implicits: 0",
+          "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
+          "Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage"
+        ]
+      }
+    ]
+  },
+  "P_Volta": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "f2dbb20c7e3a5e6ad8546b608a058251149b24fbadcb6cdc7f7e8813a34c2d6d",
+    "swaps": [
+      {
+        "id": 18,
+        "variant": "P_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Pale Sovereign's Demand",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "Grants Lesser Molten Affinity",
+          "Grants Moderate Ruination Affinity",
+          "Grants Greater Molten Affinity"
+        ]
+      }
+    ]
+  },
+  "P_Kall": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "f4a81ed3bfced8d016a57b8058195d69a15b9d01b115b0ff802e31febe8eec51",
+    "swaps": [
+      {
+        "id": 18,
+        "variant": "P_Kall",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Pale Sovereign's Demand",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "Grants Lesser Wasting Affinity",
+          "Grants Moderate Initiative Affinity",
+          "Grants Greater Molten Affinity"
+        ]
+      }
+    ]
+  },
+  "R_Volta_19": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "16111ff386c9b33340ebd2fc49f152dc36a8eb181d4bf0777cfc8fe874ecead9",
+    "swaps": [
+      {
+        "id": 19,
+        "variant": "R_Volta_19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Oblivion Solace",
+          "Ruby",
+          "Implicits: 0",
+          "8% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "11% increased amount of Life Leeched",
+          "16% increased Damage with Warcries"
+        ]
+      }
+    ]
+  },
+  "R_Volta_23": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "d7d3a1ac2b1e21c578ca80c19e1a6a3fbee7823d6dd2adb47e76ffc7a77c9a9c",
+    "swaps": [
+      {
+        "id": 23,
+        "variant": "R_Volta_23",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Armageddon Glimmer",
+          "Ruby",
+          "Implicits: 0",
+          "12% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "18% increased Presence Area of Effect",
+          "2% increased Intelligence"
+        ]
+      }
+    ]
+  },
+  "A_Lexd_Exact": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "swaps": [
+      {
+        "id": 17,
+        "variant": "A_Lexd_Exact",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Against the Darkness",
+          "Time-Lost Diamond",
+          "Limited to: 1",
+          "Radius: Small",
+          "Implicits: 0",
+          "Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage",
+          "Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance"
+        ]
+      }
+    ]
+  },
+  "R_Lexd_Glyph24": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "9118bcbe1b28997927114d49189d79f19a6fa29095b7f88791a1b0328b34ca04",
+    "swaps": [
+      {
+        "id": 24,
+        "variant": "R_Lexd_Glyph24",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Glyph Hope",
+          "Ruby",
+          "Implicits: 0",
+          "Damage Penetrates 7% Fire Resistance",
+          "+1% to Maximum Fire Resistance",
+          "6% increased Life Regeneration rate",
+          "23% increased Damage against Enemies with Fully Broken Armour"
+        ]
+      }
+    ]
+  },
+  "R_Lexd_Luminous24": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "daf8b27f5169c6990be12d9f2f6c6137bd0f7ee3f01105e9a8786e484bf49169",
+    "swaps": [
+      {
+        "id": 24,
+        "variant": "R_Lexd_Luminous24",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Luminous Flame",
+          "Ruby",
+          "Implicits: 0",
+          "10% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "10% increased Life Regeneration rate",
+          "7% increased Melee Damage",
+          "Empowered Attacks deal 18% increased Damage",
+          "Corrupted"
+        ]
+      }
+    ]
+  },
+  "Kall_combo": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "78ebf02647820c9aee36a5afef3b82f9d2bd10d083ab7f27f8a1ca264179cf50",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallDec19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 1",
+          "2% increased Movement Speed",
+          "{desecrated}Gain 12% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to all Maximum Elemental Resistances",
+          "{desecrated}Damaging Ailments deal damage 4% faster"
+        ]
+      },
+      {
+        "id": 18,
+        "variant": "P_Kall",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Pale Sovereign's Demand",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "Grants Lesser Wasting Affinity",
+          "Grants Moderate Initiative Affinity",
+          "Grants Greater Molten Affinity"
+        ]
+      }
+    ]
+  },
+  "Volta_combo": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "5ee843c5f4ccb69226f0c8133edc5d8f648d5c213bf3dc027d9f5c7137959116",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "{desecrated}Gain 18% of Damage as Extra Fire Damage",
+          "{desecrated}2% increased Attack Speed",
+          "{desecrated}+1% to Maximum Fire Resistance",
+          "{desecrated}6% increased Attack Speed while a Rare or Unique Enemy is in your Presence"
+        ]
+      },
+      {
+        "id": 17,
+        "variant": "A_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Against the Darkness",
+          "Time-Lost Diamond",
+          "Limited to: 1",
+          "Radius: Small",
+          "Implicits: 0",
+          "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
+          "Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage"
+        ]
+      },
+      {
+        "id": 18,
+        "variant": "P_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Pale Sovereign's Demand",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "Grants Lesser Molten Affinity",
+          "Grants Moderate Ruination Affinity",
+          "Grants Greater Molten Affinity"
+        ]
+      }
+    ]
+  },
+  "A_2R": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "b203dcd5badbf9fa9922f95c41e701278536d862d185512e9ce07666f5e0b996",
+    "swaps": [
+      {
+        "id": 17,
+        "variant": "A_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Against the Darkness",
+          "Time-Lost Diamond",
+          "Limited to: 1",
+          "Radius: Small",
+          "Implicits: 0",
+          "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
+          "Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage"
+        ]
+      },
+      {
+        "id": 19,
+        "variant": "R_Volta_19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Oblivion Solace",
+          "Ruby",
+          "Implicits: 0",
+          "8% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "11% increased amount of Life Leeched",
+          "16% increased Damage with Warcries"
+        ]
+      },
+      {
+        "id": 23,
+        "variant": "R_Volta_23",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Armageddon Glimmer",
+          "Ruby",
+          "Implicits: 0",
+          "12% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "18% increased Presence Area of Effect",
+          "2% increased Intelligence"
+        ]
+      }
+    ]
+  },
+  "A_2R_P": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "22ee9ee24ec5b56f852e340ec694956f40693ebe783429348b3540af6b7a486d",
+    "swaps": [
+      {
+        "id": 17,
+        "variant": "A_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Against the Darkness",
+          "Time-Lost Diamond",
+          "Limited to: 1",
+          "Radius: Small",
+          "Implicits: 0",
+          "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
+          "Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage"
+        ]
+      },
+      {
+        "id": 18,
+        "variant": "P_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Pale Sovereign's Demand",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "Grants Lesser Molten Affinity",
+          "Grants Moderate Ruination Affinity",
+          "Grants Greater Molten Affinity"
+        ]
+      },
+      {
+        "id": 19,
+        "variant": "R_Volta_19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Oblivion Solace",
+          "Ruby",
+          "Implicits: 0",
+          "8% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "11% increased amount of Life Leeched",
+          "16% increased Damage with Warcries"
+        ]
+      },
+      {
+        "id": 23,
+        "variant": "R_Volta_23",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Armageddon Glimmer",
+          "Ruby",
+          "Implicits: 0",
+          "12% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "18% increased Presence Area of Effect",
+          "2% increased Intelligence"
+        ]
+      }
+    ]
+  },
+  "KallGlyph": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "a5a3c7f0e8169add4ce0380376be0bb33b5be4991efd587adb53319452d6298d",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallDec19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 1",
+          "2% increased Movement Speed",
+          "{desecrated}Gain 12% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to all Maximum Elemental Resistances",
+          "{desecrated}Damaging Ailments deal damage 4% faster"
+        ]
+      },
+      {
+        "id": 24,
+        "variant": "R_Lexd_Glyph24",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Glyph Hope",
+          "Ruby",
+          "Implicits: 0",
+          "Damage Penetrates 7% Fire Resistance",
+          "+1% to Maximum Fire Resistance",
+          "6% increased Life Regeneration rate",
+          "23% increased Damage against Enemies with Fully Broken Armour"
+        ]
+      }
+    ]
+  },
+  "KallGlyphP": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "d6cb960892797b3f487c68b5e73d680fd8b0e8b82d864de911c7aa533c5967f5",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallDec19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 1",
+          "2% increased Movement Speed",
+          "{desecrated}Gain 12% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to all Maximum Elemental Resistances",
+          "{desecrated}Damaging Ailments deal damage 4% faster"
+        ]
+      },
+      {
+        "id": 24,
+        "variant": "R_Lexd_Glyph24",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Glyph Hope",
+          "Ruby",
+          "Implicits: 0",
+          "Damage Penetrates 7% Fire Resistance",
+          "+1% to Maximum Fire Resistance",
+          "6% increased Life Regeneration rate",
+          "23% increased Damage against Enemies with Fully Broken Armour"
+        ]
+      },
+      {
+        "id": 18,
+        "variant": "P_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Pale Sovereign's Demand",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "Grants Lesser Molten Affinity",
+          "Grants Moderate Ruination Affinity",
+          "Grants Greater Molten Affinity"
+        ]
+      }
+    ]
+  },
+  "KallLuminous": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "f79c7545ec5ce31c3656b39af7be7d8978e8f2ab67f2ab9083c1e8edea6c75f1",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_KallDec19",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/dmd2z8hM5Ig",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 1",
+          "2% increased Movement Speed",
+          "{desecrated}Gain 12% of Damage as Extra Fire Damage",
+          "{desecrated}+1% to all Maximum Elemental Resistances",
+          "{desecrated}Damaging Ailments deal damage 4% faster"
+        ]
+      },
+      {
+        "id": 24,
+        "variant": "R_Lexd_Luminous24",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Luminous Flame",
+          "Ruby",
+          "Implicits: 0",
+          "10% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "10% increased Life Regeneration rate",
+          "7% increased Melee Damage",
+          "Empowered Attacks deal 18% increased Damage",
+          "Corrupted"
+        ]
+      }
+    ]
+  },
+  "VoltaLuminous": {
+    "sourceTemplate": "MP_S_M7.xml",
+    "templateSHA": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+    "fixtureSHA": "e22dddaed4cc78b1623e2790159aa9039bb55de3a042d7bb27afed007dfe24d2",
+    "swaps": [
+      {
+        "id": 15,
+        "variant": "H_Volta",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/jeVywZ8VDXw",
+        "displayed_target": [
+          "Rarity: UNIQUE",
+          "Heart of the Well",
+          "Diamond",
+          "Limited to: 1",
+          "Implicits: 0",
+          "{desecrated}Gain 18% of Damage as Extra Fire Damage",
+          "{desecrated}2% increased Attack Speed",
+          "{desecrated}+1% to Maximum Fire Resistance",
+          "{desecrated}6% increased Attack Speed while a Rare or Unique Enemy is in your Presence"
+        ]
+      },
+      {
+        "id": 24,
+        "variant": "R_Lexd_Luminous24",
+        "witness_url": "https://www.poebuilds.cc/poe2/build/gk1DrbP_MYw",
+        "displayed_target": [
+          "Rarity: RARE",
+          "Luminous Flame",
+          "Ruby",
+          "Implicits: 0",
+          "10% increased Fire Damage",
+          "+1% to Maximum Fire Resistance",
+          "10% increased Life Regeneration rate",
+          "7% increased Melee Damage",
+          "Empowered Attacks deal 18% increased Damage",
+          "Corrupted"
+        ]
+      }
+    ]
+  }
+}

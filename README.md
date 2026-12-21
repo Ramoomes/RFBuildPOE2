@@ -46,3 +46,7 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 [Действующее сохранение владельца](../../blob/main/Live/CurrentCharacter.xml) на основной ветке обслуживается синхронизацией; исследовательская ветка его не меняет.
 
 - [Adaptive Progression: отдельный практический анализ и результаты](Research/Adaptive_Progression/REPORT_RU.md) (без замены v3.0 и REC).
+
+## v3.1 · Economic Power Progression
+
+[Отчёт, фактическая лестница 20–627k, числовой Protected 764k и статус HOLD](Research/v3.1/REPORT.md). [Public Edition](Public/v3.1/README_RU.md). Отдельный мастер сохраняет v3.0 и все 45 Adaptive.

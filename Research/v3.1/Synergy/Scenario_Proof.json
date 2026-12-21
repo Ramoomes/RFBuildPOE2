@@ -1,0 +1,28 @@
+{
+  "canonical_records_each_engine": 72,
+  "native_unique_fixtures": 36,
+  "contexts": [
+    "None",
+    "Pinnacle"
+  ],
+  "engine_disagreement": [],
+  "scenario_rows": 2592,
+  "samples_per_scenario": 192,
+  "comparable_one_ignite_only": true,
+  "neutral_disabled": [
+    "manual curse",
+    "max Wither",
+    "incoming procs",
+    "added guards"
+  ],
+  "unknown": [
+    "real Radiance application cadence/chance",
+    "dead source",
+    "recipient chaining",
+    "real enemy pack movement/shape/HP",
+    "manual auxiliary rotation"
+  ],
+  "bridge_micro_records_each_engine": 16,
+  "total_exact_records_each_engine": 88,
+  "bridge_exact_parity": true
+}

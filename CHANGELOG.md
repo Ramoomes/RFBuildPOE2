@@ -80,3 +80,7 @@ H019: 230304 активного Ignite DPS в Dev, радиус 3.7 м, 1007842 
 ## Adaptive Progression v3.0 — отдельная практическая поставка
 
 Кампания, карты, бюджетный посох/щит и условные продвинутые ветки; 45 нативно проверенных личных файлов доставлены отдельно и не опубликованы. Сравнения и ограничения: [Research/Adaptive_Progression/REPORT_RU.md](Research/Adaptive_Progression/REPORT_RU.md).
+
+## v3.1 — Economic Power Progression & Protected Endgame
+
+24 новых исследовательских импорта, 310 Loadouts, 45 Adaptive без изменений. 20k/50k/R7 100k — проверенные структуры, рынок набора HOLD; защищённая модель без Mageblood 764 322 с 12 040 dry / 58 545 EHP / 306,6 / 3,7м / 90×3+75. Устойчивый 1M не доказан. [Отчёт](Research/v3.1/REPORT.md).

@@ -1,0 +1,21 @@
+{
+  "cube_rows": 128,
+  "leaf_rows": 21,
+  "native_nonmarket_guard_pass_cube": 69,
+  "economic_rows": 54,
+  "budget": 11752.65025,
+  "refined": 673020.2577735,
+  "gap": 661267.6075235001,
+  "factorial_reconciliation": 661267.6075235001,
+  "ratio": 57.26540341600823,
+  "factor_attribution": {
+    "tree_body_jewels": 195073.9469293393,
+    "weapon_stack": 98930.64000100596,
+    "amulet": 151425.7566398393,
+    "helmet": 30278.97203851429,
+    "ring_pair": 55618.77562842263,
+    "support_architecture": 74749.3423121893,
+    "guard_gear": 55190.173974189296
+  },
+  "guard_note": "Static unknown affixes and market prices not cleared by this guard; diagnostic table only. Infeasible hybrids stay in full-cube math, not in build recommendations."
+}

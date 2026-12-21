@@ -66,3 +66,5 @@ Campaign, skill recommendations and Public Build Planner are unchanged. [New con
 
 ## v3.0
 [Charms, belts and early maps](v3.0/README_EN.md); existing REC is kept.
+
+- [v3.1: generic H117, R7 and Protected Deep reference builds](v3.1/README_EN.md). No owner files or guaranteed market prices.

@@ -2,3 +2,4 @@ version,commit,classification,result
 3.0,5ac2111e875938deac6a13d4becf24fe0453cbcd,historical,protected below 750k
 Adaptive,172f7a306251ca3898d208638ab9c54dbef4f78a,baseline,45 profiles preserved
 3.1,b0c782b757c0fa8e3c642a258b64858cb1acd2ae,baseline,764322 MODEL and 661004 NATIVE; exact full equipment HOLD
+3.2,aa0a4fbb31b48c3554771bb1c42ce3511e911215,master_checkpoint,827159 protected MODEL; 1M unconfirmed; full kit HOLD; verified private ZIP

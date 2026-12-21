@@ -1,18 +1,29 @@
 {
   "approval": "APPROVED",
   "plan_version": "1.0",
-  "execution_status": "IN_PROGRESS",
+  "execution_status": "PARTIALLY_BLOCKED",
   "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
-  "last_verified_commit": "eb93643c33a8d38b91abaed57fa64e230f973126",
+  "last_verified_commit": "aa0a4fbb31b48c3554771bb1c42ce3511e911215",
   "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
-  "current_checkpoint": "10.0 final integration; independent matrix 71/71",
+  "current_checkpoint": "v3.2 расчёты и точная выдача подтверждены",
   "tasks_file": "TASKS.csv",
   "evidence": "EVIDENCE.csv",
   "resource_limits": "Только Dot Cloud и внутренние агенты; денежные действия не разрешены; остаток квоты неизвестен.",
-  "next_action": "Проверить все release triples, SHA точной выдачи, head PR и отсутствие изменения main/Live. См. CHECKPOINT.md.",
+  "next_action": "Не повторять выгрузку и старый поиск. Возобновлять при новых подтверждённых частях комплекта, изменении механики/движка или добровольном LIVE. См. CHECKPOINT.md и RELEASE_RECEIPT.md.",
   "blocked": [
     "Точная цена полной корзины: прежний Trade2 403; не обходить.",
     "LIVE не выполняется средствами текущего задания."
   ],
-  "owner_manual_actions": []
+  "owner_manual_actions": [],
+  "delivery_receipt": "RELEASE_RECEIPT.md",
+  "outcome_gates": {
+    "engineering": "9/10",
+    "protected_750k_model": "PASSED 20/75",
+    "protected_1M_model": "UNMET 0/75",
+    "full_gear": "HOLD",
+    "market_full_baskets": 0,
+    "live": "NOT_PERFORMED",
+    "verified_practical": 45,
+    "verified_research": 12
+  }
 }

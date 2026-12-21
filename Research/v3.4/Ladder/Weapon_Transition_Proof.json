@@ -1,0 +1,256 @@
+{
+  "pins": {
+    "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+    "dev": "4ca8cb203a5220c38c9be970bf7124c62391b790"
+  },
+  "numeric_fields_exact": [
+    "light",
+    "active",
+    "duration",
+    "radius",
+    "ehp",
+    "regen",
+    "resists",
+    "pools",
+    "required",
+    "attributes",
+    "spirit",
+    "points",
+    "asc",
+    "applied",
+    "illegal"
+  ],
+  "manifest": [
+    {
+      "id": "V34_L75_TST",
+      "shell": "L75_Staff",
+      "weapon": "TST",
+      "shield_equipped": false,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "f894f6fe9184c5356899d0d9addb967f2a2301f21e93e63f60b52b17054f3f4b"
+    },
+    {
+      "id": "V34_L75_AshShield",
+      "shell": "L75_Shield",
+      "weapon": "Ash",
+      "shield_equipped": true,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Shield": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075-Shield.xml",
+          "input_sha256": "6e12ce4131221666502af6915fbc659fa17139e9844ca8dedff3f8fb3603f21d"
+        }
+      },
+      "fixture_sha256": "d4ba3be2a73c91bce5f26fde153758b4f8c48fa345d57c1ccf57d95c5cfdc92a"
+    },
+    {
+      "id": "V34_ShieldShell_TST",
+      "shell": "L100_20",
+      "weapon": "TST",
+      "shield_equipped": false,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "3c28dcafd89cf6b4896941c351873ace8d2861ec836b558c1b21facc17abc68c"
+    },
+    {
+      "id": "V34_ShieldShell_AshShield",
+      "shell": "L100_20",
+      "weapon": "Ash",
+      "shield_equipped": true,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "9e32b6b82ba0464215566c6051ff81c210d04d0228fedb2c947ea9d13984f1f1"
+    },
+    {
+      "id": "V34_ShieldShell_5GShield",
+      "shell": "L100_20",
+      "weapon": "5G",
+      "shield_equipped": true,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "db1617711bf77c58a6011e54c3a582f76ce8f07b580440e31811bf206fc4b918"
+    },
+    {
+      "id": "V34_ShieldShell_5GShield_INT",
+      "shell": "L100_20",
+      "weapon": "5G",
+      "shield_equipped": true,
+      "attribute_only_reallocation": true,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "ae833fb562d2145b3401c38b8c38fabe286cab77d24f38c4b0097592ec891d69"
+    },
+    {
+      "id": "V34_H117_TST",
+      "shell": "L100_H117",
+      "weapon": "TST",
+      "shield_equipped": false,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "5e951470e8c0ede78870bc2fbf746bcf166cf2e2e20acf6c53b800811cf1aff2"
+    },
+    {
+      "id": "V34_H117_AshShield",
+      "shell": "L100_H117",
+      "weapon": "Ash",
+      "shield_equipped": true,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "95542948fa9399ac22c277e4baf508d115d64a579dcc4e0e7f0b7aaca19e27b3"
+    },
+    {
+      "id": "V34_H117_5GShield",
+      "shell": "L100_H117",
+      "weapon": "5G",
+      "shield_equipped": true,
+      "attribute_only_reallocation": false,
+      "source_references": {
+        "L100_H117": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_H117_R5Greater_Int.xml",
+          "input_sha256": "a7d5bdbd09bc376ab4bee02e348bb7f091f0f1670492241936e2b1f05d091d85"
+        },
+        "L100_20": {
+          "archive": "v31",
+          "entry": "Presets/v3.1/BR31_Shield_F4_Long.xml",
+          "input_sha256": "d4cda0b4001ab3bcc07f83f4a1a4a472364a7ab8afc5592d70f55051565bda0e"
+        },
+        "L75_Staff": {
+          "archive": "v33",
+          "entry": "Adaptive_Progression/02_Starting_Maps/Kitava-Adaptive-L075.xml",
+          "input_sha256": "ba32f7d64c5f08799d705ba57f0cdcb17d29356045a08aaef9c1bff353b49522"
+        }
+      },
+      "fixture_sha256": "3155892ecd763353b1d8407fa5524cce5c09b13051cabfc16c02f260d1a24288"
+    }
+  ],
+  "scope": "Radiance already applied, zero Wither, no temporary flags, not a Solar Orb/clear simulation."
+}

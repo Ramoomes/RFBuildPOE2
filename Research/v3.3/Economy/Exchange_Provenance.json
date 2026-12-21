@@ -1,0 +1,42 @@
+{
+  "league": "Conquerors of Wraeclast",
+  "hours": [
+    {
+      "source": "https://web.poecdn.com/api/currency-exchange/poe2/1797861600",
+      "doc": "https://www.pathofexile.com/developer/docs/reference#currencyexchange",
+      "utc_start": "2026-12-21T14:00:00+00:00",
+      "utc_end": "2026-12-21T15:00:00+00:00",
+      "next_change_id": 1797865200,
+      "rows_all": 4451,
+      "rows_league": 3601,
+      "raw_sha256": "47d2f63626ae6136189301772e4ba2f1bdbdbd740511b2f3d6ed491de47a7da7",
+      "currency_per_divine": {
+        "Chaos": "25.43537346",
+        "Exalted": "294.85843761",
+        "Divine": "1.00000000"
+      }
+    },
+    {
+      "source": "https://web.poecdn.com/api/currency-exchange/poe2/1797865200",
+      "doc": "https://www.pathofexile.com/developer/docs/reference#currencyexchange",
+      "utc_start": "2026-12-21T15:00:00+00:00",
+      "utc_end": "2026-12-21T16:00:00+00:00",
+      "next_change_id": 1797868800,
+      "rows_all": 4570,
+      "rows_league": 3680,
+      "raw_sha256": "057b7292dbb13fb827b949c6ae1adcebc23d9ce6951d0bc8fa12aa089266c7e4",
+      "currency_per_divine": {
+        "Chaos": "26.96067410",
+        "Exalted": "296.21410155",
+        "Divine": "1.00000000"
+      }
+    }
+  ],
+  "not_observed": [
+    "active orderbook",
+    "ready gear asks",
+    "instant buyout Gold",
+    "journey or craft expected cost"
+  ],
+  "trade2": "NOT_QUERIED"
+}

@@ -1,0 +1,1 @@
+PASS exact raw hash, league bounds, no missing-pair-as-zero, no lab-to-market promotion, 3 exact XML/import-code round trips.

@@ -1,0 +1,11 @@
+{
+  "candidate_profiles": 364,
+  "cross_engine_finalists": 35,
+  "scalar_parity_checks": 3449,
+  "differences": [],
+  "scopes": [
+    "Boss",
+    "Normal"
+  ],
+  "game_client_test": false
+}

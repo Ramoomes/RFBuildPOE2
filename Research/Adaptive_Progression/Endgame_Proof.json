@@ -1,0 +1,11 @@
+{
+  "key": "L65-100 bounded native tree search",
+  "canonical_same_input_candidates": 1325,
+  "practical_candidates": {"keep_staff_75_100": 1013, "shield_75_100": 1003, "early_wand_65_70": 286},
+  "stable_dev_replays": {"canonical_and_advanced": 40, "original_staff": 12, "practical_gear_clean": 56},
+  "mismatches": 0,
+  "strict_conservative_floor": {"life": 0.95, "ehp": 0.95, "depleted_physical": 0.95, "passive_recovery": 0.90, "radius_and_capped_resist_regression": false},
+  "self_reflect_excluded_in_recommended_builds": true,
+  "live_game_checked": false,
+  "counts_expressed_as_stage_context_calculations_not_unique_global_trees": true
+}

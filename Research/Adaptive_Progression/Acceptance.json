@@ -1,0 +1,23 @@
+{
+  "stage_files": 45,
+  "all_checks_pass": true,
+  "checks_per_file": 10,
+  "dual_engine_provenance": {
+    "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+    "dev": "4ca8cb203a5220c38c9be970bf7124c62391b790"
+  },
+  "checks": [
+    "both_engines_same",
+    "spirit",
+    "attributes",
+    "point_ledger",
+    "connected",
+    "supports",
+    "plans",
+    "import_exact",
+    "future_off",
+    "planner_contents"
+  ],
+  "scope_excludes_live_game": true,
+  "fails": []
+}

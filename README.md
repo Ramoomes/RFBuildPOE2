@@ -44,3 +44,5 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 [Отчёт v2.3](Research/v2.3/REPORT.md) · [коды и отдельные сборки](Research/v2.3/Builds/) · [финалисты](Research/v2.3/Finalists.csv) · [история](CHANGELOG.md) · [журнал цифр](Research/progression.csv). [Отчёт v2.2](Research/v2.2/REPORT.md) сохранён на отдельном коммите.
 
 [Действующее сохранение владельца](../../blob/main/Live/CurrentCharacter.xml) на основной ветке обслуживается синхронизацией; исследовательская ветка его не меняет.
+
+- [Adaptive Progression: отдельный практический анализ и результаты](Research/Adaptive_Progression/REPORT_RU.md) (без замены v3.0 и REC).

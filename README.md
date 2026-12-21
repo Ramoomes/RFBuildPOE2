@@ -1,5 +1,7 @@
 # Kitava RF — Path of Exile 2
 
+**Human Edition 3.0:** [стандарт карточек](PLANNER_STYLE_STANDARD.md) · [проверки Planner, Spirit и ручных навыков](Research/Human_Edition_3.0/REPORT.md). Персональные карточки поставляются владельцу отдельно; игровая механика 45 вариантов не изменяется.
+
 **MASTER PLAN 1.0:** [состояние](Research/MasterPlan/STATE.json) · [контрольная точка](Research/MasterPlan/CHECKPOINT.md) · [доказательства](Research/MasterPlan/EVIDENCE.csv).
 
 ## v3.0 · Deep, Candlemaker and Charm Economy

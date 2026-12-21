@@ -1,0 +1,150 @@
+{
+  "launch": "Both pinned engines; original saved configurations preserved",
+  "rows": [
+    {
+      "applied": [
+        "Ignite II",
+        "Eternal Flame II"
+      ],
+      "boss": "Boss",
+      "dry": 1262,
+      "duration": 5.1700680272109,
+      "ehp": 3678.7510920673,
+      "enemy": 40,
+      "historical_settings_untouched": true,
+      "level": 40,
+      "model": 621.00738,
+      "penalty": -20,
+      "profile": "Kitava-Adaptive-L040-ActIII-TST-BF",
+      "r": 70.6,
+      "radius": 2.8,
+      "raw": 552.38778,
+      "res": [
+        75,
+        75,
+        75,
+        32
+      ],
+      "spirit": 0,
+      "weaponSet": 1
+    },
+    {
+      "applied": [
+        "Scouring Flame",
+        "Eternal Flame II",
+        "Magnified Area II",
+        "Swift Affliction II",
+        "Fire Mastery"
+      ],
+      "boss": "Pinnacle",
+      "dry": 12135,
+      "duration": 4.2123287671233,
+      "ehp": 56557.009486218,
+      "enemy": 83,
+      "historical_settings_untouched": true,
+      "level": 100,
+      "model": 591933.4797285,
+      "penalty": -60,
+      "profile": "Kitava-Adaptive-L100-Deep-Refined-Long",
+      "r": 331.1,
+      "radius": 3.7,
+      "raw": 509381.7424605,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit": 11,
+      "weaponSet": 1
+    },
+    {
+      "applied": [
+        "Scouring Flame",
+        "Ignite III",
+        "Magnified Area II",
+        "Swift Affliction II",
+        "Fire Mastery"
+      ],
+      "boss": "Pinnacle",
+      "dry": 6727,
+      "duration": 1.3,
+      "ehp": 26049.825716624,
+      "enemy": 83,
+      "historical_settings_untouched": true,
+      "level": 100,
+      "model": 123512.09832,
+      "penalty": -60,
+      "profile": "Kitava-Adaptive-L100-R7-PlusOne",
+      "r": 168.7,
+      "radius": 3.7,
+      "raw": 99571.42728,
+      "res": [
+        87,
+        87,
+        87,
+        75
+      ],
+      "spirit": 12,
+      "weaponSet": 1
+    },
+    {
+      "applied": [
+        "Ignite III",
+        "Eternal Flame II",
+        "Searing Flame III",
+        "Magnified Area II"
+      ],
+      "boss": "Pinnacle",
+      "dry": 4648,
+      "duration": 4.6910112359551,
+      "ehp": 24436.069495613,
+      "enemy": 83,
+      "historical_settings_untouched": true,
+      "level": 100,
+      "model": 11752.65025,
+      "penalty": -60,
+      "profile": "Kitava-Adaptive-L100-Shield",
+      "r": 333.9,
+      "radius": 3.6,
+      "raw": 9857.0615,
+      "res": [
+        75,
+        75,
+        75,
+        63
+      ],
+      "spirit": 40,
+      "weaponSet": 1
+    },
+    {
+      "applied": [
+        "Ignite III",
+        "Eternal Flame II",
+        "Searing Flame III",
+        "Magnified Area II"
+      ],
+      "boss": "Pinnacle",
+      "dry": 4065,
+      "duration": 4.6910112359551,
+      "ehp": 11227.147617039,
+      "enemy": 83,
+      "historical_settings_untouched": true,
+      "level": 100,
+      "model": 11480.3325,
+      "penalty": -60,
+      "profile": "Kitava-Adaptive-L100",
+      "r": 393.2,
+      "radius": 3.6,
+      "raw": 10048.545,
+      "res": [
+        75,
+        75,
+        75,
+        48
+      ],
+      "spirit": 40,
+      "weaponSet": 1
+    }
+  ]
+}

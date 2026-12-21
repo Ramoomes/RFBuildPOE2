@@ -1,0 +1,6 @@
+profile,both_pins_exact,enemy,penalty,active_NATIVE,active_MODEL_Light,Ignite_seconds,one_Ignite_MODEL,Phys_depleted,EHP,HP_s,radius_MODEL,resists,scope
+Adapt-L040-ActIII-TST-BF,true,Pinnacle 83 medium,-60,552.38778,621.00738,5.1700680272109,3210.6504000000095,1262,1875.5644319902,70.6,2.8,74/38/42/32,"Fixed target, not campaign-native"
+Adapt-L100-R7-PlusOne,true,Pinnacle 83 medium,-60,99571.42728,123512.09832,1.3,160565.727816,6727,26049.825716624,168.7,3.7,87/87/87/75,Matched neutral re-open
+Adapt-L100-Shield,true,Pinnacle 83 medium,-60,9857.0615,11752.65025,4.6910112359551,55131.814375000526,4648,24436.069495613,333.9,3.6,75/75/75/63,Matched neutral re-open
+RF31_Protected_752_Shield,true,Pinnacle 83 medium,-60,651174.6320625,752956.8125625,1.7830188679245,1342536.2035312287,12537,60917.082923212,317.1,3.7,90/90/90/75,Matched neutral re-open
+RF31_Protected_764_Block,true,Pinnacle 83 medium,-60,661003.6831125,764322.1984125,1.7565055762082,1342536.2035312664,12040,58544.568197374,306.6,3.7,90/90/90/75,Matched neutral re-open

@@ -1,5 +1,7 @@
 # Kitava RF — Path of Exile 2
 
+**MASTER PLAN 1.0:** [состояние](Research/MasterPlan/STATE.json) · [контрольная точка](Research/MasterPlan/CHECKPOINT.md) · [доказательства](Research/MasterPlan/EVIDENCE.csv).
+
 ## v3.0 · Deep, Candlemaker and Charm Economy
 [Отчёт](Research/v3.0/REPORT.md) · [Public RU](Public/v3.0/README_RU.md) · [Public EN](Public/v3.0/README_EN.md) · [реестр чармов](Research/v3.0/Charms/README_RU.md). Защищённая модель 679 825 active /12 098 depleted /57 979 EHP /312,3 HP/с /3,7 м: весь комплект HOLD. Условия, рынок и игровой клиент не подменяются PoB.
 

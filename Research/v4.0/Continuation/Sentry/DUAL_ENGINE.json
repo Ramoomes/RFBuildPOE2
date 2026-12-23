@@ -1,0 +1,659 @@
+{
+  "same_all_exported_fields": true,
+  "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev": "e18d730c3521b3845ae0e251cbc07a4b3c8db9c7",
+  "results": {
+    "campaign_control": {
+      "attributes": [
+        145,
+        32,
+        99
+      ],
+      "base": {
+        "capacity": 5991.7323375,
+        "duration": 7.312925170068,
+        "radius": 2.4,
+        "rate": 819.3345615
+      },
+      "dry": {
+        "Chaos": 1489,
+        "Cold": 4765,
+        "Fire": 4765,
+        "Lightning": 4765,
+        "Physical": 1266
+      },
+      "ehp": 4290.8713142092,
+      "id": "campaign_control",
+      "life": 1192,
+      "light": 50,
+      "offhand": "none",
+      "regen": 30.8,
+      "req": [
+        54,
+        25,
+        48
+      ],
+      "res": [
+        75,
+        75,
+        75,
+        20
+      ],
+      "results": [
+        {
+          "N": 0,
+          "engineConditional": {
+            "capacity": 5991.7323375,
+            "duration": 7.312925170068,
+            "radius": 2.4,
+            "rate": 819.3345615
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 7272.017025,
+            "duration": 7.312925170068,
+            "radius": 2.9,
+            "rate": 994.406049
+          }
+        }
+      ],
+      "spirit_free": 0,
+      "warcry_level": 5,
+      "weapon": "The Searing Touch, Pyrophyte Staff",
+      "withers": 0
+    },
+    "campaign_sentry": {
+      "attributes": [
+        145,
+        32,
+        99
+      ],
+      "base": {
+        "capacity": 3011.6893625,
+        "duration": 7.312925170068,
+        "radius": 2.4,
+        "rate": 411.8310105
+      },
+      "dry": {
+        "Chaos": 1489,
+        "Cold": 4765,
+        "Fire": 4765,
+        "Lightning": 4765,
+        "Physical": 1266
+      },
+      "ehp": 4290.8713142092,
+      "id": "campaign_sentry",
+      "life": 1192,
+      "light": 80,
+      "offhand": "none",
+      "regen": 30.8,
+      "req": [
+        54,
+        25,
+        48
+      ],
+      "res": [
+        75,
+        75,
+        75,
+        20
+      ],
+      "results": [
+        {
+          "N": 0,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 7.312925170068,
+            "radius": 2.4,
+            "rate": 411.8310105
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 7.312925170068,
+            "radius": 3.2,
+            "rate": 657.7002705
+          }
+        },
+        {
+          "N": 1,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 6.8471337579618,
+            "radius": 2.4,
+            "rate": 439.8467255
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 6.8471337579618,
+            "radius": 3.2,
+            "rate": 702.4417855
+          }
+        },
+        {
+          "N": 3,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 6.0734463276836,
+            "radius": 2.4,
+            "rate": 495.8781555
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 6.0734463276836,
+            "radius": 3.2,
+            "rate": 791.9248155
+          }
+        },
+        {
+          "N": 5,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 5.4568527918782,
+            "radius": 2.4,
+            "rate": 551.9095855
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 5.4568527918782,
+            "radius": 3.2,
+            "rate": 881.4078455
+          }
+        },
+        {
+          "N": 6,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 5.1932367149758,
+            "radius": 2.4,
+            "rate": 579.9253005
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 5.1932367149758,
+            "radius": 3.2,
+            "rate": 926.1493605
+          }
+        },
+        {
+          "N": 7,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 4.9539170506912,
+            "radius": 2.4,
+            "rate": 607.9410155
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 4.9539170506912,
+            "radius": 3.2,
+            "rate": 970.8908755
+          }
+        },
+        {
+          "N": 8,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 4.7356828193833,
+            "radius": 2.4,
+            "rate": 635.9567305
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 4.7356828193833,
+            "radius": 3.2,
+            "rate": 1015.6323905
+          }
+        },
+        {
+          "N": 9,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 4.535864978903,
+            "radius": 2.4,
+            "rate": 663.9724455
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 4.535864978903,
+            "radius": 3.2,
+            "rate": 1060.3739055
+          }
+        },
+        {
+          "N": 10,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 4.3522267206478,
+            "radius": 2.4,
+            "rate": 691.9881605
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 4.3522267206478,
+            "radius": 3.2,
+            "rate": 1105.1154205
+          }
+        },
+        {
+          "N": 11,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 4.1828793774319,
+            "radius": 2.4,
+            "rate": 720.0038755
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 4.1828793774319,
+            "radius": 3.2,
+            "rate": 1149.8569355
+          }
+        },
+        {
+          "N": 12,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 4.0262172284644,
+            "radius": 2.4,
+            "rate": 748.0195905
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 4.0262172284644,
+            "radius": 3.2,
+            "rate": 1194.5984505
+          }
+        },
+        {
+          "N": 13,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 3.8808664259928,
+            "radius": 2.4,
+            "rate": 776.0353055
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 3.8808664259928,
+            "radius": 3.2,
+            "rate": 1239.3399655
+          }
+        },
+        {
+          "N": 14,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 3.7456445993031,
+            "radius": 2.4,
+            "rate": 804.0510205
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 3.7456445993031,
+            "radius": 3.2,
+            "rate": 1284.0814805
+          }
+        },
+        {
+          "N": 15,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 3.6195286195286,
+            "radius": 2.4,
+            "rate": 832.0667355
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 3.6195286195286,
+            "radius": 3.2,
+            "rate": 1328.8229955
+          }
+        },
+        {
+          "N": 20,
+          "engineConditional": {
+            "capacity": 3011.6893625,
+            "duration": 3.0979827089337,
+            "radius": 2.4,
+            "rate": 972.1453105
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 4809.7128625,
+            "duration": 3.0979827089337,
+            "radius": 3.2,
+            "rate": 1552.5305705
+          }
+        }
+      ],
+      "spirit_free": 0,
+      "warcry_level": 5,
+      "weapon": "The Sentry, Gothic Quarterstaff",
+      "withers": 0
+    },
+    "lab_control": {
+      "attributes": [
+        363,
+        57,
+        117
+      ],
+      "base": {
+        "capacity": 1245350.64654,
+        "duration": 1.7830188679245,
+        "radius": 2.9,
+        "rate": 698450.62716
+      },
+      "dry": {
+        "Chaos": 16313,
+        "Cold": 31450,
+        "Fire": 31450,
+        "Lightning": 31450,
+        "Physical": 12537
+      },
+      "ehp": 60917.082923212,
+      "id": "lab_control",
+      "life": 4079,
+      "light": 88,
+      "offhand": "Vigil's Shelter, Tawhoan Tower Shield",
+      "regen": 317.1,
+      "req": [
+        115,
+        55,
+        114
+      ],
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "results": [
+        {
+          "N": 0,
+          "engineConditional": {
+            "capacity": 1245350.64654,
+            "duration": 1.7830188679245,
+            "radius": 2.9,
+            "rate": 698450.62716
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 1452909.08763,
+            "duration": 1.7830188679245,
+            "radius": 3.7,
+            "rate": 814859.06502
+          }
+        }
+      ],
+      "spirit_free": 11,
+      "warcry_level": 5,
+      "weapon": "Runeseeker's Call, Runemastered Runic Fork",
+      "withers": 0
+    },
+    "lab_sentry": {
+      "attributes": [
+        329,
+        57,
+        117
+      ],
+      "base": {
+        "capacity": 460327.64778,
+        "duration": 1.7830188679245,
+        "radius": 2.9,
+        "rate": 258173.17812
+      },
+      "dry": {
+        "Chaos": 13917,
+        "Cold": 21785,
+        "Fire": 21785,
+        "Lightning": 21785,
+        "Physical": 9197
+      },
+      "ehp": 18590.833624276,
+      "id": "lab_sentry",
+      "life": 3480,
+      "light": 118,
+      "offhand": "none",
+      "regen": 281,
+      "req": [
+        101,
+        55,
+        92
+      ],
+      "res": [
+        87,
+        87,
+        87,
+        75
+      ],
+      "results": [
+        {
+          "N": 0,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.7830188679245,
+            "radius": 2.9,
+            "rate": 258173.17812
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.7830188679245,
+            "radius": 3.9,
+            "rate": 315870.971715
+          }
+        },
+        {
+          "N": 1,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.7181818181818,
+            "radius": 2.9,
+            "rate": 267915.5622
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.7181818181818,
+            "radius": 3.9,
+            "rate": 327790.631025
+          }
+        },
+        {
+          "N": 3,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.6016949152542,
+            "radius": 2.9,
+            "rate": 287400.33036
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.6016949152542,
+            "radius": 3.9,
+            "rate": 351629.949645
+          }
+        },
+        {
+          "N": 5,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.5,
+            "radius": 2.9,
+            "rate": 306885.09852
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.5,
+            "radius": 3.9,
+            "rate": 375469.268265
+          }
+        },
+        {
+          "N": 6,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.4538461538462,
+            "radius": 2.9,
+            "rate": 316627.4826
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.4538461538462,
+            "radius": 3.9,
+            "rate": 387388.927575
+          }
+        },
+        {
+          "N": 7,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.410447761194,
+            "radius": 2.9,
+            "rate": 326369.86668
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.410447761194,
+            "radius": 3.9,
+            "rate": 399308.586885
+          }
+        },
+        {
+          "N": 8,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.3695652173913,
+            "radius": 2.9,
+            "rate": 336112.25076
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.3695652173913,
+            "radius": 3.9,
+            "rate": 411228.246195
+          }
+        },
+        {
+          "N": 9,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.330985915493,
+            "radius": 2.9,
+            "rate": 345854.63484
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.330985915493,
+            "radius": 3.9,
+            "rate": 423147.905505
+          }
+        },
+        {
+          "N": 10,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.2945205479452,
+            "radius": 2.9,
+            "rate": 355597.01892
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.2945205479452,
+            "radius": 3.9,
+            "rate": 435067.564815
+          }
+        },
+        {
+          "N": 11,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.26,
+            "radius": 2.9,
+            "rate": 365339.403
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.26,
+            "radius": 3.9,
+            "rate": 446987.224125
+          }
+        },
+        {
+          "N": 12,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.2272727272727,
+            "radius": 2.9,
+            "rate": 375081.78708
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.2272727272727,
+            "radius": 3.9,
+            "rate": 458906.883435
+          }
+        },
+        {
+          "N": 13,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.1962025316456,
+            "radius": 2.9,
+            "rate": 384824.17116
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.1962025316456,
+            "radius": 3.9,
+            "rate": 470826.542745
+          }
+        },
+        {
+          "N": 14,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.1666666666667,
+            "radius": 2.9,
+            "rate": 394566.55524
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.1666666666667,
+            "radius": 3.9,
+            "rate": 482746.202055
+          }
+        },
+        {
+          "N": 15,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.1385542168675,
+            "radius": 2.9,
+            "rate": 404308.93932
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.1385542168675,
+            "radius": 3.9,
+            "rate": 494665.861365
+          }
+        },
+        {
+          "N": 20,
+          "engineConditional": {
+            "capacity": 460327.64778,
+            "duration": 1.0161290322581,
+            "radius": 2.9,
+            "rate": 453020.85972
+          },
+          "externalLightPlusExplicitCount": {
+            "capacity": 563203.9023975,
+            "duration": 1.0161290322581,
+            "radius": 3.9,
+            "rate": 554264.157915
+          }
+        }
+      ],
+      "spirit_free": 11,
+      "warcry_level": 5,
+      "weapon": "The Sentry, Gothic Quarterstaff",
+      "withers": 0
+    }
+  }
+}

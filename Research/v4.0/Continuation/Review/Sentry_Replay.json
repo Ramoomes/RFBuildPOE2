@@ -1,0 +1,23 @@
+{
+  "campaign_engineConditional": {
+    "crossing_continuous": 14.545534568723303,
+    "minimum_INTEGER_or_none": 15,
+    "capped_at": 20
+  },
+  "campaign_externalLightPlusExplicitCount": {
+    "crossing_continuous": 7.525578391791152,
+    "minimum_INTEGER_or_none": 8,
+    "capped_at": 20
+  },
+  "lab_engineConditional": {
+    "crossing_continuous": 45.191961785189704,
+    "minimum_INTEGER_or_none": null,
+    "capped_at": 20
+  },
+  "lab_externalLightPlusExplicitCount": {
+    "crossing_continuous": 41.86261371466994,
+    "minimum_INTEGER_or_none": null,
+    "capped_at": 20
+  },
+  "linked_cases_checked": 61
+}

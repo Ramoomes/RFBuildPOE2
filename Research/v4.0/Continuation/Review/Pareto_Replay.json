@@ -1,0 +1,18 @@
+{
+  "independent_verified": {
+    "neutral_archived_Pinnacle83": {
+      "eligible": 38,
+      "nondominated_measured_projection": 14
+    },
+    "inside_auto_curse_Pinnacle83_zero_wither": {
+      "eligible": 10,
+      "nondominated_measured_projection": 9
+    },
+    "manual_curse_Pinnacle83_zero_wither": {
+      "eligible": 1,
+      "nondominated_measured_projection": 1
+    }
+  },
+  "global_optimum": false,
+  "items_and_price_not_ranked": true
+}

@@ -1,0 +1,34 @@
+{
+  "plan": "MASTER PLAN 2.0",
+  "game": "PoE2 1.0.0c Hotfix 5 observed publicly; client unmeasured",
+  "league": "Conquerors of Wraeclast",
+  "baseline_checkpoint": "a88d4e6dbc69534f49fcae641b81cfc39c47585a",
+  "permanent_plan_commit": "a3360f7cb3a3f0049cbf2f79ae202db28960fbee",
+  "branch": "research/kitava-rf-v2.4",
+  "main_unchanged": "0fafffbec65fd5963b525d36625c5aff96c7f524",
+  "pr": 1,
+  "status": "PARTIALLY_BLOCKED",
+  "plan_tail": "RECEIVED_FULL_19_32",
+  "engineering": {
+    "prior_checkpoint_reused": "PASS_116_HASHES",
+    "practical_presets": "PASS_45_ORIGINAL_22_LEVELS",
+    "new_archetypes": "PASS_CONTEXTUAL_PARETO",
+    "new_gem_levels": "PASS_PAIRED_NATIVE",
+    "external_meta_delta": "PASS_NEW_ORIGINALS_NOT_NORMALIZED",
+    "first_contact": "PASS_CONDITIONAL_SYNTHETIC_NOT_LIVE",
+    "triple_aura": "PASS_CONDITIONAL_PAIRED_NATIVE_AND_INDEPENDENT",
+    "fresh_material_prices": "PASS_OFFICIAL_SETTLED",
+    "full_gear_and_market": "BLOCKED_UNKNOWN",
+    "game_client": "BLOCKED_NOT_AUTHORIZED_OR_MEASURED"
+  },
+  "progression": "Preserve one main per level; HE3 and XML unchanged; optional lab exports separate",
+  "acceptance": "Review/ACCEPTANCE_CROSSWALK_RU.md",
+  "next": "STOP_AND_RESUME.md and BLOCKERS.md",
+  "protected": [
+    "main",
+    "Live",
+    "REC v1.3",
+    "historical releases",
+    "owner private files"
+  ]
+}

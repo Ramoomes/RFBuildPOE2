@@ -99,3 +99,9 @@ H019: 230304 активного Ignite DPS в Dev, радиус 3.7 м, 1007842 
 
 ## Human Edition 3.0 — внутриигровые связки
 - 45 карточек на базе v3.4: полные цепочки поддержек и условия замены, документированные цветные подсказки, отдельные эксперименты Spirit и ручного урона. Деревья, предметы и прежние файлы не заменены. [Отчёт и воспроизведение](Research/Human_Edition_3.0/REPORT.md).
+
+## 2026-12-23 — v4.0 MASTER PLAN 2.0 continuation §19–32
+- Continued from a88d4e6; independently read two new external original PoBs, no use as proven economic comparator. Tested Sentry/Whispers and 45 phase/reentry scenarios, 756 dynamic aura pass-through sensitivities.
+- Three automatically active auras: 949 717 MODEL / 811 805 NATIVE (no Dialla, both Boons); 953 055 / 814 658 upper variant; 873 357 / 746 533 without Boons. Conditional zero-Wither active damage. Complete gear and LIVE HOLD. Caught and removed stale attribute overrides before independent replay.
+- B19/D18 equals B20/D20 at 1 025 677 MODEL, reduces 2 attribute reselects, improves dry and regen; B17/D17 another conditional bridge. 4.2m radius reconstruction matches MPR_6, not original raw XML. All 45 HE3 and canonical personal XML/codes unchanged; 22 levels.
+- New permanent MASTER PLAN 2.0, eight roles and contextual Pareto, append-only evidence and corrected naming Sanguar Oil. Fresh official currency-hour material comparison, complete basket UNKNOWN. No main/Live/REC changes, no merge; unresolved market/client gates documented.

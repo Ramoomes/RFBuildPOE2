@@ -1,5 +1,7 @@
 # Kitava RF — Path of Exile 2
 
+**MASTER PLAN 2.0 — итог продолжения:** [отчёт](Research/v4.0/Continuation/REPORT.md) · [план](Research/v4.0/Continuation/MASTER_PLAN_2.0_RU.md) · [8 архетипов](Research/v4.0/Continuation/Archetypes/ARCHETYPES_RU.md) · [состояние](Research/v4.0/Continuation/STATE.json). Все прежние пресеты сохранены, новый универсальный авто-Despair с лечением и Wither исследован отдельно от условного максимума. Рынок полного комплекта и LIVE не подтверждены.
+
 **MASTER PLAN 2.0 / Kitava RF v4.0:** [исследовательский отчёт](Research/v4.0/REPORT.md) · [внешние сборки и мета](Research/v4.0/External_Build_Intelligence.md) · [точка продолжения](Research/v4.0/STATE.json). Game LIVE и полный рыночный комплект не подтверждены.
 
 **Human Edition 3.0:** [стандарт карточек](PLANNER_STYLE_STANDARD.md) · [проверки Planner, Spirit и ручных навыков](Research/Human_Edition_3.0/REPORT.md). Персональные карточки поставляются владельцу отдельно; игровая механика 45 вариантов не изменяется.

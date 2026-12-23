@@ -1,0 +1,2893 @@
+{
+ "tree_change_from_prior_auto": {
+  "V4_Triple_Ordinary": {
+   "removed": [
+    "28510",
+    "39594",
+    "45969",
+    "53294"
+   ],
+   "added": [
+    "11580",
+    "34769",
+    "49357",
+    "51618"
+   ],
+   "stat_to_INT": [
+    "49357",
+    "51048"
+   ],
+   "old_str_left_removed": [
+    "28510",
+    "45969",
+    "51048"
+   ],
+   "to_STR": [],
+   "base": "V4_Auto_Double_Boon_Wither",
+   "gear_bytes_unchanged": true
+  },
+  "V4_Triple_NoBoons": {
+   "removed": [
+    "13610",
+    "36325",
+    "39594",
+    "39884",
+    "51248",
+    "53294",
+    "57906",
+    "7753"
+   ],
+   "added": [
+    "13505",
+    "14926",
+    "22045",
+    "30704",
+    "50609",
+    "56910"
+   ],
+   "stat_to_INT": [],
+   "old_str_left_removed": [],
+   "to_STR": [],
+   "base": "V4_Auto_Double_Boon_Wither",
+   "gear_bytes_unchanged": true
+  },
+  "V4_Triple_Peak": {
+   "removed": [
+    "28510",
+    "39594",
+    "45969",
+    "51248",
+    "53294"
+   ],
+   "added": [
+    "11329",
+    "11580",
+    "34769",
+    "49357",
+    "51618"
+   ],
+   "stat_to_INT": [
+    "31903",
+    "35265",
+    "41646",
+    "48670",
+    "49357",
+    "51048",
+    "51299",
+    "54232"
+   ],
+   "old_str_left_removed": [
+    "28510",
+    "31903",
+    "35265",
+    "41646",
+    "45969",
+    "48670",
+    "51048",
+    "51299",
+    "54232"
+   ],
+   "to_STR": [],
+   "base": "V4_Auto_Double_Boon_Wither",
+   "gear_bytes_unchanged": true
+  }
+ },
+ "conditions": "L83 Medium Pinnacle, -60%; dry Ward/ES/Mana=0. Wither stacks sensitivity only",
+ "filename_sha256": {
+  "V4_Triple_Peak.xml": "aa673c4af460c15ed3e33e84c752d0dd4e180b6835f456ac0a729c47813944e8",
+  "V4_Triple_Ordinary.pob.txt": "eef3248f24550c03b661c3f08d2ca86aedebff271ca987d4599cf266e8054806",
+  "V4_Triple_NoBoons.build": "07cf9be51514ddf813a3743ce027cbd0b76548417d907c59d030f99c52ef07a0",
+  "V4_Triple_NoBoons.xml": "c4de443081c0c857f4f7b20be4af6bf45860d0c28c74fdba6c0c5472c19f8f3f",
+  "V4_Triple_Peak.build": "e70ffad5ffbaac52fcb41813749e46803a16ae286fc2572a8f2d6fea04724484",
+  "V4_Triple_NoBoons.pob.txt": "2c4f6958eb9e0ccf533f11ffead3b70bad42028d74f51135f25441e38c4f48ca",
+  "V4_Triple_Ordinary.build": "4ab6b9e7fb4fa1dd84f427274064a3e636ae692fa9285837f5f83f317075178d",
+  "V4_Triple_Ordinary.xml": "38f809f223f450a6bbba11db4cbd3a45aeb05f417a02f0f9299d877052825548",
+  "V4_Triple_Peak.pob.txt": "86d9ed4bf0c12d691ca97bbe90071feb4a7e3e46a1e67608032c1c4a2f764dad"
+ },
+ "native": [
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 811804.61506326,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 949717.36820142,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 811804.61506326,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 0,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 746532.84376944,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 873356.95622448,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 746532.84376944,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 0,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 814657.91423016,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 953055.39772872,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 814657.91423016,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 0,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 852394.84581642,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 997203.23661149,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 852394.84581642,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 1,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 783859.48595791,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 917024.8040357,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 783859.48595791,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 1,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 855390.80994167,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 1000708.1676152,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 855390.80994167,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 1,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 933575.30732275,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 1092174.9734316,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 933575.30732275,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 3,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 858512.77033486,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 1004360.4996582,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 858512.77033486,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 3,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 936856.60136468,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 1096013.707388,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 936856.60136468,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 3,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 1217706.9225949,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 1424576.0523021,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 1217706.9225949,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 10,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 1119799.2656542,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 1310035.4343367,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 1119799.2656542,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 10,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "stable",
+   "ES": 139,
+   "active": 1221986.8713452,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 1429583.0965931,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 1221986.8713452,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 10,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 811804.61506326,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 949717.36820142,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 811804.61506326,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 0,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 746532.84376944,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 873356.95622448,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 746532.84376944,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 0,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 814657.91423016,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 953055.39772872,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 814657.91423016,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 0,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 852394.84581642,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 997203.23661149,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 852394.84581642,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 1,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 783859.48595791,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 917024.8040357,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 783859.48595791,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 1,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 855390.80994167,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 1000708.1676152,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 855390.80994167,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 1,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 933575.30732275,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 1092174.9734316,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 933575.30732275,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 3,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 858512.77033486,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 1004360.4996582,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 858512.77033486,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 3,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 936856.60136468,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 1096013.707388,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 936856.60136468,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 3,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 1217706.9225949,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    348,
+    57,
+    127
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     []
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 60221.690675984,
+   "fproxy": 100,
+   "id": "V4_Triple_Ordinary",
+   "illegal": [],
+   "level": 28,
+   "life": 4028,
+   "light": 1424576.0523021,
+   "mana": 718,
+   "move": 1.269,
+   "nativeTooltip": 1217706.9225949,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 16109,
+     "Cold": 31058,
+     "Fire": 31058,
+     "Lightning": 31058,
+     "Physical": 12395
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72809.14,
+   "rawFireAvg": 72809.14,
+   "recoup": 0,
+   "regen": 300.3,
+   "required": [
+    122,
+    55,
+    126
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21442,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 6,
+   "stacks": 10,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 1119799.2656542,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3728,
+   "asc": 8,
+   "attributes": [
+    369,
+    62,
+    117
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     17,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     18,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     16,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.8975903614458,
+   "ehp": 60524.843370914,
+   "fproxy": 100,
+   "id": "V4_Triple_NoBoons",
+   "illegal": [],
+   "level": 28,
+   "life": 3919,
+   "light": 1310035.4343367,
+   "mana": 664,
+   "move": 1.269,
+   "nativeTooltip": 1119799.2656542,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15673,
+     "Cold": 30227,
+     "Fire": 30227,
+     "Lightning": 30227,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 72332.96,
+   "rawFireAvg": 72332.96,
+   "recoup": 6,
+   "regen": 306.2,
+   "required": [
+    122,
+    55,
+    116
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21488,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 3,
+   "stacks": 10,
+   "tabulaSockets": 0,
+   "totalSpirit": 111
+  },
+  {
+   "engine": "dev",
+   "ES": 139,
+   "active": 1221986.8713452,
+   "affinity": {
+    "chaos": 2,
+    "fire": 8,
+    "life": 6
+   },
+   "applied": [
+    "Scouring Flame",
+    "Ignite III",
+    "Magnified Area II",
+    "Swift Affliction II",
+    "Fire Mastery"
+   ],
+   "armour": 3389,
+   "asc": 8,
+   "attributes": [
+    316,
+    57,
+    157
+   ],
+   "base": "RadiancePlayer",
+   "block": 50,
+   "buffs": [
+    [
+     "Blasphemy",
+     21,
+     [
+      "Dialla's Desire"
+     ]
+    ],
+    [
+     "Despair",
+     22,
+     [
+      "SupportBlasphemyPlayer",
+      "Dialla's Desire",
+      "Chaos Mastery"
+     ]
+    ],
+    [
+     "Withering Presence",
+     20,
+     [
+      "Prolonged Duration I"
+     ]
+    ],
+    [
+     "Time of Need",
+     20,
+     [
+      "Cooldown Recovery II"
+     ]
+    ]
+   ],
+   "charmLimit": 1,
+   "duration": 1.7565055762082,
+   "ehp": 59130.879307782,
+   "fproxy": 100,
+   "id": "V4_Triple_Peak",
+   "illegal": [],
+   "level": 28,
+   "life": 3948,
+   "light": 1429583.0965931,
+   "mana": 781,
+   "move": 1.269,
+   "nativeTooltip": 1221986.8713452,
+   "overcap": [
+    81,
+    16,
+    8,
+    3
+   ],
+   "pobChance": 100,
+   "points": 123,
+   "pools": {
+    "drained": {
+     "Chaos": 15789,
+     "Cold": 30443,
+     "Fire": 30443,
+     "Lightning": 30443,
+     "Physical": 12167
+    }
+   },
+   "radius": 3.7,
+   "rawFire": 71857.36,
+   "rawFireAvg": 71857.36,
+   "recoup": 0,
+   "regen": 311.1,
+   "required": [
+    122,
+    55,
+    157
+   ],
+   "resistCaps": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "resists": [
+    90,
+    90,
+    90,
+    75
+   ],
+   "runes": 16,
+   "saveBytes": 21526,
+   "source": "Item:4:Radiant Grief, Lace Hood",
+   "sourceSlot": "Helmet",
+   "spirit": 13,
+   "stacks": 10,
+   "tabulaSockets": 0,
+   "totalSpirit": 121
+  }
+ ]
+}

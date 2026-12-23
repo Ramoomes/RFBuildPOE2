@@ -1,0 +1,235 @@
+[
+  {
+    "file": "V4_Triple_NoBoons.xml",
+    "active": {
+      "Radiance": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "Blasphemy": [
+        [
+          "Blasphemy",
+          16
+        ],
+        [
+          "Despair",
+          16
+        ],
+        [
+          "Dialla's Desire",
+          1
+        ],
+        [
+          "Chaos Mastery",
+          1
+        ]
+      ],
+      "Withering Presence": [
+        [
+          "Withering Presence",
+          16
+        ],
+        [
+          "Prolonged Duration I",
+          1
+        ]
+      ],
+      "Time of Need": [
+        [
+          "Time of Need",
+          20
+        ],
+        [
+          "Cooldown Recovery II",
+          1
+        ]
+      ]
+    },
+    "levels_are_source_gem_not_effective": true,
+    "allocated_attribute_choices_only": true,
+    "unique_attribute_choice": true,
+    "xml_equals_import_code": true,
+    "planner_sha256": "542ac87eecd990fa44d2c9cb501c46d2487519dfc7833ffb8242f2ddb147636f",
+    "planner_support_ids_match": true,
+    "planner_radiance_note_source_L19_effective_L28": true,
+    "planner_active_despair_manual_embedding_instruction": true,
+    "skill_form": "PoB XML and native .build import, not game",
+    "sha256": "c79101d9a9a565a8ccf46aff52745208eb943f22de12a1f77c6a618e09bbdb87"
+  },
+  {
+    "file": "V4_Triple_Ordinary.xml",
+    "active": {
+      "Radiance": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "Blasphemy": [
+        [
+          "Blasphemy",
+          17
+        ],
+        [
+          "Despair",
+          17
+        ],
+        [
+          "Chaos Mastery",
+          1
+        ]
+      ],
+      "Withering Presence": [
+        [
+          "Withering Presence",
+          16
+        ],
+        [
+          "Prolonged Duration I",
+          1
+        ]
+      ],
+      "Time of Need": [
+        [
+          "Time of Need",
+          20
+        ],
+        [
+          "Cooldown Recovery II",
+          1
+        ]
+      ]
+    },
+    "levels_are_source_gem_not_effective": true,
+    "allocated_attribute_choices_only": true,
+    "unique_attribute_choice": true,
+    "xml_equals_import_code": true,
+    "planner_sha256": "06282337cf0341045314c3c496344413c3fe532a704322418c89d420b03f5d7f",
+    "planner_support_ids_match": true,
+    "planner_radiance_note_source_L19_effective_L28": true,
+    "planner_active_despair_manual_embedding_instruction": true,
+    "skill_form": "PoB XML and native .build import, not game",
+    "sha256": "2f089d26e89d8fbc49be525bad1e39c5e93f89f0708637d77b01ee48a3211d91"
+  },
+  {
+    "file": "V4_Triple_Peak.xml",
+    "active": {
+      "Radiance": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "Blasphemy": [
+        [
+          "Blasphemy",
+          20
+        ],
+        [
+          "Despair",
+          20
+        ],
+        [
+          "Dialla's Desire",
+          1
+        ],
+        [
+          "Chaos Mastery",
+          1
+        ]
+      ],
+      "Withering Presence": [
+        [
+          "Withering Presence",
+          20
+        ],
+        [
+          "Prolonged Duration I",
+          1
+        ]
+      ],
+      "Time of Need": [
+        [
+          "Time of Need",
+          20
+        ],
+        [
+          "Cooldown Recovery II",
+          1
+        ]
+      ]
+    },
+    "levels_are_source_gem_not_effective": true,
+    "allocated_attribute_choices_only": true,
+    "unique_attribute_choice": true,
+    "xml_equals_import_code": true,
+    "planner_sha256": "3411a7f2216d7a481e8c98896491376bfb713db93a651a3184dfad5b63cf9a2b",
+    "planner_support_ids_match": true,
+    "planner_radiance_note_source_L19_effective_L28": true,
+    "planner_active_despair_manual_embedding_instruction": true,
+    "skill_form": "PoB XML and native .build import, not game",
+    "sha256": "59465da6417799163378363c002aba0c25342426d103f50c61ecd0ecd2bfd7a1"
+  }
+]

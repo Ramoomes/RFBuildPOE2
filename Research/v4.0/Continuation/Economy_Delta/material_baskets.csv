@@ -1,0 +1,49 @@
+utc_start,basket,units,coin,known_subtotal,closed_materials_total,div_equiv,missing,finished_gear,gold_buyout
+2026-12-23T05:00:00+00:00,5 Greater Desert,"{""Greater Desert Rune"": 5}",Chaos,0.82802548,0.82802548,0.03111893,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Greater Desert,"{""Greater Desert Rune"": 5}",Exalted,4.93217054,4.93217054,0.01611157,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Greater Desert,"{""Greater Desert Rune"": 5}",Divine,0.45454545,0.45454545,0.45454545,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Greater Desert,"{""Greater Desert Rune"": 6}",Chaos,0.99363057,0.99363057,0.03734272,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Greater Desert,"{""Greater Desert Rune"": 6}",Exalted,5.91860465,5.91860465,0.01933388,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Greater Desert,"{""Greater Desert Rune"": 6}",Divine,0.54545455,0.54545455,0.54545455,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Perfect Desert,"{""Perfect Desert Rune"": 5}",Chaos,177.50000000,177.50000000,6.67082209,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Perfect Desert,"{""Perfect Desert Rune"": 5}",Exalted,2245.83333333,2245.83333333,7.33630382,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Perfect Desert,"{""Perfect Desert Rune"": 5}",Divine,7.84722222,7.84722222,7.84722222,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Perfect Desert,"{""Perfect Desert Rune"": 6}",Chaos,213.00000000,213.00000000,8.00498650,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Perfect Desert,"{""Perfect Desert Rune"": 6}",Exalted,2695.00000000,2695.00000000,8.80356458,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Perfect Desert,"{""Perfect Desert Rune"": 6}",Divine,9.41666667,9.41666667,9.41666667,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Greater Body,"{""Greater Body Rune"": 4}",Chaos,1.78251599,1.78251599,0.06699069,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Greater Body,"{""Greater Body Rune"": 4}",Exalted,13.70978628,13.70978628,0.04478478,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Greater Body,"{""Greater Body Rune"": 4}",Divine,0.33333333,0.33333333,0.33333333,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Perfect Body,"{""Perfect Body Rune"": 4}",Chaos,130.45454545,130.45454545,4.90275528,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Perfect Body,"{""Perfect Body Rune"": 4}",Exalted,0E-8,UNKNOWN,UNKNOWN,Perfect Body Rune,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Perfect Body,"{""Perfect Body Rune"": 4}",Divine,5.75675676,5.75675676,5.75675676,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Support sockets 2 to 5,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Chaos,12.06383133,12.06383133,0.45338407,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Support sockets 2 to 5,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Exalted,130.36089361,130.36089361,0.42584065,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Support sockets 2 to 5,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Divine,0.48790174,UNKNOWN,UNKNOWN,Lesser Jeweller's Orb,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Jewel seven - one attempt each NOT expected cost,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Chaos,1219.22521490,1219.22521490,45.82103939,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Jewel seven - one attempt each NOT expected cost,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Exalted,10829.80133701,10829.80133701,35.37694082,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Jewel seven - one attempt each NOT expected cost,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Divine,54.00350590,54.00350590,54.00350590,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Sanguar Oil (not legal ilvl56),"{""Sanguar Oil"": 1}",Chaos,2.27777778,2.27777778,0.08560366,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Sanguar Oil (not legal ilvl56),"{""Sanguar Oil"": 1}",Exalted,24.32258065,24.32258065,0.07945284,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Sanguar Oil (not legal ilvl56),"{""Sanguar Oil"": 1}",Divine,0.09090909,0.09090909,0.09090909,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Vermilion Gold one attempt,"{""Vermilion Gold"": 1}",Chaos,0.87603306,0.87603306,0.03292316,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Vermilion Gold one attempt,"{""Vermilion Gold"": 1}",Exalted,9.40808081,9.40808081,0.03073271,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Vermilion Gold one attempt,"{""Vermilion Gold"": 1}",Divine,0.05000000,0.05000000,0.05000000,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Auric Gold one attempt,"{""Auric Gold"": 1}",Chaos,57.67259020,57.67259020,2.16745684,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Auric Gold one attempt,"{""Auric Gold"": 1}",Exalted,589.94791667,589.94791667,1.92714085,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Auric Gold one attempt,"{""Auric Gold"": 1}",Divine,2.15017794,2.15017794,2.15017794,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Eternal Gold one attempt,"{""Eternal Gold"": 1}",Chaos,125.44984802,125.44984802,4.71466826,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Eternal Gold one attempt,"{""Eternal Gold"": 1}",Exalted,1251.00000000,1251.00000000,4.08655261,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Eternal Gold one attempt,"{""Eternal Gold"": 1}",Divine,4.78915663,4.78915663,4.78915663,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Aldur unit no extraction guarantee,"{""Aldur's Legacy"": 1}",Chaos,0E-8,UNKNOWN,UNKNOWN,Aldur's Legacy,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Aldur unit no extraction guarantee,"{""Aldur's Legacy"": 1}",Exalted,0E-8,UNKNOWN,UNKNOWN,Aldur's Legacy,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,Aldur unit no extraction guarantee,"{""Aldur's Legacy"": 1}",Divine,107.82165605,107.82165605,107.82165605,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Lesser Desert,"{""Lesser Desert Rune"": 5}",Chaos,1.98412698,1.98412698,0.07456765,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Lesser Desert,"{""Lesser Desert Rune"": 5}",Exalted,14.08045977,14.08045977,0.04599564,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,5 Lesser Desert,"{""Lesser Desert Rune"": 5}",Divine,0E-8,UNKNOWN,UNKNOWN,Lesser Desert Rune,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Lesser Desert,"{""Lesser Desert Rune"": 6}",Chaos,2.38095238,2.38095238,0.08948118,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Lesser Desert,"{""Lesser Desert Rune"": 6}",Exalted,16.89655172,16.89655172,0.05519476,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,6 Lesser Desert,"{""Lesser Desert Rune"": 6}",Divine,0E-8,UNKNOWN,UNKNOWN,Lesser Desert Rune,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Lesser Body,"{""Lesser Body Rune"": 4}",Chaos,7.93442623,7.93442623,0.29819237,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Lesser Body,"{""Lesser Body Rune"": 4}",Exalted,42.68571429,42.68571429,0.13943838,,UNKNOWN,UNKNOWN
+2026-12-23T05:00:00+00:00,4 Lesser Body,"{""Lesser Body Rune"": 4}",Divine,0.35294118,0.35294118,0.35294118,,UNKNOWN,UNKNOWN

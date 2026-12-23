@@ -1,0 +1,20 @@
+id,dependency,status,acceptance,source,next
+A0,,PASSED,verified hashes and pinned engines,ENVIRONMENT / previous checkpoint,none
+A1,A0,PASSED,delta registry and two originals / preacceptance recheck,Intelligence/README_RU.md,new patch or author build
+A2,A0+A1,PASSED_CONDITIONAL,new triple and Sentry trials,Spirit and Sentry,actual compatible gear
+A3,A0+A1,PASSED_PRIOR,no rerun unchanged scaling,checkpoint Mechanics,new source or changed mechanic
+A4,A2+A3,PASSED_CONDITIONAL,Spirit budget matrix and triple,Spirit / prior matrix,source of actual Spirit
+A5,A3+A4,PASSED_CONDITIONAL,new 3 aura and gem step,Spirit + Progression,live curse/Wither
+A6,A2+A3+A4,PASSED_CONDITIONAL,independent source gate and Whispers,checkpoint Automatic / Sentry,actual trigger timing
+A7,A3+A5+A6,PASSED_CONDITIONAL,4.2m reconstructed / spread separate,Archetypes,confirmed compatible new gear
+A8,A3+A5+A7,PASSED_MODEL,756 moving and 45 two-pass tests,Archetypes / Intelligence,live cadence / Flammability
+A9,A2+A4,PASSED_MODEL,depleted gates and new recovery,Spirit / Archetypes,live sustain
+A10,A7+A8+A9,PASSED_MODEL,geometry and movement sensitivity,Archetypes,live measured maps/h
+A11,A2+A3+A6,PASSED_CONDITIONAL,Whispers and prior ED/Ember,checkpoint Progression / Sentry,new skill only
+A12,A0+A1,PARTIALLY_BLOCKED,exact whole legal kit remains unproven,checkpoint Economy / Review ERRATA,whole current items
+A13,A12,PARTIALLY_BLOCKED,new official closed market hour but full set UNKNOWN,Economy_Delta,authorized valid quotes
+A14,A2-A13,PASSED_MODEL,8 archetypes & Pareto,Archetypes,neutral/live million remains unproven
+A15,A14,PASSED,45 originals x22 levels preserved and new optional stages,Progression,owner facts or new improvement
+A16,A15,PASSED_OFFLINE,HE3 byte match and new exact PoB,Progression / Review,client rendering not claimed
+A17,A3-A16,PASSED_OFFLINE,independent replay and sources,Review,real game/market gates remain
+A18,A17,PASSED_LOCAL,one verified ZIP and draft PR state,RELEASE_RECEIPT and QA_DELIVERY,final readback

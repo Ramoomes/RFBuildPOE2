@@ -68,3 +68,7 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 
 ## v4.3 — практическая адаптивная прогрессия
 [Скачать единый ZIP](Releases/Kitava_RF_v4.3_full.zip) · [отчёт](Research/v4.3/REPORT.md) · [практический гайд](Research/v4.3/ПРАКТИЧЕСКИЙ_ГАЙД_RU.md) · [MASTER PLAN 2.0 v4.3](Research/v4.3/MASTER_PLAN_2.0_V4.3_RU.md) · [LATEST](Research/LATEST.json). 22 рекомендуемых PoB и Planner плюс неизменный математический floor, офлайн помощник, условные альтернативы и доказательства. Единый публичный архив разрешён владельцем, без секретов/авторизации и изменений Live. На L65 образец 75/75/75/42 вместо 55/7/7/12; активный MODEL 2859→4925 в **разных** примерах экипировки, не равный бюджет и не клиентский DPS. Реальный первый проход, наличие/стоимость полного комплекта остаются неподтверждёнными.
+
+
+## v4.4 — Synergy Discovery & Practical RF Optimization
+[Скачать единый ZIP](Releases/Kitava_RF_v4.4_full.zip) · [отчёт](Research/v4.4/REPORT.md) · [практический гайд](Research/v4.4/ПРАКТИЧЕСКИЙ_ГАЙД_RU.md) · [MASTER PLAN](Research/v4.4/MASTER_PLAN_2.0_V4.4_RU.md) · [LATEST](Research/LATEST.json). Исследованы новые пересечения: Ashcaller+Guiding Palm+Wildfire/Despair, условная Life-on-Kill перчатка, Burning Effigy, цепочки смерти, альтернативы Candlemaker/Blackflame/Spirit. Не заменяем 22 главных файлов v4.3 без доказанного универсального преимущества: сохранены байт-в-байт, добавлены 14 условных переходов и актуальный помощник. Модель не равна скорости карты; цены полной экипировки UNKNOWN. v4.3 и предшественники неизменны.

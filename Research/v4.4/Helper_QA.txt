@@ -1,0 +1,6 @@
+PASS: original algorithm+22 preset data are byte-identical; 46 conditional checks.
+PASS 87 cumulative exact/full-profile, budget, and stage assertions.
+PASS 11 focused boundaries plus 22 XML identities
+PASS 3 additional mastery cases
+
+Final helper SHA-256: bbeec851b141cd4fec5f70b5a1eea3409295fa87e1b8159c8ed11d6e4f8bff8b

@@ -1,0 +1,8 @@
+{
+  "profiles": 22,
+  "all_xml_hashes_match": true,
+  "all_equipped_links_levels_order_match": true,
+  "all_summaries_equal": true,
+  "all_chosen_native_columns_match": true,
+  "helper_sha256": "5bc57d61bc31e5635facab9da18d85037de5b5b44cf831c0b70a4c0c61565665"
+}

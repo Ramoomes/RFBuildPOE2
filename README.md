@@ -35,12 +35,12 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 ## v2.5 · механики, экономика и устойчивая защита
 - [Публичная прогрессия RU](Public/README_RU.md) · [Public EN](Public/README_EN.md) · [таблица навыков](Public/Skills.csv) · [Build Planner](Public/Planner/) · [итоги исследования](Research/v2.5/REPORT.md).
 - M000 сохраняет 493 107 Light-model active D018 и повышает EHP 51 487 → 56 381, а depleted Phys 8 734 → 10 125. M004: 353 337 / 61 261 / 11 297 depleted. Это PoB и модель, не живой тест. K115 1 776 979 при 2,4 м без второго Fireflower; K117 выше только при гипотетическом полном +6/+1.
-- [Registry](Research/v2.5/Registry/REPORT_RU.md), [Fire/Chaos и Wither](Research/v2.5/Scenarios/MECHANICAL_CORRECTIONS.md), [цены](Research/v2.5/Economy/MARKET_RU.md). Полный исследовательский PoB на 211 Loadouts, персональный маршрут и развёрнутая история поставлены приватно одним ZIP.
+- [Registry](Research/v2.5/Registry/REPORT_RU.md), [Fire/Chaos и Wither](Research/v2.5/Scenarios/MECHANICAL_CORRECTIONS.md), [цены](Research/v2.5/Economy/MARKET_RU.md). Исторически v2.5 поставлялась отдельно; действующее правило v4.3 разрешает единый полный публичный игровой архив.
 
 ## v2.4 · Public Edition
 - [Старт, кампания и карты (RU)](Public/README_RU.md) · [Public guide (EN)](Public/README_EN.md) · [уровни и переходы](Public/Progression.md) · [Build Planner](Public/Planner/) · [постоянные бонусы](Public/Campaign_Bonuses.md).
 - [Исследовательский отчёт](Research/v2.4/REPORT.md) · [кандидаты A–O](Research/v2.4/Finalist_Categories.md) · [защита и серии](Research/v2.4/Defence_Pressure.csv) · [смета](Research/v2.4/Economy/MARKET_RU.md). D018 для баланса, E053 для ширины, F013 для физического порога. Технический E019 не является публичной рекомендацией для карт.
-- [Код исследовательского мастера](Research/v2.4/Builds/Kitava_RF_v2.4_Import.txt): 200 Loadouts, 189 прежних и 11 новых. Уровень персонажа в общем PoB меняется вручную; отдельные сборки уже имеют нужный. В нативный код не зашита внешняя поправка Light. Полный ZIP у владельца; архивные доказательства и персональный маршрут не дублируются публично.
+- [Код исследовательского мастера](Research/v2.4/Builds/Kitava_RF_v2.4_Import.txt): 200 Loadouts, 189 прежних и 11 новых. Уровень персонажа в общем PoB меняется вручную; отдельные сборки уже имеют нужный. В нативный код не зашита внешняя поправка Light. Историческая поставка v2.4 была отдельной; действующее правило v4.3 разрешает единый полный публичный игровой архив.
 
 ## v2.3 · проверенные ориентиры PoB
 
@@ -51,7 +51,7 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 
 [Отчёт v2.3](Research/v2.3/REPORT.md) · [коды и отдельные сборки](Research/v2.3/Builds/) · [финалисты](Research/v2.3/Finalists.csv) · [история](CHANGELOG.md) · [журнал цифр](Research/progression.csv). [Отчёт v2.2](Research/v2.2/REPORT.md) сохранён на отдельном коммите.
 
-[Действующее сохранение владельца](../../blob/main/Live/CurrentCharacter.xml) на основной ветке обслуживается синхронизацией; исследовательская ветка его не меняет.
+[Снимок Live (может быть устаревшим)](../../blob/main/Live/CurrentCharacter.xml) на основной ветке обслуживается синхронизацией; исследовательская ветка его не меняет.
 
 - [Adaptive Progression: отдельный практический анализ и результаты](Research/Adaptive_Progression/REPORT_RU.md) (без замены v3.0 и REC).
 
@@ -60,7 +60,11 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 [Отчёт, фактическая лестница 20–627k, числовой Protected 764k и статус HOLD](Research/v3.1/REPORT.md). [Public Edition](Public/v3.1/README_RU.md). Отдельный мастер сохраняет v3.0 и все 45 Adaptive.
 
 ## v4.1 — Skill Optimization & Early Mapping
-Приоритет — кампания и первые карты L45–90, навыки и Spirit до дерева и вещей. [Отчёт](Research/v4.1/REPORT.md) · [дополнение MASTER PLAN 2.0](Research/v4.1/MASTER_PLAN_2.0_V4.1.md) · [состояние](Research/v4.1/STATE.json). Новая личная прогрессия поставлена отдельно; научные результаты v4.0 сохранены.
+Приоритет — кампания и первые карты L45–90, навыки и Spirit до дерева и вещей. [Отчёт](Research/v4.1/REPORT.md) · [дополнение MASTER PLAN 2.0](Research/v4.1/MASTER_PLAN_2.0_V4.1.md) · [состояние](Research/v4.1/STATE.json). Историческая поставка v4.1 была отдельной; результаты v4.0 сохранены в истории.
 
 ## v4.2 — Adaptive Skills & Resource Optimization
 [Отчёт](Research/v4.2/REPORT.md) · [MASTER PLAN 2.0, уточнение v4.2](Research/v4.2/MASTER_PLAN_2.0_V4.2_RU.md) · [LATEST.json](Research/LATEST.json). 22 адаптивных основных профиля, не зависящие от обязательных роллов Spirit/атрибутов на вещах; общий ресурс и реальные сокеты/Uncut задаются в офлайн инструментах. Фактическая безопасность карты и TTK требуют игры.
+
+
+## v4.3 — практическая адаптивная прогрессия
+[Скачать единый ZIP](Releases/Kitava_RF_v4.3_full.zip) · [отчёт](Research/v4.3/REPORT.md) · [практический гайд](Research/v4.3/ПРАКТИЧЕСКИЙ_ГАЙД_RU.md) · [MASTER PLAN 2.0 v4.3](Research/v4.3/MASTER_PLAN_2.0_V4.3_RU.md) · [LATEST](Research/LATEST.json). 22 рекомендуемых PoB и Planner плюс неизменный математический floor, офлайн помощник, условные альтернативы и доказательства. Единый публичный архив разрешён владельцем, без секретов/авторизации и изменений Live. На L65 образец 75/75/75/42 вместо 55/7/7/12; активный MODEL 2859→4925 в **разных** примерах экипировки, не равный бюджет и не клиентский DPS. Реальный первый проход, наличие/стоимость полного комплекта остаются неподтверждёнными.

@@ -276,3 +276,39 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 4.2,Adaptive_nested_L95_native,Stable/Dev native active,same floor and target; nested no-refund route,6680.47884,31338.201300000295,4.6910112359551,,5480.0091009703,2893,paired; no game claim
 4.2,Adaptive_floor_L100,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",7372.75644,34585.6833,4.6910112359551,3.1,6307.256341793,3073,paired; floor lacks resistance cap; not live map safe
 4.2,Adaptive_nested_L100_native,Stable/Dev native active,same floor and target; nested no-refund route,6680.47884,31338.201300000295,4.6910112359551,,6307.256341793,3073,paired; no game claim
+4.3,L016_floor,Stable+Dev,"zero Wither, active ignite; different example gear",31.6344,230.6675,7.2916666666667,2.7,567.43291732482,375,MODEL; no market/client confirmation
+4.3,L016_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",62.8992,458.64,7.2916666666667,2.7,1536.4546712464,541,MODEL; no market/client confirmation
+4.3,L020_floor,Stable+Dev,"zero Wither, active ignite; different example gear",46.8384,341.53,7.2916666666667,2.7,613.76171101147,463,MODEL; no market/client confirmation
+4.3,L020_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",117.61008,857.5735,7.2916666666667,2.9,1539.494014783,630,MODEL; no market/client confirmation
+4.3,L025_floor,Stable+Dev,"zero Wither, active ignite; different example gear",62.97928,423.899,6.7307692307692,2.7,719.58332756438,558,MODEL; no market/client confirmation
+4.3,L025_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",157.90684,1062.8345,6.7307692307692,2.9,1710.1863667012,724,MODEL; no market/client confirmation
+4.3,L030_floor,Stable+Dev,"zero Wither, active ignite; different example gear",85.96224,578.592,6.7307692307692,2.7,1032.0882991198,724,MODEL; no market/client confirmation
+4.3,L030_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",210.6286,1417.6925,6.7307692307692,2.9,2891.5335620325,983,MODEL; no market/client confirmation
+4.3,L035_floor,Stable+Dev,"zero Wither, active ignite; different example gear",112.22848,755.384,6.7307692307692,2.7,1098.1766978045,825,MODEL; no market/client confirmation
+4.3,L035_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",282.9918,1904.7525,6.7307692307692,2.9,3130.5017981381,1162,MODEL; no market/client confirmation
+4.3,L040_floor,Stable+Dev,"zero Wither, active ignite; different example gear",278.719056,2038.2516,7.312925170068,2.7,1150.8236373272,904,MODEL; no market/client confirmation
+4.3,L040_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",382.536924,2797.4639,7.312925170068,2.9,3721.290686573,1312,MODEL; no market/client confirmation
+4.3,L045_floor,Stable+Dev,"zero Wither, active ignite; different example gear",957.78144,5440.4592,5.6802721088435,2.7,1833.1261388148,965,MODEL; no market/client confirmation
+4.3,L045_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",1525.67772,8666.2646,5.6802721088435,2.8,3664.6548269068,1322,MODEL; no market/client confirmation
+4.3,L050_floor,Stable+Dev,"zero Wither, active ignite; different example gear",1190.112,6760.16,5.6802721088435,2.7,1749.5813848324,1026,MODEL; no market/client confirmation
+4.3,L050_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",2052.75945,11660.23225,5.6802721088435,2.8,3708.2422356341,1383,MODEL; no market/client confirmation
+4.3,L055_floor,Stable+Dev,"zero Wither, active ignite; different example gear",1720.9731,9775.5955,5.6802721088435,2.9,2095.4351364639,1128,MODEL; no market/client confirmation
+4.3,L055_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",2920.008,16586.44,5.6802721088435,3,4547.2072106904,1556,MODEL; no market/client confirmation
+4.3,L060_floor,Stable+Dev,"zero Wither, active ignite; different example gear",2012.2977,11430.3985,5.6802721088435,2.9,2051.0298795918,1230,MODEL; no market/client confirmation
+4.3,L060_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",3531.7428,19401.35025,5.4934210526316,3,4968.7554912187,1657,MODEL; no market/client confirmation
+4.3,L065_floor,Stable+Dev,"zero Wither, active ignite; different example gear",2858.76084,13718.7661,4.7988505747126,3.1,2295.2392787297,1424,MODEL; no market/client confirmation
+4.3,L065_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",4924.6176,23632.504,4.7988505747126,3.6,6175.9505726232,1954,MODEL; no market/client confirmation
+4.3,L070_floor,Stable+Dev,"zero Wither, active ignite; different example gear",3764.01672,18062.9538,4.7988505747126,3.1,2309.3399745302,1509,MODEL; no market/client confirmation
+4.3,L070_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",6457.1661,30986.97525,4.7988505747126,3.6,6176.770696627,2045,MODEL; no market/client confirmation
+4.3,L075_floor,Stable+Dev,"zero Wither, active ignite; different example gear",4863.27564,23338.1331,4.7988505747126,3.1,3028.8173998238,2190,MODEL; no market/client confirmation
+4.3,L075_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",8331.39405,39981.115125,4.7988505747126,3.6,9030.0707065408,3140,MODEL; no market/client confirmation
+4.3,L080_floor,Stable+Dev,"zero Wither, active ignite; different example gear",6356.66124,29819.1693,4.6910112359551,3.1,3052.0011204462,2304,MODEL; no market/client confirmation
+4.3,L080_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",10799.36235,50659.930125,4.6910112359551,3.6,8884.6871687102,3259,MODEL; no market/client confirmation
+4.3,L085_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,4434.1500175766,2552,MODEL; no market/client confirmation
+4.3,L085_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,12622.288366877,3506,MODEL; no market/client confirmation
+4.3,L090_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,4697.275403235,2682,MODEL; no market/client confirmation
+4.3,L090_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,13175.089317251,3641,MODEL; no market/client confirmation
+4.3,L095_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,5480.0091009703,2893,MODEL; no market/client confirmation
+4.3,L095_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,15248.28676253,3871,MODEL; no market/client confirmation
+4.3,L100_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,6307.256341793,3073,MODEL; no market/client confirmation
+4.3,L100_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,17634.285308275,4057,MODEL; no market/client confirmation

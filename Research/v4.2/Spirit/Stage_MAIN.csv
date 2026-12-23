@@ -1,0 +1,23 @@
+level,area_target,spirit_if_quests_match,role,reserved,free,links,next_resource_threshold,then_links,conditional_support_tier
+1,1,0,universal,0,0,Без резервирования,,,0
+5,5,0,universal,0,0,Без резервирования,,,1
+10,10,0,universal,0,0,Без резервирования,30,Alchemist's Boon 4,1
+15,15,0,universal,0,0,Без резервирования,30,Alchemist's Boon 4,1
+16,16,30,universal,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,universal,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+25,25,30,universal,30,0,Alchemist's Boon 5,45,Alchemist's Boon 5 + Herbalism I,2
+30,30,30,universal,30,0,Overwhelming Presence 8,45,Overwhelming Presence 8 + Herbalism I,2
+35,35,30,universal,30,0,Time of Need 9 + Cooldown Recovery I,40,Time of Need 9 + Cooldown Recovery I + Clarity I,3
+40,40,60,universal,50,10,Time of Need 10 + Cooldown Recovery I + Vitality I,80,Time of Need 10 + Cooldown Recovery I + Vitality I | Withering Presence 7 + Prolonged Duration II,3
+45,45,60,universal,50,10,Time of Need 11 + Cooldown Recovery I + Vitality I,80,Time of Need 11 + Cooldown Recovery I + Vitality I | Withering Presence 7 + Prolonged Duration II,3
+50,50,60,universal,50,10,Time of Need 12 + Cooldown Recovery II + Vitality I,70,Time of Need 12 + Cooldown Recovery II + Vitality II,4
+55,55,60,universal,50,10,Time of Need 13 + Cooldown Recovery II + Vitality I,70,Time of Need 13 + Cooldown Recovery II + Vitality II,4
+60,60,60,universal,50,10,Time of Need 14 + Cooldown Recovery II + Vitality I,70,Time of Need 14 + Cooldown Recovery II + Vitality II,5
+65,65,100,universal,100,0,Time of Need 15 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 15 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 15,5
+70,70,100,universal,100,0,Time of Need 16 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 16 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 16,5
+75,75,100,universal,100,0,Time of Need 17 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 17 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 17,5
+80,75,100,universal,100,0,Time of Need 18 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 18 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 18,5
+85,75,100,universal,100,0,Time of Need 19 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 19 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 19,5
+90,75,100,universal,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 20,5
+95,75,100,universal,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 20,5
+100,75,100,universal,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 20,5

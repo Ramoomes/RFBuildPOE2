@@ -1,0 +1,310 @@
+[
+  {
+    "id": "Kitava-v42-L001.xml",
+    "sha256": "52b22d7b16c1a2617ed1f63e864b80df656b35059ded27ca1c302b8decf7832b",
+    "exact_code": true,
+    "supports_count": 0,
+    "colour_minimum": [
+      0,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L005.xml",
+    "sha256": "9945c19171e8b1a7f07d6af39ce10d17f2f9d12c311a807bcbfeb9557f921029",
+    "exact_code": true,
+    "supports_count": 1,
+    "colour_minimum": [
+      5,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L010.xml",
+    "sha256": "e135d020d68f54f0306a56faa28b1c21d39902d1774d65c3b2a9ef924cae0140",
+    "exact_code": true,
+    "supports_count": 3,
+    "colour_minimum": [
+      15,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L015.xml",
+    "sha256": "f24b4eb8d05b936440e4df93e8d13e3ad46a995d9731df4c92bae208ac277789",
+    "exact_code": true,
+    "supports_count": 3,
+    "colour_minimum": [
+      15,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L016.xml",
+    "sha256": "72db84988737a156d211f12d925ee5f73fe726eade183df525c68d8ac97a28e8",
+    "exact_code": true,
+    "supports_count": 2,
+    "colour_minimum": [
+      10,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L020.xml",
+    "sha256": "5378dc64adeace4c23cb93adf57e61a3f59e99062436cce656c8350716a43820",
+    "exact_code": true,
+    "supports_count": 2,
+    "colour_minimum": [
+      10,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L025.xml",
+    "sha256": "9723e81fd814a483cad0c310af9814bab52afed1e7f8ee98262e640b76844d13",
+    "exact_code": true,
+    "supports_count": 2,
+    "colour_minimum": [
+      10,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L030.xml",
+    "sha256": "17c457af1311f2cd83396a31f3335346de58f75ab7e1117323de13c95cca031a",
+    "exact_code": true,
+    "supports_count": 2,
+    "colour_minimum": [
+      10,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L035.xml",
+    "sha256": "362a7c951d09454977a977bf2dddc39c6460ad66f016bc822901500ac8cd3104",
+    "exact_code": true,
+    "supports_count": 2,
+    "colour_minimum": [
+      10,
+      0,
+      0
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L040.xml",
+    "sha256": "d1a0ccfba914691f7d61bcd9a38b39b42f5aa931289bb514c1373400bc4ba804",
+    "exact_code": true,
+    "supports_count": 7,
+    "colour_minimum": [
+      15,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L045.xml",
+    "sha256": "b0b2cde9febf01e175927dc73e94ded756d9b09540fc6bedd3a97d276bbd7f65",
+    "exact_code": true,
+    "supports_count": 8,
+    "colour_minimum": [
+      20,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L050.xml",
+    "sha256": "d6464a3b82a727432798932b6d5753d3ff659a9d115c45c1f386d90b29ef0b0d",
+    "exact_code": true,
+    "supports_count": 8,
+    "colour_minimum": [
+      20,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L055.xml",
+    "sha256": "f6af645cbf0b34c09389daa4044fb28e7782baaaa70205eda64bb8978811a07f",
+    "exact_code": true,
+    "supports_count": 8,
+    "colour_minimum": [
+      20,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L060.xml",
+    "sha256": "3d68350e9fd01f22cdcc0b1d3bd6e73954279bc8b4dc7d0f721c76ef6e743d6f",
+    "exact_code": true,
+    "supports_count": 8,
+    "colour_minimum": [
+      20,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L065.xml",
+    "sha256": "d65c8ce8bb8ef7cb53a345970a010db8732aff389775eda199f9a1f1f467b822",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L070.xml",
+    "sha256": "baadc84b1cd30b2a546d9450ba3ee324c989f4683a5f329006db204aeb88e560",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L075.xml",
+    "sha256": "3cf54bec6cd2d689055618a8713bd065301cdaccaf30a08a7e43658e5032658b",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L080.xml",
+    "sha256": "b17bebe64b30e2f25a4c548e2e607b02f78fc18ba99b91aa296a690019af4186",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L085.xml",
+    "sha256": "8af06b7caced41981559ea5000735ec52e7ad1e01cda025fd7f6a423875d261d",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L090.xml",
+    "sha256": "f1e9b0caf5dc858cde38e2257abd25cfcd86b9fec04a3622568239342321f797",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L095.xml",
+    "sha256": "36b7ce44b8c18b5522c80c99ecc100326e8bff5c0ea2b41c4d2a81153e806195",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  },
+  {
+    "id": "Kitava-v42-L100.xml",
+    "sha256": "a3d31d7ed6ad331d17a4f260dfbef68b5564c696e0c55b414eaf5c33faf54a82",
+    "exact_code": true,
+    "supports_count": 9,
+    "colour_minimum": [
+      25,
+      5,
+      15
+    ],
+    "errors": [],
+    "manual_checks": [],
+    "actual_sockets_client_confirmed": false
+  }
+]

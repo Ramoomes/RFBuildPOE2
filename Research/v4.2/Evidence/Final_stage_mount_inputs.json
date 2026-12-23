@@ -1,0 +1,1000 @@
+[
+  {
+    "level": 1,
+    "floor": [
+      15,
+      7,
+      7
+    ],
+    "spirit_capacity": 0,
+    "spirit_used": 0,
+    "groups": {
+      "Rolling Slam": {
+        "raw": 1,
+        "supports": [],
+        "spirit": 0
+      },
+      "Boneshatter": {
+        "raw": 1,
+        "supports": [],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      0,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 5,
+    "floor": [
+      15,
+      22,
+      7
+    ],
+    "spirit_capacity": 0,
+    "spirit_used": 0,
+    "groups": {
+      "Rolling Slam": {
+        "raw": 1,
+        "supports": [
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Boneshatter": {
+        "raw": 1,
+        "supports": [],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      5,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 10,
+    "floor": [
+      15,
+      27,
+      7
+    ],
+    "spirit_capacity": 0,
+    "spirit_used": 0,
+    "groups": {
+      "Rolling Slam": {
+        "raw": 3,
+        "supports": [
+          "Fire Attunement",
+          "Rage I"
+        ],
+        "spirit": 0
+      },
+      "Boneshatter": {
+        "raw": 3,
+        "supports": [
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      15,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 15,
+    "floor": [
+      30,
+      27,
+      7
+    ],
+    "spirit_capacity": 0,
+    "spirit_used": 0,
+    "groups": {
+      "Rolling Slam": {
+        "raw": 3,
+        "supports": [
+          "Fire Attunement",
+          "Rage I"
+        ],
+        "spirit": 0
+      },
+      "Boneshatter": {
+        "raw": 3,
+        "supports": [
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      15,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 16,
+    "floor": [
+      55,
+      27,
+      7
+    ],
+    "spirit_capacity": 30,
+    "spirit_used": 0,
+    "groups": {
+      "Radiance": {
+        "raw": 5,
+        "supports": [
+          "Ignite I",
+          "Eternal Flame I"
+        ],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      10,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 20,
+    "floor": [
+      65,
+      27,
+      7
+    ],
+    "spirit_capacity": 30,
+    "spirit_used": 0,
+    "groups": {
+      "Radiance": {
+        "raw": 6,
+        "supports": [
+          "Ignite I",
+          "Eternal Flame I"
+        ],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      10,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 25,
+    "floor": [
+      80,
+      32,
+      7
+    ],
+    "spirit_capacity": 30,
+    "spirit_used": 0,
+    "groups": {
+      "Radiance": {
+        "raw": 7,
+        "supports": [
+          "Ignite I",
+          "Eternal Flame I"
+        ],
+        "spirit": 0
+      }
+    },
+    "used_rgb_x5": [
+      10,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 30,
+    "floor": [
+      105,
+      32,
+      12
+    ],
+    "spirit_capacity": 30,
+    "spirit_used": 30,
+    "groups": {
+      "Radiance": {
+        "raw": 8,
+        "supports": [
+          "Ignite I",
+          "Eternal Flame I"
+        ],
+        "spirit": 0
+      },
+      "Overwhelming Presence": {
+        "raw": 8,
+        "supports": [],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      10,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 35,
+    "floor": [
+      125,
+      32,
+      22
+    ],
+    "spirit_capacity": 30,
+    "spirit_used": 30,
+    "groups": {
+      "Radiance": {
+        "raw": 9,
+        "supports": [
+          "Ignite I",
+          "Eternal Flame I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 9,
+        "supports": [],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      10,
+      0,
+      0
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 40,
+    "floor": [
+      125,
+      32,
+      42
+    ],
+    "spirit_capacity": 60,
+    "spirit_used": 60,
+    "groups": {
+      "Radiance": {
+        "raw": 10,
+        "supports": [
+          "Ignite II",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 7,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 7,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 10,
+        "supports": [
+          "Cooldown Recovery I"
+        ],
+        "spirit": 30
+      },
+      "Overwhelming Presence": {
+        "raw": 10,
+        "supports": [],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      15,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 45,
+    "floor": [
+      125,
+      32,
+      47
+    ],
+    "spirit_capacity": 60,
+    "spirit_used": 60,
+    "groups": {
+      "Radiance": {
+        "raw": 11,
+        "supports": [
+          "Ignite II",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 7,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 7,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 11,
+        "supports": [
+          "Cooldown Recovery I"
+        ],
+        "spirit": 30
+      },
+      "Withering Presence": {
+        "raw": 7,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      20,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 50,
+    "floor": [
+      125,
+      32,
+      67
+    ],
+    "spirit_capacity": 60,
+    "spirit_used": 60,
+    "groups": {
+      "Radiance": {
+        "raw": 12,
+        "supports": [
+          "Ignite II",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 12,
+        "supports": [
+          "Cooldown Recovery II"
+        ],
+        "spirit": 30
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      20,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 55,
+    "floor": [
+      130,
+      32,
+      72
+    ],
+    "spirit_capacity": 60,
+    "spirit_used": 60,
+    "groups": {
+      "Radiance": {
+        "raw": 13,
+        "supports": [
+          "Ignite II",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 13,
+        "supports": [
+          "Cooldown Recovery II"
+        ],
+        "spirit": 30
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      20,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 60,
+    "floor": [
+      150,
+      32,
+      72
+    ],
+    "spirit_capacity": 60,
+    "spirit_used": 60,
+    "groups": {
+      "Radiance": {
+        "raw": 14,
+        "supports": [
+          "Ignite II",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 14,
+        "supports": [
+          "Cooldown Recovery II"
+        ],
+        "spirit": 30
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      20,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 65,
+    "floor": [
+      175,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 15,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 15,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 70,
+    "floor": [
+      185,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 16,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 16,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 75,
+    "floor": [
+      185,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 17,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 17,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 80,
+    "floor": [
+      195,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 18,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 18,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 85,
+    "floor": [
+      215,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 19,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 19,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 90,
+    "floor": [
+      230,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 19,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 20,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition"
+  },
+  {
+    "level": 95,
+    "floor": [
+      245,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 19,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 20,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition; finalized nested tree continuation verified 245 STR vs legacy 255"
+  },
+  {
+    "level": 100,
+    "floor": [
+      245,
+      32,
+      72
+    ],
+    "spirit_capacity": 100,
+    "spirit_used": 100,
+    "groups": {
+      "Radiance": {
+        "raw": 19,
+        "supports": [
+          "Ignite III",
+          "Eternal Flame II"
+        ],
+        "spirit": 0
+      },
+      "Ember Fusillade": {
+        "raw": 10,
+        "supports": [
+          "Controlled Destruction",
+          "Fire Attunement"
+        ],
+        "spirit": 0
+      },
+      "Solar Orb": {
+        "raw": 10,
+        "supports": [
+          "Considered Casting",
+          "Magnified Area I"
+        ],
+        "spirit": 0
+      },
+      "Time of Need": {
+        "raw": 20,
+        "supports": [
+          "Cooldown Recovery II",
+          "Vitality II"
+        ],
+        "spirit": 70
+      },
+      "Withering Presence": {
+        "raw": 10,
+        "supports": [
+          "Prolonged Duration II"
+        ],
+        "spirit": 30
+      }
+    },
+    "used_rgb_x5": [
+      25,
+      5,
+      15
+    ],
+    "grade": "no mandatory attribute gear; item-granted Radiance only with helmet, Solar Orb only while wearing eligible staff; any support requires acquisition; finalized nested tree continuation verified 245 STR vs legacy 255"
+  }
+]

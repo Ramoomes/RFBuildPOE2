@@ -1,0 +1,28 @@
+{
+  "fixtures": 143,
+  "engine_rows": {
+    "('stable', 'NATIVE')": 259,
+    "('stable', 'RANGE_DIAG')": 186,
+    "('dev', 'NATIVE')": 259,
+    "('dev', 'RANGE_DIAG')": 186
+  },
+  "matched_numeric_rows": 445,
+  "prior_rows_read": 20492,
+  "deduplicated_conditional_regular_core": 2118,
+  "scenario_socket_winners": 1200,
+  "pass_sim_rows": 2560,
+  "socket_sim_rows": 960,
+  "stage_lookup_rows": 327,
+  "stages": 22,
+  "raw_game_frames": 0,
+  "diagnostic_does_not_patch_engine": true,
+  "extra_fixtures": 20,
+  "extra_engine_rows": 80,
+  "baseline_and_extra_exact_support_ids": 163,
+  "all_dual_engine_paired_rows_including_extras": 485,
+  "extra_area_input_count": 4,
+  "area_controls_paired": 48,
+  "total_xml_inputs": 167,
+  "total_matched_stable_dev_pairs": 533,
+  "chooser_unit_tests": 8
+}

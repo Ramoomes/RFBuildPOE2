@@ -1,0 +1,14 @@
+{
+  "files": 30,
+  "cases_per_engine": 120,
+  "same_in_all_fields": true,
+  "pinned_stable": "v0.27.0",
+  "pinned_dev": "e18d730c3521b3845ae0e251cbc07a4b3c8db9c7",
+  "conditional_comparisons_passing_attr_curse_and_wither_gates": 110,
+  "covered_by_original_spirit": 12,
+  "invalid_target_coverage": 8,
+  "invalid_attr": 0,
+  "impossible_naturally_prestacked_without_wither_source": 2,
+  "custom_mods": "200 Spirit control and explicit tested efficiency; Light adjustment for MODEL only",
+  "client_verified": false
+}

@@ -1,0 +1,155 @@
+level,area_target,spirit_if_quests_match,role,reserved,free,links,next_resource_threshold,then_links,conditional_support_tier
+1,1,0,clear,0,0,Без резервирования,,,0
+1,1,0,boss,0,0,Без резервирования,,,0
+1,1,0,survival,0,0,Без резервирования,,,0
+1,1,0,recovery,0,0,Без резервирования,,,0
+1,1,0,mana,0,0,Без резервирования,,,0
+1,1,0,first,0,0,Без резервирования,,,0
+1,1,0,universal,0,0,Без резервирования,,,0
+5,5,0,clear,0,0,Без резервирования,,,1
+5,5,0,boss,0,0,Без резервирования,,,1
+5,5,0,survival,0,0,Без резервирования,,,1
+5,5,0,recovery,0,0,Без резервирования,,,1
+5,5,0,mana,0,0,Без резервирования,,,1
+5,5,0,first,0,0,Без резервирования,,,1
+5,5,0,universal,0,0,Без резервирования,,,1
+10,10,0,clear,0,0,Без резервирования,30,Alchemist's Boon 4,1
+10,10,0,boss,0,0,Без резервирования,40,Alchemist's Boon 4 + Clarity I,1
+10,10,0,survival,0,0,Без резервирования,30,Alchemist's Boon 4,1
+10,10,0,recovery,0,0,Без резервирования,30,Alchemist's Boon 4,1
+10,10,0,mana,0,0,Без резервирования,30,Alchemist's Boon 4,1
+10,10,0,first,0,0,Без резервирования,,,1
+10,10,0,universal,0,0,Без резервирования,30,Alchemist's Boon 4,1
+15,15,0,clear,0,0,Без резервирования,30,Alchemist's Boon 4,1
+15,15,0,boss,0,0,Без резервирования,40,Alchemist's Boon 4 + Clarity I,1
+15,15,0,survival,0,0,Без резервирования,30,Alchemist's Boon 4,1
+15,15,0,recovery,0,0,Без резервирования,30,Alchemist's Boon 4,1
+15,15,0,mana,0,0,Без резервирования,30,Alchemist's Boon 4,1
+15,15,0,first,0,0,Без резервирования,50,Alchemist's Boon 4 + Vitality I,1
+15,15,0,universal,0,0,Без резервирования,30,Alchemist's Boon 4,1
+16,16,30,clear,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+16,16,30,boss,0,30,Без резервирования,50,Alchemist's Boon 4 + Vitality I,1
+16,16,30,survival,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+16,16,30,recovery,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+16,16,30,mana,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+16,16,30,first,0,30,Без резервирования,50,Alchemist's Boon 4 + Vitality I,1
+16,16,30,universal,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,clear,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,boss,0,30,Без резервирования,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,survival,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,recovery,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,mana,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,first,0,30,Без резервирования,50,Alchemist's Boon 4 + Vitality I,1
+20,20,30,universal,30,0,Alchemist's Boon 4,50,Alchemist's Boon 4 + Vitality I,1
+25,25,30,clear,30,0,Alchemist's Boon 5,50,Alchemist's Boon 5 + Vitality I,2
+25,25,30,boss,0,30,Без резервирования,50,Alchemist's Boon 5 + Vitality I,2
+25,25,30,survival,30,0,Alchemist's Boon 5,45,Alchemist's Boon 5 + Herbalism I,2
+25,25,30,recovery,30,0,Alchemist's Boon 5,45,Alchemist's Boon 5 + Herbalism I,2
+25,25,30,mana,30,0,Alchemist's Boon 5,50,Alchemist's Boon 5 + Vitality I,2
+25,25,30,first,0,30,Без резервирования,50,Alchemist's Boon 5 + Vitality I,2
+25,25,30,universal,30,0,Alchemist's Boon 5,45,Alchemist's Boon 5 + Herbalism I,2
+30,30,30,clear,30,0,Overwhelming Presence 8,50,Overwhelming Presence 8 + Vitality I,2
+30,30,30,boss,0,30,Без резервирования,50,Alchemist's Boon 5 + Vitality I,2
+30,30,30,survival,30,0,Alchemist's Boon 5,45,Alchemist's Boon 5 + Herbalism I,2
+30,30,30,recovery,30,0,Alchemist's Boon 5,45,Alchemist's Boon 5 + Herbalism I,2
+30,30,30,mana,30,0,Alchemist's Boon 5,50,Alchemist's Boon 5 + Vitality I,2
+30,30,30,first,30,0,Overwhelming Presence 8,50,Overwhelming Presence 8 + Vitality I,2
+30,30,30,universal,30,0,Overwhelming Presence 8,45,Overwhelming Presence 8 + Herbalism I,2
+35,35,30,clear,30,0,Overwhelming Presence 9,45,Overwhelming Presence 9 + Cannibalism I,3
+35,35,30,boss,30,0,Withering Presence 4 + Prolonged Duration II,40,Withering Presence 4 + Prolonged Duration II + Clarity I,3
+35,35,30,survival,30,0,Time of Need 9 + Cooldown Recovery I,45,Time of Need 9 + Cooldown Recovery I + Herbalism I,3
+35,35,30,recovery,30,0,Time of Need 9 + Cooldown Recovery I,45,Time of Need 9 + Cooldown Recovery I + Cannibalism I,3
+35,35,30,mana,30,0,Alchemist's Boon 5,40,Alchemist's Boon 5 + Clarity I,3
+35,35,30,first,30,0,Overwhelming Presence 9,50,Overwhelming Presence 9 + Vitality I,3
+35,35,30,universal,30,0,Time of Need 9 + Cooldown Recovery I,40,Time of Need 9 + Cooldown Recovery I + Clarity I,3
+40,40,60,clear,60,0,Withering Presence 7 + Prolonged Duration II | Overwhelming Presence 10,75,Withering Presence 7 + Prolonged Duration II + Cannibalism I | Overwhelming Presence 10,3
+40,40,60,boss,60,0,Time of Need 10 + Cooldown Recovery I | Withering Presence 7 + Prolonged Duration II,70,Time of Need 10 + Cooldown Recovery I + Clarity I | Withering Presence 7 + Prolonged Duration II,3
+40,40,60,survival,50,10,Time of Need 10 + Cooldown Recovery I + Vitality I,80,Time of Need 10 + Cooldown Recovery I + Vitality I | Alchemist's Boon 5,3
+40,40,60,recovery,50,10,Time of Need 10 + Cooldown Recovery I + Vitality I,80,Time of Need 10 + Cooldown Recovery I + Vitality I | Alchemist's Boon 5,3
+40,40,60,mana,60,0,Alchemist's Boon 5 + Vitality I + Clarity I,70,Time of Need 10 + Clarity I | Alchemist's Boon 5,3
+40,40,60,first,60,0,Time of Need 10 + Cooldown Recovery I | Overwhelming Presence 10,80,Time of Need 10 + Cooldown Recovery I + Vitality I | Overwhelming Presence 10,3
+40,40,60,universal,50,10,Time of Need 10 + Cooldown Recovery I + Vitality I,80,Time of Need 10 + Cooldown Recovery I + Vitality I | Withering Presence 7 + Prolonged Duration II,3
+45,45,60,clear,60,0,Withering Presence 7 + Prolonged Duration II | Overwhelming Presence 11,75,Withering Presence 7 + Prolonged Duration II + Cannibalism I | Overwhelming Presence 11,3
+45,45,60,boss,60,0,Time of Need 11 + Cooldown Recovery I | Withering Presence 7 + Prolonged Duration II,70,Time of Need 11 + Cooldown Recovery I + Clarity I | Withering Presence 7 + Prolonged Duration II,3
+45,45,60,survival,50,10,Time of Need 11 + Cooldown Recovery I + Vitality I,80,Time of Need 11 + Cooldown Recovery I + Vitality I | Alchemist's Boon 5,3
+45,45,60,recovery,50,10,Time of Need 11 + Cooldown Recovery I + Vitality I,80,Time of Need 11 + Cooldown Recovery I + Vitality I | Alchemist's Boon 5,3
+45,45,60,mana,60,0,Alchemist's Boon 5 + Vitality I + Clarity I,70,Time of Need 11 + Clarity I | Alchemist's Boon 5,3
+45,45,60,first,60,0,Time of Need 11 + Cooldown Recovery I | Overwhelming Presence 11,80,Time of Need 11 + Cooldown Recovery I + Vitality I | Overwhelming Presence 11,3
+45,45,60,universal,50,10,Time of Need 11 + Cooldown Recovery I + Vitality I,80,Time of Need 11 + Cooldown Recovery I + Vitality I | Withering Presence 7 + Prolonged Duration II,3
+50,50,60,clear,60,0,Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 12,75,Withering Presence 10 + Prolonged Duration II + Cannibalism I | Overwhelming Presence 12,4
+50,50,60,boss,60,0,Time of Need 12 + Cooldown Recovery II | Withering Presence 10 + Prolonged Duration II,70,Time of Need 12 + Cooldown Recovery II + Clarity I | Withering Presence 10 + Prolonged Duration II,4
+50,50,60,survival,50,10,Time of Need 12 + Cooldown Recovery II + Vitality I,70,Time of Need 12 + Cooldown Recovery II + Vitality II,4
+50,50,60,recovery,50,10,Time of Need 12 + Cooldown Recovery II + Vitality I,70,Time of Need 12 + Cooldown Recovery II + Vitality II,4
+50,50,60,mana,50,10,Alchemist's Boon 5 + Clarity II,70,Alchemist's Boon 5 + Vitality I + Clarity II,4
+50,50,60,first,60,0,Time of Need 12 + Cooldown Recovery II | Overwhelming Presence 12,80,Time of Need 12 + Cooldown Recovery II + Vitality I | Overwhelming Presence 12,4
+50,50,60,universal,50,10,Time of Need 12 + Cooldown Recovery II + Vitality I,70,Time of Need 12 + Cooldown Recovery II + Vitality II,4
+55,55,60,clear,60,0,Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 13,75,Withering Presence 10 + Prolonged Duration II + Cannibalism I | Overwhelming Presence 13,4
+55,55,60,boss,60,0,Time of Need 13 + Cooldown Recovery II | Withering Presence 10 + Prolonged Duration II,70,Time of Need 13 + Cooldown Recovery II + Clarity I | Withering Presence 10 + Prolonged Duration II,4
+55,55,60,survival,50,10,Time of Need 13 + Cooldown Recovery II + Vitality I,70,Time of Need 13 + Cooldown Recovery II + Vitality II,4
+55,55,60,recovery,50,10,Time of Need 13 + Cooldown Recovery II + Vitality I,70,Time of Need 13 + Cooldown Recovery II + Vitality II,4
+55,55,60,mana,50,10,Alchemist's Boon 5 + Clarity II,70,Alchemist's Boon 5 + Vitality I + Clarity II,4
+55,55,60,first,60,0,Time of Need 13 + Cooldown Recovery II | Overwhelming Presence 13,80,Time of Need 13 + Cooldown Recovery II + Vitality I | Overwhelming Presence 13,4
+55,55,60,universal,50,10,Time of Need 13 + Cooldown Recovery II + Vitality I,70,Time of Need 13 + Cooldown Recovery II + Vitality II,4
+60,60,60,clear,60,0,Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 14,75,Withering Presence 10 + Prolonged Duration II + Cannibalism I | Overwhelming Presence 14,5
+60,60,60,boss,60,0,Time of Need 14 + Cooldown Recovery II | Withering Presence 10 + Prolonged Duration II,70,Time of Need 14 + Cooldown Recovery II + Clarity I | Withering Presence 10 + Prolonged Duration II,5
+60,60,60,survival,50,10,Time of Need 14 + Cooldown Recovery II + Vitality I,70,Time of Need 14 + Cooldown Recovery II + Vitality II,5
+60,60,60,recovery,50,10,Time of Need 14 + Cooldown Recovery II + Vitality I,70,Time of Need 14 + Cooldown Recovery II + Vitality II,5
+60,60,60,mana,50,10,Alchemist's Boon 5 + Clarity II,70,Alchemist's Boon 5 + Vitality I + Clarity II,5
+60,60,60,first,60,0,Time of Need 14 + Cooldown Recovery II | Overwhelming Presence 14,80,Time of Need 14 + Cooldown Recovery II + Vitality I | Overwhelming Presence 14,5
+60,60,60,universal,50,10,Time of Need 14 + Cooldown Recovery II + Vitality I,70,Time of Need 14 + Cooldown Recovery II + Vitality II,5
+65,65,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 15,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 15 + Cannibalism II,5
+65,65,100,boss,100,0,Time of Need 15 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 15 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+65,65,100,survival,100,0,Time of Need 15 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 15 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+65,65,100,recovery,100,0,Time of Need 15 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 15 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+65,65,100,mana,100,0,Time of Need 15 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 15 + Vitality II + Clarity II | Alchemist's Boon 5,5
+65,65,100,first,100,0,Time of Need 15 + Cooldown Recovery II + Vitality II | Overwhelming Presence 15,130,Time of Need 15 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 15,5
+65,65,100,universal,100,0,Time of Need 15 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 15 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 15,5
+70,70,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 16,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 16 + Cannibalism II,5
+70,70,100,boss,100,0,Time of Need 16 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 16 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+70,70,100,survival,100,0,Time of Need 16 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 16 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+70,70,100,recovery,100,0,Time of Need 16 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 16 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+70,70,100,mana,100,0,Time of Need 16 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 16 + Vitality II + Clarity II | Alchemist's Boon 5,5
+70,70,100,first,100,0,Time of Need 16 + Cooldown Recovery II + Vitality II | Overwhelming Presence 16,130,Time of Need 16 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 16,5
+70,70,100,universal,100,0,Time of Need 16 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 16 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 16,5
+75,75,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 17,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 17 + Cannibalism II,5
+75,75,100,boss,100,0,Time of Need 17 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 17 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+75,75,100,survival,100,0,Time of Need 17 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 17 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+75,75,100,recovery,100,0,Time of Need 17 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 17 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+75,75,100,mana,100,0,Time of Need 17 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 17 + Vitality II + Clarity II | Alchemist's Boon 5,5
+75,75,100,first,100,0,Time of Need 17 + Cooldown Recovery II + Vitality II | Overwhelming Presence 17,130,Time of Need 17 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 17,5
+75,75,100,universal,100,0,Time of Need 17 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 17 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 17,5
+80,75,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 18,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 18 + Cannibalism II,5
+80,75,100,boss,100,0,Time of Need 18 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 18 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+80,75,100,survival,100,0,Time of Need 18 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 18 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+80,75,100,recovery,100,0,Time of Need 18 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 18 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+80,75,100,mana,100,0,Time of Need 18 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 18 + Vitality II + Clarity II | Alchemist's Boon 5,5
+80,75,100,first,100,0,Time of Need 18 + Cooldown Recovery II + Vitality II | Overwhelming Presence 18,130,Time of Need 18 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 18,5
+80,75,100,universal,100,0,Time of Need 18 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 18 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 18,5
+85,75,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 19,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 19 + Cannibalism II,5
+85,75,100,boss,100,0,Time of Need 19 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 19 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+85,75,100,survival,100,0,Time of Need 19 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 19 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+85,75,100,recovery,100,0,Time of Need 19 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 19 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+85,75,100,mana,100,0,Time of Need 19 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 19 + Vitality II + Clarity II | Alchemist's Boon 5,5
+85,75,100,first,100,0,Time of Need 19 + Cooldown Recovery II + Vitality II | Overwhelming Presence 19,130,Time of Need 19 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 19,5
+85,75,100,universal,100,0,Time of Need 19 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 19 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 19,5
+90,75,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 20,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 20 + Cannibalism II,5
+90,75,100,boss,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+90,75,100,survival,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+90,75,100,recovery,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+90,75,100,mana,100,0,Time of Need 20 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 20 + Vitality II + Clarity II | Alchemist's Boon 5,5
+90,75,100,first,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Overwhelming Presence 20,130,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 20,5
+90,75,100,universal,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 20,5
+95,75,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 20,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 20 + Cannibalism II,5
+95,75,100,boss,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+95,75,100,survival,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+95,75,100,recovery,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+95,75,100,mana,100,0,Time of Need 20 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 20 + Vitality II + Clarity II | Alchemist's Boon 5,5
+95,75,100,first,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Overwhelming Presence 20,130,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 20,5
+95,75,100,universal,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 20,5
+100,75,100,clear,90,10,Withering Presence 10 + Prolonged Duration II + Cannibalism II | Overwhelming Presence 20,110,Withering Presence 10 + Prolonged Duration II + Vitality I | Overwhelming Presence 20 + Cannibalism II,5
+100,75,100,boss,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II + Clarity I,5
+100,75,100,survival,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Herbalism I,5
+100,75,100,recovery,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5,115,Time of Need 20 + Cooldown Recovery II + Vitality II | Alchemist's Boon 5 + Cannibalism I,5
+100,75,100,mana,100,0,Time of Need 20 + Vitality I + Clarity II | Alchemist's Boon 5,120,Time of Need 20 + Vitality II + Clarity II | Alchemist's Boon 5,5
+100,75,100,first,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Overwhelming Presence 20,130,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 | Overwhelming Presence 20,5
+100,75,100,universal,100,0,Time of Need 20 + Cooldown Recovery II + Vitality II | Withering Presence 10 + Prolonged Duration II,110,Time of Need 20 + Cooldown Recovery II + Vitality I | Withering Presence 10 + Prolonged Duration II | Overwhelming Presence 20,5

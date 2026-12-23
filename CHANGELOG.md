@@ -109,3 +109,8 @@ H019: 230304 активного Ignite DPS в Dev, радиус 3.7 м, 1007842 
 ## 2026-12-23 — v4.1 Skill Optimization & Early Mapping
 - 20 492 Radiance-поисковых строки, включая 12 992 пары L65; 4 096 активных проб; 186 Spirit XML; новый путь без возвратов на L70 и L80–90.
 - 10 обновлённых практических пресетов L45–90, 35 исторических карточек сохранены. Независимые и парные проверки, ограничения игры/торга явно указаны. [Подробности](Research/v4.1/REPORT.md).
+
+## 2026-12-23 — v4.2 Adaptive Skills & Resource Optimization
+- 22 адаптивных основы без обязательных роллов, 170 single-slot attr loss ×2, Spirit thresholds and role solver, 533 Radiance pairs, 293 role gates. Условные ресурсы, cap curse, OP mapping и first contact отдельно.
+- L95/100 nested продолжение, +10,026% active vs legacy с измеренными небольшими потерями защиты. Исправлены 177 ошибочных ordinary gem metadata IDs и item grant source binding; пройдены нативные проверки.
+- [Отчёт](Research/v4.2/REPORT.md), GitHub-first ZIP в `Releases/`, машинно-читаемый Research/LATEST.json. v4.1 и предыдущая история сохранены.

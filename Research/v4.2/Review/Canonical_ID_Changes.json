@@ -1,0 +1,1064 @@
+[
+  {
+    "file": "Kitava-v42-L001.xml",
+    "name": "Rolling Slam",
+    "old": "Metadata/Items/Gem/SkillGemRollingSlam",
+    "new": "Metadata/Items/Gems/SkillGemRollingSlam"
+  },
+  {
+    "file": "Kitava-v42-L001.xml",
+    "name": "Boneshatter",
+    "old": "Metadata/Items/Gem/SkillGemBoneshatter",
+    "new": "Metadata/Items/Gems/SkillGemBoneshatter"
+  },
+  {
+    "file": "Kitava-v42-L005.xml",
+    "name": "Rolling Slam",
+    "old": "Metadata/Items/Gem/SkillGemRollingSlam",
+    "new": "Metadata/Items/Gems/SkillGemRollingSlam"
+  },
+  {
+    "file": "Kitava-v42-L005.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L005.xml",
+    "name": "Boneshatter",
+    "old": "Metadata/Items/Gem/SkillGemBoneshatter",
+    "new": "Metadata/Items/Gems/SkillGemBoneshatter"
+  },
+  {
+    "file": "Kitava-v42-L010.xml",
+    "name": "Rolling Slam",
+    "old": "Metadata/Items/Gem/SkillGemRollingSlam",
+    "new": "Metadata/Items/Gems/SkillGemRollingSlam"
+  },
+  {
+    "file": "Kitava-v42-L010.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L010.xml",
+    "name": "Rage I",
+    "old": "Metadata/Items/Gem/SkillGemRageSupport",
+    "new": "Metadata/Items/Gems/SkillGemRageSupport"
+  },
+  {
+    "file": "Kitava-v42-L010.xml",
+    "name": "Boneshatter",
+    "old": "Metadata/Items/Gem/SkillGemBoneshatter",
+    "new": "Metadata/Items/Gems/SkillGemBoneshatter"
+  },
+  {
+    "file": "Kitava-v42-L010.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L015.xml",
+    "name": "Rolling Slam",
+    "old": "Metadata/Items/Gem/SkillGemRollingSlam",
+    "new": "Metadata/Items/Gems/SkillGemRollingSlam"
+  },
+  {
+    "file": "Kitava-v42-L015.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L015.xml",
+    "name": "Rage I",
+    "old": "Metadata/Items/Gem/SkillGemRageSupport",
+    "new": "Metadata/Items/Gems/SkillGemRageSupport"
+  },
+  {
+    "file": "Kitava-v42-L015.xml",
+    "name": "Boneshatter",
+    "old": "Metadata/Items/Gem/SkillGemBoneshatter",
+    "new": "Metadata/Items/Gems/SkillGemBoneshatter"
+  },
+  {
+    "file": "Kitava-v42-L015.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L016.xml",
+    "name": "Ignite I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupport"
+  },
+  {
+    "file": "Kitava-v42-L016.xml",
+    "name": "Eternal Flame I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupport"
+  },
+  {
+    "file": "Kitava-v42-L020.xml",
+    "name": "Ignite I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupport"
+  },
+  {
+    "file": "Kitava-v42-L020.xml",
+    "name": "Eternal Flame I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupport"
+  },
+  {
+    "file": "Kitava-v42-L025.xml",
+    "name": "Ignite I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupport"
+  },
+  {
+    "file": "Kitava-v42-L025.xml",
+    "name": "Eternal Flame I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupport"
+  },
+  {
+    "file": "Kitava-v42-L030.xml",
+    "name": "Ignite I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupport"
+  },
+  {
+    "file": "Kitava-v42-L030.xml",
+    "name": "Eternal Flame I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupport"
+  },
+  {
+    "file": "Kitava-v42-L030.xml",
+    "name": "Overwhelming Presence",
+    "old": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+    "new": "Metadata/Items/Gems/SkillGemOverwhelmingPresence"
+  },
+  {
+    "file": "Kitava-v42-L035.xml",
+    "name": "Ignite I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupport"
+  },
+  {
+    "file": "Kitava-v42-L035.xml",
+    "name": "Eternal Flame I",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupport",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupport"
+  },
+  {
+    "file": "Kitava-v42-L035.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Ignite II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Cooldown Recovery I",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupport",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupport"
+  },
+  {
+    "file": "Kitava-v42-L040.xml",
+    "name": "Overwhelming Presence",
+    "old": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+    "new": "Metadata/Items/Gems/SkillGemOverwhelmingPresence"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Ignite II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Cooldown Recovery I",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupport",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupport"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L045.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Ignite II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L050.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Ignite II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L055.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Ignite II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L060.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L065.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L070.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L075.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L080.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L085.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L090.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L095.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Ignite III",
+    "old": "Metadata/Items/Gem/SkillGemIgniteSupportThree",
+    "new": "Metadata/Items/Gems/SkillGemIgniteSupportThree"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Eternal Flame II",
+    "old": "Metadata/Items/Gem/SkillGemIgniteDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Ember Fusillade",
+    "old": "Metadata/Items/Gem/SkillGemEmberFusillade",
+    "new": "Metadata/Items/Gems/SkillGemEmberFusillade"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Controlled Destruction",
+    "old": "Metadata/Items/Gem/SkillGemControlledDestructionSupport",
+    "new": "Metadata/Items/Gems/SkillGemControlledDestructionSupport"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Fire Attunement",
+    "old": "Metadata/Items/Gem/SkillGemAddedFireDamageSupport",
+    "new": "Metadata/Items/Gems/SkillGemAddedFireDamageSupport"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Considered Casting",
+    "old": "Metadata/Items/Gem/SkillGemConsideredCastingSupport",
+    "new": "Metadata/Items/Gems/SkillGemConsideredCastingSupport"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Magnified Area I",
+    "old": "Metadata/Items/Gem/SkillGemMagnifiedAreaSupport",
+    "new": "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Time of Need",
+    "old": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+    "new": "Metadata/Items/Gems/SkillGemTimeOfNeed"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Cooldown Recovery II",
+    "old": "Metadata/Items/Gem/SkillGemCooldownRecoverySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Vitality II",
+    "old": "Metadata/Items/Gem/SkillGemVitalitySupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemVitalitySupportTwo"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Withering Presence",
+    "old": "Metadata/Items/Gem/SkillGemWitheringPresence",
+    "new": "Metadata/Items/Gems/SkillGemWitheringPresence"
+  },
+  {
+    "file": "Kitava-v42-L100.xml",
+    "name": "Prolonged Duration II",
+    "old": "Metadata/Items/Gem/SkillGemProlongedDurationSupportTwo",
+    "new": "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo"
+  }
+]

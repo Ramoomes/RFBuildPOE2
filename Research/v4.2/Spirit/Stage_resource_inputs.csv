@@ -1,0 +1,23 @@
+level,max_target,actual_archive_quest_Spirit,no_items_STR,no_items_DEX,no_items_INT,existing_other_support_cost,suppressed_for_colour_capacity,support_uncut_conditional,source_xml,source_hash
+1,1,0,15,7,7,5/0/0,,0,PoB_Practical/01_Campaign/Kitava-Adaptive-L001.xml,1e913497bd2d2fba3bb45ee32c856673616ac75e43f63c66533403b09f1d03d6
+5,5,0,15,22,7,5/0/0,,1,PoB_Practical/01_Campaign/Kitava-Adaptive-L005.xml,ca2f04d95b20ab091056fb170b0b3acd3a70a99013f82dea11404f9459669c56
+10,10,0,15,27,7,15/0/0,,1,PoB_Practical/01_Campaign/Kitava-Adaptive-L010.xml,296ab5eb38edfa7989d56ca55a67565c3ea285780fabd95a9a0291fbd3167a5d
+15,15,0,30,27,7,15/0/0,,1,PoB_Practical/01_Campaign/Kitava-Adaptive-L015.xml,c299e53be0e20abbfa13176a2a89aec5303763c687e0c10d1218b90723718e19
+16,16,30,55,27,7,15/0/5,Controlled Destruction;Magnified Area I,1,PoB_Practical/01_Campaign/Kitava-Adaptive-L016.xml,97192ef8c4dfa5f9c7fe91918aff9d8b19698fd97caff88ee8c2aa7c0cd79b64
+20,20,30,65,27,7,15/0/5,Controlled Destruction;Magnified Area I,1,PoB_Practical/01_Campaign/Kitava-Adaptive-L020.xml,85f2fde00bff202d167802db2abb70343330354228e826675a1175087ba32468
+25,25,30,80,32,7,15/0/5,Controlled Destruction;Magnified Area I,2,PoB_Practical/01_Campaign/Kitava-Adaptive-L025.xml,eb08cd960cfa5c914e642437326141483cd966b48db1aa912d3fcf47f469c7fe
+30,30,30,105,32,12,15/0/10,Magnified Area I,2,PoB_Practical/01_Campaign/Kitava-Adaptive-L030.xml,bc945fa921cd6fa144b8804cfd3dad3863ff9e5c4651d8c801f98b5f661447e0
+35,35,30,125,32,22,15/0/15,,3,PoB_Practical/01_Campaign/Kitava-Adaptive-L035.xml,87c07c551a8abe419359cea44823737101bcdc7d8d86a3046666f973ab7a5b5a
+40,40,60,125,32,42,15/0/15,,3,PoB_Practical/01_Campaign/Kitava-Adaptive-L040.xml,5a9b4897aca3cc2ede0c620af16e0bd4753ecbec85fc1340e698a802c88f415e
+45,45,60,125,32,47,20/0/20,,3,PoB_Practical/v4.1/Kitava-v41-L045.xml,010e0518e30fb678d1c11c9b332553f7d93b4b9742d4aa5de6e0fde51bc68757
+50,50,60,125,32,67,20/0/20,,4,PoB_Practical/v4.1/Kitava-v41-L050.xml,5a0995d096f2208f6ab5fc432003a46c82287acce9582b207fcaa79fd31db357
+55,55,60,130,32,72,20/0/20,,4,PoB_Practical/v4.1/Kitava-v41-L055.xml,85adc4dfba300b5aad2a6eab0cf7e0f52e99b6461c0b9d817285a074d3daccd6
+60,60,60,150,32,72,20/0/20,,5,PoB_Practical/v4.1/Kitava-v41-L060.xml,75edd50ef8bbff792607aa155525e319c1456ab772a3b15e6c95e901d240cd48
+65,65,100,175,32,72,25/0/25,,5,PoB_Practical/v4.1/Kitava-v41-L065.xml,c5a1edcd8dd8d61ff26f494d73bc042d69c6e931c9b69773fa55290aaf6279ab
+70,70,100,185,32,72,25/0/25,,5,PoB_Practical/v4.1/Kitava-v41-L070.xml,bc32c5755e34bd31c38c5cd0f5d298fd8b3def086de6e131ec02a60f571bf07f
+75,75,100,185,32,72,25/0/25,,5,PoB_Practical/v4.1/Kitava-v41-L075.xml,c682a072b023e58cb021fd6e8376359ed19e39138d20c4d972d346efe7e8f785
+80,75,100,195,32,72,25/0/25,,5,PoB_Practical/v4.1/Kitava-v41-L080.xml,a44b2a100164b1f66d22d025d9741ef71c7817292b02fa39813368d71165dfda
+85,75,100,215,32,72,25/0/25,,5,PoB_Practical/v4.1/Kitava-v41-L085.xml,7009fed19386ee59d219fc2c5b757c5e1bc4dcd398dc2d817ad059e919eac3eb
+90,75,100,230,32,72,25/0/25,,5,PoB_Practical/v4.1/Kitava-v41-L090.xml,166aa275a42c1f9b0dc0bfb4dc653ce0d8d2e645b58203c5005ffe98333a6c2d
+95,75,100,255,32,72,25/0/25,,5,PoB_Practical/03_Budget_Endgame/Kitava-Adaptive-L095.xml,e45603e803afefa3df52196c8d40f724fce0e5f4ae5dad53eaa46c99b976d664
+100,75,100,255,32,72,25/0/25,,5,PoB_Practical/03_Budget_Endgame/Kitava-Adaptive-L100.xml,b4aaab3020e47adf4c281c6f45a79c5fcea6ec7d91b1d59ab0c33f107ed1ad18

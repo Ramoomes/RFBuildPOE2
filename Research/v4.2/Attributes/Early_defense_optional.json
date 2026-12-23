@@ -1,0 +1,177 @@
+{
+ "verified": "Stable/Dev; Q0; same gear/tree. Reject any negative budget. def2 replaces Eternal Flame; def3 uses actual spare socket.",
+ "rows": [
+  {
+   "capacity": 30,
+   "duration": 7.2916666666667,
+   "free": 30,
+   "id": "early16_base",
+   "level": 16,
+   "life": 349,
+   "nativeActive": 24.8556,
+   "regen": 3.1,
+   "supports": [
+    "Eternal Flame I",
+    "Ignite I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 4.1666666666667,
+   "free": 10,
+   "id": "early16_def2",
+   "level": 16,
+   "life": 349,
+   "nativeActive": 24.8556,
+   "regen": 6.6,
+   "supports": [
+    "Ignite I",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 7.2916666666667,
+   "free": 10,
+   "id": "early16_def3",
+   "level": 16,
+   "life": 349,
+   "nativeActive": 24.8556,
+   "regen": 6.6,
+   "supports": [
+    "Eternal Flame I",
+    "Ignite I",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 7.2916666666667,
+   "free": 30,
+   "id": "early20_base",
+   "level": 20,
+   "life": 437,
+   "nativeActive": 38.2704,
+   "regen": 3.9,
+   "supports": [
+    "Eternal Flame I",
+    "Ignite I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 4.1666666666667,
+   "free": 10,
+   "id": "early20_def2",
+   "level": 20,
+   "life": 437,
+   "nativeActive": 38.2704,
+   "regen": 8.3,
+   "supports": [
+    "Ignite I",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 7.2916666666667,
+   "free": 10,
+   "id": "early20_def3",
+   "level": 20,
+   "life": 437,
+   "nativeActive": 38.2704,
+   "regen": 8.3,
+   "supports": [
+    "Eternal Flame I",
+    "Ignite I",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 6.7307692307692,
+   "free": 30,
+   "id": "early25_base",
+   "level": 25,
+   "life": 527,
+   "nativeActive": 51.45868,
+   "regen": 5.8,
+   "supports": [
+    "Eternal Flame I",
+    "Ignite I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 3.8461538461538,
+   "free": 10,
+   "id": "early25_def2",
+   "level": 25,
+   "life": 527,
+   "nativeActive": 51.45868,
+   "regen": 11.1,
+   "supports": [
+    "Ignite I",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 30,
+   "duration": 6.7307692307692,
+   "free": 10,
+   "id": "early25_def3",
+   "level": 25,
+   "life": 527,
+   "nativeActive": 51.45868,
+   "regen": 11.1,
+   "supports": [
+    "Eternal Flame I",
+    "Ignite I",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 60,
+   "duration": 7.312925170068,
+   "free": 0,
+   "id": "early40_base",
+   "level": 40,
+   "life": 797,
+   "nativeActive": 247.046436,
+   "regen": 49.3,
+   "supports": [
+    "Eternal Flame II",
+    "Ignite II"
+   ]
+  },
+  {
+   "capacity": 60,
+   "duration": 3.9115646258503,
+   "free": -20,
+   "id": "early40_def2",
+   "level": 40,
+   "life": 797,
+   "nativeActive": 247.046436,
+   "regen": 58.8,
+   "supports": [
+    "Ignite II",
+    "Vitality I"
+   ]
+  },
+  {
+   "capacity": 60,
+   "duration": 7.312925170068,
+   "free": -20,
+   "id": "early40_def3",
+   "level": 40,
+   "life": 797,
+   "nativeActive": 247.046436,
+   "regen": 58.8,
+   "supports": [
+    "Eternal Flame II",
+    "Ignite II",
+    "Vitality I"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+  "inputs": [
+    {
+      "xml": "Kitava-v42-L001.xml",
+      "sha_xml": "52b22d7b16c1a2617ed1f63e864b80df656b35059ded27ca1c302b8decf7832b",
+      "sha_planner": "24ddaee805dac1d0a926e24a1badbe82a610e7e08a02b6e32f6407c7dc548ad0",
+      "ordinary_groups": "2",
+      "item_bound_groups": "0",
+      "card_length": "297",
+      "client": "NOT_TESTED",
+      "sha_code": "eb172b502b2c21c18a7f5a1536f96279c7582b31d5078076a100de38e4303770",
+      "dry_phys": 61,
+      "req": [],
+      "attrs": [
+        15,
+        7,
+        7
+      ],
+      "spirit": 0,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L005.xml",
+      "sha_xml": "9945c19171e8b1a7f07d6af39ce10d17f2f9d12c311a807bcbfeb9557f921029",
+      "sha_planner": "eb4ff47f5e36a4306aa6fca0ebc344860ce521db62f0f4b59d4f04b7e00046b9",
+      "ordinary_groups": "2",
+      "item_bound_groups": "0",
+      "card_length": "298",
+      "client": "NOT_TESTED",
+      "sha_code": "21bfd2f2548e8392b3780b1fe155ecd525fbd05f651f0c2d743ebf734d828a72",
+      "dry_phys": 109,
+      "req": [
+        5
+      ],
+      "attrs": [
+        15,
+        22,
+        7
+      ],
+      "spirit": 0,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L010.xml",
+      "sha_xml": "e135d020d68f54f0306a56faa28b1c21d39902d1774d65c3b2a9ef924cae0140",
+      "sha_planner": "52b6a94bd6e037bfccdda3ec50fc40b77239721dec67e1d79dbd76ab4291aa31",
+      "ordinary_groups": "2",
+      "item_bound_groups": "0",
+      "card_length": "299",
+      "client": "NOT_TESTED",
+      "sha_code": "e81ea2a1d68e44b339393be44dd422cd0b92479fba6cbe443cd0724c17a62d2e",
+      "dry_phys": 173,
+      "req": [
+        15
+      ],
+      "attrs": [
+        15,
+        27,
+        7
+      ],
+      "spirit": 0,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L015.xml",
+      "sha_xml": "f24b4eb8d05b936440e4df93e8d13e3ad46a995d9731df4c92bae208ac277789",
+      "sha_planner": "15e50c43dd50f665ea17dc3e8ca4c983812ba7ab2a6403c23bc5e698ce2c1032",
+      "ordinary_groups": "2",
+      "item_bound_groups": "0",
+      "card_length": "299",
+      "client": "NOT_TESTED",
+      "sha_code": "d1272d14bc0902ea36a87f265ca33f94247b765f2c53dc893d57767d60d2621b",
+      "dry_phys": 267,
+      "req": [
+        15
+      ],
+      "attrs": [
+        30,
+        27,
+        7
+      ],
+      "spirit": 0,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L016.xml",
+      "sha_xml": "72db84988737a156d211f12d925ee5f73fe726eade183df525c68d8ac97a28e8",
+      "sha_planner": "b300dbaa84233981d43c840391e648a7e8c4b46654a94db0c25e7ae090e39206",
+      "ordinary_groups": "0",
+      "item_bound_groups": "1",
+      "card_length": "348",
+      "client": "NOT_TESTED",
+      "sha_code": "f66797478f32b7c0645326047872d462a9e497e83e589ccbe587d9559c612db5",
+      "dry_phys": 375,
+      "req": [
+        21,
+        25
+      ],
+      "attrs": [
+        55,
+        27,
+        7
+      ],
+      "spirit": 30,
+      "free": 30
+    },
+    {
+      "xml": "Kitava-v42-L020.xml",
+      "sha_xml": "5378dc64adeace4c23cb93adf57e61a3f59e99062436cce656c8350716a43820",
+      "sha_planner": "32ec4757f0eac0544f96779a555f1b46abcea24606e995cd998262af1518536e",
+      "ordinary_groups": "0",
+      "item_bound_groups": "1",
+      "card_length": "348",
+      "client": "NOT_TESTED",
+      "sha_code": "fffebd846cdf89b2de3d367ab90846e948d5efa1382ff944a9015a768f6efe8e",
+      "dry_phys": 463,
+      "req": [
+        21,
+        25
+      ],
+      "attrs": [
+        65,
+        27,
+        7
+      ],
+      "spirit": 30,
+      "free": 30
+    },
+    {
+      "xml": "Kitava-v42-L025.xml",
+      "sha_xml": "9723e81fd814a483cad0c310af9814bab52afed1e7f8ee98262e640b76844d13",
+      "sha_planner": "740e60c5e26ec3f8a0e9d845ad2e823afe9b4316449931f0435dd60654b18929",
+      "ordinary_groups": "0",
+      "item_bound_groups": "1",
+      "card_length": "348",
+      "client": "NOT_TESTED",
+      "sha_code": "522276821e4a77482300268425ed5945e12cccea4ac1da1d58665b614192f687",
+      "dry_phys": 558,
+      "req": [
+        21,
+        25
+      ],
+      "attrs": [
+        80,
+        32,
+        7
+      ],
+      "spirit": 30,
+      "free": 30
+    },
+    {
+      "xml": "Kitava-v42-L030.xml",
+      "sha_xml": "17c457af1311f2cd83396a31f3335346de58f75ab7e1117323de13c95cca031a",
+      "sha_planner": "7f2f4e6bc6d19a508b8f4e6e53fe24e9dc55d08a2cb79672759ee0689a11f7ce",
+      "ordinary_groups": "1",
+      "item_bound_groups": "1",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "b8680ebbfdc52c44535cb18f866d166211cfed7bc5e2043baa499bc0e4103fe5",
+      "dry_phys": 724,
+      "req": [
+        48,
+        25
+      ],
+      "attrs": [
+        105,
+        32,
+        12
+      ],
+      "spirit": 30,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L035.xml",
+      "sha_xml": "362a7c951d09454977a977bf2dddc39c6460ad66f016bc822901500ac8cd3104",
+      "sha_planner": "4b25dfb57bdfaaa86bcf1ce49135c96f3769dadc9a972063e31913924e91f7df",
+      "ordinary_groups": "1",
+      "item_bound_groups": "1",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "4437b8c231364d0c53457396fc5a8c727ccf7d32cd977147f673b3f394482bf8",
+      "dry_phys": 825,
+      "req": [
+        45,
+        25,
+        19
+      ],
+      "attrs": [
+        125,
+        32,
+        22
+      ],
+      "spirit": 30,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L040.xml",
+      "sha_xml": "d1a0ccfba914691f7d61bcd9a38b39b42f5aa931289bb514c1373400bc4ba804",
+      "sha_planner": "8dec8fcde553cf25c56477fd6e6ddad190e03699a863f4acca750d8036ee1a35",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "13ce6994507c8a01053f254f9c33c23a9ea42b8498f36261f999e9b3836f4214",
+      "dry_phys": 904,
+      "req": [
+        65,
+        25,
+        41
+      ],
+      "attrs": [
+        125,
+        32,
+        42
+      ],
+      "spirit": 60,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L045.xml",
+      "sha_xml": "b0b2cde9febf01e175927dc73e94ded756d9b09540fc6bedd3a97d276bbd7f65",
+      "sha_planner": "94add65c34cc4ef2303a022abd4a0c914866da1f416effc1ed2031b26e15fb5a",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "e982524bf035d70ae3c5ac349b1c1d07542365b09f7a7e251926d53208d20d93",
+      "dry_phys": 965,
+      "req": [
+        58,
+        25,
+        41
+      ],
+      "attrs": [
+        125,
+        32,
+        47
+      ],
+      "spirit": 60,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L050.xml",
+      "sha_xml": "d6464a3b82a727432798932b6d5753d3ff659a9d115c45c1f386d90b29ef0b0d",
+      "sha_planner": "8008a6d40310cc920fcbff73e8b9df9a4a52d71f05a274e997907723b5292c1f",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "3b40233715a763a7f44198cca8291e820fd175100a34c1721526c0455eb167ff",
+      "dry_phys": 1026,
+      "req": [
+        64,
+        25,
+        65
+      ],
+      "attrs": [
+        125,
+        32,
+        67
+      ],
+      "spirit": 60,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L055.xml",
+      "sha_xml": "f6af645cbf0b34c09389daa4044fb28e7782baaaa70205eda64bb8978811a07f",
+      "sha_planner": "c68202812418b575cb7a95eb9335b2e25cfc1c0dc00d1ec637c9359e4b37e95f",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "2b582d4a332b5e980d7500498b6269d48a33d8680696ce95b97debdb68730b97",
+      "dry_phys": 1128,
+      "req": [
+        72,
+        25,
+        65
+      ],
+      "attrs": [
+        130,
+        32,
+        72
+      ],
+      "spirit": 60,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L060.xml",
+      "sha_xml": "3d68350e9fd01f22cdcc0b1d3bd6e73954279bc8b4dc7d0f721c76ef6e743d6f",
+      "sha_planner": "1039182863f4be56353e8e427fbb6135dada3a1230016c9a68e7aa4e6aa62f4f",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "351",
+      "client": "NOT_TESTED",
+      "sha_code": "430c79c5a0cfb8b8525090a48fcc7c82371842ca4be918e4271ddabbeeed6973",
+      "dry_phys": 1230,
+      "req": [
+        80,
+        25,
+        65
+      ],
+      "attrs": [
+        150,
+        32,
+        72
+      ],
+      "spirit": 60,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L065.xml",
+      "sha_xml": "d65c8ce8bb8ef7cb53a345970a010db8732aff389775eda199f9a1f1f467b822",
+      "sha_planner": "7d58efdfa11b31b2fe6366baa57718bdc29c43688579a379883d6c8915af5811",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "05f0e42834e870c5c928a97a2ba47629ef524498fccaed5836cf49bfe07a9711",
+      "dry_phys": 1424,
+      "req": [
+        94,
+        25,
+        65
+      ],
+      "attrs": [
+        175,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L070.xml",
+      "sha_xml": "baadc84b1cd30b2a546d9450ba3ee324c989f4683a5f329006db204aeb88e560",
+      "sha_planner": "16d35551be14ed45e51ef5fc20798620c4c37e1d9296fd163f8225b9b64d0a48",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "0d296176432da563647d2b08badbd861a7d8088ee1d7f11271626ddce3191d6c",
+      "dry_phys": 1509,
+      "req": [
+        94,
+        25,
+        65
+      ],
+      "attrs": [
+        185,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L075.xml",
+      "sha_xml": "3cf54bec6cd2d689055618a8713bd065301cdaccaf30a08a7e43658e5032658b",
+      "sha_planner": "82a6c9d6841259bb18da5babada881a826bf60460472399365804466734fc846",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "88eac13a88b7f7a695d50099700ed883a9c1da7a94d627703f950da7241a5fc6",
+      "dry_phys": 2175,
+      "req": [
+        121,
+        25,
+        65
+      ],
+      "attrs": [
+        185,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L080.xml",
+      "sha_xml": "b17bebe64b30e2f25a4c548e2e607b02f78fc18ba99b91aa296a690019af4186",
+      "sha_planner": "264192cee3bca3995204444014bff6c93d405b87f76d92179c1cca8ab107e5bb",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "3a47a5f90329328ff50de5c110c38ad08b5b4d7b6940d67928a587468e02f7d9",
+      "dry_phys": 2288,
+      "req": [
+        121,
+        25,
+        65
+      ],
+      "attrs": [
+        195,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L085.xml",
+      "sha_xml": "8af06b7caced41981559ea5000735ec52e7ad1e01cda025fd7f6a423875d261d",
+      "sha_planner": "7ec95b54582bd0f8c6a27f29365dafb22c2b36df537393fb37480edacd32dcc5",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "398df1a062a517a918d68ba0930ef2a59e619e33b93e918326c345e3d54a63e0",
+      "dry_phys": 2537,
+      "req": [
+        121,
+        25,
+        65
+      ],
+      "attrs": [
+        215,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L090.xml",
+      "sha_xml": "f1e9b0caf5dc858cde38e2257abd25cfcd86b9fec04a3622568239342321f797",
+      "sha_planner": "ea6d0ca44d0a83cec0c0863523962462796aa05d5fb1e83085a954a121db0ca6",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "ff8b39c0de95e9a58cd9d77e646320ba6333e015e380d647146c0ccb78cc4af7",
+      "dry_phys": 2667,
+      "req": [
+        122,
+        25,
+        65
+      ],
+      "attrs": [
+        230,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L095.xml",
+      "sha_xml": "36b7ce44b8c18b5522c80c99ecc100326e8bff5c0ea2b41c4d2a81153e806195",
+      "sha_planner": "660cb83509e8263fe754dcc6506667601c3f36ba70f116b1ea75fdc418ec2d42",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "353",
+      "client": "NOT_TESTED",
+      "sha_code": "ab708ccd78fe50b4e5c663f8ee0b10e6f3ad17a7128d79925dff7eab4d30861e",
+      "dry_phys": 2877,
+      "req": [
+        122,
+        25,
+        65
+      ],
+      "attrs": [
+        245,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    },
+    {
+      "xml": "Kitava-v42-L100.xml",
+      "sha_xml": "a3d31d7ed6ad331d17a4f260dfbef68b5564c696e0c55b414eaf5c33faf54a82",
+      "sha_planner": "5996bf3727337a255c7447707470af330755db3d2b3825f60ed1714a75cba12a",
+      "ordinary_groups": "3",
+      "item_bound_groups": "2",
+      "card_length": "354",
+      "client": "NOT_TESTED",
+      "sha_code": "3543865c39db9739da980d841c961fae7816c2f7e80da8f5c4b2bc174619980b",
+      "dry_phys": 3058,
+      "req": [
+        122,
+        25,
+        65
+      ],
+      "attrs": [
+        245,
+        32,
+        72
+      ],
+      "spirit": 100,
+      "free": 0
+    }
+  ],
+  "outcomes": {
+    "stable": {
+      "profile_count": 22,
+      "planner_imports": 22,
+      "exact_code": 22,
+      "gates_failed": 0
+    },
+    "dev": {
+      "profile_count": 22,
+      "planner_imports": 22,
+      "exact_code": 22,
+      "gates_failed": 0
+    }
+  },
+  "engines_identical_direct_metrics": true,
+  "notes": "actual game account/device surfaces not accessed. Planner XML import tests using both poB ports and semantic checks are not a gameplay test. Supports/levels/gear availability remains conditional on actual equipment and resources."
+}

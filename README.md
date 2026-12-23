@@ -61,3 +61,6 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 
 ## v4.1 — Skill Optimization & Early Mapping
 Приоритет — кампания и первые карты L45–90, навыки и Spirit до дерева и вещей. [Отчёт](Research/v4.1/REPORT.md) · [дополнение MASTER PLAN 2.0](Research/v4.1/MASTER_PLAN_2.0_V4.1.md) · [состояние](Research/v4.1/STATE.json). Новая личная прогрессия поставлена отдельно; научные результаты v4.0 сохранены.
+
+## v4.2 — Adaptive Skills & Resource Optimization
+[Отчёт](Research/v4.2/REPORT.md) · [MASTER PLAN 2.0, уточнение v4.2](Research/v4.2/MASTER_PLAN_2.0_V4.2_RU.md) · [LATEST.json](Research/LATEST.json). 22 адаптивных основных профиля, не зависящие от обязательных роллов Spirit/атрибутов на вещах; общий ресурс и реальные сокеты/Uncut задаются в офлайн инструментах. Фактическая безопасность карты и TTK требуют игры.

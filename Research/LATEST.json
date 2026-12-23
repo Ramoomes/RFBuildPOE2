@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "version": "4.2",
+  "status": "PARTIALLY_BLOCKED",
+  "date_utc": "2026-12-23",
+  "research_commit": "1b7079646eb38a32902e0380790ea762ac423521",
+  "branch": "research/kitava-rf-v2.4",
+  "report_path": "Research/v4.2/REPORT.md",
+  "report_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/1b7079646eb38a32902e0380790ea762ac423521/Research/v4.2/REPORT.md",
+  "archive": {
+    "name": "Kitava_RF_v4.2_full.zip",
+    "path": "Releases/Kitava_RF_v4.2_full.zip",
+    "url": "https://raw.githubusercontent.com/Ramoomes/RFBuildPOE2/1b7079646eb38a32902e0380790ea762ac423521/Releases/Kitava_RF_v4.2_full.zip",
+    "github_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/1b7079646eb38a32902e0380790ea762ac423521/Releases/Kitava_RF_v4.2_full.zip",
+    "size_bytes": 11269228,
+    "sha256": "43e0e56e0d0cb7dd7b17623734f821ef57e27d06ac5c019de67abd4a41723955",
+    "visibility": "public",
+    "single_edition": true,
+    "readback": "PASS byte-for-byte and sha256 from GitHub; 1286 manifest files; recursive secret scan 2463 entries, zero pattern flags"
+  },
+  "checks": {
+    "pob_xml_code": "22/22 both pinned engines",
+    "planner_native": "22/22 each, independent",
+    "research_text": "64 exact Git readbacks",
+    "prior_archive": "public verified 947279b7c6f9591eec7adf056767ab0c96f4fe14"
+  },
+  "limitations": [
+    "no client gameplay/TTK or measured first-contact cadence",
+    "gear price and possession unknown",
+    "finite ordinary gem search, not global optimum",
+    "floor no-roll equipment is NOT map-resistance safe"
+  ],
+  "resume_path": "Research/v4.2/STOP_AND_RESUME.md",
+  "protected_main": "0fafffbec65fd5963b525d36625c5aff96c7f524"
+}

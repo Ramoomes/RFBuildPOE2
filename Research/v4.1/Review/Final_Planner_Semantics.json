@@ -1,0 +1,162 @@
+[
+  {
+    "profile": "Kitava-v41-L045.xml",
+    "sha256": "010e0518e30fb678d1c11c9b332553f7d93b4b9742d4aa5de6e0fde51bc68757",
+    "planner_sha256": "7e6ae6c55946bfde9671ee302423972c4b3bf28964d1d49c50229d8d7064f91a",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 320,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L050.xml",
+    "sha256": "5a0995d096f2208f6ab5fc432003a46c82287acce9582b207fcaa79fd31db357",
+    "planner_sha256": "4b7d2f916c2a18a2fba5c002dba8056926b3ac5825cadb5a79f8c9f291e74fc7",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 321,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L055.xml",
+    "sha256": "85adc4dfba300b5aad2a6eab0cf7e0f52e99b6461c0b9d817285a074d3daccd6",
+    "planner_sha256": "774574bdd1817263e7d536ba2ee080a3ba4cb20643bae1a18834e78f8dbc93a3",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 322,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L060.xml",
+    "sha256": "75edd50ef8bbff792607aa155525e319c1456ab772a3b15e6c95e901d240cd48",
+    "planner_sha256": "6968cc72b260c08dacb265eb2f53035231273711803d318a76ddb0e43d7b3b2e",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 322,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L065.xml",
+    "sha256": "c5a1edcd8dd8d61ff26f494d73bc042d69c6e931c9b69773fa55290aaf6279ab",
+    "planner_sha256": "8fc7d1dfd673b065c331c7eaded71b85acd5580734e1f451bec3409915ad66bf",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 346,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L070.xml",
+    "sha256": "bc32c5755e34bd31c38c5cd0f5d298fd8b3def086de6e131ec02a60f571bf07f",
+    "planner_sha256": "d10c07a80d6b8ef0ee88d27e719f2c6e891d38003a792934460a6b8805f2c291",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 346,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L075.xml",
+    "sha256": "c682a072b023e58cb021fd6e8376359ed19e39138d20c4d972d346efe7e8f785",
+    "planner_sha256": "fc029ab7ba9c489616c2b9dbc2c9775fc0001863866c6ee270625a5fe61df628",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 346,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L080.xml",
+    "sha256": "a44b2a100164b1f66d22d025d9741ef71c7817292b02fa39813368d71165dfda",
+    "planner_sha256": "91cbab97351658a0491b909aee9754799dbafb1a65861dc985a601adfe163244",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 346,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L085.xml",
+    "sha256": "7009fed19386ee59d219fc2c5b757c5e1bc4dcd398dc2d817ad059e919eac3eb",
+    "planner_sha256": "884a539c5b19311b2cc562c3b67f98392cbbde95f8269827a98d76d955c56ab2",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 346,
+    "gameplay_client_tested": false
+  },
+  {
+    "profile": "Kitava-v41-L090.xml",
+    "sha256": "166aa275a42c1f9b0dc0bfb4dc653ce0d8d2e645b58203c5005ffe98333a6c2d",
+    "planner_sha256": "e338bcaa3d7d974fb9ee792619a519fa04afaae1099ca2424900884eea3d9880",
+    "installed_group_support_ids_match_order": [
+      "Ember Fusillade",
+      "Time of Need",
+      "Withering Presence"
+    ],
+    "item_skill_help_in_gear_slot": [
+      "Radiance",
+      "Solar Orb"
+    ],
+    "short_card_characters": 346,
+    "gameplay_client_tested": false
+  }
+]

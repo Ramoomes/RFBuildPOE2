@@ -105,3 +105,7 @@ H019: 230304 активного Ignite DPS в Dev, радиус 3.7 м, 1007842 
 - Three automatically active auras: 949 717 MODEL / 811 805 NATIVE (no Dialla, both Boons); 953 055 / 814 658 upper variant; 873 357 / 746 533 without Boons. Conditional zero-Wither active damage. Complete gear and LIVE HOLD. Caught and removed stale attribute overrides before independent replay.
 - B19/D18 equals B20/D20 at 1 025 677 MODEL, reduces 2 attribute reselects, improves dry and regen; B17/D17 another conditional bridge. 4.2m radius reconstruction matches MPR_6, not original raw XML. All 45 HE3 and canonical personal XML/codes unchanged; 22 levels.
 - New permanent MASTER PLAN 2.0, eight roles and contextual Pareto, append-only evidence and corrected naming Sanguar Oil. Fresh official currency-hour material comparison, complete basket UNKNOWN. No main/Live/REC changes, no merge; unresolved market/client gates documented.
+
+## 2026-12-23 — v4.1 Skill Optimization & Early Mapping
+- 20 492 Radiance-поисковых строки, включая 12 992 пары L65; 4 096 активных проб; 186 Spirit XML; новый путь без возвратов на L70 и L80–90.
+- 10 обновлённых практических пресетов L45–90, 35 исторических карточек сохранены. Независимые и парные проверки, ограничения игры/торга явно указаны. [Подробности](Research/v4.1/REPORT.md).

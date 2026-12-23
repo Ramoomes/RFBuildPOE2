@@ -1,0 +1,1075 @@
+{
+  "pairs_distinct": 12992,
+  "both_regular": 6403,
+  "at_least_one_special_or_noncut": 6589,
+  "positive_active": 12653,
+  "max_regular": [
+    5298.209,
+    "Searing Flame III|Swift Affliction II"
+  ],
+  "positive_synergy_definition": "paired modeled active > each singleton by >1% AND > multiplicative reference by >1%; fixed no conditional buffs; not a measure of utility or actual sustain",
+  "positive_regular": [],
+  "positive_special_cases": [
+    {
+      "links": "Amplification|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Atmospheric Mana|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Bone Shrapnel|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Breaking Pin|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Chaos Attunement|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Cold Exposure|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Coursing Current|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Direstrike II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Elemental Penetration|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Enduring Impact I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Eternal Flame I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Execute II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Heft|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Inferno|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Lightning Exposure|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Magnified Area I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Mysticism I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Pinned|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Precision I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Stormfire|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Stun I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Swift Affliction II|Uhtred's Omen",
+      "each": [
+        3531.894912,
+        2716.84224
+      ],
+      "pair": 4783.798656,
+      "product_reference": 3531.894912,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Uhtred's Omen|Vitality II",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Biting Frost I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Cannibalism I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Clarity I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Cool Headed|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Corrosion|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Execute I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Exploit Weakness|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Frost Nexus|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Herbalism II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Ignite I|Uhtred's Omen",
+      "each": [
+        3094.18144,
+        2716.84224
+      ],
+      "pair": 4190.93472,
+      "product_reference": 3094.18144,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Ignite II|Uhtred's Omen",
+      "each": [
+        3188.51624,
+        2716.84224
+      ],
+      "pair": 4318.70712,
+      "product_reference": 3188.51624,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Ignite III|Uhtred's Omen",
+      "each": [
+        3282.85104,
+        2716.84224
+      ],
+      "pair": 4446.47952,
+      "product_reference": 3282.8510399999996,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Life Drain|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Puppet Master II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Strong Hearted|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Supercritical|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Swift Affliction I|Uhtred's Omen",
+      "each": [
+        3531.894912,
+        2716.84224
+      ],
+      "pair": 4783.798656,
+      "product_reference": 3531.894912,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Uhtred's Omen|Warm Blooded",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Acrimony|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Acute Affliction|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Armour Demolisher II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Biting Frost II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Direstrike I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Eternal Flame II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Fiery Death|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Find Weakness|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Frostfire|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Frozen Spite|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Herbalism I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Knockback|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Living Lightning II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Mysticism II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Potent Exposure|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Practical Magic|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Precision II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Puppet Master I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Rising Tempest|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Shock|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Shock Conduction I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Sitting Duck|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Static Shocks|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Surprise Attack|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Uhtred's Omen|Wildfire",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Armour Demolisher I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Blinding Potency|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Bounty|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Brittle Armour|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Bursting Plague|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Cannibalism II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Clarity II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Compound Fracture|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Deep Freeze|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Electrocute|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Electromagnetism|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Enduring Impact II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Escalating Poison|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Execute III|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Fire Exposure|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Freeze|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Lasting Shock|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Living Lightning I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Magnified Area II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Neural Overload|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Overamplification|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Pin|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Prolonged Electrocution|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Slow Potency|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Soul Drain|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Stun II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Thornskin I|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Thornskin II|Uhtred's Omen",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Uhtred's Omen|Vitality I",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Uhtred's Omen|Withering Touch",
+      "each": [
+        2716.84224,
+        2716.84224
+      ],
+      "pair": 3679.84512,
+      "product_reference": 2716.84224,
+      "uplift_above_prod_pct": 35.446
+    },
+    {
+      "links": "Concentrated Area|Uhtred's Omen",
+      "each": [
+        3532.51584,
+        2716.84224
+      ],
+      "pair": 4783.968,
+      "product_reference": 3532.51584,
+      "uplift_above_prod_pct": 35.427
+    },
+    {
+      "links": "Embitter|Uhtred's Omen",
+      "each": [
+        2383.79904,
+        2716.84224
+      ],
+      "pair": 3228.26112,
+      "product_reference": 2383.79904,
+      "uplift_above_prod_pct": 35.425
+    },
+    {
+      "links": "Searing Flame III|Uhtred's Omen",
+      "each": [
+        4075.5456,
+        2716.84224
+      ],
+      "pair": 5519.2032,
+      "product_reference": 4075.5455999999995,
+      "uplift_above_prod_pct": 35.422
+    },
+    {
+      "links": "Deep Cuts I|Uhtred's Omen",
+      "each": [
+        2038.33728,
+        2716.84224
+      ],
+      "pair": 2760.3072,
+      "product_reference": 2038.3372800000002,
+      "uplift_above_prod_pct": 35.42
+    },
+    {
+      "links": "Deadly Poison I|Uhtred's Omen",
+      "each": [
+        2038.33728,
+        2716.84224
+      ],
+      "pair": 2760.3072,
+      "product_reference": 2038.3372800000002,
+      "uplift_above_prod_pct": 35.42
+    },
+    {
+      "links": "Searing Flame II|Uhtred's Omen",
+      "each": [
+        3804.17184,
+        2716.84224
+      ],
+      "pair": 5151.5856,
+      "product_reference": 3804.17184,
+      "uplift_above_prod_pct": 35.419
+    },
+    {
+      "links": "Fire Attunement|Uhtred's Omen",
+      "each": [
+        3313.4976,
+        2716.84224
+      ],
+      "pair": 4487.05152,
+      "product_reference": 3313.4976,
+      "uplift_above_prod_pct": 35.417
+    },
+    {
+      "links": "Searing Flame I|Uhtred's Omen",
+      "each": [
+        3668.83776,
+        2716.84224
+      ],
+      "pair": 4967.70624,
+      "product_reference": 3668.8377600000003,
+      "uplift_above_prod_pct": 35.403
+    },
+    {
+      "links": "Fire Mastery|Uhtred's Omen",
+      "each": [
+        3165.60384,
+        2716.84224
+      ],
+      "pair": 4273.67808,
+      "product_reference": 3165.60384,
+      "uplift_above_prod_pct": 35.004
+    },
+    {
+      "links": "Chaos Attunement|Xoph's Pyre",
+      "each": [
+        2716.84224,
+        3062.86848
+      ],
+      "pair": 3235.59936,
+      "product_reference": 3062.86848,
+      "uplift_above_prod_pct": 5.64
+    }
+  ],
+  "missing": "Two Tier=0 together excluded by research scope, not all illegal. Hit/crit/kill/event conditional value not assumed."
+}

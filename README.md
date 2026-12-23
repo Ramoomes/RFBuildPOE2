@@ -58,3 +58,6 @@ Warrior / Smith of Kitava, Radiant Grief и Radiance. Исследуем авт�
 ## v3.1 · Economic Power Progression
 
 [Отчёт, фактическая лестница 20–627k, числовой Protected 764k и статус HOLD](Research/v3.1/REPORT.md). [Public Edition](Public/v3.1/README_RU.md). Отдельный мастер сохраняет v3.0 и все 45 Adaptive.
+
+## v4.1 — Skill Optimization & Early Mapping
+Приоритет — кампания и первые карты L45–90, навыки и Spirit до дерева и вещей. [Отчёт](Research/v4.1/REPORT.md) · [дополнение MASTER PLAN 2.0](Research/v4.1/MASTER_PLAN_2.0_V4.1.md) · [состояние](Research/v4.1/STATE.json). Новая личная прогрессия поставлена отдельно; научные результаты v4.0 сохранены.

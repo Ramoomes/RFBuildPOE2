@@ -1,0 +1,21 @@
+applied,dex,eff,file,hit,int,life,mana,name,regen,reqDex,reqInt,reqStr,spirit,str,r
+Controlled Destruction + Fire Attunement + Rapid Casting I,32,11,45_Ember.xml,428.28,88,1202,14,Ember Fusillade,74.3,25,74,54,0,145,
+Considered Casting + Magnified Area I,32,11,45_Solar.xml,335.4129,88,1202,0,Solar Orb,74.3,25,74,54,0,145,2.9
+Controlled Destruction + Fire Attunement + Rapid Casting II,32,12,50_Ember.xml,528.9,108,1262,16,Ember Fusillade,78,25,82,54,0,145,
+Considered Casting + Magnified Area I,32,12,50_Solar.xml,415.0102,108,1262,0,Solar Orb,78,25,82,54,0,145,2.9
+Controlled Destruction + Fire Attunement + Rapid Casting II,32,13,55_Ember.xml,709.5,113,1396,18,Ember Fusillade,86.3,25,92,72,0,155,
+Considered Casting + Magnified Area I,32,13,55_Solar.xml,561.322,113,1396,0,Solar Orb,86.3,25,92,72,0,155,3.1
+Controlled Destruction + Fire Attunement + Rapid Casting II,32,14,60_Ember.xml,821.3,113,1496,20,Ember Fusillade,92.5,25,103,72,0,175,
+Considered Casting + Magnified Area I,32,14,60_Solar.xml,652.8819,113,1496,0,Solar Orb,92.5,25,103,72,0,175,3.1
+Controlled Destruction + Fire Attunement + Rapid Casting II + Efficiency II,32,15,65_Ember.xml,955.89,113,1761,14,Ember Fusillade,108.8,25,113,94,40,200,
+Considered Casting + Magnified Area I,32,15,65_Solar.xml,771.1276,113,1761,0,Solar Orb,108.8,25,113,94,40,200,3.2
+Controlled Destruction + Fire Attunement + Rapid Casting II + Efficiency II,32,15,70_Ember.xml,955.89,113,1824,14,Ember Fusillade,112.7,25,113,94,40,200,
+Considered Casting + Magnified Area I,32,15,70_Solar.xml,771.1276,113,1824,0,Solar Orb,112.7,25,113,94,40,200,3.2
+Controlled Destruction + Fire Attunement + Rapid Casting II + Efficiency II,32,15,75_Ember.xml,1061.24,113,2250,14,Ember Fusillade,259.8,25,113,121,40,210,
+Considered Casting + Magnified Area I,32,15,75_Solar.xml,855.786,113,2250,0,Solar Orb,259.8,25,113,121,40,210,3.2
+Controlled Destruction + Fire Attunement + Rapid Casting II + Efficiency II,32,15,80_Ember.xml,1061.24,113,2322,14,Ember Fusillade,268.1,25,113,121,40,210,
+Considered Casting + Magnified Area I,32,15,80_Solar.xml,855.786,113,2322,0,Solar Orb,268.1,25,113,121,40,210,3.2
+Controlled Destruction + Fire Attunement + Rapid Casting II + Efficiency II,32,15,85_Ember.xml,1061.24,113,2490,14,Ember Fusillade,287.5,25,113,121,40,250,
+Considered Casting + Magnified Area I,32,15,85_Solar.xml,855.786,113,2490,0,Solar Orb,287.5,25,113,121,40,250,3.2
+Controlled Destruction + Fire Attunement + Rapid Casting II + Efficiency II,32,15,90_Ember.xml,1061.24,113,2598,14,Ember Fusillade,338.7,25,113,121,40,265,
+Considered Casting + Magnified Area I,32,15,90_Solar.xml,855.786,113,2598,0,Solar Orb,338.7,25,113,121,40,265,3.2

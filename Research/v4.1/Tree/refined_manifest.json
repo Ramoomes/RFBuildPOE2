@@ -1,0 +1,41 @@
+[
+ {
+  "id": "L080_DamagePath",
+  "level": 80,
+  "removed": [],
+  "added": [
+   38707,
+   49734,
+   9414,
+   52993,
+   13610
+  ],
+  "sha256": "e542dbdc6a32bd37fe113634c7f65e27d93b5b932fe4292eeafcf2fdaaea32c1"
+ },
+ {
+  "id": "L085_DamagePath",
+  "level": 85,
+  "removed": [
+   28304,
+   51821
+  ],
+  "added": [
+   9414,
+   52993
+  ],
+  "sha256": "108155455ffa32383f2bb1c73781a5f3821fd33895bbccddbc45a899ebe0ae18"
+ },
+ {
+  "id": "L090_DamagePath",
+  "level": 90,
+  "removed": [
+   28304,
+   51821
+  ],
+  "added": [
+   9414,
+   52993
+  ],
+  "sha256": "5e93388c083e4b5643fd3332f8b485bf0e38ada529a72a3701ebdce72f371d62"
+ }
+]

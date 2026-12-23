@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "paired": 10,
+    "all_fields_identical": true
+  },
+  "natural": {
+    "paired": 42,
+    "all_fields_identical": true
+  },
+  "refined": {
+    "paired": 3,
+    "all_fields_identical": true
+  },
+  "asc": {
+    "paired": 80,
+    "all_fields_identical": true
+  },
+  "gear": {
+    "paired": 47,
+    "all_fields_identical": true
+  },
+  "regular_tree": {
+    "proposal_counts": {
+      "A": 10,
+      "B": 40,
+      "C": 246
+    },
+    "numerical_pass": {
+      "A": 10,
+      "C": 91
+    },
+    "all_screen_only_stable": true,
+    "caution": "Raw Choices.csv has no first-contact guard. C3 at L85/90 is not accepted: removes Incendiary."
+  },
+  "native_scope": "Inputs read by unmodified engine. Both stable and dev agree by exact JSON for all baseline/natural/refined/asc/gear rows. The root performs separate release replay."
+}

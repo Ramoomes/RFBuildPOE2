@@ -1,36 +1,38 @@
 {
   "schema_version": 1,
-  "version": "4.3",
+  "version": "4.4",
   "status": "PARTIALLY_BLOCKED",
   "date_utc": "2026-12-23",
-  "research_commit": "2911fb69ca702faf12d6b0bd0ea72611a6f2908a",
+  "research_commit": "b4968b393e527307ee3670ea7920f7b8d4d72840",
   "branch": "research/kitava-rf-v2.4",
-  "report_path": "Research/v4.3/REPORT.md",
-  "report_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/2911fb69ca702faf12d6b0bd0ea72611a6f2908a/Research/v4.3/REPORT.md",
+  "report_path": "Research/v4.4/REPORT.md",
+  "report_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/b4968b393e527307ee3670ea7920f7b8d4d72840/Research/v4.4/REPORT.md",
   "archive": {
-    "name": "Kitava_RF_v4.3_full.zip",
-    "path": "Releases/Kitava_RF_v4.3_full.zip",
-    "url": "https://raw.githubusercontent.com/Ramoomes/RFBuildPOE2/2911fb69ca702faf12d6b0bd0ea72611a6f2908a/Releases/Kitava_RF_v4.3_full.zip",
-    "github_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/2911fb69ca702faf12d6b0bd0ea72611a6f2908a/Releases/Kitava_RF_v4.3_full.zip",
-    "size_bytes": 10442154,
-    "sha256": "a1b039a404770c5dcf62382a6820c7778f5f40e9ccde78e50184d6487292d92c",
+    "name": "Kitava_RF_v4.4_full.zip",
+    "path": "Releases/Kitava_RF_v4.4_full.zip",
+    "url": "https://raw.githubusercontent.com/Ramoomes/RFBuildPOE2/b4968b393e527307ee3670ea7920f7b8d4d72840/Releases/Kitava_RF_v4.4_full.zip",
+    "github_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/b4968b393e527307ee3670ea7920f7b8d4d72840/Releases/Kitava_RF_v4.4_full.zip",
+    "size_bytes": 7176526,
+    "sha256": "185d8b4fe3ea6aadada8581d7f20bd3020b856fb7a1d5dea21e01913c6e3e588",
     "visibility": "public",
     "single_edition": true,
-    "readback": "PASS byte-for-byte and sha256 from GitHub; 2034 manifest files; 2035 current entries checked, zero pattern flags; older v4.2 ZIP retained at immutable previous commit and previously recursively scanned"
+    "readback": "PASS byte-for-byte and SHA256 from GitHub; 1408 manifest entries and 1409 scanned, zero pattern flags"
   },
   "checks": {
-    "pob_xml_code": "22/22 each pinned engine; independent",
-    "planner_native": "22/22 each pinned engine; independent",
-    "fallback": "66/66 byte-identical",
-    "research_text": "23 exact Git readbacks",
-    "helper": "22/22 profile identities and 5775 arithmetic regression cases",
-    "prior_archive": "1b7079646eb38a32902e0380790ea762ac423521"
+    "original_primary": "66/66 exact v4.3",
+    "fallback": "66/66 exact v4.2",
+    "conditional_transitions": "14/14 import codes match; measured XML identical except Notes",
+    "independent_numeric": "83 pairs exact Stable v0.27.0/Dev 253ac8a8",
+    "helper": "22 exact preset data + 87 new/14 previous checks; independent final ZIP QA",
+    "research_text": "40 exact Git readbacks",
+    "prior_archive": "2911fb69ca702faf12d6b0bd0ea72611a6f2908a"
   },
   "limitations": [
-    "client gameplay/TTK and first-contact timing not measured for Kitava",
-    "complete gear price and current possession unknown",
-    "floor vs recommended different example equipment and sockets, not normalized equal budget"
+    "client first Ignite and real map clearance not confirmed",
+    "whole gear budget and current possession UNKNOWN",
+    "model vs native Light correction and game exposure vs PoB specific discrepancy",
+    "new weapon architecture has different actual Spirit/gear, no price normalization; not universal DPS record"
   ],
-  "resume_path": "Research/v4.3/STOP_AND_RESUME.md",
+  "resume_path": "Research/v4.4/STOP_AND_RESUME.md",
   "protected_main": "0fafffbec65fd5963b525d36625c5aff96c7f524"
 }

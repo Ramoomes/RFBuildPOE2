@@ -1,0 +1,18 @@
+{
+  "stable_rows": 203,
+  "dev_finalist_replays": 44,
+  "fields": [
+    "light",
+    "active",
+    "radius",
+    "ehp",
+    "regen",
+    "pools",
+    "resists",
+    "attributes",
+    "required",
+    "freeSpirit",
+    "applied"
+  ],
+  "mismatches": {}
+}

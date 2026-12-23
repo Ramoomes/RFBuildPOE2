@@ -1,0 +1,658 @@
+id,name,actual_Uncut,area_gate,char_gate,spirit,status,evidence_rows
+Metadata/Items/Gems/SkillGemAbidingHexSupport,Abiding Hex,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAcrimonySupport,Acrimony,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAddedChaosDamageSupport,Chaos Attunement,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAddedColdDamageSupport,Cold Attunement,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAddedFireDamageSupport,Fire Attunement,1,4,0,0,confirmed_compatible,66
+Metadata/Items/Gems/SkillGemAddedLightningDamageSupport,Lightning Attunement,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAdditionalRemnantSupport,Abundant Remnants I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAdditionalRemnantTwoSupport,Abundant Remnants II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupport,Adhesive Grenades I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupportTwo,Adhesive Grenades II,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAdmixtureSupport,Admixture,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAdvancingStormSupport,Advancing Storm,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAftershockChanceSupport,Aftershock I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAftershockChanceSupportTwo,Aftershock II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAhnsCitadelSupport,Ahn's Citadel,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAilithLineageSupport,Ailith's Chimes,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAlignmentSupport,Alignment I,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAlignmentSupportThree,Alignment III,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAlignmentSupportTwo,Alignment II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAmanamusTitheSupport,Amanamu's Tithe,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAmbrosiaSupport,Ambrosia I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAmbrosiaSupportTwo,Ambrosia II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAmbushSupport,Find Weakness,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAmmoConservationSupport,Ammo Conservation I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAmmoConservationSupportFour,Arjun's Medal,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAmmoConservationSupportThree,Measured Ammo Conservation,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAmmoConservationSupportTwo,Ammo Conservation II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAmplificationSupport,Amplification,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAncestralAdvantageSupport,Ancestral Advantage,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemAncestralAidSupport,Ancestral Aid,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAncestralCallSupport,Ancestral Call I,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAncestralCallSupportThree,Ahuana's Aid,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAncestralCallSupportTwo,Ancestral Call II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAncestralInfernoSupport,Ancestral Inferno,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArakaalisLustSupport,Arakaali's Lust,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArbitersIngitionSupport,Arbiter's Ignition,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArbitersReachSupport,Arbiter's Reach,,,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArcaneSurgeSupport,Arcane Surge,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourBreakSupport,Armour Break,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourBreakSupportThree,Armour Break III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourBreakSupportTwo,Armour Break II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourDemolisherSupport,Armour Demolisher I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourDemolisherSupportTwo,Armour Demolisher II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourExplosionSupport,Armour Explosion,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmourImplosionSupport,Armour Implosion,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemArmsLengthSupport,Arms Length,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAstralProjectionSupport,Astral Projection,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAtaluiBloodlettingSupport,Atalui's Bloodletting,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAtmosphericManaSupport,Atmospheric Mana,5,55,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAtzirisAllureSupport,Atziri's Allure,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAtzirisCommunionSupport,Atziri's Communion,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAtzirisImpatienceSupport,Atziri's Impatience,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemAutoReloadSupport,Auto Reload,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBarbsSupport,Barbs I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBarbsSupportThree,Barbs III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBarbsSupportTwo,Barbs II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBattershoutSupport,Battershout,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBeguilingShadesSupport,Beguiling Shades,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBeheadSupport,Behead I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBeheadSupportTwo,Behead II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport,Bhatair's Vengeance,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBiddingSupport,Bidding I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBiddingSupportThree,Master's Will,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBiddingSupportTwo,Bidding II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBitingFrostSupport,Biting Frost I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBitingFrostSupportTwo,Biting Frost II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBladeEruptionSupport,Blade Eruption,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBlazingCriticalSupport,Blazing Critical,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBleedSupport,Bleed I,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBleedSupportFour,Bleed IV,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBleedSupportThree,Bleed III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBleedSupportTwo,Bleed II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBlindSupport,Surprise Attack,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBlindSupportTwo,Blinding Potency,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBlindsideSupport,Blindside,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBloodCoatingSupport,Blood Reave,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBloodFountainSupport,Font of Blood,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBloodMagicSupport,Lifetap,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBloodNovaSupport,Sevira's Devotion,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBloodRageSupport,Bloodthirst,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBloodlustSupport,Bloodlust,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBoneShrapnelSupport,Bone Shrapnel,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBoneSpireSupport,Darktongue's Reproach,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBoundlessEnergySupport,Boundless Energy I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBoundlessEnergySupportTwo,Boundless Energy II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBountySupport,Bounty,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBountySupportTwo,Bounty II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBrambleslamSupport,Brambleslam,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBranchingFissuresSupport,Branching Fissures I,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBranchingFissuresSupportTwo,Branching Fissures II,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBreachlordsAmalgamSupport,Breachlord's Amalgam,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemBreachlordsRiftSupport,Breachlord's Rift,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBreakingPinSupport,Breaking Pin,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBrinkSupport,Brink I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBrinkSupportTwo,Brink II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBrittleArmourSupport,Brittle Armour,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBrutalitySupport,Brutality I,1,4,0,0,confirmed_compatible,12
+Metadata/Items/Gems/SkillGemBrutalitySupportThree,Pure Brutality,5,55,0,0,possible_pob_error,15
+Metadata/Items/Gems/SkillGemBrutalitySupportTwo,Brutality II,2,16,0,0,confirmed_compatible,11
+Metadata/Items/Gems/SkillGemBrutusBrainSupport,Brutus' Brain,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBurgeonSupport,Burgeon I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBurgeonSupportTwo,Burgeon II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemBurningRunesSupport,Burning Inscription,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCadenceSupport,Cadence,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCalculatedTrapsSupport,Calculated Traps,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCaltropsSupport,Caltrops,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCannibalismSupport,Cannibalism I,3,33,0,15,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemCannibalismSupportTwo,Cannibalism II,4,45,0,30,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemCatalysingElementsSupport,Catalysing Elements,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCathasBrillianceSupport,Catha's Brilliance,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChainReactionSupport,Chain Reaction,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemChainSupport,Chain I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChainSupportThree,Chain III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChainSupportTwo,Chain II,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChaosMasterySupport,Chaos Mastery,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChaoticFreezeSupport,Chaotic Freeze,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemChargeInhibitionSupport,Charge Inhibitor,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChargeProfusionSupport,Charge Profusion I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChargeProfusionSupportTwo,Charge Profusion II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChargedMarkSupport,Charged Mark,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemChargedShotsSupport,Charged Shots I,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemChargedShotsSupportTwo,Charged Shots II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCharmBountySupport,Charm Bounty,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemChillingIceSupport,Frost Nexus,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCirelsCultivationSupport,Cirel's Cultivation,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemClaritySupport,Clarity I,1,4,0,10,confirmed_compatible,5
+Metadata/Items/Gems/SkillGemClaritySupportTwo,Clarity II,4,45,0,20,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemClashSupport,Clash,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCloseCombatSupport,Close Combat I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCloseCombatSupportTwo,Close Combat II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCloudOfVipersSupport,Cloud Of Vipers,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemColdExposureSupport,Cold Exposure,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemColdInhibitionSupport,Cold Inhibitor,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemColdMasterySupport,Cold Mastery,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCombatReloadSupport,Ratha's Assault,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemComboFinisherSupport,Combo Finisher I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemComboFinisherSupportTwo,Combo Finisher II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCombustionSupport,Combustion,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCommandmentSupport,Commandment,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCommiserateSupport,Commiserate,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCompressedDurationSupport,Compressed Duration I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCompressedDurationSupportTwo,Compressed Duration II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemConcealSupport,Conceal,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemConcentratedAreaSupport,Concentrated Area,1,4,0,0,requires_game_test,8
+Metadata/Items/Gems/SkillGemConcoctSupport,Concoct I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemConcoctSupportTwo,Concoct II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemConcussiveRunesSupport,Concussive Runes,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemConcussiveSpellsSupport,Concussive Spells,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemConsideredCastingSupport,Considered Casting,2,16,0,0,conditionally_compatible,3
+Metadata/Items/Gems/SkillGemControlledDestructionSupport,Controlled Destruction,1,4,0,0,confirmed_compatible,12
+Metadata/Items/Gems/SkillGemControlledHazardSupport,Controlled Hazard,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCoolHeadedSupport,Cool Headed,3,33,0,15,conditionally_compatible,1
+Metadata/Items/Gems/SkillGemCooldownRecoverySupport,Cooldown Recovery I,3,33,0,0,confirmed_compatible,6
+Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo,Cooldown Recovery II,4,45,0,0,confirmed_compatible,6
+Metadata/Items/Gems/SkillGemCorpseConservationSupport,Corpse Conservation,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCorrosion,Corrosion,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCorruptingCrySupport,Corrupting Cry I,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCorruptingCrySupportThree,Paquate's Pact,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCorruptingCrySupportTwo,Corrupting Cry II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCracklingBarrierSupport,Crackling Barrier,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCraterSupport,Crater,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCrazedMinionsSupport,Crazed Minions,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCrazedMinionsTwoSupport,From the Icy Brink,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCreepingChillSupport,Creeping Chill,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCrescendoSupport,Crescendo I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCrescendoSupportThree,Ancestral Crescendo,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCrescendoSupportTwo,Crescendo II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCrystallineShardsSupport,Crystalline Shards,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemCullingStrikeSupport,Culling Strike I,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCullingStrikeSupportTwo,Culling Strike II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCulminationSupport,Culmination I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCulminationSupportTwo,Culmination II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemCurseEffectSupport,Heightened Curse,5,55,0,0,conditionally_compatible,3
+Metadata/Items/Gems/SkillGemCursedGroundSupport,Cursed Ground,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDangerousResolveSupport,Deadly Resolve,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDanseMacabreSupport,Danse Macabre,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDaressosPassionSupport,Daresso's Passion,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDarkTortureSupport,Dark Torture,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDauntlessSupport,Dauntless,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDazeSupport,Daze,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDeadlyCurrentSupport,Coursing Current,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDeadlyHeraldsSupport,Deadly Herald,3,33,0,20,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDeadlyIgnitesSupport,Searing Flame I,2,16,0,0,confirmed_compatible,11
+Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree,Searing Flame III,4,45,0,0,confirmed_compatible,31
+Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo,Searing Flame II,3,33,0,0,confirmed_compatible,11
+Metadata/Items/Gems/SkillGemDeadlyPoisonSupport,Deadly Poison I,2,16,0,0,conditionally_compatible,1
+Metadata/Items/Gems/SkillGemDeadlyPoisonSupportTwo,Deadly Poison II,4,45,0,0,conditionally_compatible,1
+Metadata/Items/Gems/SkillGemDeatheaterSupport,Deatheater,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDeathmarchSupport,Deathmarch,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDeathsFurySupport,Inner Rage,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDecaySupport,Decay,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDecayingHexSupport,Decaying Hex,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDeepCutsSupport,Deep Cuts I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDeepCutsSupportTwo,Deep Cuts II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDefensiveStanceSupport,Defensive Stance,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDefySupport,Defy I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDefySupportTwo,Defy II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDelayedGratificationSupport,Delayed Gratification,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDelayedReactionSupport,Delayed Reaction,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDeliberationSupport,Deliberation,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDerangeSupport,Derange,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDiallasDesireSupport,Dialla's Desire,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDirestrikeSupport,Direstrike I,2,16,0,20,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDirestrikeSupportTwo,Direstrike II,4,45,0,40,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDismemberSupport,Dismember I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDismemberSupportTwo,Dismember II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDoedresUndoingSupport,Doedre's Undoing,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemDoubleBarrelSupport,Double Barrel I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDoubleBarrelSupportThree,Double Barrel III,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDoubleBarrelSupportTwo,Double Barrel II,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDrainedAilmentSupport,Drain Ailments,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDurabilitySupport,Durability I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemDurabilityTwoSupport,Durability II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEchoingCrySupport,Echoing Cry,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEfficiencySupport,Efficiency I,1,4,0,0,conditionally_compatible,4
+Metadata/Items/Gems/SkillGemEfficiencySupportTwo,Efficiency II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEinharsBeastriteSupport,Einhar's Beastrite,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElectrocuteSupport,Electrocute,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElementalArmamentSupport,Elemental Armament I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElementalArmamentSupportThree,Elemental Confluence,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo,Elemental Armament II,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElementalArmySupport,Elemental Army,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElementalDischarge,Elemental Discharge,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemElementalFocusSupport,Elemental Focus,3,33,0,0,conditionally_compatible,9
+Metadata/Items/Gems/SkillGemElementalPenetrationSupport,Elemental Penetration,2,16,0,0,confirmed_incompatible,3
+Metadata/Items/Gems/SkillGemEmbitterSupport,Embitter,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEmpoweredCullSupport,Murderous Intent,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEmpoweredSparksSupport,Charged Sparks,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEmpoweredSparksSupportTwo,Polar Sparks,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEncroachingGroundSupport,Encroaching Ground,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEnergyCapacitorSupport,Energy Capacitor,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEnergyRetentionSupport,Energy Retention,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEnergyShieldOnShockKillSupport,Shock Siphon,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEnragedWarcrySupport,Enraged Warcry I,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEnragedWarcrySupportTwo,Enraged Warcry II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEonyrsThunderSupport,Eonyr's Thunder,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemErodingSandsSupport,Eroding Sands,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEscalatingPoisonSupport,Escalating Poison,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEscalatingTotemsSupport,Escalating Totems,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEshsProwessSupport,Esh's Prowess,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEshsRadianceSupport,Esh's Radiance,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemEssenceHarvestSupport,Essence Harvest,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemEternalMarkSupport,Eternal Mark,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemExciseSupport,Excise,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExcisionSupport,Excision,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExecrateSupport,Execrate,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExecuteSupport,Execute I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExecuteSupportThree,Execute III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExecuteSupportTwo,Execute II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExpandSupport,Expand,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExpanseSupport,Expanse,1,4,0,0,requires_game_test,4
+Metadata/Items/Gems/SkillGemExploitWeaknessSupport,Exploit Weakness,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemExplosiveGrowthSupport,Accelerated Growth,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo,Malignant Growth,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemExplosiveRetreatSupport,Explosive Retreat,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemExposingCrySupport,Exposing Cry,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemExtractionSupport,Extraction,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFanTheFlamesSupport,Fan The Flames I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo,Fan The Flames II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemFarCombatSupport,Longshot I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFarCombatSupportTwo,Longshot II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFeedingFrenzySupport,Feeding Frenzy I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFeedingFrenzySupportTwo,Feeding Frenzy II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFerocitySupport,Ferocity,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFieryDeathSupport,Fiery Death,2,16,0,0,conditionally_compatible,7
+Metadata/Items/Gems/SkillGemFireExposureSupport,Fire Exposure,4,45,0,0,conditionally_compatible,2
+Metadata/Items/Gems/SkillGemFireInhibitionSupport,Fire Inhibitor,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFireMasterySupport,Fire Mastery,5,55,0,0,confirmed_compatible,8
+Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo,Fire Penetration II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFistOfKalguurSupport,Fist Of Kalguur,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFistOfWarSupport,Fist of War I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFistOfWarSupportThree,Fist of War III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFistOfWarSupportTwo,Fist of War II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFlamePillarSupport,Flame Pillar,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFlamepierceSupport,Innocence's Ambition,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFleetingRemnantsSupport,Harmonic Remnants I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFleetingRemnantsSupportTwo,Harmonic Remnants II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFlukeSupport,Fluke,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemFlukeSupportTwo,Ixchel's Torment,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemFocusedCurseSupport,Focused Curse,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFontofAngerSupport,Font of Anger,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemForkSupport,Fork,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFreezeForkSupport,Sin's Lament,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFreezeSupport,Freeze,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFrenziedRiposteSupport,Frenzied Riposte,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFrenzyOnDismemberSupport,Frenzied Slicing,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemFreshClipSupport,Fresh Clip,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemFreshClipSupportTwo,Rapid Clip,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemFrostfireSupport,Frostfire,3,33,0,0,conditionally_compatible,2
+Metadata/Items/Gems/SkillGemFrozenSpiteSupport,Frozen Spite,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGalvanisingBladesSupport,Galvanising Blades I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemGalvanisingBladesSupportTwo,Galvanising Blades II,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemGambleshotSupport,Gambleshot,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGarukhansResolveSupport,Garukhan's Resolve,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGlacierSupport,Glacier,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemGloryOnKillSupport,Glorious Carnage,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemGorgeSupport,Gorge,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGougeSupport,Gouge,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGroundingRodSupport,Grounding Rod,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGrowingStormsSupport,Growing Storm,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemGuatelitzisAblationSupport,Guatelitzi's Ablation,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHaemocrystalsSupport,Haemocrystals,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHardyTotemsSupport,Hardy Totems I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHardyTotemsSupportThree,Tawhoa's Tending,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHardyTotemsSupportTwo,Hardy Totems II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHayoxisFulminationSupport,Hayoxi's Fulmination,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHealingRunesSupport,Healing Runes,,,0,10,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportOne,Enduring Impact I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportTwo,Enduring Impact II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHeftSupport,Heft,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHeightenedAccuracySupport,Heightened Accuracy I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHeightenedAccuracySupportTwo,Heightened Accuracy II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHeightenedChargesSupport,Heightened Charges,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHelbrymsHideSupport,Helbrym's Hide,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHerDeclarationSupport,Her Declaration,,,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHerbalismSupport,Herbalism I,2,16,0,15,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemHerbalismSupportTwo,Herbalism II,4,45,0,30,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemHexBloomSupport,Hex Bloom,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHitAndRunSupport,Hit and Run,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHolyDescentSupport,Holy Descent,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemHourglassSupport,Hourglass,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHulkingMinionsSupport,Hulking Minions,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemHyrrisDrawSupport,Hyrri's Draw,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemIceBiteSupport,Ice Bite I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemIceBiteSupportTwo,Ice Bite II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemIcicleSupport,Icicle,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemIgniteDurationSupport,Eternal Flame I,1,4,0,0,confirmed_compatible,13
+Metadata/Items/Gems/SkillGemIgniteDurationSupportThree,Inferno,4,45,0,0,requires_game_test,2
+Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo,Eternal Flame II,3,33,0,0,confirmed_compatible,32
+Metadata/Items/Gems/SkillGemIgniteSupport,Ignite I,1,4,0,0,confirmed_compatible,19
+Metadata/Items/Gems/SkillGemIgniteSupportThree,Ignite III,5,55,0,0,confirmed_compatible,5
+Metadata/Items/Gems/SkillGemIgniteSupportTwo,Ignite II,3,33,0,0,confirmed_compatible,27
+Metadata/Items/Gems/SkillGemImmolateSupport,Immolate,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpactShockwaveSupport,Impact Shockwave,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpaleSupport,Impale,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpalingBladeSupport,Impaling Blade I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpalingBladeSupportThree,Impaling Blade III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpalingBladeSupportTwo,Impaling Blade II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpendingDoomSupport,Impending Doom,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemImpendingDoomTwoSupport,Imminent Doom,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemIncisionSupport,Incision,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemIncreaseLimitSupport,Overabundance I,1,4,0,0,conditionally_compatible,2
+Metadata/Items/Gems/SkillGemIncreaseLimitSupportTwo,Overabundance II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport,Supercritical,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInevitableCriticalsSupport,Inexorable Critical,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo,Avowed Inexorable Critical,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInfernalEmpowermentSupport,Infernal Empowerment,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemInfernalLegionSupport,Infernal Legion I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInfernalLegionSupportThree,Infernal Legion III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInfernalLegionSupportTwo,Infernal Legion II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInfusionInhibitionSupport,Infusion Inhibitor,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemInnervateSupport,Innervate,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemIntenseAgonySupport,Intense Agony,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemJaggedGroundSupport,Jagged Ground,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemJaggedGroundSupportTwo,Tectonic Ground,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemJaggedGroundThreeSupport,Unstable Ground,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemKalisasCrescendoSupport,Kalisa's Crescendo,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemKaomsMadnessSupport,Kaom's Madness,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemKhatalsRejuvenationSupport,Khatal's Rejuvenation,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemKnockbackSupport,Knockback,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemKnockbackWaveSupport,Wind Wave,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemKulemaksDominionSupport,Kulemak's Dominion,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemKurgalsLeashSupport,Kurgal's Leash,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemLastGaspSupport,Last Gasp,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLastingFrostSupport,Deep Freeze,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLastingGroundSupport,Lasting Ground,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLastingShockSupport,Lasting Shock,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLifeFlaskSupport,Life Bounty,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLifeLeechSupport,Life Leech I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLifeLeechSupportThree,Life Leech III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLifeLeechSupportTwo,Life Leech II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLifeOnCullSupport,Life Drain,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLightningExposureSupport,Lightning Exposure,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLightningInhibitionSupport,Lightning Inhibitor,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLightningMasterySupport,Lightning Mastery,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLivingLightningSupport,Living Lightning I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLivingLightningSupportTwo,Living Lightning II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLockdownSupport,Lockdown,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLongFuseSupport,Long Fuse I,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLongFuseSupportTwo,Long Fuse II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLoyaltySupport,Loyalty,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemLunarBombardmentSupport,Lunar Bombardment,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemLundarasGaleSupport,Lundara's Gale,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMagneticRemnantsSupport,Magnetic Remnants,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMagnifiedAreaSupport,Magnified Area I,1,4,0,0,confirmed_compatible,7
+Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo,Magnified Area II,3,33,0,0,confirmed_compatible,22
+Metadata/Items/Gems/SkillGemMaimSupport,Maim,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMaladySupport,Malady,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemManaFlareSupport,Mana Flare,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemManaFlareTwoSupport,Mana Burst,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemManaFlaskSupport,Mana Bounty,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemManaFountainSupport,Font of Mana,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemManaLeechSupport,Mana Leech,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemManaOnCullSupport,Soul Drain,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMarkForDeathSupport,Mark for Death I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemMarkForDeathSupportTwo,Mark for Death II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemMarkOfSiphoningSupport,Mark of Siphoning I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo,Mark of Siphoning II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemMeatShieldSupport,Meat Shield I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMeatShieldSupportTwo,Meat Shield II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMedvedsFellingSupport,Medved's Felling,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMeginordsPrideSupport,Meginord's Pride,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport,Heavy Swing,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMinionInstabilitySupport,Minion Instability,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMinionMasterySupport,Minion Mastery,5,55,0,0,mechanic_unknown,1
+Metadata/Items/Gems/SkillGemMinionMeleeSplashSupport,Minion Splash I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMinionMeleeSplashSupportTwo,Minion Splash II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMinionPactSupport,Minion Pact I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMinionPactSupportTwo,Minion Pact II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMobilitySupport,Mobility,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMomentumSupport,Momentum,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMorganasTempestSupport,Morgana's Tempest,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMorrigansInsightSupport,Morrigan's Insight,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMultiTrapSupport,Multitrap,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemMultishotSupport,Multishot I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMultishotSupportTwo,Multishot II,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMusterSupport,Muster,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMysticismSupport,Mysticism I,2,16,0,15,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemMysticismSupportTwo,Mysticism II,4,45,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemNeuralOverload,Neural Overload,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemNgamahusFireSupport,Ngamahu's Fire,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemNimbleReloadSupport,Nimble Reload,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemNovaProjectilesSupport,Nova Projectiles,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemNovaProjectilesTwoSupport,Burst Nova,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOisinsOathSupport,Oisin's Oath,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOlrothsConvictionSupport,Olroth's Conviction,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemOlrothsHubrisSupport,Olroth's Hubris,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOpenWoundSupport,Open Wound,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOpenWoundSupportTwo,Open Wound II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOpeningMoveSupport,Opening Move,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemOverchannelSupport,Overchannel,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOverchargeSupport,Overamplification,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOverextendSupport,Overextend,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOverpoweringFurySupport,Overpowering Fury,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemOverreachSupport,Overreach,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemParryArmourBreakSupport,Shattering Parry,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPayloadSupport,Payload,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPerfectEnduranceSupport,Perfected Endurance,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPerfectionSupport,Perfection,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPerpetualCharge,Perpetual Charge,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPersistentGroundSupport,Persistent Ground I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPersistentGroundSupportThree,Persistent Ground III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPersistentGroundSupportTwo,Persistent Ground II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPhysicalMasterySupport,Physical Mastery,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPierceSupport,Pierce I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPierceSupportThree,Pierce III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPierceSupportTwo,Pierce II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPietysMercySupport,Dominus' Grasp,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPinSupport,Pin,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPinSupportThree,Pin III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPinSupportTwo,Pin II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPinnedSupport,Pinned,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPinpointCritical,Pinpoint Critical,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPlannedFuseSupport,Planned Fuse,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPoisonSporesSupport,Poison Spores,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemPoisonSupport,Poison I,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPoisonSupportThree,Poison III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPoisonSupportTwo,Poison II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPotentExposureSupport,Potent Exposure,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPracticalMagicSupport,Practical Magic,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo,Practical Magic II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPracticedComboSupport,Practiced Combo,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPrecisionSupport,Precision I,1,4,0,10,conditionally_compatible,1
+Metadata/Items/Gems/SkillGemPrecisionSupportTwo,Precision II,4,45,0,20,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProfanitySupport,Profanity,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProfanitySupportTwo,Pervasive Profanity,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProjectileAccelerationSupport,Projectile Acceleration,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProjectileAccelerationSupportThree,Ballistics,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProjectileAccelerationSupportTwo,Phasing,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProjectileDecelerationSupport,Heavy Projectiles I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProjectileDecelerationSupportTwo,Heavy Projectiles II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemProlongedDurationSupport,Prolonged Duration I,1,4,0,0,conditionally_compatible,7
+Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo,Prolonged Duration II,3,33,0,0,conditionally_compatible,4
+Metadata/Items/Gems/SkillGemProlongedElectrocutionSupport,Prolonged Electrocution,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport,Prototype Seventeen,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPunchThroughSupport,Punch Through,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPuppetMasterSupport,Puppet Master I,2,16,0,15,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPuppetMasterTwoSupport,Puppet Master II,4,45,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPursuitSupport,Pursuit I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPursuitSupportThree,Pursuit III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemPursuitSupportTwo,Pursuit II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemQuenchSupport,Quench,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemQuillburstSupport,Quill Burst,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRageSupport,Rage I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRageSupportThree,Rage III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRageSupportTwo,Rage II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRageforgedSupport,Rageforged I,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRageforgedSupportTwo,Rageforged II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRagingCrySupport,Raging Cry,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRakiatasFlowSupport,Rakiata's Flow,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRapidAttacksSupport,Rapid Attacks I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRapidAttacksSupportThree,Frantic Rapid Attacks,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo,Rapid Attacks II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRapidCastingSupport,Rapid Casting I,1,4,0,0,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemRapidCastingSupportThree,Shifting Rapid Casting,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRapidCastingSupportTwo,Rapid Casting II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRearmSupport,Rearm I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRearmSupportTwo,Rearm II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRefractionSupport,Refraction I,2,16,0,10,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRefractionSupportThree,Subjugation,5,55,0,10,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRefractionSupportTwo,Refraction II,3,33,0,10,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemReinforcedTotemsSupport,Reinforced Totems I,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemReinforcedTotemsSupportTwo,Reinforced Totems II,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRelentlessRageSupport,Relentless Rage,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRemnantPotencySupport,Remnant Potency,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRemnantPotencySupportThree,Remnant Potency III,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo,Remnant Resonance,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRendingApexSupport,Rending Apex,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemReprieveSupport,Reprieve,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemResilientShadesSupport,Resilient Shades I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemResilientShadesSupportTwo,Resilient Shades II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRetaliateSupport,Retaliate I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRetaliateSupportTwo,Retaliate II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRetreatSupport,Retreat I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRetreatSupportThree,Retreat III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRetreatSupportTwo,Retreat II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemReverberateSupport,Reverberate,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRigwaldsFerocitySupport,Rigwald's Ferocity,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRipSupport,Rip,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRitualisticCurseSupport,Ritualistic Curse,3,33,0,0,conditionally_compatible,4
+Metadata/Items/Gems/SkillGemRomirasRequitalSupport,Romira's Requital,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemRuneforgedBladesSupport,Runeforged Blades,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRunicExtractionSupport,Runic Extraction,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRunicInfusionSupport,Runic Infusion,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRuptureSupport,Compound Fracture,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRustedSpikesSupport,Rusted Spikes,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemRuthlessSupport,Ruthless,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSacrificialLambSupport,Sacrificial Lamb I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSacrificialLambSupportTwo,Sacrificial Lamb II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSacrificialOfferingSupport,Sacrificial Offering,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSalvoSupport,Salvo,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSandCoatedSupport,Sand and Death,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSandstormSupport,Sandstorm,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemScouringFlame,Scouring Flame,,,0,0,possible_pob_error,10
+Metadata/Items/Gems/SkillGemSecondWindSupport,Second Wind I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSecondWindSupportThree,Second Wind III,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSecondWindSupportTwo,Second Wind II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSelflessRemnantsSupport,Selfless Remnants,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSeraphsHeartSupport,Seraph's Heart,,,0,45,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSevirasHungerSupport,Silas' Hunger,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSevirasMaliceSupport,Sevira's Malice,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSevirasWrathSupport,Greatwolf's Bane,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSharpenedBladesSupport,Sharpened Blades,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemShockConductionSupport,Shock Conduction I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemShockConductionSupportTwo,Shock Conduction II,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemShockSupport,Shock,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemShockingLeapSupport,Shocking Leap,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemShockingRiftSupport,Electromagnetism,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemShortFuseSupport,Short Fuse I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemShortFuseSupportTwo,Short Fuse II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSittingDuckSupport,Sitting Duck,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSkitterbotsSupport,Skitterbots,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSkitteringStoneSupport,Skittering Stone I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSkitteringStoneSupportTwo,Skittering Stone II,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSlamAftershocksSupport,Tectonic Slams,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSlowPotencySupport,Slow Potency,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSoleraisSpiteSupport,Solerai's Spite,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSparSupport,Spar,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSpectralStaggershotSupport,Spectral Staggershot,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSpectralTwinshotSupport,Spectral Twinshot,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSpectralVolleySupport,Spectral Volley,4,45,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSpellCascadeSupport,Spell Cascade,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSpellEchoSupport,Spell Echo,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSplinteringIceSupport,Splintering Ice,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSplinteringTotemSupport,Splinter Totem I,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSplinteringTotemSupportTwo,Splinter Totem II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemStaticShocksSupport,Static Shocks,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSteadfastSupport,Steadfast I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSteadfastSupportTwo,Steadfast II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStoicismSupport,Stoicism I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStoicismSupportTwo,Stoicism II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStompingGroundSupport,Stomping Ground,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemStormchainSupport,Stormchain,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStormfireSupport,Stormfire,3,33,0,0,conditionally_compatible,2
+Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport,Streamlined Rounds,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemStrongHeartedSupport,Strong Hearted,3,33,0,15,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStunSupport,Stun I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStunSupportThree,Relentless Stun,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStunSupportTwo,Stun II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStunforgedSupport,Stunforged,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemStyrnsFerocitySupport,Styrn's Ferocity,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemStyrnsMountainSupport,Styrn's Mountain,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemSupportBurstingPlague,Bursting Plague,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemSwiftAfflictionSupport,Swift Affliction I,1,4,0,0,confirmed_compatible,17
+Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree,Acute Affliction,5,55,0,0,confirmed_incompatible,3
+Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo,Swift Affliction II,3,33,0,0,confirmed_compatible,20
+Metadata/Items/Gems/SkillGemSyzygySupport,Syzygy,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTacatisIreSupport,Tacati's Ire,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTangmazusThuribleSupport,Tangmazu's Thurible,,,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTasaliosRhythmSupport,Tasalio's Rhythm,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemTearSupport,Tear,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTecrodsRevengeSupport,Tecrod's Revenge,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTempestuousTempoSupport,Rising Tempest,2,16,0,0,conditionally_compatible,1
+Metadata/Items/Gems/SkillGemTerrainChainSupport,Ricochet I,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTerrainChainSupportTwo,Ricochet II,4,45,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemThornskinSupport,Thornskin I,2,16,0,20,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemThornskinSupportTwo,Thornskin II,4,45,0,40,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemThrillOfTheKillSupport,Thrill of the Kill I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo,Thrill of the Kill II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTirelessSupport,Tireless,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemTrickstersShardSupport,Trickster's Shard,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTulsAvalancheSupport,Tul's Avalanche,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemTulsStillnessSupport,Tul's Stillness,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUhtredAugurySupport,Uhtred's Augury,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUhtredExodusSupport,Uhtred's Exodus,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUhtredOmenSupport,Uhtred's Omen,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUhtredsConstellationSupport,Uhtred's Constellation,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUhtredsRiteSupport,Uhtred's Rite,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUndermineSupport,Undermine,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUnerringPowerSupport,Unerring Power,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUnleashSupport,Unleash,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUntouchableSupport,Untouchable,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUpheavalSupport,Upheaval,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemUpheavalSupportTwo,Seismic Upheaval,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemUpwellingSupport,Upwelling I,,,0,15,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUpwellingSupportTwo,Upwelling II,,,0,30,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUrgentTotemsSupport,Urgent Totems I,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemUrgentTotemsSupportThree,Urgent Totems III,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemUrgentTotemsSupportTwo,Urgent Totems II,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemUruksSmeltingSupport,Uruk's Smelting,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemUulNetolsEmbraceSupport,Uul-Netol's Embrace,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVampirismSupport,Vampirism,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVanguardSupport,Vanguard I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemVanguardSupportTwo,Vanguard II,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemVarashtasBlessingSupport,Varashta's Blessing,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVerglasSupport,Verglas,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVilentasPropulsionSupport,Vilenta's Propulsion,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemViridisLeadSupport,Viridi's Lead,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVitalitySupport,Vitality I,1,4,0,20,confirmed_compatible,5
+Metadata/Items/Gems/SkillGemVitalitySupportTwo,Vitality II,4,45,0,40,confirmed_compatible,3
+Metadata/Items/Gems/SkillGemVolatileShadesSupport,Volatile Shades,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemVolatilitySupport,Volatility,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVolcanicEruptionSupport,Volcanic Eruption,2,16,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVoltSupport,Volt,2,16,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemVoranasSiegeSupport,Vorana's Siege,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemVruunsAftermathSupport,Vruun's Aftermath,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemVruunsInevitabilitySupport,Vruun's Inevitability,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWallFortress,Fortress I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemWallFortressTwo,Fortress II,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemWarmBloodedSupport,Warm Blooded,3,33,0,15,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWastingHexSupport,Wasting Hex,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWideStanceSupport,Cleaving Stance,3,33,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemWildfireSupport,Wildfire,2,16,0,0,conditionally_compatible,3
+Metadata/Items/Gems/SkillGemWildshardsSupport,Wildshards I,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWildshardsSupportThree,Sione's Temper,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWildshardsSupportTwo,Wildshards II,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWindBladesSupport,Wind Blades,5,55,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemWindowOfOpportunitySupport,Window of Opportunity I,1,4,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemWindowOfOpportunitySupportTwo,Window of Opportunity II,5,55,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemWitheringTouchSupport,Withering Touch,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemXibaquasRendingSupport,Xibaqua's Rending,,,0,0,confirmed_incompatible,0
+Metadata/Items/Gems/SkillGemXophsPyreSupport,Xoph's Pyre,,,0,0,possible_pob_error,5
+Metadata/Items/Gems/SkillGemZarokhsRefrainSupport,Zarokh's Refrain,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemZarokhsRevoltSupport,Zarokh's Revolt,,,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemZenithSupport,Zenith I,1,4,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemZenithSupportTwo,Zenith II,3,33,0,0,mechanic_unknown,0
+Metadata/Items/Gems/SkillGemZerphisLegacySupport,Zerphi's Infamy,,,0,0,mechanic_unknown,0

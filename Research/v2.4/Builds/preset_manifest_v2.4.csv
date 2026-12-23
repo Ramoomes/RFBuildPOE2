@@ -1,0 +1,12 @@
+﻿Loadout,ID,Level,Title,Source,SHA256,Evidence
+190,D018,100,"100 | v2.4 • Баланс: 3.7 м, защита и реген",D018.xml,98233828decd8f24e4fcd4d00325264dbab4271e860c50e2fde0dca944412a89,v2.4 native + external Light; exact full basket not verified
+191,A022,100,100 | v2.4 • Быстрые карты: дорогое улучшение Q048,A022.xml,615b69bcb51ae40d0194b969eb8749567a1c833cc65bd3d423f8cfb33559b7b8,v2.4 native + external Light; exact full basket not verified
+192,A033,100,100 | v2.4 • Щит и широкий Ignite,A033.xml,a66a15a4a06fa8b828e5e1f958dabf0e8d1d7ff537affe089a460bf03cfe1443,v2.4 native + external Light; exact full basket not verified
+193,A044,100,100 | v2.4 • Приоритет физической защиты,A044.xml,af33c17fbe3d0c120bce626f579c4279cfa978d4a4de715f55e3417b4c09600a,v2.4 native + external Light; exact full basket not verified
+194,A055,100,100 | v2.4 • Альтернативная усиленная защита,A055.xml,7fc4037c8847c48da7933c597804bb85f4be12117f3b2c7f57ed3150a64aba07,v2.4 native + external Light; exact full basket not verified
+195,B074,100,100 | v2.4 • Вариант Lightning Coil,B074.xml,92feb49c24e6491bab44aa43b2b42853108c7e49d75266d4b9e4ec73462eb2bb,v2.4 native + external Light; exact full basket not verified
+196,F007,100,100 | v2.4 • Физическая защита: длительность и EHP,F007.xml,980b988636df5b81f3ab150f9a8a007b435d4d20d658e7fe557abf85b632c1e3,v2.4 native + external Light; exact full basket not verified
+197,E008,100,100 | v2.4 • Чистый максимум без двойного коррапта,E008.xml,2ef5b17a456601be72cb06b1a2df3aa5604a69d9a28e1943849bd437640ce6e7,v2.4 native + external Light; exact full basket not verified
+198,E053,100,100 | v2.4 • Широкие карты: 4.0 м с защитой D018,E053.xml,b11cd02ebcd28dc2cfd115c101ea9ade1beda3db7609a7666340dd9ccac6136d,v2.4 measured native; exact full basket not verified
+199,E009,100,100 | v2.4 • Пик без двойного Fireflower,E009.xml,294e0bcd76ce31751c8878eb858d3ed5530bbf434cda9f9ac43ecd83daa6cd01,v2.4 measured native; exact full basket not verified
+200,F013,100,100 | v2.4 • Максимальный физический порог,F013.xml,61aebc07eb7f0b125a5f633164851c26727a1b1ebec5e4bccdda0b3f5957626f,v2.4 measured native; exact full basket not verified

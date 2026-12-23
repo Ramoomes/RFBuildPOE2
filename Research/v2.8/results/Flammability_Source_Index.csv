@@ -1,0 +1,67 @@
+kind,pob_file,line,identity_hint,source_text
+affix,Data/ModItem.lua,1366,IgniteChanceIncrease1,(51-60)% increased Flammability Magnitude
+affix,Data/ModItem.lua,1367,IgniteChanceIncrease2,(61-70)% increased Flammability Magnitude
+affix,Data/ModItem.lua,1368,IgniteChanceIncrease3,(71-80)% increased Flammability Magnitude
+affix,Data/ModItem.lua,1369,IgniteChanceIncrease4,(81-90)% increased Flammability Magnitude
+affix,Data/ModItem.lua,1370,IgniteChanceIncrease5,(91-100)% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,244,TalismanImplicitFireDamageAndFlammability1,(50-80)% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,1781,UniqueIgniteChanceIncrease1,100% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,1782,UniqueIgniteChanceIncrease2,100% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,1783,UniqueIgniteChanceIncrease3,50% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,1784,UniqueIgniteChanceIncrease4,(200-300)% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,1785,UniqueIgniteChanceIncrease5,(30-40)% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,1899,UniqueDoubleIgniteChance1,Flammability Magnitude is doubled
+affix,Data/ModItemExclusive.lua,5550,UniqueDomhanArbiterOfAsh5,Flammability Magnitude is doubled
+affix,Data/ModItemExclusive.lua,5637,UniqueMutatedVaalIgniteChanceIncrease,25% increased Flammability Magnitude
+affix,Data/ModItemExclusive.lua,5665,UniqueMutatedVaalIgniteChanceIncrease1,(15-25)% increased Flammability Magnitude
+affix,Data/ModJewel.lua,79,JewelIgniteChance,(12-18)% increased Flammability Magnitude
+affix,Data/ModJewel.lua,271,JewelRadiusIgniteChance,(2-3)% increased Flammability Magnitude
+unique-template,Data/Uniques/amulet.lua,42,Fellflight,"{tags:elemental,fire,ailment}(30-40)% increased Flammability Magnitude"
+unique-template,Data/Uniques/bow.lua,48,Fairgraves' Curse,"{version:1}{tags:elemental,fire,ailment}(30-50)% increased Flammability Magnitude"
+unique-template,Data/Uniques/bow.lua,49,Fairgraves' Curse,"{version:2}{tags:elemental,fire,ailment}(200-300)% increased Flammability Magnitude"
+unique-template,Data/Uniques/gloves.lua,206,Snakebite,Flammability Magnitude is doubled
+unique-template,Data/Uniques/quiver.lua,37,Blackgleam,"{tags:elemental,fire,ailment}50% increased Flammability Magnitude"
+unique-template,Data/Uniques/staff.lua,111,The Searing Touch,"{tags:elemental,fire,ailment}100% increased Flammability Magnitude"
+unique-template,Data/Uniques/staff.lua,297,The Sentry,"{tags:elemental,fire,ailment}100% increased Flammability Magnitude"
+unique-template,Data/Uniques/talisman.lua,31,Fury of the King,"{tags:elemental,fire,ailment}(50-80)% increased Flammability Magnitude"
+passive,TreeData/1_0/tree.lua,41261,5084:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,50359,9796:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,54123,11525:Flammability and Ignite Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,58464,13610:Faster Ignites and Flammability Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,74862,21409:Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,78059,23162:Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,80929,24630:Fulmination,80% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,83431,25753:Blazing Arms,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,85769,26952:Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,95500,31626:Attack Area and Flammability Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,97040,32271:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,100508,33729:Elemental Damage and Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,109308,37746:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,109675,37905:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,110037,38068:Elemental Ailment Chance,24% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,110385,38292:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,110425,38300:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,113918,39716:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,114109,39884:Searing Heat,100% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,116865,41447:Attack Area and Flammability Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,121112,43423:Emboldened Avatar,50% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,122630,44204:Elemental Damage and Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,125933,45503:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,126292,45712:Elemental Damage and Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,127498,46300:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,128418,46671:Flammability Magnitude,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,136784,50516:Attack Area and Flammability Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,138306,51335:Jagged Shards,40% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,139212,51795:Flammability Magnitude and Fire Damage,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,139788,51968:Physical Damage,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,141613,52774:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,142601,53329:Flammability and Ignite Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,144882,54311:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,146003,54911:Firestarter,80% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,149626,56409:Elemental Ailment Chance,24% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,151693,57373:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,152061,57571:Flammability Magnitude,30% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,153764,58362:Physical Damage,20% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,156292,59661:Faster Ignites and Flammability Magnitude,15% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,161883,62310:Incendiary,60% increased Flammability Magnitude
+passive,TreeData/1_0/tree.lua,166537,64724:Flammability and Ignite Magnitude,15% increased Flammability Magnitude

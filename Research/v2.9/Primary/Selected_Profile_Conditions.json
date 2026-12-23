@@ -1,0 +1,1038 @@
+{
+  "B29_014_KallG_t1_n0": {
+    "xml_sha256": "1af55a0abea33d6e74d1f997bb5354febcd07005750d38e9fb4d046286d06314",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          9
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "not paired",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "B29_014_Split_t1_n0": {
+    "xml_sha256": "14760ced54e98c4714f79dd06c88b5d3e1ba5d915ea38f6e8aaadb7322e2d6db",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          9
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "not paired",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "B29_015_KallG_t1_n0": {
+    "xml_sha256": "7f8aecf7c42816dc312c5b2169c8c74d3362534857ab7cc34ec7bc3c84f60fe4",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          9
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "not paired",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "G29_002_allcurrent": {
+    "xml_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          9
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "K29_aura_18_armorVT_reg": {
+    "xml_sha256": "f834beb89cf49ff1c4ae1364b02451a15c4e910301eb0dbee0d8c8d635f6b5d4",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality I",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Blasphemy",
+          18
+        ],
+        [
+          "Despair",
+          18
+        ]
+      ]
+    },
+    "despair_groups": [
+      {
+        "group": "3",
+        "gems": [
+          [
+            "Blasphemy",
+            18
+          ],
+          [
+            "Despair",
+            18
+          ]
+        ]
+      }
+    ],
+    "conditions_for_projected_result": "inside Blasphemy+valid Despair aura (no Wither); not all targets automatically cursed",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "K29_manual_18_armor_reg": {
+    "xml_sha256": "53617ecf6568ecf3f12cc5d2f189e3c141d54592e4c352d9bb1d83eac9e7fb68",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ],
+      "4": [
+        [
+          "Despair",
+          18
+        ]
+      ]
+    },
+    "despair_groups": [
+      {
+        "group": "4",
+        "gems": [
+          [
+            "Despair",
+            18
+          ]
+        ]
+      }
+    ],
+    "conditions_for_projected_result": "manual Despair applied (no Wither); not walk-in; cast/delay/refresh matter",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "K29_manual_20_armorBoot_reg": {
+    "xml_sha256": "d7c4fc4225d2334a4f57f576cc3176b85a89f975164dd56013a6a4ed50f0aa54",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ],
+      "4": [
+        [
+          "Despair",
+          20
+        ]
+      ]
+    },
+    "despair_groups": [
+      {
+        "group": "4",
+        "gems": [
+          [
+            "Despair",
+            20
+          ]
+        ]
+      }
+    ],
+    "conditions_for_projected_result": "manual Despair applied (no Wither); not walk-in; cast/delay/refresh matter",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "M29_0_61real_preserve_None": {
+    "xml_sha256": "2b9215b096da81f49425f9b9019c08f4e09a6e96bb37625795fb118feeee0520",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "M29_2_50pdr_preserve_None": {
+    "xml_sha256": "a815bab11568e3649fbacfc8b86f086e7250067f15f8c66058b357a4bbba3d25",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "M29_2_61real_preserve_None": {
+    "xml_sha256": "8d91a3aaef6c13e82b9baead9567e78c891018d1c1eb9110965e4eb15c4dfda8",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "P29_004": {
+    "xml_sha256": "0b6c92d10331cee1893691516addb92ad1a9c0e112c0be3372a0f40e30d29a7d",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "P29_010": {
+    "xml_sha256": "accb534f53dff0d0938aa14e3abb349d980317765cdd989835b47cc1d1044adf",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "P29_016": {
+    "xml_sha256": "5d431878c48610a95627882e12df03051159811edb5f3b9137f69c5f85b57a6a",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "P29_059": {
+    "xml_sha256": "307287232b01ec0505ab65246c4cc389a50ac706fe43291c4687d4b9f70d35bf",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "T29_G29_002_allcurrent_t1_n0": {
+    "xml_sha256": "f6186d735d09234a04a5835a4955984645a43bc80ea5e283de12c9041d4eba25",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Ignite III",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          9
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "W29_010_dur": {
+    "xml_sha256": "f4345c5de514d9fdd6d20f87f4a0ee02a77746bc895cde8936a6ed4506043f52",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Eternal Flame II",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  },
+  "W29_016_dur": {
+    "xml_sha256": "4d129831093db0345b7c7acc81bcef507d6071522626ff511e1229edab7d444f",
+    "neutral_config_modifiers_in_source": {
+      "resistancePenalty": "-60",
+      "enemyLevel": "83",
+      "enemyIsBoss": "Pinnacle"
+    },
+    "enabled_groups": {
+      "1": [
+        [
+          "Radiance",
+          19
+        ],
+        [
+          "Scouring Flame",
+          1
+        ],
+        [
+          "Eternal Flame II",
+          1
+        ],
+        [
+          "Magnified Area II",
+          1
+        ],
+        [
+          "Swift Affliction II",
+          1
+        ],
+        [
+          "Fire Mastery",
+          1
+        ]
+      ],
+      "2": [
+        [
+          "Time of Need",
+          14
+        ],
+        [
+          "Vitality II",
+          1
+        ]
+      ],
+      "3": [
+        [
+          "Withering Presence",
+          13
+        ]
+      ]
+    },
+    "despair_groups": [],
+    "conditions_for_projected_result": "neutral, no Wither/Blind/curse",
+    "zero_wither_on_measured_run": true,
+    "native_opened_save_reopen_both": "EXACT",
+    "strict_gear_blueprint": "independent gate; no strict or price claim in this file",
+    "live_measured": false
+  }
+}

@@ -1,0 +1,520 @@
+[
+ {
+  "id": "F000",
+  "sha256": "1b895d7e28eab3be14c43bf61624a70b103408367475144399e3150fe65898db",
+  "src": "A044",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F001",
+  "sha256": "34900cb5b4a87d61318ffb31c9b3e2be7997dee8585a4e19ea2488f9c1912d12",
+  "src": "A044",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F002",
+  "sha256": "f1df1a4719b5b09fc1a633e9f382ac888830292dd9834e3ad1fd0490345e75f7",
+  "src": "A044",
+  "megalomaniac": [
+   "Mental Perseverance"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F003",
+  "sha256": "9005807cc2d22835b4f4fef52eb5cb8ed72cf809ccfbe9573020e9cfeae20927",
+  "src": "A044",
+  "megalomaniac": [
+   "Mental Perseverance"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F004",
+  "sha256": "854e0fb873bc2098d7b4fbdc39b3e9b1b664238dfd09ed0ac406c9f23f179eb2",
+  "src": "A044",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F005",
+  "sha256": "118503f32cb182bc61d8934e23fed9d4f1b3049af043382c1448a09a1390b764",
+  "src": "A044",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F006",
+  "sha256": "864a39b821dd4971d7025bfd983385a07d8e412917ee7e418cf6efc71cabd82a",
+  "src": "A044",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F007",
+  "sha256": "980b988636df5b81f3ab150f9a8a007b435d4d20d658e7fe557abf85b632c1e3",
+  "src": "A044",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F008",
+  "sha256": "0fba3f6a2d31b75166acb745072261339468ab80830ef459ab8cf687d259d4c3",
+  "src": "A044",
+  "megalomaniac": [
+   "Spiral into Depression",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F009",
+  "sha256": "9005ddcfdb66f51e2c34ff89246c9425baa503a8abf5fa538f86f2b013139ed9",
+  "src": "A044",
+  "megalomaniac": [
+   "Spiral into Depression",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F010",
+  "sha256": "b376be302a58207491ec268c8efd1220a5821a788f64d606a0d5d099392b1072",
+  "src": "A044",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F011",
+  "sha256": "b57ba2ad5192a2cd31088b3202eb265fa3623f128b192c8b824c9c3e8e46f611",
+  "src": "A044",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F012",
+  "sha256": "f4f252c75300334e48c397b6092c9ea796979829e8af073487875b06bfd1ffcc",
+  "src": "A044",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding",
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F013",
+  "sha256": "61aebc07eb7f0b125a5f633164851c26727a1b1ebec5e4bccdda0b3f5957626f",
+  "src": "A044",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding",
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F014",
+  "sha256": "7249272051a883b363c86c050b98cf4a57ac64262cd222c414d2fc1fda503722",
+  "src": "A055",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F015",
+  "sha256": "7c7bfaeb6d008d798c136f1085fd5fbf421c91c794fdd9312b15cab256f3794d",
+  "src": "A055",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F016",
+  "sha256": "c0e5959db69a655c6111757a2bd3a458ed6addc6081960f54c2583384e3f9527",
+  "src": "A055",
+  "megalomaniac": [
+   "Mental Perseverance"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F017",
+  "sha256": "11e908b0a41714779641fb464110b0f3ca268b918286bf348f7adea7c371135b",
+  "src": "A055",
+  "megalomaniac": [
+   "Mental Perseverance"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F018",
+  "sha256": "453320223932ab4e8ee9e3311306393a327caf6308f13e0cdac0978b6ce2fb8f",
+  "src": "A055",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F019",
+  "sha256": "f7ec94e5fadfe5a734687128319d218e0dcea721e82a7ac0b99c0deac0df798b",
+  "src": "A055",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F020",
+  "sha256": "19dd0066ad269064aa24311a5eeb4e11039265c14596acc503c89f77c1659643",
+  "src": "A055",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F021",
+  "sha256": "120f64a5b317239a7c3116e6a6649f50f8e04674933684f4e1f978fe139164d7",
+  "src": "A055",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F022",
+  "sha256": "5b81636f65cd1f08490e8c0d4d5c0ed2854ac59bd9c7f08e23b9df7f61a10a16",
+  "src": "A055",
+  "megalomaniac": [
+   "Spiral into Depression",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F023",
+  "sha256": "a11462d138698e90304c04313d6f9f277294296ccec67abc64b087e004e951bd",
+  "src": "A055",
+  "megalomaniac": [
+   "Spiral into Depression",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F024",
+  "sha256": "463f933c5173efe011b7ee910843f224f27b9b97e8b90d97dc6f5a09b140dfcf",
+  "src": "A055",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F025",
+  "sha256": "0d98e0afde1150aa43cb0c9082f7070c4da6fd12af75c4533b79757f2bcd23da",
+  "src": "A055",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F026",
+  "sha256": "79b49923c71d57e8762deb306ae64814bd791362d88cbe8ba179ed48ab3510f9",
+  "src": "A055",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding",
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F027",
+  "sha256": "e05a446e8583607c26ac5b3560963e46658f0176e0df806ade92b1dc9ab5e1e3",
+  "src": "A055",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding",
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 4,
+  "head_anoint": null
+ },
+ {
+  "id": "F028",
+  "sha256": "49110dbfd382047dfbb5d08c91c4a3b4c3ade160884c2941afed2d7251d7ad6e",
+  "src": "D018",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F029",
+  "sha256": "b7fa0447f12ef0009a1889de73751dae513595c8712114d3aa9d81e28dea3772",
+  "src": "D018",
+  "megalomaniac": [
+   "Mental Perseverance"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F030",
+  "sha256": "0591502504519efb7efedde668ca2bdd619d2e2a083c02ed7efd98fea5631122",
+  "src": "D018",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F031",
+  "sha256": "dfc933de0f3a53e4f361d75f922b11c1ce1cf4c205dd0e2fca9fac0aadcbf671",
+  "src": "D018",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F032",
+  "sha256": "fb56cc386f6e5f33614383545658ad5fc179516e525466114beae85df657459a",
+  "src": "D018",
+  "megalomaniac": [
+   "Spiral into Depression",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F033",
+  "sha256": "bde43ce22bbfd99de75ac5126495941e3109fef35bfac80a2e599cc30c0c3667",
+  "src": "D018",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F034",
+  "sha256": "33916e953ac5d35dba8d5e5627515f8ace0d31c2b8bc7e76387ba7a8904b7cde",
+  "src": "D018",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding",
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F035",
+  "sha256": "00e72f485e24845e053b500d1a22ba72202e881b0c0540c4ffaf2068ef3d3d53",
+  "src": "A033",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F036",
+  "sha256": "9975734b6dff9d18e8062f1ab2a82f839404a030e0bc42e14d9f7cb85626c606",
+  "src": "A033",
+  "megalomaniac": [
+   "Mental Perseverance"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F037",
+  "sha256": "39c56a4ae2252015e65fbe9c3d8a0420e882dbc57275dff7e68c263a5dfd1255",
+  "src": "A033",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F038",
+  "sha256": "fca3217eda6c64386ec3df69ac0c3e9959704a13c8fffbac2b66ed2ba42fe300",
+  "src": "A033",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F039",
+  "sha256": "626f71c13ffcb82a1592a98617b7c8973ee97818f978f9c37cd7436be5a35ad6",
+  "src": "A033",
+  "megalomaniac": [
+   "Spiral into Depression",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F040",
+  "sha256": "d09ca3f3e5414a67e9192277305facf7db8245cfce18326ee2bb42f3ad25ffdc",
+  "src": "A033",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier",
+   "Melding"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F041",
+  "sha256": "34f6823c5c312f555e9675a230d814da4e7ff8cd667f9f9b15d88be2f2eb73fc",
+  "src": "A033",
+  "megalomaniac": [
+   "Patient Barrier",
+   "Melding",
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F042",
+  "sha256": "6b68e8fd2f21bcb0e39b4c034c0c72ba7f8956cecc16d8ea44f007b656301b64",
+  "src": "C042",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F043",
+  "sha256": "ae5e464e5aee6bef8b406e2844bc7c411ac984c8f157fb64d4ee60822974a4b8",
+  "src": "C042",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F044",
+  "sha256": "6efb1db526746045521f02e41d9e249ec683abce0e078d32e614dc656896508a",
+  "src": "C042",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F045",
+  "sha256": "def2c7180bceb0a1b40d52604f6a20e8f0b196995599776904bcf780ad61f99e",
+  "src": "C054",
+  "megalomaniac": [
+   "Spiral into Depression"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F046",
+  "sha256": "e819f79c31d1dd3c3550f5e21b7b28936b050f8abdea094bfda3ec15ca2d100a",
+  "src": "C054",
+  "megalomaniac": [
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ },
+ {
+  "id": "F047",
+  "sha256": "70c354d0f9d688d56009d0d341a8ca2bef359ebc9a3dc48c5923fc852f8efe61",
+  "src": "C054",
+  "megalomaniac": [
+   "Mental Perseverance",
+   "Patient Barrier"
+  ],
+  "es_sapphires": 0,
+  "head_anoint": null
+ }
+]

@@ -1,0 +1,85 @@
+id,xml,level,points_available,chest,runes_0_none_1_cold_and_lightning_2_double_fire,nodes,input
+C30_Masterwork_first,Replay/C30_Masterwork_first.xml,30,2,normal,0,5852 9988 61039 60913,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Coal_then_White,Replay/C30_Coal_then_White.xml,30,2,Edyrn120 with optional sockets,0,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Coal_then_White_runes,Replay/C30_Coal_then_White_runes.xml,30,2,Edyrn120 with optional sockets,1,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Coal_then_White_two_desert,Replay/C30_Coal_then_White_two_desert.xml,30,2,Edyrn120 with optional sockets,2,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Coal_Forged_then_White,Replay/C30_Coal_Forged_then_White.xml,30,2,Edyrn120 with optional sockets,0,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Coal_Forged_then_White_runes,Replay/C30_Coal_Forged_then_White_runes.xml,30,2,Edyrn120 with optional sockets,1,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Coal_Forged_then_White_two_desert,Replay/C30_Coal_Forged_then_White_two_desert.xml,30,2,Edyrn120 with optional sockets,2,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Edyrn_keep,Replay/C30_Edyrn_keep.xml,30,2,Edyrn120 with optional sockets,0,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Edyrn_keep_runes,Replay/C30_Edyrn_keep_runes.xml,30,2,Edyrn120 with optional sockets,1,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_Edyrn_keep_two_desert,Replay/C30_Edyrn_keep_two_desert.xml,30,2,Edyrn120 with optional sockets,2,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_First_Heat_Forge_Edyrn,Replay/C30_First_Heat_Forge_Edyrn.xml,30,2,Edyrn120 with optional sockets,0,5852 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_First_Heat_Forge_Edyrn_runes,Replay/C30_First_Heat_Forge_Edyrn_runes.xml,30,2,Edyrn120 with optional sockets,1,5852 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C30_First_Heat_Forge_Edyrn_two_desert,Replay/C30_First_Heat_Forge_Edyrn_two_desert.xml,30,2,Edyrn120 with optional sockets,2,5852 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L30_OwnedNormal.xml
+C40_Masterwork_first,Replay/C40_Masterwork_first.xml,40,2,normal,0,5852 9988 61039 60913,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Coal_then_White,Replay/C40_Coal_then_White.xml,40,2,Edyrn120 with optional sockets,0,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Coal_then_White_runes,Replay/C40_Coal_then_White_runes.xml,40,2,Edyrn120 with optional sockets,1,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Coal_then_White_two_desert,Replay/C40_Coal_then_White_two_desert.xml,40,2,Edyrn120 with optional sockets,2,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Coal_Forged_then_White,Replay/C40_Coal_Forged_then_White.xml,40,2,Edyrn120 with optional sockets,0,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Coal_Forged_then_White_runes,Replay/C40_Coal_Forged_then_White_runes.xml,40,2,Edyrn120 with optional sockets,1,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Coal_Forged_then_White_two_desert,Replay/C40_Coal_Forged_then_White_two_desert.xml,40,2,Edyrn120 with optional sockets,2,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Edyrn_keep,Replay/C40_Edyrn_keep.xml,40,2,Edyrn120 with optional sockets,0,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Edyrn_keep_runes,Replay/C40_Edyrn_keep_runes.xml,40,2,Edyrn120 with optional sockets,1,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_Edyrn_keep_two_desert,Replay/C40_Edyrn_keep_two_desert.xml,40,2,Edyrn120 with optional sockets,2,5852 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_First_Heat_Forge_Edyrn,Replay/C40_First_Heat_Forge_Edyrn.xml,40,2,Edyrn120 with optional sockets,0,5852 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_First_Heat_Forge_Edyrn_runes,Replay/C40_First_Heat_Forge_Edyrn_runes.xml,40,2,Edyrn120 with optional sockets,1,5852 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C40_First_Heat_Forge_Edyrn_two_desert,Replay/C40_First_Heat_Forge_Edyrn_two_desert.xml,40,2,Edyrn120 with optional sockets,2,5852 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L40_OwnedNormal.xml
+C45_Masterwork_first,Replay/C45_Masterwork_first.xml,45,4,normal,0,5852 14960 57959 9988 61039 60913,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Coal_then_White,Replay/C45_Coal_then_White.xml,45,4,normal,0,5852 14960 57959 9988 61039 9997,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Coal_Forged_then_White,Replay/C45_Coal_Forged_then_White.xml,45,4,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Coal_Forged_then_White_runes,Replay/C45_Coal_Forged_then_White_runes.xml,45,4,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Coal_Forged_then_White_two_desert,Replay/C45_Coal_Forged_then_White_two_desert.xml,45,4,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Edyrn_keep,Replay/C45_Edyrn_keep.xml,45,4,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Edyrn_keep_runes,Replay/C45_Edyrn_keep_runes.xml,45,4,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_Edyrn_keep_two_desert,Replay/C45_Edyrn_keep_two_desert.xml,45,4,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_First_Heat_Forge_Edyrn,Replay/C45_First_Heat_Forge_Edyrn.xml,45,4,Edyrn120 with optional sockets,0,5852 5386 22541 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_First_Heat_Forge_Edyrn_runes,Replay/C45_First_Heat_Forge_Edyrn_runes.xml,45,4,Edyrn120 with optional sockets,1,5852 5386 22541 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C45_First_Heat_Forge_Edyrn_two_desert,Replay/C45_First_Heat_Forge_Edyrn_two_desert.xml,45,4,Edyrn120 with optional sockets,2,5852 5386 22541 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L45_OwnedNormal.xml
+C50_Masterwork_first,Replay/C50_Masterwork_first.xml,50,4,normal,0,5852 14960 57959 9988 61039 60913,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Coal_then_White,Replay/C50_Coal_then_White.xml,50,4,normal,0,5852 14960 57959 9988 61039 9997,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Coal_Forged_then_White,Replay/C50_Coal_Forged_then_White.xml,50,4,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Coal_Forged_then_White_runes,Replay/C50_Coal_Forged_then_White_runes.xml,50,4,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Coal_Forged_then_White_two_desert,Replay/C50_Coal_Forged_then_White_two_desert.xml,50,4,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Edyrn_keep,Replay/C50_Edyrn_keep.xml,50,4,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Edyrn_keep_runes,Replay/C50_Edyrn_keep_runes.xml,50,4,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_Edyrn_keep_two_desert,Replay/C50_Edyrn_keep_two_desert.xml,50,4,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_First_Heat_Forge_Edyrn,Replay/C50_First_Heat_Forge_Edyrn.xml,50,4,Edyrn120 with optional sockets,0,5852 5386 22541 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_First_Heat_Forge_Edyrn_runes,Replay/C50_First_Heat_Forge_Edyrn_runes.xml,50,4,Edyrn120 with optional sockets,1,5852 5386 22541 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C50_First_Heat_Forge_Edyrn_two_desert,Replay/C50_First_Heat_Forge_Edyrn_two_desert.xml,50,4,Edyrn120 with optional sockets,2,5852 5386 22541 14960 57959,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L50_OwnedNormal.xml
+C55_Masterwork_first,Replay/C55_Masterwork_first.xml,55,6,normal,0,5852 14960 57959 9988 61039 60913 9997 13772,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_Coal_then_White,Replay/C55_Coal_then_White.xml,55,6,normal,0,5852 14960 57959 9988 61039 9997 60913 13772,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_Coal_Forged_then_White,Replay/C55_Coal_Forged_then_White.xml,55,6,normal,0,5852 14960 57959 63401 48537 9988 61039 9997,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_Edyrn_keep,Replay/C55_Edyrn_keep.xml,55,6,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_Edyrn_keep_runes,Replay/C55_Edyrn_keep_runes.xml,55,6,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_Edyrn_keep_two_desert,Replay/C55_Edyrn_keep_two_desert.xml,55,6,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_First_Heat_Forge_Edyrn,Replay/C55_First_Heat_Forge_Edyrn.xml,55,6,Edyrn120 with optional sockets,0,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_First_Heat_Forge_Edyrn_runes,Replay/C55_First_Heat_Forge_Edyrn_runes.xml,55,6,Edyrn120 with optional sockets,1,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C55_First_Heat_Forge_Edyrn_two_desert,Replay/C55_First_Heat_Forge_Edyrn_two_desert.xml,55,6,Edyrn120 with optional sockets,2,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L55_OwnedNormal.xml
+C60_Masterwork_first,Replay/C60_Masterwork_first.xml,60,6,normal,0,5852 14960 57959 9988 61039 60913 9997 13772,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_Coal_then_White,Replay/C60_Coal_then_White.xml,60,6,normal,0,5852 14960 57959 9988 61039 9997 60913 13772,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_Coal_Forged_then_White,Replay/C60_Coal_Forged_then_White.xml,60,6,normal,0,5852 14960 57959 63401 48537 9988 61039 9997,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_Edyrn_keep,Replay/C60_Edyrn_keep.xml,60,6,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_Edyrn_keep_runes,Replay/C60_Edyrn_keep_runes.xml,60,6,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_Edyrn_keep_two_desert,Replay/C60_Edyrn_keep_two_desert.xml,60,6,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_First_Heat_Forge_Edyrn,Replay/C60_First_Heat_Forge_Edyrn.xml,60,6,Edyrn120 with optional sockets,0,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_First_Heat_Forge_Edyrn_runes,Replay/C60_First_Heat_Forge_Edyrn_runes.xml,60,6,Edyrn120 with optional sockets,1,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C60_First_Heat_Forge_Edyrn_two_desert,Replay/C60_First_Heat_Forge_Edyrn_two_desert.xml,60,6,Edyrn120 with optional sockets,2,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L60_OwnedNormal.xml
+C65_Masterwork_first,Replay/C65_Masterwork_first.xml,65,6,normal,0,5852 14960 57959 9988 61039 60913 9997 13772,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_Coal_then_White,Replay/C65_Coal_then_White.xml,65,6,normal,0,5852 14960 57959 9988 61039 9997 60913 13772,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_Coal_Forged_then_White,Replay/C65_Coal_Forged_then_White.xml,65,6,normal,0,5852 14960 57959 63401 48537 9988 61039 9997,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_Edyrn_keep,Replay/C65_Edyrn_keep.xml,65,6,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_Edyrn_keep_runes,Replay/C65_Edyrn_keep_runes.xml,65,6,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_Edyrn_keep_two_desert,Replay/C65_Edyrn_keep_two_desert.xml,65,6,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537 5386 22541,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_First_Heat_Forge_Edyrn,Replay/C65_First_Heat_Forge_Edyrn.xml,65,6,Edyrn120 with optional sockets,0,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_First_Heat_Forge_Edyrn_runes,Replay/C65_First_Heat_Forge_Edyrn_runes.xml,65,6,Edyrn120 with optional sockets,1,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C65_First_Heat_Forge_Edyrn_two_desert,Replay/C65_First_Heat_Forge_Edyrn_two_desert.xml,65,6,Edyrn120 with optional sockets,2,5852 5386 22541 14960 57959 63401 48537,prior/Guide/v2.1/Campaign_and_Sprint/Replay/L65_OwnedNormal.xml
+C75_Masterwork_first,Replay/C75_Masterwork_first.xml,75,8,normal,0,5852 14960 57959 63401 48537 9988 61039 60913 9997 13772,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_Coal_then_White,Replay/C75_Coal_then_White.xml,75,8,normal,0,5852 14960 57959 63401 48537 9988 61039 9997 60913 13772,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_Coal_Forged_then_White,Replay/C75_Coal_Forged_then_White.xml,75,8,normal,0,5852 14960 57959 63401 48537 9988 61039 9997 60913 13772,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_Edyrn_keep,Replay/C75_Edyrn_keep.xml,75,8,Edyrn120 with optional sockets,0,5852 14960 57959 63401 48537 5386 22541 20895 47184,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_Edyrn_keep_runes,Replay/C75_Edyrn_keep_runes.xml,75,8,Edyrn120 with optional sockets,1,5852 14960 57959 63401 48537 5386 22541 20895 47184,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_Edyrn_keep_two_desert,Replay/C75_Edyrn_keep_two_desert.xml,75,8,Edyrn120 with optional sockets,2,5852 14960 57959 63401 48537 5386 22541 20895 47184,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_First_Heat_Forge_Edyrn,Replay/C75_First_Heat_Forge_Edyrn.xml,75,8,Edyrn120 with optional sockets,0,5852 5386 22541 14960 57959 63401 48537 20895 47184,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_First_Heat_Forge_Edyrn_runes,Replay/C75_First_Heat_Forge_Edyrn_runes.xml,75,8,Edyrn120 with optional sockets,1,5852 5386 22541 14960 57959 63401 48537 20895 47184,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml
+C75_First_Heat_Forge_Edyrn_two_desert,Replay/C75_First_Heat_Forge_Edyrn_two_desert.xml,75,8,Edyrn120 with optional sockets,2,5852 5386 22541 14960 57959 63401 48537 20895 47184,prior/Campaign-REC-v1.3/Kitava-L075-rec.xml

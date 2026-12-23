@@ -1,0 +1,279 @@
+{
+  "pilot_count": 45,
+  "final_exact_count": 45,
+  "final_exact": {
+    "Kitava-Adaptive-L010-Campaign-B": {
+      "level": 10,
+      "profile": "Kitava-Adaptive-L010-Campaign-B",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L016-Campaign-B": {
+      "level": 16,
+      "profile": "Kitava-Adaptive-L016-Campaign-B",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L020-Campaign-B": {
+      "level": 20,
+      "profile": "Kitava-Adaptive-L020-Campaign-B",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L030-Campaign-B": {
+      "level": 30,
+      "profile": "Kitava-Adaptive-L030-Campaign-B",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L040-ActIII-TST-BF-B": {
+      "level": 40,
+      "profile": "Kitava-Adaptive-L040-ActIII-TST-BF-B",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L040-Campaign-B": {
+      "level": 40,
+      "profile": "Kitava-Adaptive-L040-Campaign-B",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L005": {
+      "level": 5,
+      "profile": "Kitava-Adaptive-L005",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L010": {
+      "level": 10,
+      "profile": "Kitava-Adaptive-L010",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L090": {
+      "level": 90,
+      "profile": "Kitava-Adaptive-L090",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L095-Shield": {
+      "level": 95,
+      "profile": "Kitava-Adaptive-L095-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L095": {
+      "level": 95,
+      "profile": "Kitava-Adaptive-L095",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L100-Shield": {
+      "level": 100,
+      "profile": "Kitava-Adaptive-L100-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L100": {
+      "level": 100,
+      "profile": "Kitava-Adaptive-L100",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L100-Long-H117": {
+      "level": 100,
+      "profile": "Kitava-Adaptive-L100-Long-H117",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L100-R7-PlusOne": {
+      "level": 100,
+      "profile": "Kitava-Adaptive-L100-R7-PlusOne",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L100-Deep-Mageblood": {
+      "level": 100,
+      "profile": "Kitava-Adaptive-L100-Deep-Mageblood",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L100-Deep-Refined-Long": {
+      "level": 100,
+      "profile": "Kitava-Adaptive-L100-Deep-Refined-Long",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L025": {
+      "level": 25,
+      "profile": "Kitava-Adaptive-L025",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L030": {
+      "level": 30,
+      "profile": "Kitava-Adaptive-L030",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L035-ActIII-TST-BF": {
+      "level": 35,
+      "profile": "Kitava-Adaptive-L035-ActIII-TST-BF",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L035": {
+      "level": 35,
+      "profile": "Kitava-Adaptive-L035",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L040-ActIII-TST-BF": {
+      "level": 40,
+      "profile": "Kitava-Adaptive-L040-ActIII-TST-BF",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L040": {
+      "level": 40,
+      "profile": "Kitava-Adaptive-L040",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L055": {
+      "level": 55,
+      "profile": "Kitava-Adaptive-L055",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L060": {
+      "level": 60,
+      "profile": "Kitava-Adaptive-L060",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L070-Shield": {
+      "level": 70,
+      "profile": "Kitava-Adaptive-L070-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L070": {
+      "level": 70,
+      "profile": "Kitava-Adaptive-L070",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L075-Shield": {
+      "level": 75,
+      "profile": "Kitava-Adaptive-L075-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L075": {
+      "level": 75,
+      "profile": "Kitava-Adaptive-L075",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L080-Shield": {
+      "level": 80,
+      "profile": "Kitava-Adaptive-L080-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L080": {
+      "level": 80,
+      "profile": "Kitava-Adaptive-L080",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L085-Shield": {
+      "level": 85,
+      "profile": "Kitava-Adaptive-L085-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L085": {
+      "level": 85,
+      "profile": "Kitava-Adaptive-L085",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L090-Shield": {
+      "level": 90,
+      "profile": "Kitava-Adaptive-L090-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L040-ActIII-FourMolten": {
+      "level": 40,
+      "profile": "Kitava-Adaptive-L040-ActIII-FourMolten",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L040-ActIII-FourRecovery": {
+      "level": 40,
+      "profile": "Kitava-Adaptive-L040-ActIII-FourRecovery",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L001": {
+      "level": 1,
+      "profile": "Kitava-Adaptive-L001",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L015": {
+      "level": 15,
+      "profile": "Kitava-Adaptive-L015",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L016": {
+      "level": 16,
+      "profile": "Kitava-Adaptive-L016",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L020": {
+      "level": 20,
+      "profile": "Kitava-Adaptive-L020",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L030-ActIII-TST-BF": {
+      "level": 30,
+      "profile": "Kitava-Adaptive-L030-ActIII-TST-BF",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L045": {
+      "level": 45,
+      "profile": "Kitava-Adaptive-L045",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L050": {
+      "level": 50,
+      "profile": "Kitava-Adaptive-L050",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L065-Shield": {
+      "level": 65,
+      "profile": "Kitava-Adaptive-L065-Shield",
+      "skills": 0,
+      "tree": 0
+    },
+    "Kitava-Adaptive-L065": {
+      "level": 65,
+      "profile": "Kitava-Adaptive-L065",
+      "skills": 0,
+      "tree": 0
+    }
+  },
+  "cosmetic_only_edits": 11,
+  "engine": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "client": false
+}

@@ -1,0 +1,12 @@
+{
+  "fixtures_files": 148,
+  "distinct_xml_hashes": 143,
+  "stable_measurements": 148,
+  "dev_replays": 23,
+  "stable_actual_import_reopen": 15,
+  "dev_actual_import_reopen": 15,
+  "rune_check_cases": 6,
+  "budget_targets_with_verified_current_complete_price": 0,
+  "official_poe2_trade_anonymous_status": "403 cloudflare challenge; not bypassed",
+  "stable_dev_metrics_exact_matches": 23
+}

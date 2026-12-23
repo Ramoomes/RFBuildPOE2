@@ -1,0 +1,622 @@
+[
+ {
+  "id": "D000",
+  "sha256": "2e1a5f499d4cd12f0d1641d7ec54395ee4595a1e6b740a7e7de93897909499d1",
+  "source": "C002",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D001",
+  "sha256": "e5bd5bbd2e7e67a31f42c34ecdbdbfa5be1e436f5b4b55075d3a222252a7506c",
+  "source": "C002",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D002",
+  "sha256": "867fe05fc05580ffc35a6f6efed75e4a6d7a94506a32e4bbcf440307623deada",
+  "source": "C008",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D003",
+  "sha256": "b2d0fd9466e6caf7370b521d097747e1f0e1048a0e47582ebd67c03de1ea0dfe",
+  "source": "C008",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D004",
+  "sha256": "3c655e22693ed8260d36d573bc86b345ad00bda964f803b4219d48ab9c6217d8",
+  "source": "A011",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D005",
+  "sha256": "89980351ddae55b1a3f78d507ed59770980080bb239b8fb9f39621d0d12570df",
+  "source": "A011",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D006",
+  "sha256": "bee8108d6bc0130fc31ac598fbf74514bdae8e574ce622ce437e8fc07c78da78",
+  "source": "A022",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D007",
+  "sha256": "c2f5496ce1078151f96c54e1b6e33a6aa363ed6d01b312343f924033a88fe0f0",
+  "source": "A022",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D008",
+  "sha256": "b4b7ebeff1223c2d65c4f51d3821c2e842963d790a983bd127498b3fbb40992a",
+  "source": "A022",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D009",
+  "sha256": "d2cfd7402eed1f3f3445eb1a993dca67162b92cc8813bbe2091865f64b69d83e",
+  "source": "A022",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D010",
+  "sha256": "5a8a4d6e4ab99e2a6ee3b7c0851f61fa1558164fbe088b23c756551e976d503d",
+  "source": "A022",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D011",
+  "sha256": "9acb0a980c1b17a47618d8bd535afba705b523c2e8c79fe9dabfbc4fe1de674b",
+  "source": "A022",
+  "quality": 10,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D012",
+  "sha256": "f8a91f952cfb7a3e4d906af3f5d61622e43dd03beb3b647399fd84494a887179",
+  "source": "A022",
+  "quality": 10,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D013",
+  "sha256": "8c65a03ac47b16c5e5283d140e80dce68eb519f14ede5b2bc76af0d0ebd14be1",
+  "source": "A022",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D014",
+  "sha256": "c0ce876fac1e8b2806874d40b51f15adca305fd6f983fda00c52d4700915cc3c",
+  "source": "A022",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D015",
+  "sha256": "196f720620f54556928d3a2e39777c8aed92ac14442021ea3af6fc93a0c99a96",
+  "source": "A022",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D016",
+  "sha256": "b19af4fb2986e0e3ded02e66a45505a467eb86c17f21269e7732fbba9be6be03",
+  "source": "A022",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D017",
+  "sha256": "44e73e99da5d1faa4eb6d00dae8b89dc211c791e1cb150c634145bb6594edad2",
+  "source": "A022",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D018",
+  "sha256": "98233828decd8f24e4fcd4d00325264dbab4271e860c50e2fde0dca944412a89",
+  "source": "A033",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D019",
+  "sha256": "ff03aa9b54156b956a104831b2e1f80c2943664f6bfd60344f1fe5737b33ecf5",
+  "source": "A033",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D020",
+  "sha256": "3e31a320c54856f50c85839db8b9b931d12f09aafcb32aa8f3a564944d1b30f6",
+  "source": "A033",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D021",
+  "sha256": "67a7793c20229856e8c0e3a607d4d5048fb80a3e72d906e2344ef906eeb9fc14",
+  "source": "A033",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D022",
+  "sha256": "0ac87a8bb40908ff467b9e947f223d375ce78f0ae347e907637604f8e45bae69",
+  "source": "A033",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D023",
+  "sha256": "90ccde53a574cef710afa0605c3aa2e79a0a3791645911c159ae3d34ada41e00",
+  "source": "A033",
+  "quality": 10,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D024",
+  "sha256": "04c96ba0b84e3263d7d6243e4508b85fbfd0a5ec800e79f872d3debe0a14ff9e",
+  "source": "A033",
+  "quality": 10,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D025",
+  "sha256": "784c1d26f70afec7d4e5bc542a50d33c3f2536b4b08e0c3e6f74ab9b4d18ac15",
+  "source": "A033",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D026",
+  "sha256": "f4a844c12dae2df0a158f5035d08b45fc398e42799d1e63be583c640dd60097b",
+  "source": "A033",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D027",
+  "sha256": "53c6d4a36e985bd8ccbf777384396446a3b3dbe6ba1abc9375e279b330f98faf",
+  "source": "A033",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D028",
+  "sha256": "f6fd6801a5b7dc9414b4b3a2298eaa31f2f26bcb996ef2b5fc1581008bc8eaa2",
+  "source": "A033",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D029",
+  "sha256": "0b6e0262a12584931ec7917696aed2aaf494c033604a3a7365ab359150a8eee2",
+  "source": "A033",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D030",
+  "sha256": "5f0f324407de4552d1ca9c1038a516afdc155b99d80baa8d0828531285df99b6",
+  "source": "A044",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D031",
+  "sha256": "a43ec7f8dab07d16d0885e32ae8201cd907b3512ed95572c61d2605d6df704f3",
+  "source": "A044",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D032",
+  "sha256": "262f72f4c4e0ad3712325af53d478e967399c58b127feeab67129dedfefbff40",
+  "source": "A044",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D033",
+  "sha256": "8c9574ce716bf9228924550e0bd018a6cb4c21283bca2e88754f6cf89e71c04d",
+  "source": "A044",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D034",
+  "sha256": "fc4d11cf09084703efd2101bd799534473b2911140cca749ccb5cfb6a9da7c74",
+  "source": "A044",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D035",
+  "sha256": "89c24f3c60f0a752564ee83dc9c507d1f1da8fe7e0dacde9b626b7fbe85c029b",
+  "source": "A044",
+  "quality": 10,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D036",
+  "sha256": "c72b00beb924486c7f400318e8590b9c5c2d0c62081ad4a102a56fa151e0f962",
+  "source": "A044",
+  "quality": 10,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D037",
+  "sha256": "e21646756bfc1d4f02f9dc436ca3676ac0e7a5c36075b77258dc08f7cac5230f",
+  "source": "A044",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D038",
+  "sha256": "a448ebe1d0bc6d8f323f02c407b670925d947309f13343010e067d5358bbabce",
+  "source": "A044",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D039",
+  "sha256": "db4271b0aa088973ba92d77b290967de5187107c0bc4eaf192316f2bcd3a24fc",
+  "source": "A044",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D040",
+  "sha256": "b04f499cfd7c44df39129a55d0ff0112507c81ddb05f43bfc519e4823b76c65b",
+  "source": "A044",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D041",
+  "sha256": "1b0ae463faf79e68b70da5ed4a87f4443cd6b72e57b0066a83a6991813d0a237",
+  "source": "A044",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D042",
+  "sha256": "54418ca059ab3c044a9478fc96ea04cf3b78b40b413540b7735944c96d64d399",
+  "source": "A055",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D043",
+  "sha256": "fedd9d831d69170061dcfa4cc860afa4299ec9fd3c85073742f9b156e26bdbdc",
+  "source": "A055",
+  "quality": 0,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D044",
+  "sha256": "0489d50952e897d9cb025a6d2b575462bde9b22d1c25ccdbfa9163526c603852",
+  "source": "A055",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D045",
+  "sha256": "896dcab72e0d936ca194f3ea1bf0d4f2e9aa78279e74b0542033b2c883344a80",
+  "source": "A055",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D046",
+  "sha256": "ace464af96688596eb71260bbaf4a4b3cc4878c7d15f7d8b96e5256f5cf7487f",
+  "source": "A055",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D047",
+  "sha256": "13d2c596e485181597113b3ed17dd31e9de00b3e05b9d6d2956a48bb86822c4e",
+  "source": "A055",
+  "quality": 10,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D048",
+  "sha256": "b9f9c30f5bd95ab0f0f9ed524ca04096d558e0b983c66313dc6cb1265157ee24",
+  "source": "A055",
+  "quality": 10,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D049",
+  "sha256": "9443509b4b3442b9eabbdcf369451378469c9d576ac8eaa2a95b2946ed4a5b77",
+  "source": "A055",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D050",
+  "sha256": "5f2cd72ec8fb0972acb55ebb7a1c96595201fc0cc9d89697c298d66a5c29a432",
+  "source": "A055",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D051",
+  "sha256": "eb1acc5f2f580966fc29a57d18985507fbb7e5efc6cd3314eed3b2031799d870",
+  "source": "A055",
+  "quality": 20,
+  "heart": true,
+  "aff": "Vitae",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D052",
+  "sha256": "18c39b9859073e24148c56c55d038d2371751cb1dc1587977da04727c0d0bfef",
+  "source": "A055",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D053",
+  "sha256": "e838e3975652f5bbbed156aec6438156ec8cee6816675b22ef077b51ea2d014f",
+  "source": "A055",
+  "quality": 20,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": true
+ },
+ {
+  "id": "D054",
+  "sha256": "d8fd8b87c163f7abc10f7b02b8952de3ff5662f87b25579cafd63758847bc2d1",
+  "source": "C036",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D055",
+  "sha256": "ce887b8f2d83eafe20b33ce396fc160cffa7f1efe5e1f4ac7b46c228a95ebfcc",
+  "source": "C036",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D056",
+  "sha256": "0d150b80ac289b0c471f312560b3396cca9a8b3abb062d3f28d30e61b55e6b56",
+  "source": "C048",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D057",
+  "sha256": "5e932cbc8c94854e5b569d0beef5ffa1e070278eeade87f42b988b45c3c57fa6",
+  "source": "C048",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D058",
+  "sha256": "ed842af414e2db18a2740f1e6fcda442b10e248d82f513eac1facb272f229d85",
+  "source": "C060",
+  "quality": 10,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D059",
+  "sha256": "237f6bd66658a1bd6da2b4f5eb485458137c08dbee4d58174487889ec67fdd83",
+  "source": "C060",
+  "quality": 20,
+  "heart": false,
+  "aff": null,
+  "entropy": false,
+  "chaosShield": false
+ },
+ {
+  "id": "D060",
+  "sha256": "e0f36a6fa76f50ed17fed0866fa42a14c9151eab10534f1bbc640bf927faf568",
+  "source": "A044",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": false
+ },
+ {
+  "id": "D061",
+  "sha256": "6b5bf3b564ee3d8a4382cdcab65c890e450c21341ca2509b10c8606822cceb19",
+  "source": "A033",
+  "quality": 0,
+  "heart": true,
+  "aff": "Scorching",
+  "entropy": true,
+  "chaosShield": false
+ }
+]

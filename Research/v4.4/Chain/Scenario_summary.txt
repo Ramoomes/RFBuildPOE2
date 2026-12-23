@@ -1,0 +1,17 @@
+scenarios 3120 pairs 1920
+L045_FD_long conservative 120 final improves 2 worsens 52 mean -3.932
+L045_FD_long fresh 120 final improves 2 worsens 52 mean -3.917
+L055_FD_long conservative 120 final improves 2 worsens 52 mean -3.932
+L055_FD_long fresh 120 final improves 2 worsens 52 mean -3.917
+L065_FD_long conservative 120 final improves 0 worsens 25 mean -2.125
+L065_FD_long fresh 120 final improves 0 worsens 25 mean -2.125
+L065_FD_wide conservative 120 final improves 0 worsens 5 mean -0.344
+L065_FD_wide fresh 120 final improves 0 worsens 5 mean -0.335
+L075_FD_long conservative 120 final improves 0 worsens 25 mean -2.125
+L075_FD_long fresh 120 final improves 0 worsens 25 mean -2.125
+L075_FD_wide conservative 120 final improves 0 worsens 5 mean -0.344
+L075_FD_wide fresh 120 final improves 0 worsens 5 mean -0.335
+L090_FD_long conservative 120 final improves 0 worsens 25 mean -2.125
+L090_FD_long fresh 120 final improves 0 worsens 25 mean -2.125
+L090_FD_wide conservative 120 final improves 0 worsens 5 mean -0.348
+L090_FD_wide fresh 120 final improves 0 worsens 5 mean -0.337

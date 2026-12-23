@@ -1,0 +1,534 @@
+[
+ {
+  "id": "Q000",
+  "sha256": "1e6f0d5683a86556488c9a52ec296a4acd20a948d99e1cd9b7c0eb31044e1f04",
+  "b": "Y005",
+  "sup": "long",
+  "body": "original"
+ },
+ {
+  "id": "Q001",
+  "sha256": "d258042e10b9f737b361389ff064e93e5f6520b312e7410149fd1d4df5d69b6c",
+  "b": "Y005",
+  "sup": "long",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q002",
+  "sha256": "65df32e4e3868cd44661f965db54beece217fb6a4e98a3babd80ee3d6ee6b66d",
+  "b": "Y005",
+  "sup": "long",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q003",
+  "sha256": "5b911e9ffe917810e93741fa11bb841efd22be7789d08bc9b84ec51ff8d454b2",
+  "b": "Y005",
+  "sup": "long",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q004",
+  "sha256": "9af1113dfa46de0461498c8bcc6ff979b7695e9c92c91d4c9259525e63d45c0b",
+  "b": "Y005",
+  "sup": "wide",
+  "body": "original"
+ },
+ {
+  "id": "Q005",
+  "sha256": "4a06901e800ae92e1a4da372a77454fa2518866cf6796f37db245cb6c50371c2",
+  "b": "Y005",
+  "sup": "wide",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q006",
+  "sha256": "b6d355f8d2bd9dc4fca98afc8d0285e4335838a86dddaf10e048ef43b3f5cd2f",
+  "b": "Y005",
+  "sup": "wide",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q007",
+  "sha256": "e72e578105733801bdbfedc3d37b55606d09d420aea312b5ff8fd467c36487de",
+  "b": "Y005",
+  "sup": "wide",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q008",
+  "sha256": "670bfd6064e2d64cc36bf2b3a1be4755929746e52eaaced0f59ba8b50cc7febf",
+  "b": "Y005",
+  "sup": "compact",
+  "body": "original"
+ },
+ {
+  "id": "Q009",
+  "sha256": "4ac9e30491c9a8ba9e208acbc6f545be119b18c4111242ebd21518db357dd96a",
+  "b": "Y005",
+  "sup": "compact",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q010",
+  "sha256": "89b737762c701f69d50329c56f2112531f43d30a28d64787cf60ec0d8bfd0c91",
+  "b": "Y005",
+  "sup": "compact",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q011",
+  "sha256": "7ce9796e06a1309d3c6d4a905c5442c3323b8fb94e0ebc52c0a88affe7e4a175",
+  "b": "Y005",
+  "sup": "compact",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q012",
+  "sha256": "5bd044ea2ab2f31b3d7fb4ffeb1ed48d8004c46a959e87b66cc9e77f2b0f6a62",
+  "b": "Y017",
+  "sup": "long",
+  "body": "original"
+ },
+ {
+  "id": "Q013",
+  "sha256": "3f2665913bdea1e779567cf83352c186e31b2cee58fd47f5751477aa4ffa88e3",
+  "b": "Y017",
+  "sup": "long",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q014",
+  "sha256": "a17a5a90ad0896428a5927956a53bdb86c37af2eb9910eba694f2a7ee6dcc9ec",
+  "b": "Y017",
+  "sup": "long",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q015",
+  "sha256": "1f177ff4bbae843ad90aa2d511eaa3981b6179638deda1f1cb6623b61a46f4ef",
+  "b": "Y017",
+  "sup": "long",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q016",
+  "sha256": "d1d29865fdc340662a68426802642475230d9d167ef17793737a1876203f60fb",
+  "b": "Y017",
+  "sup": "wide",
+  "body": "original"
+ },
+ {
+  "id": "Q017",
+  "sha256": "6a4bcec7aef327e4c9e71a1fbfb9c49036651e20d97d2f476149d9007095faae",
+  "b": "Y017",
+  "sup": "wide",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q018",
+  "sha256": "e120b0c193bac6efa2a01d6ce89dee9567b4f6720c52193ee86a790114f9a04b",
+  "b": "Y017",
+  "sup": "wide",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q019",
+  "sha256": "cd3ec8053a073f205137a11000435f4e4cc1df106946bfc99bc0a29fb0bbadf0",
+  "b": "Y017",
+  "sup": "wide",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q020",
+  "sha256": "5cf40b0c7730451994564efe3d7e39f8660a705ba8a56b15db783f5f1b60cfbe",
+  "b": "Y017",
+  "sup": "compact",
+  "body": "original"
+ },
+ {
+  "id": "Q021",
+  "sha256": "dc3e28424973ef7753edb98c4674c033636ffdf8c36509ca1b77391c1dc8d914",
+  "b": "Y017",
+  "sup": "compact",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q022",
+  "sha256": "0971fbb7f3ed4852143b2b59080c865f8ecd21358757ad1594bed0a285b659e3",
+  "b": "Y017",
+  "sup": "compact",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q023",
+  "sha256": "550e790004ad7514cf34cd2b2a2bd0b789247b2dd7672c505663fd561142703d",
+  "b": "Y017",
+  "sup": "compact",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q024",
+  "sha256": "2d629ef7e5629baf8b35533946e04c3b6fa7d5611b0927a3ad726434d8dcb350",
+  "b": "N0002",
+  "sup": "long",
+  "body": "original"
+ },
+ {
+  "id": "Q025",
+  "sha256": "d5dbe88f8041cefb525dad33c30692cb2cb0235efb3624fa1320cf214db76bee",
+  "b": "N0002",
+  "sup": "long",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q026",
+  "sha256": "88df1f7e1b3a82e88fdb5b7457adb93cc3ef371b70f010519a4078669aff1c98",
+  "b": "N0002",
+  "sup": "long",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q027",
+  "sha256": "63ca04d3286d72629d7bf9fa10a8288179658c985bfb7be6de6ac4843f485f6f",
+  "b": "N0002",
+  "sup": "long",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q028",
+  "sha256": "4b6e3a0a5501a19900c5181b5c3a6deb95bdfe7cb68101097ec94ca69f568a34",
+  "b": "N0002",
+  "sup": "wide",
+  "body": "original"
+ },
+ {
+  "id": "Q029",
+  "sha256": "fe5867a22da8dcedddda891068a3ad4db4816f839c571107a21c4d628113fd4b",
+  "b": "N0002",
+  "sup": "wide",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q030",
+  "sha256": "0b73a8bcbc73351c285e4dc3e3f55bd66913359c8fe23d66318ec5e46abb5172",
+  "b": "N0002",
+  "sup": "wide",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q031",
+  "sha256": "10cf9b9fd0702644e92c56dace8ca7437da6a434fd80e43e1fee03ad773801f5",
+  "b": "N0002",
+  "sup": "wide",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q032",
+  "sha256": "6b69248adde9f3472193b36fae622d65cd7b81f25f6bec83e9f6e21782955353",
+  "b": "N0002",
+  "sup": "compact",
+  "body": "original"
+ },
+ {
+  "id": "Q033",
+  "sha256": "b2cea6f056e7504e02be954b2094fff623bbaf9b6a897ce6b3731b3153535573",
+  "b": "N0002",
+  "sup": "compact",
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q034",
+  "sha256": "66f1cdd5b343bb498ca3e1fc7cb91f4601c40e45a4c16a6bab5353accf5caf63",
+  "b": "N0002",
+  "sup": "compact",
+  "body": "wolf+jiq"
+ },
+ {
+  "id": "Q035",
+  "sha256": "1383c3d909b48a4df48728d2a875c48c3e818bcd4b534f8962430a970783c0ef",
+  "b": "N0002",
+  "sup": "compact",
+  "body": "wolf+chaos"
+ },
+ {
+  "id": "Q036",
+  "sha256": "d8f00377421e0aa9bc75dd2b5d194aa9063b61e3ba737a736a9f0782febfd657",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "long",
+  "heAlloc": "Catalysis",
+  "ring": "base"
+ },
+ {
+  "id": "Q037",
+  "sha256": "a4b9ef958c0d20e3f31a4d6c537c7b9882f6d072653101fcf012dce997a24562",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "long",
+  "heAlloc": "Catalysis",
+  "ring": "life30"
+ },
+ {
+  "id": "Q038",
+  "sha256": "586c5866c578f37edd6fc93295683694bf007e99bff9943223ff81ee1afdb1a8",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "long",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "base"
+ },
+ {
+  "id": "Q039",
+  "sha256": "207b74ede84478017b665fdc8e9e0049a2be433770cc8b5b3aab34d32bef124c",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "long",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "life30"
+ },
+ {
+  "id": "Q040",
+  "sha256": "578e8db2357b4766f17bc7c5ee7202c0cb14de31c3a15de32ef6f8128a21602c",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "long",
+  "heAlloc": "baseline",
+  "ring": "life30"
+ },
+ {
+  "id": "Q041",
+  "sha256": "334e56eecbd6cde716a3141dcdf46a05a8f3d76a5ebfd64163800409ef7acf38",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "wide",
+  "heAlloc": "Catalysis",
+  "ring": "base"
+ },
+ {
+  "id": "Q042",
+  "sha256": "704513ba9cfdd67b0eae2f2eff1b466db54cbf5534d7d6c0d25c08b061d0a736",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "wide",
+  "heAlloc": "Catalysis",
+  "ring": "life30"
+ },
+ {
+  "id": "Q043",
+  "sha256": "fc4e75b25842d746b49705dfda841b437e05202cb95e739890860692f6552d00",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "wide",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "base"
+ },
+ {
+  "id": "Q044",
+  "sha256": "90fb751f937b7a6a06632fcd70fc4382af54079505df09d7d61873dd3cc3bebb",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "wide",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "life30"
+ },
+ {
+  "id": "Q045",
+  "sha256": "06746721d30b064e8a83d62718ecaf25ed8a2ba3c73884952e3a43fa8137f6e6",
+  "b": "Y005",
+  "shield": "base",
+  "sup": "wide",
+  "heAlloc": "baseline",
+  "ring": "life30"
+ },
+ {
+  "id": "Q046",
+  "sha256": "d84bed02868059e12cbbc7421fb070f6b4c05965cf9216ddc97397e497175f66",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "long",
+  "heAlloc": "Catalysis",
+  "ring": "base"
+ },
+ {
+  "id": "Q047",
+  "sha256": "b39c33519a37880d59cca78d66fefe9e8041e3e08038c51fe5e2c015dc55d01f",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "long",
+  "heAlloc": "Catalysis",
+  "ring": "life30"
+ },
+ {
+  "id": "Q048",
+  "sha256": "6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "long",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "base"
+ },
+ {
+  "id": "Q049",
+  "sha256": "e3ce7c85039bcf31902687dfda3a0b3bda19ff8cc04398d216c12885ca58f696",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "long",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "life30"
+ },
+ {
+  "id": "Q050",
+  "sha256": "7fce8af2af6a02cd9df523c04d528ea982f6a3900af0d6de81eb8cee401a66da",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "long",
+  "heAlloc": "baseline",
+  "ring": "base"
+ },
+ {
+  "id": "Q051",
+  "sha256": "a1aaf8d8b1e749fb0cbf6c07ff2a9b1fcbed0625e98765a866f47ff3addbed25",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "long",
+  "heAlloc": "baseline",
+  "ring": "life30"
+ },
+ {
+  "id": "Q052",
+  "sha256": "4a68ef8e7a7d7084bafdb42d7925c82dcc0a44a948e6d8659c46f5dd46384e78",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "wide",
+  "heAlloc": "Catalysis",
+  "ring": "base"
+ },
+ {
+  "id": "Q053",
+  "sha256": "94424b54db21a07bb2b51b80d33b8fff5e46ba517a41b64ca8fdf2ad54747a04",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "wide",
+  "heAlloc": "Catalysis",
+  "ring": "life30"
+ },
+ {
+  "id": "Q054",
+  "sha256": "1ef658a333995dea8bd08e4fcebacc28cadd01536561fc484fd9925e8c0d6e4e",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "wide",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "base"
+ },
+ {
+  "id": "Q055",
+  "sha256": "febe27ee2339c8a5b03ea1a06cac4229ca8dec0ccb0d39d44359bcc4081c8131",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "wide",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "life30"
+ },
+ {
+  "id": "Q056",
+  "sha256": "fc54da00c9b5921b854df6f325560de1a58ea95953e56abae4c5a082fa9e7809",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "wide",
+  "heAlloc": "baseline",
+  "ring": "base"
+ },
+ {
+  "id": "Q057",
+  "sha256": "66fb02a63e45ce08f07383640aa2b0e21d1002541b3c881b154cfc845c323ad6",
+  "b": "Y005",
+  "shield": "tower",
+  "sup": "wide",
+  "heAlloc": "baseline",
+  "ring": "life30"
+ },
+ {
+  "id": "Q058",
+  "sha256": "80111e656653a1bcf2409cb2b1e567b2a203d5a53bd978cb6cf564a573385fcc",
+  "b": "N0002",
+  "shield": "base",
+  "sup": "long",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "base"
+ },
+ {
+  "id": "Q059",
+  "sha256": "addf0409036cf1850111fec47e443e792a591748244d1b6dea79283e50be4313",
+  "b": "N0002",
+  "shield": "base",
+  "sup": "wide",
+  "heAlloc": "Vampiric Transfusion",
+  "ring": "base"
+ },
+ {
+  "id": "Q060",
+  "sha256": "446424ddbd771b3c5c149497bb7597c631714ce394c9febde3525576ab45890d",
+  "b": "Y005",
+  "sup": "long",
+  "sapphire": 1,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q061",
+  "sha256": "55e303515b48a1f5964ee86142bc1c29bcb83c5b72fe41fd5a039d54d174ce7e",
+  "b": "Y005",
+  "sup": "long",
+  "sapphire": 2,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q062",
+  "sha256": "5714d7aa49242c02095884a2cefed6ca4a6b940ced8cec0b97c4e5a45c6753c7",
+  "b": "Y005",
+  "sup": "compact",
+  "sapphire": 1,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q063",
+  "sha256": "6b8863785dfa5054ca6c3968ebc48a95ba8b1f5a62923bb594a06d76f0fba9b9",
+  "b": "Y005",
+  "sup": "compact",
+  "sapphire": 2,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q064",
+  "sha256": "601869f9344458b54ae6fa07c8c6d7e9ad78c183c2d82a10069d32c8a2fc76c5",
+  "b": "N0002",
+  "sup": "long",
+  "sapphire": 1,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q065",
+  "sha256": "e1daf4410d5999b414a35a3d8f92b15546befb4e3f6536070038cf4da053274d",
+  "b": "N0002",
+  "sup": "long",
+  "sapphire": 2,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q066",
+  "sha256": "d587544dd8c76ebb2fd59fdba1f90b746f4d9f8c9f281ddae8e39133d4211539",
+  "b": "N0002",
+  "sup": "compact",
+  "sapphire": 1,
+  "body": "wolf+eye"
+ },
+ {
+  "id": "Q067",
+  "sha256": "1f713deb8d45cf05182ef696353f0f261164276013fb0c4cf4af0ee5c1fd4cb7",
+  "b": "N0002",
+  "sup": "compact",
+  "sapphire": 2,
+  "body": "wolf+eye"
+ }
+]

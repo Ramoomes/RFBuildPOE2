@@ -1,0 +1,97 @@
+base,id,source,group,affix_type,name,ilvl,weight,first_matching_tag,availability,stats,tags
+Ruby,JewelFireDamage,ModJewel,FireDamagePercentage,Prefix,Flaming,1,1,strjewel,natural_positive_weight,(8-12)% increased Fire Damage,elemental_damage;damage;elemental;fire
+Ruby,JewelFirePenetration,ModJewel,FireResistancePenetration,Prefix,Searing,1,1,strjewel,natural_positive_weight,Damage Penetrates (6-9)% Fire Resistance,elemental_damage;damage;elemental;fire
+Ruby,JewelIgniteChance,ModJewel,IgniteChanceIncrease,Suffix,of Ignition,1,1,strjewel,natural_positive_weight,(12-18)% increased Flammability Magnitude,elemental;fire;ailment
+Ruby,JewelIgniteEffect,ModJewel,IgniteEffect,Prefix,Burning,1,1,strjewel,natural_positive_weight,(8-12)% increased Ignite Magnitude,elemental_damage;damage;elemental;fire;ailment
+Ruby,JewelLifeCost,ModJewel,LifeCost,Suffix,of Sacrifice,1,1,strjewel,natural_positive_weight,(4-6)% of Skill Mana Costs Converted to Life Costs,resource;life
+Ruby,JewelLifeLeech,ModJewel,LifeLeechAmount,Suffix,of Frenzy,1,1,strjewel,natural_positive_weight,(8-12)% increased amount of Life Leeched,resource;life
+Ruby,JewelLifeRegeneration,ModJewel,LifeRegenerationRate,Suffix,of Regeneration,1,1,strjewel,natural_positive_weight,(6-9)% increased Life Regeneration rate,resource;life
+Ruby,JewelMinionLife,ModJewel,MinionLife,Prefix,Fortuitous,1,1,strjewel,natural_positive_weight,Minions have (8-12)% increased maximum Life,resource;life;minion
+Ruby,JewelMaximumFireResistance,ModJewel,MaximumFireResist,Suffix,of the Phoenix,1,1,strjewel,natural_positive_weight,+1% to Maximum Fire Resistance,elemental_resistance;fire_resistance;elemental;fire;resistance
+Ruby,JewelShieldDefences,ModJewel,ShieldArmourIncrease,Prefix,Shielding,1,1,strjewel,natural_positive_weight,"(20-30)% increased Armour, Evasion and Energy Shield from Equipped Shield",defences
+Ruby,JewelArmour,ModJewel,GlobalPhysicalDamageReductionRatingPercent,Prefix,Armoured,1,1,strjewel,natural_positive_weight,(12-18)% increased Armour,defences;armour
+Ruby,JewelArmourBreak,ModJewel,ArmourBreak,Prefix,Shattering,1,1,strjewel,natural_positive_weight,Break (8-12)% increased Armour,
+Ruby,JewelCriticalAilmentEffect,ModJewel,CriticalAilmentEffect,Prefix,Rancorous,1,1,strjewel,natural_positive_weight,(12-18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits,damage;critical;ailment
+Ruby,JewelCriticalDamage,ModJewel,CriticalStrikeMultiplier,Suffix,of Potency,1,1,strjewel,natural_positive_weight,(12-18)% increased Critical Damage Bonus,damage;critical
+Ruby,JewelArmourBreakDuration,ModJewel,ArmourBreakDuration,Suffix,of Resonating,1,1,strjewel,natural_positive_weight,(12-18)% increased Armour Break Duration,
+Ruby,JewelDamagevsArmourBrokenEnemies,ModJewel,DamagevsArmourBrokenEnemies,Prefix,Exploiting,1,1,strjewel,natural_positive_weight,(16-24)% increased Damage against Enemies with Fully Broken Armour,damage
+Ruby,JewelTotemLife,ModJewel,IncreasedTotemLife,Prefix,Carved,1,1,strjewel,natural_positive_weight,(12-18)% increased Totem Life,resource;life
+Ruby,JewelElementalDamage,ModJewel,ElementalDamagePercent,Prefix,Prismatic,1,1,strjewel,natural_positive_weight,(8-12)% increased Elemental Damage,elemental_damage;damage;elemental;fire;cold;lightning
+Emerald,JewelFasterAilments,ModJewel,FasterAilmentDamageForJewel,Suffix,of Decrepifying,1,1,dexjewel,natural_positive_weight,Damaging Ailments deal damage (4-6)% faster,damage;ailment
+Emerald,JewelLifeFlaskRecovery,ModJewel,GlobalFlaskLifeRecovery,Suffix,of Recovery,1,1,dexjewel,natural_positive_weight,(8-12)% increased Life Recovery from Flasks,flask;resource;life
+Emerald,JewelLifeFlaskChargeGen,ModJewel,LifeFlaskChargePercentGeneration,Suffix,of Pathfinding,1,1,dexjewel,natural_positive_weight,(12-18)% increased Life Flask Charges gained,flask
+Emerald,JewelLightningPenetration,ModJewel,LightningResistancePenetration,Prefix,Surging,1,1,dexjewel,natural_positive_weight,Damage Penetrates (6-9)% Lightning Resistance,elemental_damage;damage;elemental;lightning
+Emerald,JewelAilmentEffect,ModJewel,AilmentEffect,Prefix,Acrimonious,1,1,dexjewel,natural_positive_weight,(8-12)% increased Magnitude of Ailments you inflict,damage;ailment
+Emerald,JewelParriedDebuffDuration,ModJewel,ParriedDebuffDuration,Suffix,of Unsettling,1,1,dexjewel,natural_positive_weight,(10-15)% increased Parried Debuff Duration,block
+Emerald,JewelCompanionLife,ModJewel,CompanionLife,Prefix,Kindred,1,1,dexjewel,natural_positive_weight,Companions have (12-18)% increased maximum Life,resource;life;minion
+Emerald,JewelShadeLife,ModJewel,ShadeLife,Suffix,Deepening,1,1,dexjewel,natural_positive_weight,Shades have (10-15)% increased maximum Life,resource;life
+Emerald,JewelCriticalAilmentEffect,ModJewel,CriticalAilmentEffect,Prefix,Rancorous,1,1,dexjewel,natural_positive_weight,(12-18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits,damage;critical;ailment
+Emerald,JewelCriticalDamage,ModJewel,CriticalStrikeMultiplier,Suffix,of Potency,1,1,dexjewel,natural_positive_weight,(12-18)% increased Critical Damage Bonus,damage;critical
+Emerald,JewelMaximumLightningResistance,ModJewel,MaximumLightningResistance,Suffix,of the Leviathan,1,1,dexjewel,natural_positive_weight,+1% to Maximum Lightning Resistance,elemental_resistance;lightning_resistance;elemental;lightning;resistance
+Emerald,JewelDebuffExpiry,ModJewel,DebuffTimePassed,Suffix,of Diminishing,1,1,dexjewel,natural_positive_weight,Debuffs on you expire (6-9)% faster,
+Emerald,JewelSlowEffectOnSelf,ModJewel,SlowPotency,Suffix,of Hastening,1,1,dexjewel,natural_positive_weight,6% reduced Slowing Potency of Debuffs on You,
+Emerald,JewelElementalDamage,ModJewel,ElementalDamagePercent,Prefix,Prismatic,1,1,dexjewel,natural_positive_weight,(8-12)% increased Elemental Damage,elemental_damage;damage;elemental;fire;cold;lightning
+Sapphire,JewelFasterAilments,ModJewel,FasterAilmentDamageForJewel,Suffix,of Decrepifying,1,1,intjewel,natural_positive_weight,Damaging Ailments deal damage (4-6)% faster,damage;ailment
+Sapphire,JewelIgniteChance,ModJewel,IgniteChanceIncrease,Suffix,of Ignition,1,1,intjewel,natural_positive_weight,(12-18)% increased Flammability Magnitude,elemental;fire;ailment
+Sapphire,JewelIgniteEffect,ModJewel,IgniteEffect,Prefix,Burning,1,1,intjewel,natural_positive_weight,(8-12)% increased Ignite Magnitude,elemental_damage;damage;elemental;fire;ailment
+Sapphire,JewelLifeonKill,ModJewel,MaximumLifeOnKillPercent,Suffix,of Success,1,1,intjewel,natural_positive_weight,Recover (1-2)% of maximum Life on Kill,resource;life
+Sapphire,JewelLifeRecoup,ModJewel,LifeRecoupForJewel,Suffix,of Infusion,1,1,intjewel,natural_positive_weight,(2-3)% of Damage taken Recouped as Life,resource;life
+Sapphire,JewelMinionCriticalMultiplier,ModJewel,MinionCriticalStrikeMultiplier,Suffix,of Gripping,1,1,intjewel,natural_positive_weight,Minions have (16-24)% increased Critical Damage Bonus,minion_damage;damage;minion;critical
+Sapphire,JewelMinionResistances,ModJewel,MinionElementalResistance,Suffix,of Acclimatisation,1,1,intjewel,natural_positive_weight,Minions have +(6-9)% to all Elemental Resistances,cold_resistance;elemental_resistance;fire_resistance;lightning_resistance;minion_resistance;elemental;fire;cold;lightning;resistance;minion
+Sapphire,JewelManaRegeneration,ModJewel,ManaRegeneration,Suffix,of Energy,1,1,intjewel,natural_positive_weight,(8-12)% increased Mana Regeneration Rate,resource;mana
+Sapphire,JewelOfferingLife,ModJewel,OfferingLife,Prefix,Sacrificial,1,1,intjewel,natural_positive_weight,Offerings have (16-24)% increased Maximum Life,resource;life;minion
+Sapphire,JewelMinionChaosResistance,ModJewel,MinionChaosResistance,Suffix,of Righteousness,1,1,intjewel,natural_positive_weight,Minions have +(8-12)% to Chaos Resistance,chaos_resistance;minion_resistance;chaos;resistance;minion
+Sapphire,JewelAilmentEffect,ModJewel,AilmentEffect,Prefix,Acrimonious,1,1,intjewel,natural_positive_weight,(8-12)% increased Magnitude of Ailments you inflict,damage;ailment
+Sapphire,JewelShadeLife,ModJewel,ShadeLife,Suffix,Deepening,1,1,intjewel,natural_positive_weight,Shades have (10-15)% increased maximum Life,resource;life
+Sapphire,JewelChaosDamage,ModJewel,IncreasedChaosDamage,Prefix,Chaotic,1,1,intjewel,natural_positive_weight,(8-12)% increased Chaos Damage,chaos_damage;damage;chaos
+Sapphire,JewelColdPenetration,ModJewel,ColdResistancePenetration,Prefix,Numbing,1,1,intjewel,natural_positive_weight,Damage Penetrates (6-9)% Cold Resistance,elemental_damage;damage;elemental;cold
+Sapphire,JewelCriticalAilmentEffect,ModJewel,CriticalAilmentEffect,Prefix,Rancorous,1,1,intjewel,natural_positive_weight,(12-18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits,damage;critical;ailment
+Sapphire,JewelCriticalDamage,ModJewel,CriticalStrikeMultiplier,Suffix,of Potency,1,1,intjewel,natural_positive_weight,(12-18)% increased Critical Damage Bonus,damage;critical
+Sapphire,JewelCurseDelay,ModJewel,CurseDelay,Suffix,of Chanting,1,1,intjewel,natural_positive_weight,8% faster Curse Activation,caster;curse
+Sapphire,JewelMaximumColdResistance,ModJewel,MaximumColdResist,Suffix,of the Kraken,1,1,intjewel,natural_positive_weight,+1% to Maximum Cold Resistance,cold_resistance;elemental_resistance;elemental;cold;resistance
+Sapphire,JewelDamagefromMana,ModJewel,DamageRemovedFromManaBeforeLife,Suffix,of Mind,1,1,intjewel,natural_positive_weight,6% of Damage is taken from Mana before Life,resource;life;mana
+Sapphire,JewelDebuffExpiry,ModJewel,DebuffTimePassed,Suffix,of Diminishing,1,1,intjewel,natural_positive_weight,Debuffs on you expire (6-9)% faster,
+Sapphire,JewelElementalDamage,ModJewel,ElementalDamagePercent,Prefix,Prismatic,1,1,intjewel,natural_positive_weight,(8-12)% increased Elemental Damage,elemental_damage;damage;elemental;fire;cold;lightning
+Sapphire,JewelEnergyShieldDelay,ModJewel,EnergyShieldDelay,Prefix,Serene,1,1,intjewel,natural_positive_weight,(10-15)% faster start of Energy Shield Recharge,defences;energy_shield
+Diamond,JewelFasterAilments,ModJewel,FasterAilmentDamageForJewel,Suffix,of Decrepifying,1,1,dexjewel,natural_positive_weight,Damaging Ailments deal damage (4-6)% faster,damage;ailment
+Diamond,JewelFireDamage,ModJewel,FireDamagePercentage,Prefix,Flaming,1,1,strjewel,natural_positive_weight,(8-12)% increased Fire Damage,elemental_damage;damage;elemental;fire
+Diamond,JewelFirePenetration,ModJewel,FireResistancePenetration,Prefix,Searing,1,1,strjewel,natural_positive_weight,Damage Penetrates (6-9)% Fire Resistance,elemental_damage;damage;elemental;fire
+Diamond,JewelIgniteChance,ModJewel,IgniteChanceIncrease,Suffix,of Ignition,1,1,strjewel,natural_positive_weight,(12-18)% increased Flammability Magnitude,elemental;fire;ailment
+Diamond,JewelIgniteEffect,ModJewel,IgniteEffect,Prefix,Burning,1,1,strjewel,natural_positive_weight,(8-12)% increased Ignite Magnitude,elemental_damage;damage;elemental;fire;ailment
+Diamond,JewelLifeCost,ModJewel,LifeCost,Suffix,of Sacrifice,1,1,strjewel,natural_positive_weight,(4-6)% of Skill Mana Costs Converted to Life Costs,resource;life
+Diamond,JewelLifeFlaskRecovery,ModJewel,GlobalFlaskLifeRecovery,Suffix,of Recovery,1,1,dexjewel,natural_positive_weight,(8-12)% increased Life Recovery from Flasks,flask;resource;life
+Diamond,JewelLifeFlaskChargeGen,ModJewel,LifeFlaskChargePercentGeneration,Suffix,of Pathfinding,1,1,dexjewel,natural_positive_weight,(12-18)% increased Life Flask Charges gained,flask
+Diamond,JewelLifeLeech,ModJewel,LifeLeechAmount,Suffix,of Frenzy,1,1,strjewel,natural_positive_weight,(8-12)% increased amount of Life Leeched,resource;life
+Diamond,JewelLifeonKill,ModJewel,MaximumLifeOnKillPercent,Suffix,of Success,1,1,intjewel,natural_positive_weight,Recover (1-2)% of maximum Life on Kill,resource;life
+Diamond,JewelLifeRecoup,ModJewel,LifeRecoupForJewel,Suffix,of Infusion,1,1,intjewel,natural_positive_weight,(2-3)% of Damage taken Recouped as Life,resource;life
+Diamond,JewelLifeRegeneration,ModJewel,LifeRegenerationRate,Suffix,of Regeneration,1,1,strjewel,natural_positive_weight,(6-9)% increased Life Regeneration rate,resource;life
+Diamond,JewelLightningPenetration,ModJewel,LightningResistancePenetration,Prefix,Surging,1,1,dexjewel,natural_positive_weight,Damage Penetrates (6-9)% Lightning Resistance,elemental_damage;damage;elemental;lightning
+Diamond,JewelMinionCriticalMultiplier,ModJewel,MinionCriticalStrikeMultiplier,Suffix,of Gripping,1,1,intjewel,natural_positive_weight,Minions have (16-24)% increased Critical Damage Bonus,minion_damage;damage;minion;critical
+Diamond,JewelMinionLife,ModJewel,MinionLife,Prefix,Fortuitous,1,1,strjewel,natural_positive_weight,Minions have (8-12)% increased maximum Life,resource;life;minion
+Diamond,JewelMinionResistances,ModJewel,MinionElementalResistance,Suffix,of Acclimatisation,1,1,intjewel,natural_positive_weight,Minions have +(6-9)% to all Elemental Resistances,cold_resistance;elemental_resistance;fire_resistance;lightning_resistance;minion_resistance;elemental;fire;cold;lightning;resistance;minion
+Diamond,JewelManaRegeneration,ModJewel,ManaRegeneration,Suffix,of Energy,1,1,intjewel,natural_positive_weight,(8-12)% increased Mana Regeneration Rate,resource;mana
+Diamond,JewelOfferingLife,ModJewel,OfferingLife,Prefix,Sacrificial,1,1,intjewel,natural_positive_weight,Offerings have (16-24)% increased Maximum Life,resource;life;minion
+Diamond,JewelMaximumFireResistance,ModJewel,MaximumFireResist,Suffix,of the Phoenix,1,1,strjewel,natural_positive_weight,+1% to Maximum Fire Resistance,elemental_resistance;fire_resistance;elemental;fire;resistance
+Diamond,JewelMinionChaosResistance,ModJewel,MinionChaosResistance,Suffix,of Righteousness,1,1,intjewel,natural_positive_weight,Minions have +(8-12)% to Chaos Resistance,chaos_resistance;minion_resistance;chaos;resistance;minion
+Diamond,JewelShieldDefences,ModJewel,ShieldArmourIncrease,Prefix,Shielding,1,1,strjewel,natural_positive_weight,"(20-30)% increased Armour, Evasion and Energy Shield from Equipped Shield",defences
+Diamond,JewelAilmentEffect,ModJewel,AilmentEffect,Prefix,Acrimonious,1,1,dexjewel,natural_positive_weight,(8-12)% increased Magnitude of Ailments you inflict,damage;ailment
+Diamond,JewelArmour,ModJewel,GlobalPhysicalDamageReductionRatingPercent,Prefix,Armoured,1,1,strjewel,natural_positive_weight,(12-18)% increased Armour,defences;armour
+Diamond,JewelArmourBreak,ModJewel,ArmourBreak,Prefix,Shattering,1,1,strjewel,natural_positive_weight,Break (8-12)% increased Armour,
+Diamond,JewelParriedDebuffDuration,ModJewel,ParriedDebuffDuration,Suffix,of Unsettling,1,1,dexjewel,natural_positive_weight,(10-15)% increased Parried Debuff Duration,block
+Diamond,JewelCompanionLife,ModJewel,CompanionLife,Prefix,Kindred,1,1,dexjewel,natural_positive_weight,Companions have (12-18)% increased maximum Life,resource;life;minion
+Diamond,JewelShadeLife,ModJewel,ShadeLife,Suffix,Deepening,1,1,dexjewel,natural_positive_weight,Shades have (10-15)% increased maximum Life,resource;life
+Diamond,JewelChaosDamage,ModJewel,IncreasedChaosDamage,Prefix,Chaotic,1,1,intjewel,natural_positive_weight,(8-12)% increased Chaos Damage,chaos_damage;damage;chaos
+Diamond,JewelColdPenetration,ModJewel,ColdResistancePenetration,Prefix,Numbing,1,1,intjewel,natural_positive_weight,Damage Penetrates (6-9)% Cold Resistance,elemental_damage;damage;elemental;cold
+Diamond,JewelCriticalAilmentEffect,ModJewel,CriticalAilmentEffect,Prefix,Rancorous,1,1,dexjewel,natural_positive_weight,(12-18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits,damage;critical;ailment
+Diamond,JewelCriticalDamage,ModJewel,CriticalStrikeMultiplier,Suffix,of Potency,1,1,dexjewel,natural_positive_weight,(12-18)% increased Critical Damage Bonus,damage;critical
+Diamond,JewelCurseDelay,ModJewel,CurseDelay,Suffix,of Chanting,1,1,intjewel,natural_positive_weight,8% faster Curse Activation,caster;curse
+Diamond,JewelMaximumLightningResistance,ModJewel,MaximumLightningResistance,Suffix,of the Leviathan,1,1,dexjewel,natural_positive_weight,+1% to Maximum Lightning Resistance,elemental_resistance;lightning_resistance;elemental;lightning;resistance
+Diamond,JewelMaximumColdResistance,ModJewel,MaximumColdResist,Suffix,of the Kraken,1,1,intjewel,natural_positive_weight,+1% to Maximum Cold Resistance,cold_resistance;elemental_resistance;elemental;cold;resistance
+Diamond,JewelArmourBreakDuration,ModJewel,ArmourBreakDuration,Suffix,of Resonating,1,1,strjewel,natural_positive_weight,(12-18)% increased Armour Break Duration,
+Diamond,JewelDamagefromMana,ModJewel,DamageRemovedFromManaBeforeLife,Suffix,of Mind,1,1,intjewel,natural_positive_weight,6% of Damage is taken from Mana before Life,resource;life;mana
+Diamond,JewelDamagevsArmourBrokenEnemies,ModJewel,DamagevsArmourBrokenEnemies,Prefix,Exploiting,1,1,strjewel,natural_positive_weight,(16-24)% increased Damage against Enemies with Fully Broken Armour,damage
+Diamond,JewelTotemLife,ModJewel,IncreasedTotemLife,Prefix,Carved,1,1,strjewel,natural_positive_weight,(12-18)% increased Totem Life,resource;life
+Diamond,JewelDebuffExpiry,ModJewel,DebuffTimePassed,Suffix,of Diminishing,1,1,intjewel,natural_positive_weight,Debuffs on you expire (6-9)% faster,
+Diamond,JewelSlowEffectOnSelf,ModJewel,SlowPotency,Suffix,of Hastening,1,1,dexjewel,natural_positive_weight,6% reduced Slowing Potency of Debuffs on You,
+Diamond,JewelElementalDamage,ModJewel,ElementalDamagePercent,Prefix,Prismatic,1,1,strjewel,natural_positive_weight,(8-12)% increased Elemental Damage,elemental_damage;damage;elemental;fire;cold;lightning
+Diamond,JewelEnergyShieldDelay,ModJewel,EnergyShieldDelay,Prefix,Serene,1,1,intjewel,natural_positive_weight,(10-15)% faster start of Energy Shield Recharge,defences;energy_shield

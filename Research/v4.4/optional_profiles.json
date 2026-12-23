@@ -1,0 +1,86 @@
+[
+  {
+    "src": "v44-tree/Delivery/Finalists/L015_eventgloves.xml",
+    "name": "L015_LifeOnKill",
+    "practical_class": "SILVER",
+    "condition": "free suffix actual glove, +4/kill"
+  },
+  {
+    "src": "v44-tree/Delivery/Finalists/L030_eventgloves.xml",
+    "name": "L030_LifeOnKill",
+    "practical_class": "SILVER",
+    "condition": "free suffix actual glove, +10/kill"
+  },
+  {
+    "src": "v44-tree/Delivery/Finalists/L065_glove_lightning.xml",
+    "name": "L065_LifeOnKill",
+    "practical_class": "SILVER",
+    "condition": "+41/kill replaces 30 Lightning, actual overcap required"
+  },
+  {
+    "src": "v44-radiance/Amulet_inputs/L065_TST_Core_Main_op_A48.xml",
+    "name": "L065_TST_A48_OP",
+    "practical_class": "SILVER",
+    "condition": "148 spirit, OP15, skill L13, exact reconstructed amulet"
+  },
+  {
+    "src": "v44-radiance/Amulet_inputs/L065_TST_Core_Main_od_noWP_A48.xml",
+    "name": "L065_TST_A48_Despair",
+    "practical_class": "SILVER",
+    "condition": "148 total, 140 reserved, D13 cap66, WP off"
+  },
+  {
+    "src": "v44-radiance/Link_inputs/L065_AshHeart_DeV1_Replace2.xml",
+    "name": "L065_AshHeart_Wide",
+    "practical_class": "SILVER",
+    "condition": "150 spirit, 140 reserved, Wildfire for Searing, curse cap66"
+  },
+  {
+    "src": "v44-radiance/Link_inputs/L065_AshHeart_DeV1_Replace1.xml",
+    "name": "L065_AshHeart_WideCapacity",
+    "practical_class": "SILVER",
+    "condition": "Wildfire instead of Ignite, lower first proxy"
+  },
+  {
+    "src": "v44-radiance/Inputs/L065_AshHeart_DeV1_Spread.xml",
+    "name": "L065_AshHeart_Narrow",
+    "practical_class": "SILVER",
+    "condition": "Wildfire instead of Magnified, 3.4m"
+  },
+  {
+    "src": "v44-radiance/Amulet_inputs/L065_AshHeart_DeV1_Replace2_od_all_A48.xml",
+    "name": "L065_AshHeart_A48_Wide",
+    "practical_class": "SILVER",
+    "condition": "198/190 spirit, req92 int"
+  },
+  {
+    "src": "v44-radiance/Amulet_inputs/L065_AshHeart_DeV1_Spread_od_all_A48.xml",
+    "name": "L065_AshHeart_A48_Narrow",
+    "practical_class": "SILVER",
+    "condition": "198/190 spirit, req92 int"
+  },
+  {
+    "src": "v44-radiance/Inputs/L065_AshWhite_OD_Spread.xml",
+    "name": "L065_AshWhite_OD",
+    "practical_class": "SILVER",
+    "condition": "190/200, 3.2m, actual gear"
+  },
+  {
+    "src": "v44-active/Delivery/Profiles/L065_AshCaller_Effigy_T1.xml",
+    "name": "L065_Ashcaller_Effigy_T1",
+    "practical_class": "SILVER",
+    "condition": "manual placement after first Ignite; two actual T1"
+  },
+  {
+    "src": "v44-active/Delivery/Profiles/L065_AshCaller_Effigy_Reach.xml",
+    "name": "L065_Ashcaller_Effigy_Reach",
+    "practical_class": "SILVER",
+    "condition": "manual placement, longer targeting range"
+  },
+  {
+    "src": "v44-active/Delivery/Profiles/L065_AshHeart_Wildfire_Effigy.xml",
+    "name": "L065_AshHeart_Effigy",
+    "practical_class": "SILVER",
+    "condition": "wide+curse, manual one placement, two actual supports"
+  }
+]

@@ -1,0 +1,69 @@
+profile,slot,id,rarity,item,base_if_named,minimum_tier_or_exact_gear,state
+Act3_White_Plate_Slots,Body Armour,1,NORMAL,Vaal Cuirass,,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Boots,2,RARE,Ember Track,Trimmed Greaves,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Gloves,3,RARE,Ember Grip,Moulded Mitts,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Weapon 1,5,UNIQUE,The Searing Touch,Pyrophyte Staff,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Amulet,6,RARE,Ember Thread,Lapis Amulet,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Belt,7,RARE,Ember Cord,Plate Belt,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Ring 1,8,RARE,Ember Reserve,Sapphire Ring,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Flask 1,11,NORMAL,Gargantuan Life Flask,,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Act3_White_Plate_Slots,Flask 2,12,NORMAL,Gargantuan Mana Flask,,See XML; ordinary exact prices not confirmed,PROJECT CONTROL
+Deep_R7_Plate_Armour,Body Armour,1,UNIQUE,Cloak of Flame,Silk Robe,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Boots,2,RARE,Ember Track v29,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Gloves,3,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Weapon 1,5,UNIQUE,Runeseeker's Call,Runic Fork,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Belt,7,RARE,Ember 2-slot Plate Belt,Plate Belt,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Ring 1,8,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Weapon 2,13,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Armour,Charm 2,14,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Body Armour,1,UNIQUE,Cloak of Flame,Silk Robe,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Boots,2,RARE,Ember Track v29,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Gloves,3,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Weapon 1,5,UNIQUE,Runeseeker's Call,Runic Fork,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Belt,7,RARE,Ember 2-slot Plate Belt,Plate Belt,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Ring 1,8,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Weapon 2,13,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_MaxDry,Charm 2,14,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Body Armour,1,UNIQUE,Cloak of Flame,Silk Robe,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Boots,2,RARE,Ember Track v29,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Gloves,3,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Helmet,4,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Weapon 1,5,UNIQUE,Runeseeker's Call,Runic Fork,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Amulet,6,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Belt,7,RARE,Ember 2-slot Plate Belt,Plate Belt,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Ring 1,8,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Ring 2,9,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Charm 1,10,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Flask 1,11,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Flask 2,12,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Weapon 2,13,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+Deep_R7_Plate_Simple,Charm 2,14,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Body Armour,1426,NORMAL,Warlord Cuirass,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Boots,1427,RARE,Vigil's March,Vaal Greaves,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Gloves,1428,RARE,Ember Grasp v29,Vaal Mitts,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Helmet,1429,UNIQUE,Radiant Grief,Lace Hood,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Weapon 1,1430,UNIQUE,Ashcaller,Searing Wand,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Amulet,1431,UNIQUE,Fireflower,Solar Amulet,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Belt,1432,RARE,Vigil's Girdle,Rawhide Belt,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Ring 1,1433,RARE,Ember Loop v29,Ruby Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Ring 2,1434,UNIQUE,Blackflame,Amethyst Ring,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Charm 1,1435,NORMAL,Thawing Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Flask 1,1436,NORMAL,Ultimate Life Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Flask 2,1437,NORMAL,Ultimate Mana Flask,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Weapon 2,1438,RARE,Ember Ward v29,Vaal Tower Shield,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown
+H117_Greater_2Slots,Charm 2,1439,NORMAL,Grounding Charm,,See XML; ordinary exact prices not confirmed,RULES PASS · market unknown

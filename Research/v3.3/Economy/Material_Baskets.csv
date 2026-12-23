@@ -1,0 +1,127 @@
+material_basket,qty,coin,known_subtotal,complete_materials_subtotal,complete_materials_div_equivalent,missing_pairs,archived_exchange_gold_if_all_known,gold_buyout,exact_finished_gear,all_build_price,utc_hour,league
+Weapon_5_Lesser,"{""Lesser Desert Rune"": 5}",Chaos,1.66666667,1.66666667,0.06552554,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Lesser,"{""Lesser Desert Rune"": 5}",Exalted,8.28358209,8.28358209,0.02809342,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Lesser,"{""Lesser Desert Rune"": 5}",Divine,,,,Lesser Desert Rune,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Greater,"{""Greater Desert Rune"": 5}",Chaos,1.09686610,1.09686610,0.04312365,,3750,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Greater,"{""Greater Desert Rune"": 5}",Exalted,4.52660891,4.52660891,0.01535180,,3750,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Greater,"{""Greater Desert Rune"": 5}",Divine,,,,Greater Desert Rune,3750,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Perfect,"{""Perfect Desert Rune"": 5}",Chaos,149.94791667,149.94791667,5.89525123,,7500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Perfect,"{""Perfect Desert Rune"": 5}",Exalted,,,,Perfect Desert Rune,7500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Perfect,"{""Perfect Desert Rune"": 5}",Divine,7.01030928,7.01030928,7.01030928,,7500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Greater_if_not_already_included,"{""Greater Desert Rune"": 6}",Chaos,1.31623932,1.31623932,0.05174838,,4500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Greater_if_not_already_included,"{""Greater Desert Rune"": 6}",Exalted,5.43193069,5.43193069,0.01842216,,4500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Greater_if_not_already_included,"{""Greater Desert Rune"": 6}",Divine,,,,Greater Desert Rune,4500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Perfect_if_not_already_included,"{""Perfect Desert Rune"": 6}",Chaos,179.93750000,179.93750000,7.07430148,,9000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Perfect_if_not_already_included,"{""Perfect Desert Rune"": 6}",Exalted,,,,Perfect Desert Rune,9000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Perfect_if_not_already_included,"{""Perfect Desert Rune"": 6}",Divine,8.41237113,8.41237113,8.41237113,,9000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Life_4_Greater,"{""Greater Body Rune"": 4}",Chaos,1.98041349,1.98041349,0.07786060,,4000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Life_4_Greater,"{""Greater Body Rune"": 4}",Exalted,8.83489785,8.83489785,0.02996318,,4000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Life_4_Greater,"{""Greater Body Rune"": 4}",Divine,0.22222222,0.22222222,0.22222222,,4000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Life_4_Perfect,"{""Perfect Body Rune"": 4}",Chaos,122.22040816,122.22040816,4.80513519,,6000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Life_4_Perfect,"{""Perfect Body Rune"": 4}",Exalted,,,,Perfect Body Rune,6000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Life_4_Perfect,"{""Perfect Body Rune"": 4}",Divine,6.24390244,6.24390244,6.24390244,,6000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_from_2_slots,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Chaos,12.78588111,12.78588111,0.50268108,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_from_2_slots,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Exalted,151.88977012,151.88977012,0.51512777,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_from_2_slots,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Divine,0.55936293,,,Lesser Jeweller's Orb,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_if_Lesser_free,"{""Greater Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Chaos,12.77258324,12.77258324,0.50215827,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_if_Lesser_free,"{""Greater Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Exalted,151.78326014,151.78326014,0.51476655,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_if_Lesser_free,"{""Greater Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Divine,0.55936293,0.55936293,0.55936293,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Puhuarte_1,"{""Soul Core of Puhuarte"": 1}",Chaos,,,,Soul Core of Puhuarte,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Puhuarte_1,"{""Soul Core of Puhuarte"": 1}",Exalted,,,,Soul Core of Puhuarte,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Puhuarte_1,"{""Soul Core of Puhuarte"": 1}",Divine,,,,Soul Core of Puhuarte,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Tecrod_1,"{""Tecrod's Gaze"": 1}",Chaos,461.37500000,461.37500000,18.13910854,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Tecrod_1,"{""Tecrod's Gaze"": 1}",Exalted,4002.00000000,4002.00000000,13.57261482,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Tecrod_1,"{""Tecrod's Gaze"": 1}",Divine,19.86144578,19.86144578,19.86144578,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Armourer_Scrap_1,"{""Armourer's Scrap"": 1}",Chaos,0.20944682,0.20944682,0.00823447,,250,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Armourer_Scrap_1,"{""Armourer's Scrap"": 1}",Exalted,2.23666640,2.23666640,0.00758556,,250,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Armourer_Scrap_1,"{""Armourer's Scrap"": 1}",Divine,0.00928952,0.00928952,0.00928952,,250,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Generic_rare_attempt_not_recipe,"{""Exalted Orb"": 3, ""Orb of Augmentation"": 1, ""Orb of Transmutation"": 1, ""Regal Orb"": 1}",Chaos,0.37034904,0.37034904,0.01456039,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Generic_rare_attempt_not_recipe,"{""Exalted Orb"": 3, ""Orb of Augmentation"": 1, ""Orb of Transmutation"": 1, ""Regal Orb"": 1}",Exalted,1.28407323,,,Exalted Orb,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Generic_rare_attempt_not_recipe,"{""Exalted Orb"": 3, ""Orb of Augmentation"": 1, ""Orb of Transmutation"": 1, ""Regal Orb"": 1}",Divine,0.01830335,0.01830335,0.01830335,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_Desecration_attempts_only,"{""Preserved Cranium"": 7}",Chaos,19.92540074,19.92540074,0.78337363,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_Desecration_attempts_only,"{""Preserved Cranium"": 7}",Exalted,224.61764706,224.61764706,0.76178131,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_Desecration_attempts_only,"{""Preserved Cranium"": 7}",Divine,1.00668896,1.00668896,1.00668896,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Ferocity_each_attempts_only,"{""Potent Liquid Ferocity"": 7}",Chaos,287.91850829,287.91850829,11.31961002,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Ferocity_each_attempts_only,"{""Potent Liquid Ferocity"": 7}",Exalted,3747.75757576,3747.75757576,12.71036232,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Ferocity_each_attempts_only,"{""Potent Liquid Ferocity"": 7}",Divine,13.31944444,13.31944444,13.31944444,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_refined_fire_140_units_quantity_sensitivity,"{""Refined Xoph's Catalyst"": 140}",Chaos,480.98712446,480.98712446,18.91016561,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_refined_fire_140_units_quantity_sensitivity,"{""Refined Xoph's Catalyst"": 140}",Exalted,3580.66225166,3580.66225166,12.14366555,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_refined_fire_140_units_quantity_sensitivity,"{""Refined Xoph's Catalyst"": 140}",Divine,25.65121413,25.65121413,25.65121413,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Vaal_each_attempts_only,"{""Vaal Orb"": 7}",Chaos,2.94144001,2.94144001,0.11564367,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Vaal_each_attempts_only,"{""Vaal Orb"": 7}",Exalted,36.42361708,36.42361708,0.12352917,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Vaal_each_attempts_only,"{""Vaal Orb"": 7}",Divine,0.11096303,0.11096303,0.11096303,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_requested_operations_once_NOT_expected_craft,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Chaos,791.77247350,791.77247350,31.12879293,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_requested_operations_once_NOT_expected_craft,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Exalted,7589.46109155,7589.46109155,25.73933835,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_requested_operations_once_NOT_expected_craft,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Divine,40.08831057,40.08831057,40.08831057,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Aldur_1_raw_supply_only,"{""Aldur's Legacy"": 1}",Chaos,,,,Aldur's Legacy,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Aldur_1_raw_supply_only,"{""Aldur's Legacy"": 1}",Exalted,,,,Aldur's Legacy,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Aldur_1_raw_supply_only,"{""Aldur's Legacy"": 1}",Divine,110.30769231,110.30769231,110.30769231,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Katla_1,"{""Katla's Gloom"": 1}",Chaos,,,,Katla's Gloom,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Katla_1,"{""Katla's Gloom"": 1}",Exalted,,,,Katla's Gloom,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Katla_1,"{""Katla's Gloom"": 1}",Divine,,,,Katla's Gloom,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+RavenTouched_1,"{""Raven-Touched Shard"": 1}",Chaos,,,,Raven-Touched Shard,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+RavenTouched_1,"{""Raven-Touched Shard"": 1}",Exalted,,,,Raven-Touched Shard,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+RavenTouched_1,"{""Raven-Touched Shard"": 1}",Divine,,,,Raven-Touched Shard,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T14:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Lesser,"{""Lesser Desert Rune"": 5}",Chaos,1.25000000,1.25000000,0.04636383,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Lesser,"{""Lesser Desert Rune"": 5}",Exalted,9.31818182,9.31818182,0.03145759,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Lesser,"{""Lesser Desert Rune"": 5}",Divine,,,,Lesser Desert Rune,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Greater,"{""Greater Desert Rune"": 5}",Chaos,0.98698482,0.98698482,0.03660831,,3750,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Greater,"{""Greater Desert Rune"": 5}",Exalted,3.68807839,3.68807839,0.01245072,,3750,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Greater,"{""Greater Desert Rune"": 5}",Divine,0.09803922,0.09803922,0.09803922,,3750,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Perfect,"{""Perfect Desert Rune"": 5}",Chaos,146.92660550,146.92660550,5.44966365,,7500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Perfect,"{""Perfect Desert Rune"": 5}",Exalted,2250.00000000,2250.00000000,7.59585715,,7500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_5_Perfect,"{""Perfect Desert Rune"": 5}",Divine,7.65060241,7.65060241,7.65060241,,7500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Greater_if_not_already_included,"{""Greater Desert Rune"": 6}",Chaos,1.18438178,1.18438178,0.04392998,,4500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Greater_if_not_already_included,"{""Greater Desert Rune"": 6}",Exalted,4.42569407,4.42569407,0.01494086,,4500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Greater_if_not_already_included,"{""Greater Desert Rune"": 6}",Divine,0.11764706,0.11764706,0.11764706,,4500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Perfect_if_not_already_included,"{""Perfect Desert Rune"": 6}",Chaos,176.31192661,176.31192661,6.53959637,,9000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Perfect_if_not_already_included,"{""Perfect Desert Rune"": 6}",Exalted,2700.00000000,2700.00000000,9.11502858,,9000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Weapon_6_Perfect_if_not_already_included,"{""Perfect Desert Rune"": 6}",Divine,9.18072289,9.18072289,9.18072289,,9000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Life_4_Greater,"{""Greater Body Rune"": 4}",Chaos,1.84615385,1.84615385,0.06847580,,4000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Life_4_Greater,"{""Greater Body Rune"": 4}",Exalted,12.97985846,12.97985846,0.04381918,,4000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Life_4_Greater,"{""Greater Body Rune"": 4}",Divine,0.26086957,0.26086957,0.26086957,,4000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Life_4_Perfect,"{""Perfect Body Rune"": 4}",Chaos,124.59388646,124.59388646,4.62131941,,6000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Life_4_Perfect,"{""Perfect Body Rune"": 4}",Exalted,1400.00000000,1400.00000000,4.72631111,,6000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Life_4_Perfect,"{""Perfect Body Rune"": 4}",Divine,6.50000000,6.50000000,6.50000000,,6000,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_from_2_slots,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Chaos,12.88645970,12.88645970,0.47797246,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_from_2_slots,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Exalted,149.99749142,149.99749142,0.50638201,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_from_2_slots,"{""Greater Jeweller's Orb"": 1, ""Lesser Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Divine,0.53159197,0.53159197,0.53159197,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_if_Lesser_free,"{""Greater Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Chaos,12.87052345,12.87052345,0.47738137,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_if_Lesser_free,"{""Greater Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Exalted,149.90144981,149.90144981,0.50605778,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Radiance_5_supports_increment_if_Lesser_free,"{""Greater Jeweller's Orb"": 1, ""Perfect Jeweller's Orb"": 1}",Divine,0.52659197,0.52659197,0.52659197,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Puhuarte_1,"{""Soul Core of Puhuarte"": 1}",Chaos,,,,Soul Core of Puhuarte,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Puhuarte_1,"{""Soul Core of Puhuarte"": 1}",Exalted,,,,Soul Core of Puhuarte,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Puhuarte_1,"{""Soul Core of Puhuarte"": 1}",Divine,,,,Soul Core of Puhuarte,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Tecrod_1,"{""Tecrod's Gaze"": 1}",Chaos,494.00000000,494.00000000,18.32298399,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Tecrod_1,"{""Tecrod's Gaze"": 1}",Exalted,,,,Tecrod's Gaze,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Tecrod_1,"{""Tecrod's Gaze"": 1}",Divine,19.56930693,19.56930693,19.56930693,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Armourer_Scrap_1,"{""Armourer's Scrap"": 1}",Chaos,0.20340237,0.20340237,0.00754441,,250,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Armourer_Scrap_1,"{""Armourer's Scrap"": 1}",Exalted,2.16282859,2.16282859,0.00730157,,250,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Armourer_Scrap_1,"{""Armourer's Scrap"": 1}",Divine,0.00831578,0.00831578,0.00831578,,250,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Generic_rare_attempt_not_recipe,"{""Exalted Orb"": 3, ""Orb of Augmentation"": 1, ""Orb of Transmutation"": 1, ""Regal Orb"": 1}",Chaos,0.36354052,0.36354052,0.01348410,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Generic_rare_attempt_not_recipe,"{""Exalted Orb"": 3, ""Orb of Augmentation"": 1, ""Orb of Transmutation"": 1, ""Regal Orb"": 1}",Exalted,1.15423401,,,Exalted Orb,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Generic_rare_attempt_not_recipe,"{""Exalted Orb"": 3, ""Orb of Augmentation"": 1, ""Orb of Transmutation"": 1, ""Regal Orb"": 1}",Divine,0.01670716,0.01670716,0.01670716,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_Desecration_attempts_only,"{""Preserved Cranium"": 7}",Chaos,22.40929204,22.40929204,0.83118441,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_Desecration_attempts_only,"{""Preserved Cranium"": 7}",Exalted,241.50444727,241.50444727,0.81530368,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_Desecration_attempts_only,"{""Preserved Cranium"": 7}",Divine,0.95041322,0.95041322,0.95041322,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Ferocity_each_attempts_only,"{""Potent Liquid Ferocity"": 7}",Chaos,271.15277778,271.15277778,10.05734414,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Ferocity_each_attempts_only,"{""Potent Liquid Ferocity"": 7}",Exalted,3625.39130435,3625.39130435,12.23909087,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Ferocity_each_attempts_only,"{""Potent Liquid Ferocity"": 7}",Divine,12.46242775,12.46242775,12.46242775,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_refined_fire_140_units_quantity_sensitivity,"{""Refined Xoph's Catalyst"": 140}",Chaos,500.63439065,500.63439065,18.56906058,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_refined_fire_140_units_quantity_sensitivity,"{""Refined Xoph's Catalyst"": 140}",Exalted,5028.85572139,5028.85572139,16.97709763,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_refined_fire_140_units_quantity_sensitivity,"{""Refined Xoph's Catalyst"": 140}",Divine,30.71942446,30.71942446,30.71942446,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Vaal_each_attempts_only,"{""Vaal Orb"": 7}",Chaos,2.58774587,2.58774587,0.09598224,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Vaal_each_attempts_only,"{""Vaal Orb"": 7}",Exalted,28.73785119,28.73785119,0.09701716,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_one_Vaal_each_attempts_only,"{""Vaal Orb"": 7}",Divine,0.10491500,0.10491500,0.10491500,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_requested_operations_once_NOT_expected_craft,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Chaos,796.78420634,796.78420634,29.55357137,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_requested_operations_once_NOT_expected_craft,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Exalted,8924.48932420,8924.48932420,30.12850934,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Jewels_7_requested_operations_once_NOT_expected_craft,"{""Potent Liquid Ferocity"": 7, ""Preserved Cranium"": 7, ""Refined Xoph's Catalyst"": 140, ""Vaal Orb"": 7}",Divine,44.23718043,44.23718043,44.23718043,,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Aldur_1_raw_supply_only,"{""Aldur's Legacy"": 1}",Chaos,1902.00000000,1902.00000000,70.54719748,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Aldur_1_raw_supply_only,"{""Aldur's Legacy"": 1}",Exalted,,,,Aldur's Legacy,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Aldur_1_raw_supply_only,"{""Aldur's Legacy"": 1}",Divine,119.22660099,119.22660099,119.22660099,,1500,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Katla_1,"{""Katla's Gloom"": 1}",Chaos,,,,Katla's Gloom,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Katla_1,"{""Katla's Gloom"": 1}",Exalted,,,,Katla's Gloom,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+Katla_1,"{""Katla's Gloom"": 1}",Divine,,,,Katla's Gloom,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+RavenTouched_1,"{""Raven-Touched Shard"": 1}",Chaos,,,,Raven-Touched Shard,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+RavenTouched_1,"{""Raven-Touched Shard"": 1}",Exalted,,,,Raven-Touched Shard,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast
+RavenTouched_1,"{""Raven-Touched Shard"": 1}",Divine,,,,Raven-Touched Shard,,UNKNOWN,UNKNOWN,HOLD,2026-12-21T15:00:00+00:00,Conquerors of Wraeclast

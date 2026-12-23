@@ -1,0 +1,672 @@
+[
+  {
+    "path": "PoB/Kitava-v43-L020.pob.txt",
+    "sha": "8f02bbf084bdcdf5a7839dbb3e8e5302e906678411afa61152ccc2a801b07f8d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L016.xml",
+    "sha": "e6fac7a36e3fc04b9ef61e2f29339bef187881f53dfab8d7dc5114b9b89e0e41",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L040.pob.txt",
+    "sha": "9a15b20882c9f9c7b5a46c8e91b14743153bc24e878b389805eae27a2e1bed73",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L095.pob.txt",
+    "sha": "4294bfebd4edc3ecb95b2c3387d67a477f06f6b6c14956e1c5c422c533580f60",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L090.pob.txt",
+    "sha": "7e08d976081f02f20011e53edaf7c20b48e0647268313bda38717f903ea5ebb2",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L070.pob.txt",
+    "sha": "f64060af5a31e616e6cdc1fbfdbd2723b0fa83c9894b1ba278eb345fd5c4d9bc",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L035.pob.txt",
+    "sha": "7700f1161602924bdd1382b7cff0a64cf14f8c4cfe228d2ee6db19d3ad2408ca",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L025.pob.txt",
+    "sha": "6c53a00280b42945901286267a7eb2cc8e04678223a6d162f20b60275fdf9e7f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L085.pob.txt",
+    "sha": "95bf8afbcad50a952290917ee27843833e0fab4abf972906d0be91f9d8fcb454",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L040.xml",
+    "sha": "0e2a9c7e6629439f2df5326362bdda48defdcbbc51f429c1670d5eb32ca3e3da",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L080.pob.txt",
+    "sha": "83299ca6d8eb94b3fd892898ff6594652f58784aedd48390d3a67d15e72166af",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L055.pob.txt",
+    "sha": "1c71a1fc1283ba224835df1aaee8674d2281b88075dbf0f16a3c64875ac6f37a",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L050.xml",
+    "sha": "f4d5695cd08e87798731d648605de70c3ef56cc0cde79700834fe59da61d7c41",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L065.pob.txt",
+    "sha": "1a163d29dc355edf5a3480eee216aeade5948ecdca767ad24067f6227c17cf05",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L025.xml",
+    "sha": "728967a20d32da8764838c6f475e06eb285f7acec8f9e690846d1bac67de802b",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L100.pob.txt",
+    "sha": "198aef6fd19945f67d8bfbc225797d4ad5c8b7d95e082ce64002a608de388665",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L005.pob.txt",
+    "sha": "7826295961cf809636e6595e1a4b41f8dcb99d9ce060aefec49315dfe445d70c",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L001.xml",
+    "sha": "270740b3cfcc5207c4c68495ad20b4d933b3e686e056cdfb002b2b7b1db48c68",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L085.xml",
+    "sha": "ab8adafd7c4ce0a21ff64857c1a8137df7114e480d37263e8d1a27bf1e90ee7e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L060.xml",
+    "sha": "83084d6b4fc3c6b92b5ced44fb6b24101b99a328732d07d9258a0cbdb41cbe99",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L075.pob.txt",
+    "sha": "fc94859f49f437d8cc811851f6b05dfbc3fc759fe629c1e86512ea456c783e09",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L001.pob.txt",
+    "sha": "d50467987f8303a79e45084c61507e74c69c67d171df16130efe009c886c9e8d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L010.pob.txt",
+    "sha": "0fc0699b8c524ea3b79f23dcb20b89ea8eea52fc8a5eac2de6870fe8924c961e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L030.pob.txt",
+    "sha": "f9139299ea6696bb5c1cb0a253410a7d2640baf6aee9b0146e2a2f6956b6790c",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L045.pob.txt",
+    "sha": "bd5b15329ab4c1382d73497d0654610eb85a2568239ce8edcfa64636c8a75717",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L100.xml",
+    "sha": "7be6efca9a1a045432fcca9993b708482e023375f275607818d67a06b3449702",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L010.xml",
+    "sha": "e4e3c590eebbd6298bdde14b8df269c024d42c6ab791991a764467d685985af6",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L015.pob.txt",
+    "sha": "03cd3fa80edfacd889e7fd08cce9ebb74958b5bf592a362ee57576dde58bae79",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L090.xml",
+    "sha": "383339fbac57774bf8ae0860a2410411adf08f748d536b8738aad8aed3c5625e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L060.pob.txt",
+    "sha": "3396ff418fd520a9bbf5fc84e5bfd81f6147d26f89bb9a760dc20988a5947d99",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L016.pob.txt",
+    "sha": "48e13c7da27f8137a694cd75e7a5e41d80455cd1fa9303aa57c498f2365b2c97",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L080.xml",
+    "sha": "d207c65b4fc00363e7bf2a01b557985047a8c38c49be20152e2c94ae3c7d54bc",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L015.xml",
+    "sha": "8a217c701710f1f5c671fa5dc419d98085f64d3059c677173b6191cf18db3acc",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L050.pob.txt",
+    "sha": "ce9f450202e91c419e83d179effcecd60c56dce811df28f5fb5f1b87e1e65a27",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L070.xml",
+    "sha": "3e41010cad85731066c6a62624a1dce59398ae286d9c7ce0fb6989f088bc178d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L035.xml",
+    "sha": "12a527ff5fda54cba684460488b9b8394dcc42742312c8240306f3379fc29792",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L065.xml",
+    "sha": "29cc976eac5628bb956eed9587a6ada9f60bae55cbee5a7992c9d1c9f5ec31e8",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L005.xml",
+    "sha": "c81cf8484b3e2e605a6ac79db7c21aefaaef28b80f6ddb9754f7dfd404fc48e1",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L020.xml",
+    "sha": "2c7655153cf7d8464aa775dec6073919c8fa742415187c6aeeb201b8d278fc6f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L055.xml",
+    "sha": "6a634ab6e689e581e28ba18c848127cac2cf4c7330c6054a17f8099e02774477",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L030.xml",
+    "sha": "941a765ee5e9edf8e8f1ca813175cc96a757ed433bc3128c498d53159be7c1a9",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L045.xml",
+    "sha": "1b8ad98dd333cc1c77c0bcdab6665ef7e31972c0e36f1ebc8c765e9e421c06f0",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L095.xml",
+    "sha": "56733bf101ed681221c4b3278460d41bf5634e67a06e24fe32e51a7e1b76bc6b",
+    "status": "PASS exact"
+  },
+  {
+    "path": "PoB/Kitava-v43-L075.xml",
+    "sha": "daf43720ff89b2bae1575398be65359abc74e8c8bca3009afcc243c9e86c1e79",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L045.build",
+    "sha": "3de9e23e2bc566ea10ddb2b00c51a14f923363fcb8925e42feee198f1bab520b",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L090.build",
+    "sha": "372af4ea8d2ca63662d9d30685c8a8c922ba2fae69d09c628bbd1fa3cbbc6b45",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L100.build",
+    "sha": "85adaa7384736a723540515841ee9c637a362a42b9da5a7d41b96e8f41fc1474",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L095.build",
+    "sha": "c225a61fa9343437f83d56bee5a98d2aad7094753347684a5d29d56be8373dfb",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L055.build",
+    "sha": "c44fb402df1035ad9df0acf9b6dc7193dd70680daa3366316229d9cb4a2c5ff2",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L025.build",
+    "sha": "5e8966d818ddc8393e92586aec35b3827f528078b1fb50a7105fa64d2b995a8a",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/MANIFEST.csv",
+    "sha": "766197af6df8aa384a1d29137c0acc9eb2296e2c007ce650ff6be7ccfeb14a40",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L065.build",
+    "sha": "47063bb5f02b14c83f5170b0e98f969a5b6d69a4d7c9b993279e01039427843d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L010.build",
+    "sha": "59725000c52e50f1ee6ebc5ea652e098487ed4a004db15cb7af4198f147dd8d3",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/INSTALL_RU.md",
+    "sha": "5203f19ab4237d8204e15756ce65ec7af3fe255b463d1dfb3064cece0debc126",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L035.build",
+    "sha": "55e20a9a2d248ba6e8829fba72d9c84225185a7165850b0e47df2b5b1ab71d2d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L020.build",
+    "sha": "f745296c3a1f6c158c254783aaa58b2f82c1766d356b8754b873e77a1ea9634c",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L080.build",
+    "sha": "b879348cee0b3445c957a162534dd99344e3572fcf154e54117e76afd4c30775",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L005.build",
+    "sha": "e32ad097cb07434ca30b03688c6642deeab39ccb3375619e8fb4b1657f3fa773",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L050.build",
+    "sha": "3d253a7842008aa5b33b395ecd07ca68fbbe6cdda6fceb6bee21af82d348ffa3",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L075.build",
+    "sha": "ab16a241501f80e22ba4a840e21da5f29d10314a818a395e67bafd7e2eb00884",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L015.build",
+    "sha": "84dd1e418131971f442c57224e447d54bbf04b64f3ec75a5e98bc55f8ddd0b9f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L085.build",
+    "sha": "6fd338c180d1f43ea87fdc59488dba6c125545651e22475eec8912fbc9af1bb2",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L001.build",
+    "sha": "ad7b415dc2927eca526b4bab3c412c96c9e6f7f41d680145f15379d825ab8eff",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L040.build",
+    "sha": "9b72ba6b0ea71e70e93ac42d87ad93d40efdfdd5d6da38c75388d33a98735dec",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L060.build",
+    "sha": "2b522144be26d483097c2680f8f20cf3150a547a30dbe456f5b43d7d6f017b2f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L016.build",
+    "sha": "dc36fc55deefbf0922ae0fa50783ca6f00c83aa6869697b952d6604fb43eac7d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L070.build",
+    "sha": "81566703141ab5e30a7b4a8f08dc8b40fc15d6923a7fb45dc5df9b7b66cb8de1",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Planner_Install/Kitava-v43-L030.build",
+    "sha": "46e003f6032ed09e6252cc4ad7db2159e5460e542502f91f238d8260820ae20e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L090.build",
+    "sha": "ea6d0ca44d0a83cec0c0863523962462796aa05d5fb1e83085a954a121db0ca6",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L060.build",
+    "sha": "1039182863f4be56353e8e427fbb6135dada3a1230016c9a68e7aa4e6aa62f4f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L010.build",
+    "sha": "52b6a94bd6e037bfccdda3ec50fc40b77239721dec67e1d79dbd76ab4291aa31",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L050.build",
+    "sha": "8008a6d40310cc920fcbff73e8b9df9a4a52d71f05a274e997907723b5292c1f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L075.build",
+    "sha": "82a6c9d6841259bb18da5babada881a826bf60460472399365804466734fc846",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L030.build",
+    "sha": "7f2f4e6bc6d19a508b8f4e6e53fe24e9dc55d08a2cb79672759ee0689a11f7ce",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L025.build",
+    "sha": "740e60c5e26ec3f8a0e9d845ad2e823afe9b4316449931f0435dd60654b18929",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L055.build",
+    "sha": "c68202812418b575cb7a95eb9335b2e25cfc1c0dc00d1ec637c9359e4b37e95f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L020.build",
+    "sha": "32ec4757f0eac0544f96779a555f1b46abcea24606e995cd998262af1518536e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L080.build",
+    "sha": "264192cee3bca3995204444014bff6c93d405b87f76d92179c1cca8ab107e5bb",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L040.build",
+    "sha": "8dec8fcde553cf25c56477fd6e6ddad190e03699a863f4acca750d8036ee1a35",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L015.build",
+    "sha": "15e50c43dd50f665ea17dc3e8ca4c983812ba7ab2a6403c23bc5e698ce2c1032",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L001.build",
+    "sha": "24ddaee805dac1d0a926e24a1badbe82a610e7e08a02b6e32f6407c7dc548ad0",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L065.build",
+    "sha": "7d58efdfa11b31b2fe6366baa57718bdc29c43688579a379883d6c8915af5811",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L035.build",
+    "sha": "4b25dfb57bdfaaa86bcf1ce49135c96f3769dadc9a972063e31913924e91f7df",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L045.build",
+    "sha": "94add65c34cc4ef2303a022abd4a0c914866da1f416effc1ed2031b26e15fb5a",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L095.build",
+    "sha": "660cb83509e8263fe754dcc6506667601c3f36ba70f116b1ea75fdc418ec2d42",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L016.build",
+    "sha": "b300dbaa84233981d43c840391e648a7e8c4b46654a94db0c25e7ae090e39206",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L085.build",
+    "sha": "7ec95b54582bd0f8c6a27f29365dafb22c2b36df537393fb37480edacd32dcc5",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L005.build",
+    "sha": "eb4ff47f5e36a4306aa6fca0ebc344860ce521db62f0f4b59d4f04b7e00046b9",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L100.build",
+    "sha": "5996bf3727337a255c7447707470af330755db3d2b3825f60ed1714a75cba12a",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/Planner/Kitava-v42-L070.build",
+    "sha": "16d35551be14ed45e51ef5fc20798620c4c37e1d9296fd163f8225b9b64d0a48",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L070.xml",
+    "sha": "baadc84b1cd30b2a546d9450ba3ee324c989f4683a5f329006db204aeb88e560",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L080.xml",
+    "sha": "b17bebe64b30e2f25a4c548e2e607b02f78fc18ba99b91aa296a690019af4186",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L040.xml",
+    "sha": "d1a0ccfba914691f7d61bcd9a38b39b42f5aa931289bb514c1373400bc4ba804",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L095.xml",
+    "sha": "36b7ce44b8c18b5522c80c99ecc100326e8bff5c0ea2b41c4d2a81153e806195",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L075.pob.txt",
+    "sha": "88eac13a88b7f7a695d50099700ed883a9c1da7a94d627703f950da7241a5fc6",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L020.xml",
+    "sha": "5378dc64adeace4c23cb93adf57e61a3f59e99062436cce656c8350716a43820",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L080.pob.txt",
+    "sha": "3a47a5f90329328ff50de5c110c38ad08b5b4d7b6940d67928a587468e02f7d9",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L016.pob.txt",
+    "sha": "f66797478f32b7c0645326047872d462a9e497e83e589ccbe587d9559c612db5",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L045.xml",
+    "sha": "b0b2cde9febf01e175927dc73e94ded756d9b09540fc6bedd3a97d276bbd7f65",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L050.xml",
+    "sha": "d6464a3b82a727432798932b6d5753d3ff659a9d115c45c1f386d90b29ef0b0d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L040.pob.txt",
+    "sha": "13ce6994507c8a01053f254f9c33c23a9ea42b8498f36261f999e9b3836f4214",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L035.xml",
+    "sha": "362a7c951d09454977a977bf2dddc39c6460ad66f016bc822901500ac8cd3104",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L015.xml",
+    "sha": "f24b4eb8d05b936440e4df93e8d13e3ad46a995d9731df4c92bae208ac277789",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L030.xml",
+    "sha": "17c457af1311f2cd83396a31f3335346de58f75ab7e1117323de13c95cca031a",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L025.pob.txt",
+    "sha": "522276821e4a77482300268425ed5945e12cccea4ac1da1d58665b614192f687",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L045.pob.txt",
+    "sha": "e982524bf035d70ae3c5ac349b1c1d07542365b09f7a7e251926d53208d20d93",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L060.pob.txt",
+    "sha": "430c79c5a0cfb8b8525090a48fcc7c82371842ca4be918e4271ddabbeeed6973",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L005.xml",
+    "sha": "9945c19171e8b1a7f07d6af39ce10d17f2f9d12c311a807bcbfeb9557f921029",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L065.pob.txt",
+    "sha": "05f0e42834e870c5c928a97a2ba47629ef524498fccaed5836cf49bfe07a9711",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L020.pob.txt",
+    "sha": "fffebd846cdf89b2de3d367ab90846e948d5efa1382ff944a9015a768f6efe8e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L060.xml",
+    "sha": "3d68350e9fd01f22cdcc0b1d3bd6e73954279bc8b4dc7d0f721c76ef6e743d6f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L085.pob.txt",
+    "sha": "398df1a062a517a918d68ba0930ef2a59e619e33b93e918326c345e3d54a63e0",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L025.xml",
+    "sha": "9723e81fd814a483cad0c310af9814bab52afed1e7f8ee98262e640b76844d13",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L085.xml",
+    "sha": "8af06b7caced41981559ea5000735ec52e7ad1e01cda025fd7f6a423875d261d",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L055.xml",
+    "sha": "f6af645cbf0b34c09389daa4044fb28e7782baaaa70205eda64bb8978811a07f",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L035.pob.txt",
+    "sha": "4437b8c231364d0c53457396fc5a8c727ccf7d32cd977147f673b3f394482bf8",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L065.xml",
+    "sha": "d65c8ce8bb8ef7cb53a345970a010db8732aff389775eda199f9a1f1f467b822",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L100.xml",
+    "sha": "a3d31d7ed6ad331d17a4f260dfbef68b5564c696e0c55b414eaf5c33faf54a82",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L075.xml",
+    "sha": "3cf54bec6cd2d689055618a8713bd065301cdaccaf30a08a7e43658e5032658b",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L030.pob.txt",
+    "sha": "b8680ebbfdc52c44535cb18f866d166211cfed7bc5e2043baa499bc0e4103fe5",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L100.pob.txt",
+    "sha": "3543865c39db9739da980d841c961fae7816c2f7e80da8f5c4b2bc174619980b",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L010.xml",
+    "sha": "e135d020d68f54f0306a56faa28b1c21d39902d1774d65c3b2a9ef924cae0140",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L095.pob.txt",
+    "sha": "ab708ccd78fe50b4e5c663f8ee0b10e6f3ad17a7128d79925dff7eab4d30861e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L001.xml",
+    "sha": "52b22d7b16c1a2617ed1f63e864b80df656b35059ded27ca1c302b8decf7832b",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L090.xml",
+    "sha": "f1e9b0caf5dc858cde38e2257abd25cfcd86b9fec04a3622568239342321f797",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L016.xml",
+    "sha": "72db84988737a156d211f12d925ee5f73fe726eade183df525c68d8ac97a28e8",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L070.pob.txt",
+    "sha": "0d296176432da563647d2b08badbd861a7d8088ee1d7f11271626ddce3191d6c",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L050.pob.txt",
+    "sha": "3b40233715a763a7f44198cca8291e820fd175100a34c1721526c0455eb167ff",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L090.pob.txt",
+    "sha": "ff8b39c0de95e9a58cd9d77e646320ba6333e015e380d647146c0ccb78cc4af7",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L010.pob.txt",
+    "sha": "e81ea2a1d68e44b339393be44dd422cd0b92479fba6cbe443cd0724c17a62d2e",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L005.pob.txt",
+    "sha": "21bfd2f2548e8392b3780b1fe155ecd525fbd05f651f0c2d743ebf734d828a72",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L055.pob.txt",
+    "sha": "2b582d4a332b5e980d7500498b6269d48a33d8680696ce95b97debdb68730b97",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L001.pob.txt",
+    "sha": "eb172b502b2c21c18a7f5a1536f96279c7582b31d5078076a100de38e4303770",
+    "status": "PASS exact"
+  },
+  {
+    "path": "Fallback/PoB/Kitava-v42-L015.pob.txt",
+    "sha": "d1272d14bc0902ea36a87f265ca33f94247b765f2c53dc893d57767d60d2621b",
+    "status": "PASS exact"
+  }
+]

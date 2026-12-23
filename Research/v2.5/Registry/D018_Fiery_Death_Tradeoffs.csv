@@ -1,0 +1,7 @@
+﻿fixture,replaced_support,pure_radiance_active,ignite_duration,radiance_radius,one_ignite,explosion_native_avg_hit_per_proc_default_corpse,explosion_radius,game_data_chance,expected_damage_per_eligible_death_before_coverage,warning
+MAP0,,493106.595072,5.0825892857143,3.7,2506258.296828007,,,,,On eligible enemy death while ignited by this skill; no DPS without measured kill/propagation/coverage.
+MAP1,Scouring Flame,328737.730048,5.0825892857143,3.7,1670838.8645520047,57045.2976,2.4,0.6,34227.17856,On eligible enemy death while ignited by this skill; no DPS without measured kill/propagation/coverage.
+MAP2,Eternal Flame II,493106.595072,3.0736607142857,3.7,1515642.369227993,57045.2976,2.4,0.6,34227.17856,On eligible enemy death while ignited by this skill; no DPS without measured kill/propagation/coverage.
+MAP3,Magnified Area II,493106.595072,5.0825892857143,3.3,2506258.296828007,57045.2976,2,0.6,34227.17856,On eligible enemy death while ignited by this skill; no DPS without measured kill/propagation/coverage.
+MAP4,Swift Affliction II,379312.76544,5.6473214285714,3.7,2142101.108399989,57045.2976,2.4,0.6,34227.17856,On eligible enemy death while ignited by this skill; no DPS without measured kill/propagation/coverage.
+MAP5,Fire Mastery,424716.644352,5.0825892857143,3.7,2158660.266048006,57045.2976,2.4,0.6,34227.17856,On eligible enemy death while ignited by this skill; no DPS without measured kill/propagation/coverage.

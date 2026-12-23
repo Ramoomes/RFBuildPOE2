@@ -1,0 +1,11 @@
+fixture,pob_charm_limit,defend_armour_max_bonus,armour,pob_sheet_phys_max_hit,pob_sheet_fire_max_hit,life_regen,title,local_duration_s,local_cost,local_cap,slot_enabled
+magic_active,2,0,4965,11698,24451,307.7,,3.9,15,40,true
+magic_inactive,2,0,4965,11698,24451,307.7,,3.9,15,40,false
+normal_active,2,0,4965,11698,24451,307.7,,3,20,40,true
+normal_inactive,2,0,4965,11698,24451,307.7,,3,20,40,false
+pragmatism_normal_active,5,0,6610,4886,22144,211.9,,3,20,40,true
+pragmatism_normal_inactive,5,0,6610,4886,22144,211.9,,3,20,40,false
+pragmatism_utopia_active,5,0,6610,4886,22144,211.9,For Utopia,3,20,40,true
+pragmatism_utopia_inactive,5,0,6610,4886,22144,211.9,For Utopia,3,20,40,false
+utopia_active,2,100,4965,12732,24563,307.7,For Utopia,3,20,40,true
+utopia_inactive,2,0,4965,11698,24451,307.7,For Utopia,3,20,40,false

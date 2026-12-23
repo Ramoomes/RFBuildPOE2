@@ -1,0 +1,18 @@
+id,extra_node,name,allocated_parents,league_reward_in_pob
+P_123_Control,,Control,,False
+P_36325_NoPoint,36325,Faster Ignites,54148,False
+P_36325,36325,Faster Ignites,54148,True
+P_13610,13610,Faster Ignites and Flammability Magnitude,12245,True
+P_15580,15580,Damage and Minion Damage,49938,True
+P_18822,18822,Damage,49938,True
+P_51795,51795,Flammability Magnitude and Fire Damage,49938,True
+P_64819,64819,Fire Damage and Armour ,32845,True
+P_28492,28492,Iron Reflexes,54099,True
+P_5728,5728,Ancient Aegis,7960,True
+P_5710,5710,Brutal,38323,True
+P_17517,17517,Area of Effect,6898,True
+P_53123,53123,Shaman,41768,True
+P_22045,22045,Life Regeneration,30704,True
+P_56104,56104,Armour Break,42981,True
+P_28201,28201,Armour and Block Chance,29611,True
+P_62313,62313,Armour Applies to Fire Damage Hits,1200,True

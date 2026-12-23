@@ -1,0 +1,12 @@
+profile,spirit_total,reserved_native,free,attr,floor,res_all,note
+Campaign_Incendiary_Fast,60,60,0,125/32/69,54/25/41,75/75/75/28,Native Spirit only; optional bonuses require actual timing and conditions
+Campaign_Incendiary_Flam,60,60,0,125/32/69,54/25/41,75/75/75/28,Native Spirit only; optional bonuses require actual timing and conditions
+Campaign_White_Incendiary_Fast,60,60,0,125/32/69,60/25/41,75/75/75/28,Native Spirit only; optional bonuses require actual timing and conditions
+Campaign_White_Incendiary_Flam,60,60,0,125/32/69,60/25/41,75/75/75/28,Native Spirit only; optional bonuses require actual timing and conditions
+Campaign_White_Paid4_Coal,60,60,0,125/32/79,60/25/41,75/75/75/28,Native Spirit only; optional bonuses require actual timing and conditions
+Campaign_White_Paid4_Flex,60,60,0,125/32/79,60/25/41,75/75/75/28,Native Spirit only; optional bonuses require actual timing and conditions
+Endgame_Budget_Rules,112,50,62,250/32/87,121/25/80,75/75/75/75,Native Spirit only; optional bonuses require actual timing and conditions
+Endgame_Deep_ColdCap,112,100,12,173/27/117,107/25/114,87/87/87/75,Native Spirit only; optional bonuses require actual timing and conditions
+Endgame_Deep_Ordinary,112,100,12,200/27/114,107/25/114,80/80/80/60,Native Spirit only; optional bonuses require actual timing and conditions
+Endgame_Deep_Wand,112,100,12,221/27/94,107/25/92,80/80/80/60,Native Spirit only; optional bonuses require actual timing and conditions
+Endgame_Ordinary_Fire4,112,70,42,230/47/104,121/25/80,84/84/84/75,Native Spirit only; optional bonuses require actual timing and conditions

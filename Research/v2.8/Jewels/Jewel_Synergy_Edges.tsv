@@ -1,0 +1,17 @@
+id	from	to	requirement	type	scope	state
+j28_01	Reforge Ruby+Sapphire+Emerald	Diamond combined ordinary modifier pool	same quality eligible recipe materials, correct basic rather than Time-Lost	recipe	local item	known base / exact resulting rolls not guaranteed
+j28_02	Diamond: JewelElementalAilmentDuration + JewelDamagingAilmentDuration	Two distinct duration bases	different modifier groups, both suffixes	local	item	supported by game data+natives
+j28_03	Potent Liquid Contempt +1 suffix	Three distinct suffix groups	permanent fractured permission is an actual prefix; must remain present	constraint	item	supported craft semantics / exact selected result not quoted
+j28_04	Ferocity suffix	Efficient high-magnitude prefix pair	start with three desired mods plus expendable on correct side; preserve two legal prefixes	local	item	proven native ordinary
+j28_05	Ferocity prefix	Scale two suffixes magnitudes or defense	only one ordinary prefix remains with this 2P2S; include flooring/local rounding	local	item	proven native ordinary
+j28_06	Ancient Ferocity	Notable radial uncapped resistance	only paid original exact geometry; not +max cap or global multiplier	radius	tree	source; no generic scaling
+j28_07	Cultivated rare Adorned x1	Ferocity ordinary tree socket jewel effect	corrupted rare ordinary tree slots only; 3–29%; one sacrificed socket	global	tree	native scope controls
+j28_08	Magic Adorned x1	Magic Jewel raised one prefix/one suffix	corrupted magic ordinary tree slots only; 13–127%; no Ferocity on magic	global	tree	native scope controls
+j28_09	Sinister/Tabula	Ordinary global modifiers only	not valid host for unique or a Time-Lost radial bonus; no Adorned	sockets	item+tree	native/source scoped
+j28_10	Melancholy active hit + correct colors	Blind/Exposure/Debilitate	respective normal compatible tree colors, distinct owned hit required	conditional	trigger	tooltip validated; uptime and ownership unsettled
+j28_11	Sapphire AoE plus Dark ring/helmet Light	Geometry larger contact time	6% base AoE can be amplified, independent of Light additive model; no assertion about pulse timing	coverage	clear	native explicit AoE and separate Light-corrected estimate
+j28_12	Ruby Regen + Flammability	Regen/cadence improvement if application-limited	magnitude and deterministic threshold sensitivity not native random chance	utility+coverage	clear	regen A/B; application timing unresolved
+j28_13	Blackflame/Radiance	No pure spell or penetration scaling	Radiance does not have Spell type in native; penetration affects hits, not Ignite; Blackflame changes enemy mitigation axis	defense/ailment	damage	source+separate native control
+j28_14	Cold or lightning passive + Ancient Isolation	Fire-only increase in its declared radius	requires affected allocated typed nodes, excludes double application and no initial qualifying nodes on the selected base	search	tree	no incumbent affected; no advantage booked
+j28_15	Undying Hate/Amanamu + public observed host	Fixed selected Keystone, unknown Notable transformation	do not extrapolate seed to hidden outcome; distinct raw originals retained	outcomes	historic	original observation + PoB source check
+j28_16	Yugul	Existing rare jewel resistance/attribute corruption upgrade	have matching Vaal enchant already; no normal crafting afterwards; no extra explicit slot	manufacturing	implicit	modern base/upgrade pools and native A/B

@@ -1,0 +1,6 @@
+Native PoB UI import exact decoded bytes: final Master 211, starts historical Russian L16. Earlier aborted/interim masters are not shipped.
+Master SHA256 125d7ef69f0aaed56473fad9471ac8e9c192c0a92bcada336c0fd7c22a7a0955.
+Import SHA256 33401c80ef00e35f0350b4ac2628d54019bb04ca25321b3137b2057d8b4a9e75.
+Historical 200 Loadouts and 3295 earlier item XML objects were compared under canonical XML; standalone REC and archive historical members independently byte-matched.
+Quarantine L-series upgrade errors excluded from new final master; paired M000 final checks, no personal saves copied to Public.
+Public Stable/Dev 28/28, independently checked XML/Planner/CSV 7/7. Not a real PoE2 client test.

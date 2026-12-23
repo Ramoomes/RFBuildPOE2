@@ -1,0 +1,11 @@
+{
+  "scenarios": 2160,
+  "paired": 1080,
+  "gain_pairs": 291,
+  "unchanged_pairs": 789,
+  "archived_native_rows": 40,
+  "archived_engines_equal": true,
+  "finite_checks": "PASS",
+  "current_native": "see separate replays; archived log replay is not new native",
+  "live": false
+}

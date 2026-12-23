@@ -1,0 +1,21 @@
+test_exact_hits (test_boss_timing.Boss.test_exact_hits) ... ok
+test_exhaustion_and_movement (test_boss_timing.Boss.test_exhaustion_and_movement) ... ok
+test_no_early_credit (test_boss_timing.Boss.test_no_early_credit) ... ok
+test_only_strongest (test_boss_timing.Boss.test_only_strongest) ... ok
+test_overlapping_impact_and_horizon (test_boss_timing.Boss.test_overlapping_impact_and_horizon) ... ok
+test_expiry_at_boundary (test_one_pass_exact.Tests.test_expiry_at_boundary) ... ok
+test_geometry (test_one_pass_exact.Tests.test_geometry) ... ok
+test_insufficient_total (test_one_pass_exact.Tests.test_insufficient_total) ... ok
+test_integration (test_one_pass_exact.Tests.test_integration) ... ok
+test_negative (test_one_pass_exact.Tests.test_negative) ... ok
+test_one_check_and_exit (test_one_pass_exact.Tests.test_one_check_and_exit) ... ok
+test_phase_threshold_gate (test_one_pass_exact.Tests.test_phase_threshold_gate) ... ok
+test_refine_grid (test_one_pass_exact.Tests.test_refine_grid) ... ok
+test_equal_and_different (test_pareto29.Tests.test_equal_and_different) ... ok
+test_loss_not_dominated (test_pareto29.Tests.test_loss_not_dominated) ... ok
+test_zero_or_missing (test_pareto29.Tests.test_zero_or_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.053s
+
+OK

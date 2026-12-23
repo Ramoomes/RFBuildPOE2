@@ -1,0 +1,70 @@
+[
+  {
+    "src": "v44-radiance",
+    "dst": "Radiance"
+  },
+  {
+    "src": "v44-active/Delivery",
+    "dst": "Active"
+  },
+  {
+    "src": "v44-tree/Delivery",
+    "dst": "Tree"
+  },
+  {
+    "src": "v44-external",
+    "dst": "Intelligence"
+  },
+  {
+    "src": "v44-spirit/Source",
+    "dst": "Spirit/Source"
+  },
+  {
+    "src": "v44-spirit/Evidence",
+    "dst": "Spirit/Evidence"
+  },
+  {
+    "src": "v44-spirit/Fixtures",
+    "dst": "Spirit/Fixtures"
+  },
+  {
+    "src": "v44-spirit/Focused",
+    "dst": "Spirit/Focused"
+  },
+  {
+    "src": "v44-spirit/New",
+    "dst": "Spirit/New"
+  },
+  {
+    "src": "v44-spirit/REPORT_RU.md",
+    "dst": "Spirit/REPORT_RU.md"
+  },
+  {
+    "src": "v44-review/Source",
+    "dst": "Review/Source"
+  },
+  {
+    "src": "v44-review/Evidence",
+    "dst": "Review/Evidence"
+  },
+  {
+    "src": "v44-review/Economy",
+    "dst": "Review/Economy"
+  },
+  {
+    "src": "v44-review/Inputs",
+    "dst": "Review/Inputs"
+  },
+  {
+    "src": "v44-review/HistoryInputs",
+    "dst": "Review/HistoryInputs"
+  },
+  {
+    "src": "v44-review/README_RU.md",
+    "dst": "Review/README_RU.md"
+  },
+  {
+    "src": "v44-spirit/A148",
+    "dst": "Spirit/A148"
+  }
+]

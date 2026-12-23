@@ -1,0 +1,12 @@
+stage,skill,engine_statset,old_supports,new_supports,old_native_total_dps,new_native_total_dps,absolute_delta,percent_delta,old_average_hit,new_average_hit,old_mana_cost,new_mana_cost,old_radius,new_radius
+6,Rolling Slam,2,Brutality I / Rage I,Fire Attunement / Rage I,6.4358116485739,7.4195580808081,0.9837464322342004,15.285506878564213,,,19,16,1.4,1.4
+6,Rolling Slam,3,Brutality I / Rage I,Fire Attunement / Rage I,14.018540826613,15.328281212689,1.3097403860759993,9.342915231159932,,,19,16,,
+10,Rolling Slam,2,Brutality I / Rage I,Fire Attunement / Rage I,7.8746766698549,10.020686537818,2.1460098679631,27.25203786687845,,,21,18,1.4,1.4
+10,Rolling Slam,3,Brutality I / Rage I,Fire Attunement / Rage I,15.986364986319,20.722574379216,4.736209392896999,29.62655611172526,,,21,18,,
+10,Boneshatter,1,Brutality I,Fire Attunement,15.00010951541,19.988557502897,4.988447987487,33.256077113052,,,13,11,,
+16,Ember Fusillade,1,Controlled Destruction / Rapid Casting I,Controlled Destruction / Fire Attunement,239.625,267,27.375,11.424100156494523,71,89,6,6,,
+25,Ember Fusillade,1,Controlled Destruction / Rapid Casting I,Controlled Destruction / Fire Attunement,300.375,324,23.625,7.865168539325842,89,108,6,6,,
+40,Ember Fusillade,1,Controlled Destruction / Rapid Casting I,Controlled Destruction / Fire Attunement,545.0625,592.5,47.4375,8.703130374957,161.5,197.5,8,8,,
+16,Solar Orb,1,Magnified Area I / Efficiency I,Controlled Destruction / Magnified Area I,29.807142857143,36.428571428571,6.621428571427998,22.214234363765044,41.73,51,0,0,2.9,2.9
+25,Solar Orb,1,Magnified Area I / Efficiency I,Controlled Destruction / Magnified Area I,58.467857142857,71.428571428571,12.960714285714005,22.167246961089305,81.855,100,0,0,2.9,2.9
+40,Solar Orb,1,Magnified Area I / Efficiency I,Controlled Destruction / Magnified Area I,131.45714285714,159.64285714286,28.185714285719996,21.440991088898528,184.04,223.5,0,0,2.9,2.9

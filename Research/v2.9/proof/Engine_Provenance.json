@@ -1,0 +1,26 @@
+{
+  "stable": "0.27.0",
+  "stable_and_dev_commit": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "verified": [
+    {
+      "path": "src/Data/Gems.lua",
+      "sha256": "3f090b4ad6f120230ac4884e0d38ac4d33b1a98c9f6ebbcad01a15f7c80b204b",
+      "same_release_dev_and_official": true
+    },
+    {
+      "path": "src/Data/ModRunes.lua",
+      "sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "same_release_dev_and_official": true
+    },
+    {
+      "path": "src/TreeData/1_0/tree.json",
+      "sha256": "82b41b3901ee115d76930d1eab0d6de63bb92e89a22981ae308c7830c1530f1a",
+      "same_release_dev_and_official": true
+    },
+    {
+      "path": "src/Modules/CalcOffence.lua",
+      "sha256": "72738d02bd817a358e615d7b1649eee466ccdb8a438f8a98e4b2d2dfbbefedba",
+      "same_release_dev_and_official": true
+    }
+  ]
+}

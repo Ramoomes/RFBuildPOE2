@@ -1,0 +1,12 @@
+{
+  "per_five_presets": 20,
+  "bonus_transition_L16": true,
+  "total": 21,
+  "active_links_native_checked": 156,
+  "future_links_static_checked": 327,
+  "exact_imports": 21,
+  "no_unresolved_or_disconnected_nodes": true,
+  "planner_desc_matches_notes": true,
+  "stable_dev_mechanics_and_semantic_planner": true,
+  "live_game_checked": false
+}

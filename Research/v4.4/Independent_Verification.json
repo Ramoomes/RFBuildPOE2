@@ -1,0 +1,29 @@
+{
+  "stable": "v0.27.0/fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev": "253ac8a8f8c1025aadfff9aa19175c06a7dcfb76",
+  "exact_numeric_pairs": {
+    "Factor": 24,
+    "Repair": 8,
+    "History": 20,
+    "Kill": 3,
+    "Arch": 4,
+    "Replace": 1,
+    "Amulet": 2,
+    "FullA48": 6,
+    "Chain": 3,
+    "Diag": 12
+  },
+  "total": 83,
+  "both_engine_whole_decoded_records_equal": true,
+  "excluded": [
+    "L065_TST_Core_Main_od_all_A48",
+    "L065_AshHeart_DeV1_Spread_od_all_A48_INT_FAIL"
+  ],
+  "same_inputs_history": 20,
+  "sourced_historical_links": 226,
+  "sites_checked": "latest settled GGG direct currency-exchange, NOT executable prices",
+  "fiery_death_boundary_tests": 10,
+  "scenario_2x2_rows": 576,
+  "common_unchanged_members": 132,
+  "live": false
+}

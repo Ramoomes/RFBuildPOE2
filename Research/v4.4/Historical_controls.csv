@@ -1,0 +1,28 @@
+level,control,restriction,objective,links,active,one,radius,proxy,slots
+45,v4.1 historical ordinary TST subset,any radius,active,Searing Flame III|Swift Affliction II|Concentrated Area,2293.32428,5667.51861,2,19.832214765101,3
+45,v4.1 historical ordinary TST subset,any radius,capacity,Searing Flame III|Eternal Flame II|Concentrated Area,1764.0956,12073.933,2,19.832214765101,3
+45,v4.1 historical ordinary TST subset,at least original radius,active,Searing Flame III|Swift Affliction II|Fire Attunement,2150.71909,5315.0967675,2.8,18.598993288591,3
+45,v4.1 historical ordinary TST subset,at least original radius,capacity,Searing Flame III|Eternal Flame II|Fire Attunement,1654.3993,11323.14275,2.8,18.598993288591,3
+45,v4.1 historical ordinary TST subset,at least original radius and original full ignite,active,Searing Flame III|Eternal Flame II|Swift Affliction II,1762.192705,10854.81817875,2.8,15.239093959732,3
+45,v4.1 historical ordinary TST subset,at least original radius and original full ignite,capacity,Searing Flame III|Eternal Flame II|Fire Attunement,1654.3993,11323.14275,2.8,18.598993288591,3
+45,v4.3 Ash+white shield with spread,exact historical,reference,Ignite II|Searing Flame III|Wildfire,1710.275175,3897.565875,2.8,20.471476510067,3
+65,v4.1 historical ordinary TST subset,any radius,active,Searing Flame III|Swift Affliction II|Fire Attunement|Concentrated Area,8398.61568,17584.60158,2.2,15.894185926003,4
+65,v4.1 historical ordinary TST subset,any radius,capacity,Searing Flame III|Eternal Flame II|Fire Attunement|Concentrated Area,6460.4736,37461.774,2.2,15.894185926003,4
+65,v4.1 historical ordinary TST subset,at least original radius,active,Searing Flame III|Swift Affliction II|Magnified Area II|Fire Attunement,6459.48576,13524.54831,3.6,12.224427401803,4
+65,v4.1 historical ordinary TST subset,at least original radius,capacity,Searing Flame III|Eternal Flame II|Magnified Area II|Fire Attunement,4968.8352,28812.343,3.6,12.224427401803,4
+65,v4.1 historical ordinary TST subset,at least original radius and original full ignite,active,Searing Flame III|Eternal Flame II|Swift Affliction II|Magnified Area II,5298.20928,27650.02968,3.6,10.026738522127,4
+65,v4.1 historical ordinary TST subset,at least original radius and original full ignite,capacity,Searing Flame III|Eternal Flame II|Magnified Area II|Fire Attunement,4968.8352,28812.343,3.6,12.224427401803,4
+65,v4.3 Ash+white shield with spread,exact historical,reference,Ignite III|Searing Flame III|Eternal Flame II|Wildfire,5277.681,25326.8025,3.2,15.179163643901,4
+75,v4.1 historical ordinary TST subset,any radius,active,Searing Flame III|Swift Affliction II|Fire Attunement|Concentrated Area,14207.74992,29747.476395,2.2,9.9474018842841,4
+75,v4.1 historical ordinary TST subset,any radius,capacity,Searing Flame III|Eternal Flame II|Fire Attunement|Concentrated Area,10929.0384,63373.2435,2.2,9.9474018842841,4
+75,v4.1 historical ordinary TST subset,at least original radius,active,Searing Flame III|Swift Affliction II|Magnified Area II|Fire Attunement,10930.30848,22885.33338,3.6,7.652736836021,4
+75,v4.1 historical ordinary TST subset,at least original radius,capacity,Searing Flame III|Eternal Flame II|Magnified Area II|Fire Attunement,8407.9296,48754.314,3.6,7.652736836021,4
+75,v4.1 historical ordinary TST subset,at least original radius and original full ignite,active,Searing Flame III|Eternal Flame II|Swift Affliction II|Magnified Area II,8963.43084,46777.90469625,3.6,6.2756488064274,4
+75,v4.1 historical ordinary TST subset,at least original radius and original full ignite,capacity,Searing Flame III|Eternal Flame II|Magnified Area II|Fire Attunement,8407.9296,48754.314,3.6,7.652736836021,4
+75,v4.3 Ash+white shield with spread,exact historical,reference,Ignite III|Searing Flame III|Eternal Flame II|Wildfire,9269.45415,44482.725375,3.2,10.835789838738,4
+90,v4.1 historical ordinary TST subset,any radius,active,Searing Flame III|Swift Affliction II|Fire Attunement|Concentrated Area,19672.10154,40075.2609075,2.2,7.5010606314954,4
+90,v4.1 historical ordinary TST subset,any radius,capacity,Searing Flame III|Eternal Flame II|Fire Attunement|Concentrated Area,15132.3858,85375.28475,2.2,7.5010606314954,4
+90,v4.1 historical ordinary TST subset,at least original radius,active,Searing Flame III|Swift Affliction II|Magnified Area II|Fire Attunement,15130.59093,30823.46733375,3.6,5.7693622476231,4
+90,v4.1 historical ordinary TST subset,at least original radius,capacity,Searing Flame III|Eternal Flame II|Magnified Area II|Fire Attunement,11638.9161,65665.506375,3.6,5.7693622476231,4
+90,v4.1 historical ordinary TST subset,at least original radius and original full ignite,active,Searing Flame III|Eternal Flame II|Swift Affliction II|Magnified Area II,12409.0785,63009.6114375,3.6,4.731637340333,4
+90,v4.1 historical ordinary TST subset,at least original radius and original full ignite,capacity,Searing Flame III|Eternal Flame II|Magnified Area II|Fire Attunement,11638.9161,65665.506375,3.6,5.7693622476231,4

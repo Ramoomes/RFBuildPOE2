@@ -1,0 +1,122 @@
+[
+  {
+    "active": "RadiancePlayer",
+    "ascendancy": true,
+    "attributes": [
+      363,
+      57,
+      117
+    ],
+    "disconnected": 0,
+    "exact_code": true,
+    "free": 9,
+    "id": "V4_Auto_Boon_1009k",
+    "req": [
+      115,
+      55,
+      116
+    ],
+    "unknownPassive": [],
+    "unknownSkill": []
+  },
+  {
+    "active": "RadiancePlayer",
+    "ascendancy": true,
+    "attributes": [
+      353,
+      57,
+      127
+    ],
+    "disconnected": 0,
+    "exact_code": true,
+    "free": 20,
+    "id": "V4_Auto_Despair_S17",
+    "req": [
+      115,
+      55,
+      126
+    ],
+    "unknownPassive": [],
+    "unknownSkill": []
+  },
+  {
+    "active": "RadiancePlayer",
+    "ascendancy": true,
+    "attributes": [
+      321,
+      57,
+      157
+    ],
+    "disconnected": 0,
+    "exact_code": true,
+    "free": 20,
+    "id": "V4_Auto_Despair_S20",
+    "req": [
+      115,
+      55,
+      157
+    ],
+    "unknownPassive": [],
+    "unknownSkill": []
+  },
+  {
+    "active": "RadiancePlayer",
+    "ascendancy": true,
+    "attributes": [
+      321,
+      57,
+      157
+    ],
+    "disconnected": 0,
+    "exact_code": true,
+    "free": 9,
+    "id": "V4_Auto_Double_Boon_1026k",
+    "req": [
+      115,
+      55,
+      157
+    ],
+    "unknownPassive": [],
+    "unknownSkill": []
+  },
+  {
+    "active": "RadiancePlayer",
+    "ascendancy": true,
+    "attributes": [
+      363,
+      57,
+      117
+    ],
+    "disconnected": 0,
+    "exact_code": true,
+    "free": 11,
+    "id": "V4_Auto_Double_Boon_Wither",
+    "req": [
+      115,
+      55,
+      116
+    ],
+    "unknownPassive": [],
+    "unknownSkill": []
+  },
+  {
+    "active": "RadiancePlayer",
+    "ascendancy": true,
+    "attributes": [
+      342,
+      57,
+      137
+    ],
+    "disconnected": 0,
+    "exact_code": true,
+    "free": 11,
+    "id": "V4_Manual_Despair_S18",
+    "req": [
+      115,
+      55,
+      137
+    ],
+    "unknownPassive": [],
+    "unknownSkill": []
+  }
+]

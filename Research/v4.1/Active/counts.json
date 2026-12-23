@@ -1,0 +1,26 @@
+{
+  "stable_main": 2238,
+  "dev_matched": 686,
+  "extra_skills": 311,
+  "L65_combinations": 1010,
+  "L65_full_single_screen_plus_controls": 1011,
+  "total_unique": 4096,
+  "fresh_xml_checks_each": 20,
+  "native_skill_names": [
+    "Ball Lightning",
+    "Candlemaker's Incinerate",
+    "Contagion",
+    "Dark Effigy",
+    "Ember Fusillade",
+    "Essence Drain",
+    "Fireball",
+    "Firestorm",
+    "Flame Wall",
+    "Frost Bomb",
+    "Living Bomb",
+    "Orb of Storms",
+    "Solar Orb"
+  ],
+  "catalog_entries": 2593,
+  "static_only_not_verified_all": 0
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "utc_start": "2026-12-23T03:00:00+00:00",
+    "url": "https://web.poecdn.com/api/currency-exchange/poe2/1797994800",
+    "next_change_id": 1797998400,
+    "raw_sha256": "0ad892b77b4f7ca896f1fd581ac621ce751267c1f367b589a9f6c6bc25fac4c1",
+    "league": "Conquerors of Wraeclast",
+    "all_markets": 3976,
+    "league_markets": 3252,
+    "coin_per_div": {
+      "Chaos": "27.57395002",
+      "Exalted": "311.82186407",
+      "Divine": "1.00000000"
+    }
+  },
+  {
+    "utc_start": "2026-12-23T04:00:00+00:00",
+    "url": "https://web.poecdn.com/api/currency-exchange/poe2/1797998400",
+    "next_change_id": 1798002000,
+    "raw_sha256": "d844614372523b0b77cc4a69270bb26ac330f4f27a95e8846d367ee5994ce7bb",
+    "league": "Conquerors of Wraeclast",
+    "all_markets": 3981,
+    "league_markets": 3268,
+    "coin_per_div": {
+      "Chaos": "27.45353658",
+      "Exalted": "309.14431254",
+      "Divine": "1.00000000"
+    }
+  }
+]

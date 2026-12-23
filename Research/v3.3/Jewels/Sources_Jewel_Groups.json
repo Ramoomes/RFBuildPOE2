@@ -1,0 +1,128 @@
+{
+  "JewelLifeRegeneration": {
+    "group": "LifeRegenerationRate",
+    "line": "[\"JewelLifeRegeneration\"] = { type = \"Suffix\", affix = \"of Regeneration\", \"(6-9)% increased Life Regeneration rate\", statOrder = { 1216 }, level = 1, group = \"LifeRegenerationRate\", weightKey = { \"strjewel\", \"jewel\", }, weightVal = { 1, 0 }, modTags = { \"resource\", \"life\" }, tradeHashes = { [44972811] = { \"(6-9)% increased Life Regeneration rate\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L89",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "JewelAilmentEffect": {
+    "group": "AilmentEffect",
+    "line": "[\"JewelAilmentEffect\"] = { type = \"Prefix\", affix = \"Acrimonious\", \"(8-12)% increased Magnitude of Ailments you inflict\", statOrder = { 4571 }, level = 1, group = \"AilmentEffect\", weightKey = { \"dexjewel\", \"intjewel\", \"jewel\", }, weightVal = { 1, 1, 0 }, modTags = { \"damage\", \"ailment\" }, tradeHashes = { [1303248024] = { \"(8-12)% increased Magnitude of Ailments you inflict\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L7",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "JewelElementalDamage": {
+    "group": "ElementalDamagePercent",
+    "line": "[\"JewelElementalDamage\"] = { type = \"Prefix\", affix = \"Prismatic\", \"(8-12)% increased Elemental Damage\", statOrder = { 1951 }, level = 1, group = \"ElementalDamagePercent\", weightKey = { \"strjewel\", \"intjewel\", \"dexjewel\", \"jewel\", }, weightVal = { 1, 1, 1, 0 }, modTags = { \"elemental_damage\", \"damage\", \"elemental\", \"fire\", \"cold\", \"lightning\" }, tradeHashes = { [3141070085] = { \"(8-12)% increased Elemental Damage\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L60",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "JewelFasterAilments": {
+    "group": "FasterAilmentDamageForJewel",
+    "line": "[\"JewelFasterAilments\"] = { type = \"Suffix\", affix = \"of Decrepifying\", \"Damaging Ailments deal damage (4-6)% faster\", statOrder = { 2630 }, level = 1, group = \"FasterAilmentDamageForJewel\", weightKey = { \"dexjewel\", \"intjewel\", \"jewel\", }, weightVal = { 1, 1, 0 }, modTags = { \"damage\", \"ailment\" }, tradeHashes = { [538241406] = { \"Damaging Ailments deal damage (4-6)% faster\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L67",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "CraftedJewelPrefixEffect": {
+    "group": "LocalPrefixEffect",
+    "line": "[\"CraftedJewelPrefixEffect\"] = { type = \"Suffix\", affix = \"of Delirium\", \"(40-60)% increased Effect of Prefixes\", statOrder = { 8368 }, level = 1, group = \"LocalPrefixEffect\", weightKey = { \"jewel\", }, weightVal = { 0 }, modTags = {  }, tradeHashes = { [1443502073] = { \"(40-60)% increased Effect of Prefixes\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L384",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "CraftedJewelSuffixEffect": {
+    "group": "LocalSuffixEffect",
+    "line": "[\"CraftedJewelSuffixEffect\"] = { type = \"Prefix\", affix = \"Delirious\", \"(40-60)% increased Effect of Suffixes\", statOrder = { 8369 }, level = 1, group = \"LocalSuffixEffect\", weightKey = { \"jewel\", }, weightVal = { 0 }, modTags = {  }, tradeHashes = { [2475221757] = { \"(40-60)% increased Effect of Suffixes\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L385",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "JewelMaximumFireResistance": {
+    "group": "MaximumFireResist",
+    "line": "[\"JewelMaximumFireResistance\"] = { type = \"Suffix\", affix = \"of the Phoenix\", \"+1% to Maximum Fire Resistance\", statOrder = { 1174 }, level = 1, group = \"MaximumFireResist\", weightKey = { \"strjewel\", \"jewel\", }, weightVal = { 1, 0 }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"elemental\", \"fire\", \"resistance\" }, tradeHashes = { [4095671657] = { \"+1% to Maximum Fire Resistance\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L103",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "JewelFireDamage": {
+    "group": "FireDamagePercentage",
+    "line": "[\"JewelFireDamage\"] = { type = \"Prefix\", affix = \"Flaming\", \"(8-12)% increased Fire Damage\", statOrder = { 1032 }, level = 1, group = \"FireDamagePercentage\", weightKey = { \"strjewel\", \"jewel\", }, weightVal = { 1, 0 }, modTags = { \"elemental_damage\", \"damage\", \"elemental\", \"fire\" }, tradeHashes = { [3962278098] = { \"(8-12)% increased Fire Damage\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L68",
+    "sha256_of_source_file": "a1e5dd7b211da12259fb9d874c44bd3d33d6f6bede06e8c81c44a2deb350e3ba"
+  },
+  "AbyssModJewelPrefixElementalDamageAilmentMagnitude": {
+    "group": "HybridAbyssModJewelElementalDamageAilmentMagnitude",
+    "line": "[\"AbyssModJewelPrefixElementalDamageAilmentMagnitude\"] = { type = \"Prefix\", affix = \"Lightless\", \"(4-8)% increased Elemental Damage\", \"(4-8)% increased Magnitude of Ailments you inflict\", statOrder = { 1951, 4571 }, level = 1, group = \"HybridAbyssModJewelElementalDamageAilmentMagnitude\", weightKey = { \"strjewel\", \"intjewel\", \"dexjewel\", \"default\", }, weightVal = { 1, 1, 1, 0 }, modTags = { \"elemental_damage\", \"unveiled_mod\", \"damage\", \"elemental\", \"fire\", \"cold\", \"lightning\", \"ailment\" }, tradeHashes = { [1303248024] = { \"(4-8)% increased Magnitude of Ailments you inflict\" }, [3141070085] = { \"(4-8)% increased Elemental Damage\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModVeiled.lua#L131",
+    "sha256_of_source_file": "bdbbb9e173596631e46bf04e96825129a9201069a1ebc2d1257af520451743f6"
+  },
+  "UniqueHeartPrefixDamageGainedAsFire": {
+    "group": "DamageGainedAsFire",
+    "line": "[\"UniqueHeartPrefixDamageGainedAsFire\"] = { affix = \"\", \"Gain (9-15)% of Damage as Extra Fire Damage\", statOrder = { 890 }, level = 1, group = \"DamageGainedAsFire\", weightKey = { \"heart_unique_jewel_prefix\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_damage\", \"unveiled_mod\", \"heart_unique_jewel_prefix\", \"damage\", \"elemental\", \"fire\" }, tradeHashes = { [3015669065] = { \"Gain (9-15)% of Damage as Extra Fire Damage\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModVeiled.lua#L23",
+    "sha256_of_source_file": "bdbbb9e173596631e46bf04e96825129a9201069a1ebc2d1257af520451743f6"
+  },
+  "UniqueHeartPrefixMaximumElementalResistance": {
+    "group": "MaximumElementalResistance",
+    "line": "[\"UniqueHeartPrefixMaximumElementalResistance\"] = { affix = \"\", \"+1% to all Maximum Elemental Resistances\", statOrder = { 1172 }, level = 1, group = \"MaximumElementalResistance\", weightKey = { \"heart_unique_jewel_prefix\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"cold_resistance\", \"elemental_resistance\", \"fire_resistance\", \"lightning_resistance\", \"unveiled_mod\", \"heart_unique_jewel_prefix\", \"elemental\", \"fire\", \"cold\", \"lightning\", \"resistance\" }, tradeHashes = { [1978899297] = { \"+1% to all Maximum Elemental Resistances\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModVeiled.lua#L47",
+    "sha256_of_source_file": "bdbbb9e173596631e46bf04e96825129a9201069a1ebc2d1257af520451743f6"
+  },
+  "UniqueHeartSuffixMaximumFireResist": {
+    "group": "MaximumFireResist",
+    "line": "[\"UniqueHeartSuffixMaximumFireResist\"] = { affix = \"\", \"+1% to Maximum Fire Resistance\", statOrder = { 1174 }, level = 1, group = \"MaximumFireResist\", weightKey = { \"heart_unique_jewel_suffix\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"unveiled_mod\", \"heart_unique_jewel_suffix\", \"elemental\", \"fire\", \"resistance\" }, tradeHashes = { [4095671657] = { \"+1% to Maximum Fire Resistance\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModVeiled.lua#L58",
+    "sha256_of_source_file": "bdbbb9e173596631e46bf04e96825129a9201069a1ebc2d1257af520451743f6"
+  },
+  "UniqueHeartSuffixLifeRegenerationRate": {
+    "group": "LifeRegenerationRate",
+    "line": "[\"UniqueHeartSuffixLifeRegenerationRate\"] = { affix = \"\", \"(6-12)% increased Life Regeneration rate\", statOrder = { 1216 }, level = 1, group = \"LifeRegenerationRate\", weightKey = { \"heart_unique_jewel_suffix\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"resource\", \"unveiled_mod\", \"heart_unique_jewel_suffix\", \"life\" }, tradeHashes = { [44972811] = { \"(6-12)% increased Life Regeneration rate\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModVeiled.lua#L62",
+    "sha256_of_source_file": "bdbbb9e173596631e46bf04e96825129a9201069a1ebc2d1257af520451743f6"
+  },
+  "CorruptionJewelStrength1": {
+    "group": "Strength",
+    "line": "[\"CorruptionJewelStrength1\"] = { type = \"Corrupted\", affix = \"\", \"+(4-6) to Strength\", statOrder = { 1157 }, level = 1, group = \"Strength\", weightKey = { \"jewel\", }, weightVal = { 1 }, modTags = { \"attribute\" }, tradeHashes = { [4080418644] = { \"+(4-6) to Strength\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModCorrupted.lua#L113",
+    "sha256_of_source_file": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931"
+  },
+  "CorruptionJewelLightningResist1": {
+    "group": "LightningResistance",
+    "line": "[\"CorruptionJewelLightningResist1\"] = { type = \"Corrupted\", affix = \"\", \"+(5-10)% to Lightning Resistance\", statOrder = { 1188 }, level = 1, group = \"LightningResistance\", weightKey = { \"jewel\", }, weightVal = { 1 }, modTags = { \"elemental_resistance\", \"lightning_resistance\", \"elemental\", \"lightning\", \"resistance\" }, tradeHashes = { [1671376347] = { \"+(5-10)% to Lightning Resistance\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModCorrupted.lua#L118",
+    "sha256_of_source_file": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931"
+  },
+  "CorruptionJewelChaosResist1": {
+    "group": "ChaosResistance",
+    "line": "[\"CorruptionJewelChaosResist1\"] = { type = \"Corrupted\", affix = \"\", \"+(3-7)% to Chaos Resistance\", statOrder = { 1189 }, level = 1, group = \"ChaosResistance\", weightKey = { \"jewel\", }, weightVal = { 1 }, modTags = { \"chaos_resistance\", \"chaos\", \"resistance\" }, tradeHashes = { [2923486259] = { \"+(3-7)% to Chaos Resistance\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModCorrupted.lua#L119",
+    "sha256_of_source_file": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931"
+  },
+  "UniqueJewelGrantsVoicesJewelSockets1": {
+    "group": "UniqueJewelGrantsVoicesJewelSockets",
+    "line": "[\"UniqueJewelGrantsVoicesJewelSockets1\"] = { affix = \"\", \"Allocates 2 Sinister Jewel sockets\", statOrder = { 11000 }, level = 1, group = \"UniqueJewelGrantsVoicesJewelSockets\", weightKey = { }, weightVal = {  }, modTags = {  }, tradeHashes = { [3929993388] = { \"Allocates 2 Sinister Jewel sockets\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItemExclusive.lua#L6289",
+    "sha256_of_source_file": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314"
+  },
+  "UniqueJewelGrantsVoicesJewelSockets2": {
+    "group": "UniqueJewelGrantsVoicesJewelSockets",
+    "line": "[\"UniqueJewelGrantsVoicesJewelSockets2\"] = { affix = \"\", \"Allocates 3 Sinister Jewel sockets\", statOrder = { 11000 }, level = 1, group = \"UniqueJewelGrantsVoicesJewelSockets\", weightKey = { }, weightVal = {  }, modTags = {  }, tradeHashes = { [3929993388] = { \"Allocates 3 Sinister Jewel sockets\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItemExclusive.lua#L6290",
+    "sha256_of_source_file": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314"
+  },
+  "UniqueJewelGrantsVoicesJewelSockets3": {
+    "group": "UniqueJewelGrantsVoicesJewelSockets",
+    "line": "[\"UniqueJewelGrantsVoicesJewelSockets3\"] = { affix = \"\", \"Allocates 4 Sinister Jewel sockets\", statOrder = { 11000 }, level = 1, group = \"UniqueJewelGrantsVoicesJewelSockets\", weightKey = { }, weightVal = {  }, modTags = {  }, tradeHashes = { [3929993388] = { \"Allocates 4 Sinister Jewel sockets\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItemExclusive.lua#L6291",
+    "sha256_of_source_file": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314"
+  },
+  "UniqueJewelRadiusMaxFireResistance": {
+    "group": "MaximumFireResist",
+    "line": "[\"UniqueJewelRadiusMaxFireResistance\"] = { affix = \"\", \"+1% to Maximum Fire Resistance\", statOrder = { 1174 }, level = 1, group = \"MaximumFireResist\", weightKey = { }, weightVal = {  }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"elemental\", \"fire\", \"resistance\" }, nodeType = 2, tradeHashes = { [4151994709] = { \"Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItemExclusive.lua#L335",
+    "sha256_of_source_file": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314"
+  },
+  "UniqueJewelRadiusDamageAsFire": {
+    "group": "DamageGainedAsFire",
+    "line": "[\"UniqueJewelRadiusDamageAsFire\"] = { affix = \"\", \"Gain (2-4)% of Damage as Extra Fire Damage\", statOrder = { 890 }, level = 1, group = \"DamageGainedAsFire\", weightKey = { }, weightVal = {  }, modTags = { \"elemental_damage\", \"damage\", \"elemental\", \"fire\" }, nodeType = 2, tradeHashes = { [338620903] = { \"Notable Passive Skills in Radius also grant Gain (2-4)% of Damage as Extra Fire Damage\" }, } },",
+    "source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItemExclusive.lua#L343",
+    "sha256_of_source_file": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314"
+  }
+}

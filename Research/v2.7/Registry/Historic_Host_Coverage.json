@@ -1,0 +1,1008 @@
+[
+  {
+    "base": "G000",
+    "host": 344,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 2491,
+    "occupied": true,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 6230,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 7960,
+    "occupied": true,
+    "already_allocated_notable": [
+      6133,
+      23940
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 11753,
+    "occupied": true,
+    "already_allocated_notable": [
+      42981
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 13511,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 15438,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 15484,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 16878,
+    "occupied": true,
+    "already_allocated_notable": [
+      11392
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 17820,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 19598,
+    "occupied": true,
+    "already_allocated_notable": [
+      25753
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 20785,
+    "occupied": true,
+    "already_allocated_notable": [
+      53367
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 21984,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 22613,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 23788,
+    "occupied": true,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 24912,
+    "occupied": true,
+    "already_allocated_notable": [
+      45599
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 25809,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 25970,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 26196,
+    "occupied": false,
+    "already_allocated_notable": [
+      6133
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 26725,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 27860,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 28475,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 28544,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 29123,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 31683,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 32671,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 32763,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 33631,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 33989,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 34483,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 36044,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 36130,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 36578,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 36634,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 38296,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 38615,
+    "occupied": false,
+    "already_allocated_notable": [
+      53030
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 39047,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 40415,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 41263,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 42747,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 42961,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 45196,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 46882,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 47055,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 48768,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 50864,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 51396,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 53779,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 54127,
+    "occupied": false,
+    "already_allocated_notable": [
+      12245
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 54258,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 55190,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 57242,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 58953,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 59740,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 60028,
+    "occupied": false,
+    "already_allocated_notable": [
+      49153
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 60234,
+    "occupied": false,
+    "already_allocated_notable": [
+      21213
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 60735,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 61419,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 61834,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G000",
+    "host": 63132,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 344,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 2491,
+    "occupied": true,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 6230,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 7960,
+    "occupied": true,
+    "already_allocated_notable": [
+      6133,
+      23940
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 11753,
+    "occupied": true,
+    "already_allocated_notable": [
+      42981
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 13511,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 15438,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 15484,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 16878,
+    "occupied": true,
+    "already_allocated_notable": [
+      11392
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 17820,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 19598,
+    "occupied": true,
+    "already_allocated_notable": [
+      25753
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 20785,
+    "occupied": true,
+    "already_allocated_notable": [
+      53367
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 21984,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 22613,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 23788,
+    "occupied": true,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 24912,
+    "occupied": true,
+    "already_allocated_notable": [
+      45599
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 25809,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 25970,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 26196,
+    "occupied": false,
+    "already_allocated_notable": [
+      6133
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 26725,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 27860,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 28475,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 28544,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 29123,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 31683,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 32671,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 32763,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 33631,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 33989,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 34483,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 36044,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 36130,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 36578,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 36634,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 38296,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 38615,
+    "occupied": false,
+    "already_allocated_notable": [
+      53030
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 39047,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 40415,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 41263,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 42747,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 42961,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 45196,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 46882,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 47055,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 48768,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 50864,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 51396,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 53779,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 54127,
+    "occupied": false,
+    "already_allocated_notable": [
+      12245
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 54258,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 55190,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 57242,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 58953,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 59740,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 60028,
+    "occupied": false,
+    "already_allocated_notable": [
+      49153
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 60234,
+    "occupied": false,
+    "already_allocated_notable": [
+      21213
+    ],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 60735,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 61419,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 61834,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  },
+  {
+    "base": "G005",
+    "host": 63132,
+    "occupied": false,
+    "already_allocated_notable": [],
+    "already_allocated_keystone": [],
+    "unchanged_tree": 1
+  }
+]

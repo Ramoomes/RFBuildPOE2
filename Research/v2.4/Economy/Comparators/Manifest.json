@@ -1,0 +1,72 @@
+{
+  "Pohx_Published_L36": {
+    "url": "https://pobb.in/EJ2smsGIolp7/raw",
+    "source": "https://www.youtube.com/watch?v=QMuopl1Aogk",
+    "retrieved_utc": "2026-12-20T17:24:38.222042+00:00",
+    "code_sha256": "047a0408935dc68656f2c19a0921c600fc22bd5ce52d46bd2de500be6a168c87",
+    "xml_sha256": "13c0b5f7a01622612e602c11c1b00210217fa7ce710c4446d71fe17ad8482a79",
+    "original_build": {
+      "ascendClassName": "Ritualist",
+      "characterLevelAutoMode": "true",
+      "className": "Huntress",
+      "level": "36",
+      "mainSocketGroup": "1",
+      "targetVersion": "0_1",
+      "viewMode": "IMPORT"
+    }
+  },
+  "Mathil_Published_L90": {
+    "url": "https://pobb.in/3FiAr3RIUM4S/raw",
+    "source": "https://pobarchives.com/build/XfnKgQkc",
+    "retrieved_utc": "2026-12-20T17:24:42.665103+00:00",
+    "code_sha256": "0cabfa54576a31374f65770193c3bab76b86fbb95704932d83834e4762a3b5d5",
+    "xml_sha256": "5f5972e523f40a52772765ad5db5700bc424ea9b92f24e36749d90b6858b90c3",
+    "original_build": {
+      "ascendClassName": "Shaman",
+      "characterLevelAutoMode": "false",
+      "className": "Druid",
+      "level": "90",
+      "mainSocketGroup": "1",
+      "targetVersion": "0_1",
+      "viewMode": "IMPORT"
+    }
+  },
+  "Emiracles_Early_Published": {
+    "url": "https://pobb.in/dKFiwlXUlkzW/raw",
+    "source": "https://mobalytics.gg/poe-2/profile/emi/builds/radiant-grief-gemling-righteous-fire-in-poe2",
+    "retrieved_utc": "2026-12-20T17:24:46.081040+00:00",
+    "error": "URLError(TimeoutError('timed out'))"
+  },
+  "Kall_L97_Archive_v23": {
+    "archive_filename": "KallGriefedHimself-Live.xml",
+    "source": "v2.3 preserved official public profile export; not a fresh capture",
+    "xml_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+    "original_build": {
+      "ascendClassName": "Ritualist",
+      "characterLevelAutoMode": "false",
+      "className": "Huntress",
+      "level": "97",
+      "mainSocketGroup": "5",
+      "targetVersion": "0_1",
+      "viewMode": "TREE"
+    }
+  },
+  "Pohx_L89_Archive_v23": {
+    "archive_filename": "Pohx-Prior-Comparison.xml",
+    "source": "v2.3 preserved official public profile export; not a fresh capture",
+    "xml_sha256": "5ebb4f62181b269d3128f6a408eaeeed78fd122d6f412d7ad67b368fc6f9fea5",
+    "original_build": {
+      "ascendClassName": "Ritualist",
+      "characterLevelAutoMode": "false",
+      "className": "Huntress",
+      "level": "89",
+      "mainSocketGroup": "4",
+      "targetVersion": "0_1",
+      "viewMode": "IMPORT"
+    }
+  },
+  "Emiracles_Early_Archive_v23": {
+    "source": "pobb.in/dKFiwlXUlkzW previously verified public author original; reused after current download timeout",
+    "xml_sha256": "7e594440d36cace2fea428635cfbafbeb57ec183d884ff121c85024191565161"
+  }
+}

@@ -1,0 +1,14 @@
+version,lane,candidate,value,unit,conditions,evidence
+2.0,pure_radiance_active,H019,230303.508,DPS,L83 Pinnacle Light model,v2.2 native replay historical
+2.1,pure_radiance_active,E0027,290036.039,DPS,L83 Pinnacle Light model,v2.2 current replay
+2.2,pure_radiance_active,Y021,1175759.56,DPS,L83 Pinnacle Light model 124 pt and 6 Perfect,v2.2 Gear/Peak_RU.md
+2.2,pure_radiance_active_regular_tree,Y017,1159082,DPS,L83 Pinnacle Light model 123 pt and 6 Perfect,v2.2 Gear/Peak_RU.md
+2.2,native_active,Y021,1000646.43,DPS,L83 Pinnacle native active 124 pt and 6 Perfect,v2.2 Gear/Peak_RU.md
+2.2,steady_known_example_Y005,Y005,683683,DPS,L83 Pinnacle model guaranteed successful reapplication at 4s,v2.2 Gear/Peak_RU.md
+2.2,automatic_sum_illustration,F_Solerai_Kaom,407000,DPS,conditional 4s successful Radiance and repeated genuine Wake hits not live,v2.2 Automation/Automation_RU.md
+2.2,manual_boss_addon_example,G_Firestorm_Long,50825,DPS,Firestorm standalone ideal all bolts land not live,v2.2 Automation/Automation_RU.md
+2.2,radius_example,E_Gloam_60,3.8,m,Light calibration on L83 Pinnacle,v2.2 REPORT.md
+2.2,duration_example,Ancient Aegis,5.529851,s,L83 Pinnacle,v2.2 REPORT.md
+2.2,defense_example_EHP,Ancient Aegis,48847,EHP,L83 Pinnacle,v2.2 REPORT.md
+2.2,defense_example_dry_physical,H Converted Physical,9311,HP,L83 Pinnacle,v2.2 REPORT.md
+2.2,cost_efficiency_partial,Fireflower2 Chakra + two Ox,,DPS per D,partial actual alternative not a complete budget ceiling,v2.2 Market/README.md

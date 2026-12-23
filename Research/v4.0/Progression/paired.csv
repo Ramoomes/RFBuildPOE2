@@ -1,0 +1,19 @@
+char_level,raw_gem_lvl,effective_gem_lvl,enemy_lvl,enemy_class,ed_link,ed_hit,ed_dot,ed_duration,ed_mana,ed_hit_plus_four_sec_cap,ed_hit_plus_full_duration_cap,ember_one_native_hit,ember_mana,ember_effective_gem_lvl,all_attribute_requirements_met,spirit_cost,source_path,source_sha256
+16,5,5,16,Standard boss,ED,21.4,29.5,4.026,10,139.4,140.167,89,6,5,True,0,Public/PoB/L016.xml,90719002f47df603861b58aba2aed019e97db2b39fbe976131b6942b063da4a6
+16,5,5,16,Standard boss,ED_duration,21.4,29.5,5.214,9,139.4,175.213,89,6,5,True,0,Public/PoB/L016.xml,90719002f47df603861b58aba2aed019e97db2b39fbe976131b6942b063da4a6
+16,5,5,16,Standard boss,ED_swift,21.4,38.35,3.333,12,149.2206,149.2206,89,6,5,True,0,Public/PoB/L016.xml,90719002f47df603861b58aba2aed019e97db2b39fbe976131b6942b063da4a6
+25,5,5,25,Standard boss,ED,28.89,29.5,4.026,10,146.89,147.657,108,6,5,True,0,Public/PoB/L025.xml,73148592777b5f38c3a861600145e6d9309777d721e9da453a9cdcfa0c53a309
+25,5,5,25,Standard boss,ED_duration,28.89,29.5,5.214,9,146.89,182.703,108,6,5,True,0,Public/PoB/L025.xml,73148592777b5f38c3a861600145e6d9309777d721e9da453a9cdcfa0c53a309
+25,5,5,25,Standard boss,ED_swift,28.89,38.35,3.333,12,156.7106,156.7106,108,6,5,True,0,Public/PoB/L025.xml,73148592777b5f38c3a861600145e6d9309777d721e9da453a9cdcfa0c53a309
+35,7,7,35,Standard boss,ED,48.685,53.8775,4.026,13,264.195,265.5958,185,8,7,True,0,Public/PoB/L035.xml,1a874fe5684f7d127e55fe3b40620b9a5bb02d204b6a8fbaa33fbe99540efd57
+35,7,7,35,Standard boss,ED_duration,48.685,53.8775,5.214,11,264.195,329.6023,185,8,7,True,0,Public/PoB/L035.xml,1a874fe5684f7d127e55fe3b40620b9a5bb02d204b6a8fbaa33fbe99540efd57
+35,7,7,35,Standard boss,ED_swift,48.685,70.04075,3.333,15,282.1308,282.1308,185,8,7,True,0,Public/PoB/L035.xml,1a874fe5684f7d127e55fe3b40620b9a5bb02d204b6a8fbaa33fbe99540efd57
+50,8,8,50,Standard boss,ED,132.6693,66.27833,4.026,15,397.7826,399.5059,383.56,10,8,True,0,Public/PoB/L050.xml,ea0188df1d8f0ece519e6fe61901dbd3dcc4998bb1df2dfdd67aeb7b655b5563
+50,8,8,50,Standard boss,ED_duration,132.6693,66.27833,5.214,13,397.7826,478.2445,383.56,10,8,True,0,Public/PoB/L050.xml,ea0188df1d8f0ece519e6fe61901dbd3dcc4998bb1df2dfdd67aeb7b655b5563
+50,8,8,50,Standard boss,ED_swift,132.6693,86.16183,3.333,18,419.8467,419.8467,383.56,10,8,True,0,Public/PoB/L050.xml,ea0188df1d8f0ece519e6fe61901dbd3dcc4998bb1df2dfdd67aeb7b655b5563
+65,10,10,65,Standard boss,ED,205.8466,97.32833,4.026,19,595.1599,597.6905,860,16,12,True,0,Public/PoB/L065.xml,84e25593e3827dc4db05377b197f4ed6ea8c25d12a85d8075634e51ba9500d95
+65,10,10,65,Standard boss,ED_duration,205.8466,97.32833,5.214,16,595.1599,713.3165,860,16,12,True,0,Public/PoB/L065.xml,84e25593e3827dc4db05377b197f4ed6ea8c25d12a85d8075634e51ba9500d95
+65,10,10,65,Standard boss,ED_swift,205.8466,126.52683,3.333,22,627.5605,627.5605,860,16,12,True,0,Public/PoB/L065.xml,84e25593e3827dc4db05377b197f4ed6ea8c25d12a85d8075634e51ba9500d95
+100,15,15,83,Pinnacle,ED,1953.7451,617.684,4.026,34,4424.4811,4440.5409,,,,True,0,Research/v3.2/Architectures/Finalists/PoB/MP_S_M7.xml,46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78
+100,15,15,83,Pinnacle,ED_duration,1953.7451,617.684,5.214,28,4424.4811,5174.3495,,,,True,0,Research/v3.2/Architectures/Finalists/PoB/MP_S_M7.xml,46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78
+100,15,15,83,Pinnacle,ED_swift,1953.7451,802.9892,3.333,40,4630.1081,4630.1081,,,,True,0,Research/v3.2/Architectures/Finalists/PoB/MP_S_M7.xml,46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78

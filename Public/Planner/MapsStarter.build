@@ -1,0 +1,440 @@
+{
+  "ascendancy":"Warrior3",
+  "author":"Kitava RF Public",
+  "description":"Entry maps progression fixture; prices are historical incremental estimates. PoB: STR 200 / DEX 32 / INT 87. Spirit 50 used of 112.",
+  "inventory_slots":[{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Dread Circle\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+8% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+277 to Accuracy Rating}\n<rgb(136, 136, 255)>{+99 to maximum Life}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}\n<rgb(136, 136, 255)>{19% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{15% increased Light Radius}",
+      "inventory_id":"Ring1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Blackflame\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+12% to Chaos Resistance}\n<rgb(136, 136, 255)>{Ignite you inflict deals Chaos Damage instead of Fire Damage}\n<rgb(136, 136, 255)>{88% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{63% reduced Ignite Duration on Enemies}\n<rgb(136, 136, 255)>{Withered does not expire on Enemies Ignited by you}\n<rgb(136, 136, 255)>{Withered you inflict also increases Fire Hit Damage Taken}\n<rgb(136, 136, 255)>{25% increased Mana Regeneration Rate}",
+      "inventory_id":"Ring2",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Ashcaller\nSearing Wand}}\n\n<rgb(184, 218, 241)>{Gain 16% of Damage as Extra Fire Damage}\n<rgb(184, 218, 241)>{Bonded: 30% increased Ignite Magnitude}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Burning Effigy}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spirits of Ngamahu}\n<rgb(136, 136, 255)>{Gain 50% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{54% more Spell Fire Damage}\n<rgb(136, 136, 255)>{The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted}\n<rgb(136, 136, 255)>{Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu}\n<rgb(136, 136, 255)>{+1 to maximum Fire Infusions}",
+      "inventory_id":"Weapon1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Fireflower\nSolar Amulet}}\n\n<rgb(136, 136, 255)>{+12 to Spirit}\n<rgb(136, 136, 255)>{12% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+2 to Level of all Fire Skills}\n<rgb(136, 136, 255)>{35% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Take 100 Fire Damage when you Ignite an Enemy}",
+      "inventory_id":"Amulet1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(175, 96, 37)>{<b>{Radiant Grief\nLace Hood}}\n\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Radiance}\n<rgb(136, 136, 255)>{98% increased Evasion Rating}\n<rgb(136, 136, 255)>{+31 to maximum Life}\n<rgb(136, 136, 255)>{+32% to Fire Resistance}\n<rgb(136, 136, 255)>{30% increased Light Radius}\n<rgb(136, 136, 255)>{Increases and Reductions to Light Radius also}\n<rgb(136, 136, 255)>{apply to Ignite Magnitude}",
+      "inventory_id":"Helm1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Kitava Ember Bulwark\nCrucible Tower Shield}}\n\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(184, 218, 241)>{Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{27% increased Block chance}\n<rgb(136, 136, 255)>{65% increased Armour}\n<rgb(136, 136, 255)>{+85 to maximum Life}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+22% to Chaos Resistance}",
+      "inventory_id":"Offhand1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Heavy Plate}}\n\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}",
+      "inventory_id":"BodyArmour1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Grip\nDestroyer Mitts}}\n\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}\n<rgb(136, 136, 255)>{+30% to Fire Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}\n<rgb(136, 136, 255)>{65% increased Armour}",
+      "inventory_id":"Gloves1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Track\nCarved Greaves}}\n\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+30% to Lightning Resistance}",
+      "inventory_id":"Boots1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Life Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(255, 255, 119)>{<b>{Ember Cord\nRawhide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{35% increased Life Recovery from Flasks}\n<rgb(136, 136, 255)>{+75 to maximum Life}\n<rgb(136, 136, 255)>{+25 to Strength}\n<rgb(136, 136, 255)>{+30% to Cold Resistance}\n<rgb(136, 136, 255)>{+15% to Chaos Resistance}",
+      "inventory_id":"Belt1",
+      "slot_x":0
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Ultimate Mana Flask}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":1
+    },{
+      "additional_text":"<rgb(200, 200, 200)>{<b>{Thawing Charm}}\n",
+      "inventory_id":"Flask1",
+      "slot_x":2
+    }],
+  "link":"https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-v2.4/Public",
+  "name":"Kitava RF v2.5 / MapsStarter",
+  "passives":[{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes15",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes8_",
+      "weapon_set":0
+    },{
+      "id":"armour7",
+      "weapon_set":0
+    },{
+      "id":"area_of_effect1",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveManorGargoyleUsed",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration10",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength89",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength17",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration15_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength16",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Small4",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable6_0",
+      "weapon_set":0
+    },{
+      "id":"fire66",
+      "weapon_set":0
+    },{
+      "id":"duelist_mercenary_notable1",
+      "weapon_set":0
+    },{
+      "id":"melee17",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes4",
+      "weapon_set":0
+    },{
+      "id":"energy_shield_and_armour56_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength11",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes59_",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable4",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes72",
+      "weapon_set":0
+    },{
+      "id":"marauder_brute_notable2",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength12",
+      "weapon_set":0
+    },{
+      "id":"energy_shield_and_armour55_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength76",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+      "weapon_set":0
+    },{
+      "id":"energy_shield_and_armour52",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength3",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength80",
+      "weapon_set":0
+    },{
+      "id":"fire1_",
+      "weapon_set":0
+    },{
+      "id":"ignite3",
+      "weapon_set":0
+    },{
+      "id":"maximum_resistances21",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Dexterity",
+      "id":"strength18",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes42",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveSpiritDraught2Used",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable6_1",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration20",
+      "weapon_set":0
+    },{
+      "id":"fire59",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength82",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes70",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveGemcrustSkullUsed",
+      "weapon_set":0
+    },{
+      "id":"fire70",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength45_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength54",
+      "weapon_set":0
+    },{
+      "id":"fire27",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes16",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength24_",
+      "weapon_set":0
+    },{
+      "id":"fire_penetration25",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes65",
+      "weapon_set":0
+    },{
+      "id":"maximum_resistances6",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength78_",
+      "weapon_set":0
+    },{
+      "id":"elemental3",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes44",
+      "weapon_set":0
+    },{
+      "id":"fire30",
+      "weapon_set":0
+    },{
+      "id":"ignite5",
+      "weapon_set":0
+    },{
+      "id":"fire33",
+      "weapon_set":0
+    },{
+      "id":"fire14",
+      "weapon_set":0
+    },{
+      "id":"fire75",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"dexterity79",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength46",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength50",
+      "weapon_set":0
+    },{
+      "id":"ignite4",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration12",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveKinarhaShrineActivated",
+      "weapon_set":0
+    },{
+      "id":"fire_penetration1",
+      "weapon_set":0
+    },{
+      "id":"area_of_effect23",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"attributes84",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes64",
+      "weapon_set":0
+    },{
+      "id":"fire63_",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Start",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength6",
+      "weapon_set":0
+    },{
+      "id":"fire2",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength48",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength47",
+      "weapon_set":0
+    },{
+      "id":"maximum_resistances7_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength86",
+      "weapon_set":0
+    },{
+      "id":"AscendancyWarrior3Notable6_7",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength31",
+      "weapon_set":0
+    },{
+      "id":"fire65",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveLogbookQuestRune2Used_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength2",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration24",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration19",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength79",
+      "weapon_set":0
+    },{
+      "id":"fire64_",
+      "weapon_set":0
+    },{
+      "id":"elemental9",
+      "weapon_set":0
+    },{
+      "id":"ignite2__",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Intelligence",
+      "id":"strength27",
+      "weapon_set":0
+    },{
+      "id":"fire62",
+      "weapon_set":0
+    },{
+      "id":"life_regeneration17_",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength32",
+      "weapon_set":0
+    },{
+      "id":"area_of_effect4",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"dexterity77",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength81",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"strength40_",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveSpiritDraught1Used",
+      "weapon_set":0
+    },{
+      "id":"elemental8_",
+      "weapon_set":0
+    },{
+      "id":"templar_druid_notable2",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"intelligence8",
+      "weapon_set":0
+    },{
+      "id":"fire69",
+      "weapon_set":0
+    },{
+      "id":"QuestFlagRewardPassiveCroneDropUsed",
+      "weapon_set":0
+    },{
+      "id":"fire68",
+      "weapon_set":0
+    },{
+      "id":"marauder594",
+      "weapon_set":0
+    },{
+      "additional_text":"Allocate Strength",
+      "id":"attributes45",
+      "weapon_set":0
+    },{
+      "id":"templar_druid_notable1",
+      "weapon_set":0
+    },{
+      "id":"armour6",
+      "weapon_set":0
+    }],
+  "skills":[{
+      "additional_text":"Level 16",
+      "id":"Metadata/Items/Gems/SkillGemRadiance",
+      "support_skills":["Metadata/Items/Gems/SupportGemIgnitionThree","Metadata/Items/Gems/SupportGemSearingFlameThree","Metadata/Items/Gems/SupportGemMagnifiedEffectTwo","Metadata/Items/Gems/SupportGemEternalFlameTwo"]
+    },{
+      "additional_text":"Level 8",
+      "id":"Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "support_skills":["Metadata/Items/Gems/SupportGemVitality"]
+    },{
+      "additional_text":"Level 12",
+      "id":"Metadata/Items/Gem/SkillGemFlameEffigy"
+    },{
+      "additional_text":"Level 16",
+      "id":"Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu"
+    },{
+      "additional_text":"Level 16",
+      "id":"Metadata/Items/Gem/SkillGemShieldBlock"
+    }]
+}

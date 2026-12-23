@@ -1,0 +1,7 @@
+https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast
+HTTP/1.1 200 OK
+date: Sun, 20 Dec 2026 16:47:17 GMT
+HTTP/2 403
+date: Sun, 20 Dec 2026 16:47:17 GMT
+cf-mitigated: challenge
+No login, workaround, account or trade action.

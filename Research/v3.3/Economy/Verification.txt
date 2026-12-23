@@ -1,0 +1,2 @@
+PASS exact raw hash, league bounds, no missing-pair-as-zero, no lab-to-market promotion, 3 exact XML/import-code round trips.
+PASS 3/3 PoB Dev native code imports: exact XML bytes, native importCodeGo callback, L100 and active RadiancePlayer; not an in-game import test.

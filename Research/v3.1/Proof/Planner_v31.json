@@ -1,0 +1,343 @@
+{
+  "verified": 24,
+  "paired_native_clean": true,
+  "description_matches_poB_notes": true,
+  "stages": {
+    "BR31_DeepFast_Lesser": {
+      "n": 5,
+      "attributes": [
+        340,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "BR31_DeepFast_Witness6G": {
+      "n": 5,
+      "attributes": [
+        340,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "BR31_DeepOrd_Lesser": {
+      "n": 5,
+      "attributes": [
+        329,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        25,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "BR31_Donor_Lesser": {
+      "n": 5,
+      "attributes": [
+        254,
+        62,
+        117
+      ],
+      "minimum": [
+        108,
+        55,
+        114
+      ],
+      "spirit_free": 10
+    },
+    "BR31_H117_R5Greater_Int": {
+      "n": 5,
+      "attributes": [
+        220,
+        47,
+        114
+      ],
+      "minimum": [
+        121,
+        25,
+        114
+      ],
+      "spirit_free": 42
+    },
+    "BR31_H117_R5Lesser_Int": {
+      "n": 5,
+      "attributes": [
+        220,
+        47,
+        114
+      ],
+      "minimum": [
+        121,
+        25,
+        114
+      ],
+      "spirit_free": 42
+    },
+    "BR31_R29_Witness6G": {
+      "n": 5,
+      "attributes": [
+        192,
+        62,
+        117
+      ],
+      "minimum": [
+        108,
+        55,
+        114
+      ],
+      "spirit_free": 10
+    },
+    "BR31_R7Plus_Slow": {
+      "n": 5,
+      "attributes": [
+        173,
+        27,
+        117
+      ],
+      "minimum": [
+        107,
+        25,
+        114
+      ],
+      "spirit_free": 12
+    },
+    "BR31_R7Plus_Witness6G_F6_Sun_Dex": {
+      "n": 5,
+      "attributes": [
+        147,
+        52,
+        117
+      ],
+      "minimum": [
+        101,
+        49,
+        114
+      ],
+      "spirit_free": 13
+    },
+    "BR31_R7Safe_A": {
+      "n": 5,
+      "attributes": [
+        173,
+        27,
+        117
+      ],
+      "minimum": [
+        107,
+        25,
+        114
+      ],
+      "spirit_free": 12
+    },
+    "BR31_Shield_F2_Fast": {
+      "n": 4,
+      "attributes": [
+        280,
+        32,
+        88
+      ],
+      "minimum": [
+        121,
+        25,
+        80
+      ],
+      "spirit_free": 52
+    },
+    "BR31_Shield_F4_Long": {
+      "n": 4,
+      "attributes": [
+        280,
+        32,
+        88
+      ],
+      "minimum": [
+        121,
+        25,
+        80
+      ],
+      "spirit_free": 52
+    },
+    "RF31_20_Chaos": {
+      "n": 4,
+      "attributes": [
+        280,
+        32,
+        88
+      ],
+      "minimum": [
+        121,
+        25,
+        80
+      ],
+      "spirit_free": 52
+    },
+    "RF31_500_Greater": {
+      "n": 5,
+      "attributes": [
+        340,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_20_Staff": {
+      "n": 4,
+      "attributes": [
+        280,
+        32,
+        88
+      ],
+      "minimum": [
+        121,
+        25,
+        74
+      ],
+      "spirit_free": 52
+    },
+    "RF31_300_True5": {
+      "n": 5,
+      "attributes": [
+        340,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 12
+    },
+    "RF31_400_True5": {
+      "n": 5,
+      "attributes": [
+        340,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 12
+    },
+    "RF31_500_True5": {
+      "n": 5,
+      "attributes": [
+        340,
+        62,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_Protected_708_Witness": {
+      "n": 5,
+      "attributes": [
+        329,
+        57,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_Protected_752_Shield": {
+      "n": 5,
+      "attributes": [
+        363,
+        57,
+        117
+      ],
+      "minimum": [
+        115,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_Protected_758_Passive": {
+      "n": 5,
+      "attributes": [
+        329,
+        57,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_Protected_764_Block": {
+      "n": 5,
+      "attributes": [
+        363,
+        57,
+        117
+      ],
+      "minimum": [
+        115,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_Protected_765_High": {
+      "n": 5,
+      "attributes": [
+        329,
+        57,
+        117
+      ],
+      "minimum": [
+        107,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    },
+    "RF31_Protected_679_Long": {
+      "n": 5,
+      "attributes": [
+        363,
+        57,
+        117
+      ],
+      "minimum": [
+        115,
+        55,
+        114
+      ],
+      "spirit_free": 11
+    }
+  }
+}

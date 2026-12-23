@@ -1,0 +1,16 @@
+[
+  {
+    "utc_start": "2026-12-23T05:00:00+00:00",
+    "url": "https://web.poecdn.com/api/currency-exchange/poe2/1798002000",
+    "next_change_id": 1798005600,
+    "raw_sha256": "a7495d903da12d39e66473bcc36f00ae41b4d7d91bf742197bf914fa56e7aafc",
+    "league": "Conquerors of Wraeclast",
+    "all_markets": 3897,
+    "league_markets": 3159,
+    "coin_per_div": {
+      "Chaos": "26.60841463",
+      "Exalted": "306.12599867",
+      "Divine": "1.00000000"
+    }
+  }
+]

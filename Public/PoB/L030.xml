@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="30" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="030 | Public v2.5" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,5852,14960,57959,34570,17386,46213" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Maraketh Cuirass
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track
+Bronze Greaves
+Implicits: 0
+15% increased Movement Speed
++38 to maximum Life
++18% to Cold Resistance
++18% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Ember Grip
+Tempered Mitts
+Sockets: S
+Rune: Greater Glacial Rune
+Implicits: 1
+{enchant}{rune}+18% to Cold Resistance
++38 to maximum Life
++18% to Lightning Resistance
++18% to Fire Resistance
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+85% increased Evasion Rating
++30 to maximum Life
++30% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+The Searing Touch
+Pyrophyte Staff
+LevelReq: 16
+Sockets: S
+Rune: Desert Rune
+Implicits: 2
+{enchant}{rune}Gain 14% of Damage as Extra Fire Damage
+Grants Skill: Level 18 Solar Orb
+54% more Spell Fire Damage
+20% increased Cast Speed
+100% increased Flammability Magnitude
+100% increased Ignite Magnitude
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+</Item>
+    <Item id="6">
+Rarity: RARE
+Ember Thread
+Lapis Amulet
+Implicits: 1
++15 to Intelligence
++38 to maximum Life
++10 to Intelligence
++18% to Lightning Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Cord
+Rawhide Belt
+Implicits: 2
+Has 1 Charm Slot
+35% increased Life Recovery from Flasks
++38 to maximum Life
++14 to Strength
++18% to Cold Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Kitava Ember Loop
+Sapphire Ring
+Implicits: 1
++25% to Cold Resistance
+17% increased Fire Damage
++38 to maximum Life
++20% to Lightning Resistance
++16 to Intelligence
+16% increased Mana Regeneration Rate
+10% increased Light Radius
+</Item>
+    <Item id="9">
+Rarity: RARE
+Kitava Ember Signet
+Ruby Ring
+Implicits: 1
++27% to Fire Resistance
+17% increased Fire Damage
++38 to maximum Life
++20% to Lightning Resistance
++16 to Intelligence
+16% increased Mana Regeneration Rate
+10% increased Light Radius
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Giant Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Giant Mana Flask
+</Item>
+    <ItemSet id="1" title="030 | Public v2.5">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="030 | Public v2.5">
+      <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Helmet; walk across pack edges; circle back if not ignited." />
+        <Gem nameSpec="Ignite I" gemId="Metadata/Items/Gems/SkillGemIgniteSupport" skillId="SupportIgnitePlayer" variantId="IgniteSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Ignite I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+        <Gem nameSpec="Eternal Flame I" gemId="Metadata/Items/Gems/SkillGemIgniteDurationSupport" skillId="SupportIgniteDurationPlayer" variantId="IgniteDurationSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Eternal Flame I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Ember Fusillade" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="7" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L7. Manual fire hits; release several Embers, then move. Swap Fire Attunement for Rapid Casting I if movement or startup time matters more; do not add any Bolt or Ignite without its condition." />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Fire Attunement" gemId="Metadata/Items/Gems/SkillGemAddedFireDamageSupport" skillId="SupportAddedFireDamagePlayer" variantId="AddedFireDamageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Fire Attunement: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Frost Bomb" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Frost Bomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" skillId="FrostBombPlayer" variantId="FrostBomb" level="4" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L1; recommended L4. Optional for fire route: Elemental Exposure at enemy L29 or below, Cold Infusion on detonation. Never anti-recovery or Chaos Exposure." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Orb of Storms" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Orb of Storms" gemId="Metadata/Items/Gems/SkillGemOrbOfStorms" skillId="OrbOfStormsPlayer" variantId="OrbOfStorms" level="6" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Skill Gem L5; recommended L6. Optional Shock/Lightning Infusion experiment only; remove if it adds buttons without measurable gains." />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Efficiency I" gemId="Metadata/Items/Gems/SkillGemEfficiencySupport" skillId="SupportEfficiencyPlayer" variantId="EfficiencySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Efficiency I: Uncut Support Gem I (area level 4+) / +5 Str capacity" />
+      </Skill>
+      <Skill enabled="true" label="Solar Orb" mainActiveSkill="1" set1="true" set2="false" set3="false" slot="Weapon 1" source="Item:5:The Searing Touch, Pyrophyte Staff">
+        <Gem nameSpec="Solar Orb" gemId="Metadata/Items/Gem/SkillGemSolarOrb" skillId="SolarOrbPlayer" variantId="SolarOrb" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Item skill, effective PoB level 8; no Uncut Gem. Item skill; the measured pulse hit is separate from Radiance. Efficiency was neutral at zero native ManaCost. Swap Magnified Area for Fire Attunement only on stationary boss if desired." />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#1 Controlled Destruction: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="#2 Magnified Area I: Uncut Support Gem I (area level 4+) / +5 Int capacity" />
+      </Skill>
+      <Skill enabled="true" label="Time of Need" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gems/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="8" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="true" note="Min Uncut Spirit Gem L8; recommended L8. Recovery; only after an Uncut Spirit Gem L8 is obtained. Before that, use compatible L4 Aura/support or keep Spirit unspent." />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="030 | Public v2.5">
+      <Input name="resistancePenalty" number="-10" />
+      <Input name="enemyLevel" number="27" />
+      <Input name="enemyIsBoss" string="Boss" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.5 Public Edition • Level 30
+Expected area level 27, not equivalent to character level.
+See Progression.md, Campaign_Bonuses.md and the stage Planner.
+No owner snapshot or research-only modifiers. Keep REC v1.3 separate.</Notes>
+</PathOfBuilding2>

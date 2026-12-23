@@ -1,0 +1,2 @@
+local f=assert(io.open(arg[1],"rb"));loadBuildFromXML(f:read("*a"),"coverage");f:close()
+for id,inv in pairs(build.spec.jewels) do local n=build.spec.nodes[id];if n and n.nodesInRadius and not n.sinister then for r=1,3 do local sm,notab,others=0,0,0; for k,p in pairs(n.nodesInRadius[r] or {}) do if build.spec.allocNodes[k] then if p.type=='Notable' then notab=notab+1 elseif p.type=='Normal' then sm=sm+1 else others=others+1 end end end print('RADIUS',id,inv,r,sm,notab,others) end end end

@@ -1,0 +1,1592 @@
+{
+  "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev": "e18d730c3521b3845ae0e251cbc07a4b3c8db9c7",
+  "independent_reviewer": true,
+  "game_client_confirmed": false,
+  "same_output_both_pins": true,
+  "cases": [
+    {
+      "id": "BRIDGE_K19_B.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            332,
+            57,
+            147
+          ],
+          "dry": {
+            "Chaos": 15949,
+            "Cold": 30750,
+            "Fire": 30750,
+            "Lightning": 30750,
+            "Physical": 12282
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59676.284991883,
+          "free": 9,
+          "hp": 3988,
+          "light": 88,
+          "model": 1025676.9423701,
+          "move": 1.269,
+          "native": 879151.66488864,
+          "numeric_floor": true,
+          "one_ignite": 1801607.2686612,
+          "radius": 3.7,
+          "regen": 311.6,
+          "req": [
+            115,
+            55,
+            147
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            332,
+            57,
+            147
+          ],
+          "dry": {
+            "Chaos": 15949,
+            "Cold": 30750,
+            "Fire": 30750,
+            "Lightning": 30750,
+            "Physical": 12282
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59676.284991883,
+          "free": 9,
+          "hp": 3988,
+          "light": 88,
+          "model": 1025676.9423701,
+          "move": 1.269,
+          "native": 879151.66488864,
+          "numeric_floor": true,
+          "one_ignite": 1801607.2686612,
+          "radius": 3.7,
+          "regen": 311.6,
+          "req": [
+            115,
+            55,
+            147
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            332,
+            57,
+            147
+          ],
+          "dry": {
+            "Chaos": 15949,
+            "Cold": 30750,
+            "Fire": 30750,
+            "Lightning": 30750,
+            "Physical": 12282
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59676.284991883,
+          "free": 9,
+          "hp": 3988,
+          "light": 88,
+          "model": 1025676.9423701,
+          "move": 1.269,
+          "native": 879151.66488864,
+          "numeric_floor": true,
+          "one_ignite": 1801607.2686612,
+          "radius": 3.7,
+          "regen": 311.6,
+          "req": [
+            115,
+            55,
+            147
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            332,
+            57,
+            147
+          ],
+          "dry": {
+            "Chaos": 15949,
+            "Cold": 30750,
+            "Fire": 30750,
+            "Lightning": 30750,
+            "Physical": 12282
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59676.284991883,
+          "free": 9,
+          "hp": 3988,
+          "light": 88,
+          "model": 1025676.9423701,
+          "move": 1.269,
+          "native": 879151.66488864,
+          "numeric_floor": true,
+          "one_ignite": 1801607.2686612,
+          "radius": 3.7,
+          "regen": 311.6,
+          "req": [
+            115,
+            55,
+            147
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": false,
+        "Withering Presence": false
+      },
+      "kind": "bridge"
+    },
+    {
+      "id": "BRIDGE_K17_both.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            353,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16161,
+            "Cold": 31158,
+            "Fire": 31158,
+            "Lightning": 31158,
+            "Physical": 12429
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60398.947523316,
+          "free": 9,
+          "hp": 4041,
+          "light": 88,
+          "model": 1017405.3541252,
+          "move": 1.269,
+          "native": 872061.73210728,
+          "numeric_floor": true,
+          "one_ignite": 1787078.1777849,
+          "radius": 3.7,
+          "regen": 314.8,
+          "req": [
+            115,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            353,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16161,
+            "Cold": 31158,
+            "Fire": 31158,
+            "Lightning": 31158,
+            "Physical": 12429
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60398.947523316,
+          "free": 9,
+          "hp": 4041,
+          "light": 88,
+          "model": 1017405.3541252,
+          "move": 1.269,
+          "native": 872061.73210728,
+          "numeric_floor": true,
+          "one_ignite": 1787078.1777849,
+          "radius": 3.7,
+          "regen": 314.8,
+          "req": [
+            115,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            353,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16161,
+            "Cold": 31158,
+            "Fire": 31158,
+            "Lightning": 31158,
+            "Physical": 12429
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60398.947523316,
+          "free": 9,
+          "hp": 4041,
+          "light": 88,
+          "model": 1017405.3541252,
+          "move": 1.269,
+          "native": 872061.73210728,
+          "numeric_floor": true,
+          "one_ignite": 1787078.1777849,
+          "radius": 3.7,
+          "regen": 314.8,
+          "req": [
+            115,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            353,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16161,
+            "Cold": 31158,
+            "Fire": 31158,
+            "Lightning": 31158,
+            "Physical": 12429
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60398.947523316,
+          "free": 9,
+          "hp": 4041,
+          "light": 88,
+          "model": 1017405.3541252,
+          "move": 1.269,
+          "native": 872061.73210728,
+          "numeric_floor": true,
+          "one_ignite": 1787078.1777849,
+          "radius": 3.7,
+          "regen": 314.8,
+          "req": [
+            115,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 112,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": false,
+        "Withering Presence": false
+      },
+      "kind": "bridge"
+    },
+    {
+      "id": "Sweep_Rec_Hard_Std_L16.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 16321,
+            "Cold": 31473,
+            "Fire": 31473,
+            "Lightning": 31473,
+            "Physical": 12635
+          },
+          "duration": 1.7565055762082,
+          "ehp": 62800.951145047,
+          "free": 6,
+          "hit_recoup_pct": 6,
+          "hp": 4081,
+          "light": 88,
+          "model": 861717.48797862,
+          "move": 1.269,
+          "native": 736583.59533486,
+          "numeric_floor": true,
+          "one_ignite": 1513611.5727505,
+          "radius": 3.7,
+          "regen": 315.5,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 16321,
+            "Cold": 31473,
+            "Fire": 31473,
+            "Lightning": 31473,
+            "Physical": 12635
+          },
+          "duration": 1.7565055762082,
+          "ehp": 62800.951145047,
+          "free": 6,
+          "hit_recoup_pct": 6,
+          "hp": 4081,
+          "light": 88,
+          "model": 904803.36237755,
+          "move": 1.269,
+          "native": 773412.7751016,
+          "numeric_floor": true,
+          "one_ignite": 1589292.1513881,
+          "radius": 3.7,
+          "regen": 315.5,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 16321,
+            "Cold": 31473,
+            "Fire": 31473,
+            "Lightning": 31473,
+            "Physical": 12635
+          },
+          "duration": 1.7565055762082,
+          "ehp": 62800.951145047,
+          "free": 6,
+          "hit_recoup_pct": 6,
+          "hp": 4081,
+          "light": 88,
+          "model": 990975.11117541,
+          "move": 1.269,
+          "native": 847071.13463509,
+          "numeric_floor": true,
+          "one_ignite": 1740653.3086631,
+          "radius": 3.7,
+          "regen": 315.5,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 16321,
+            "Cold": 31473,
+            "Fire": 31473,
+            "Lightning": 31473,
+            "Physical": 12635
+          },
+          "duration": 1.7565055762082,
+          "ehp": 62800.951145047,
+          "free": 6,
+          "hit_recoup_pct": 6,
+          "hp": 4081,
+          "light": 88,
+          "model": 1292576.2319679,
+          "move": 1.269,
+          "native": 1104875.3930023,
+          "numeric_floor": true,
+          "one_ignite": 2270417.3591258,
+          "radius": 3.7,
+          "regen": 315.5,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": true,
+        "Withering Presence": true
+      },
+      "kind": "first_triple"
+    },
+    {
+      "id": "T0_Base_V1.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": -3,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 984319.00114548,
+          "move": 1.269,
+          "native": 843702.00098184,
+          "numeric_floor": false,
+          "one_ignite": 1728961.8142797,
+          "radius": 3.7,
+          "regen": 260.6,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 124,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": -3,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 1033534.9512028,
+          "move": 1.269,
+          "native": 885887.10103093,
+          "numeric_floor": false,
+          "one_ignite": 1815409.9049937,
+          "radius": 3.7,
+          "regen": 260.6,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 124,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": -3,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 1131966.8513173,
+          "move": 1.269,
+          "native": 970257.30112912,
+          "numeric_floor": false,
+          "one_ignite": 1988306.0864217,
+          "radius": 3.7,
+          "regen": 260.6,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 124,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": -3,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 1476478.5017182,
+          "move": 1.269,
+          "native": 1265553.0014728,
+          "numeric_floor": false,
+          "one_ignite": 2593442.7214196,
+          "radius": 3.7,
+          "regen": 260.6,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 124,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": true,
+        "Withering Presence": true
+      },
+      "kind": "first_triple"
+    },
+    {
+      "id": "T0_Base_V0.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 984319.00114548,
+          "move": 1.269,
+          "native": 843702.00098184,
+          "numeric_floor": false,
+          "one_ignite": 1728961.8142797,
+          "radius": 3.7,
+          "regen": 204.9,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 1033534.9512028,
+          "move": 1.269,
+          "native": 885887.10103093,
+          "numeric_floor": false,
+          "one_ignite": 1815409.9049937,
+          "radius": 3.7,
+          "regen": 204.9,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 1131966.8513173,
+          "move": 1.269,
+          "native": 970257.30112912,
+          "numeric_floor": false,
+          "one_ignite": 1988306.0864217,
+          "radius": 3.7,
+          "regen": 204.9,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            363,
+            57,
+            117
+          ],
+          "dry": {
+            "Chaos": 16261,
+            "Cold": 31350,
+            "Fire": 31350,
+            "Lightning": 31350,
+            "Physical": 12502
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60739.826075879,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 4066,
+          "light": 88,
+          "model": 1476478.5017182,
+          "move": 1.269,
+          "native": 1265553.0014728,
+          "numeric_floor": false,
+          "one_ignite": 2593442.7214196,
+          "radius": 3.7,
+          "regen": 204.9,
+          "req": [
+            115,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": true,
+        "Withering Presence": true
+      },
+      "kind": "first_triple"
+    },
+    {
+      "applied": {
+        "Blasphemy": {
+          "level": 17,
+          "supports": []
+        },
+        "Despair": {
+          "level": 18,
+          "supports": [
+            "Chaos Mastery",
+            "SupportBlasphemyPlayer"
+          ]
+        },
+        "Radiance": {
+          "level": 28,
+          "supports": [
+            "Fire Mastery",
+            "Ignite III",
+            "Magnified Area II",
+            "Scouring Flame",
+            "Swift Affliction II"
+          ]
+        },
+        "Time of Need": {
+          "level": 20,
+          "supports": [
+            "Cooldown Recovery II"
+          ]
+        },
+        "Withering Presence": {
+          "level": 16,
+          "supports": [
+            "Prolonged Duration I"
+          ]
+        }
+      },
+      "id": "V4_Triple_Ordinary.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            348,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16109,
+            "Cold": 31058,
+            "Fire": 31058,
+            "Lightning": 31058,
+            "Physical": 12395
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60221.690675984,
+          "free": 6,
+          "hit_recoup_pct": 0,
+          "hp": 4028,
+          "light": 88,
+          "model": 949717.36820142,
+          "move": 1.269,
+          "native": 811804.61506326,
+          "numeric_floor": true,
+          "one_ignite": 1668183.8530676,
+          "radius": 3.7,
+          "regen": 300.3,
+          "req": [
+            122,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            348,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16109,
+            "Cold": 31058,
+            "Fire": 31058,
+            "Lightning": 31058,
+            "Physical": 12395
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60221.690675984,
+          "free": 6,
+          "hit_recoup_pct": 0,
+          "hp": 4028,
+          "light": 88,
+          "model": 997203.23661149,
+          "move": 1.269,
+          "native": 852394.84581642,
+          "numeric_floor": true,
+          "one_ignite": 1751593.0457209,
+          "radius": 3.7,
+          "regen": 300.3,
+          "req": [
+            122,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            348,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16109,
+            "Cold": 31058,
+            "Fire": 31058,
+            "Lightning": 31058,
+            "Physical": 12395
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60221.690675984,
+          "free": 6,
+          "hit_recoup_pct": 0,
+          "hp": 4028,
+          "light": 88,
+          "model": 1092174.9734316,
+          "move": 1.269,
+          "native": 933575.30732275,
+          "numeric_floor": true,
+          "one_ignite": 1918411.4310277,
+          "radius": 3.7,
+          "regen": 300.3,
+          "req": [
+            122,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            348,
+            57,
+            127
+          ],
+          "dry": {
+            "Chaos": 16109,
+            "Cold": 31058,
+            "Fire": 31058,
+            "Lightning": 31058,
+            "Physical": 12395
+          },
+          "duration": 1.7565055762082,
+          "ehp": 60221.690675984,
+          "free": 6,
+          "hit_recoup_pct": 0,
+          "hp": 4028,
+          "light": 88,
+          "model": 1424576.0523021,
+          "move": 1.269,
+          "native": 1217706.9225949,
+          "numeric_floor": true,
+          "one_ignite": 2502275.7796013,
+          "radius": 3.7,
+          "regen": 300.3,
+          "req": [
+            122,
+            55,
+            126
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 115,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "tree": {
+        "ascendancy": 8,
+        "disconnected": [],
+        "points": 123
+      },
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": true,
+        "Withering Presence": true
+      },
+      "kind": "winners"
+    },
+    {
+      "applied": {
+        "Blasphemy": {
+          "level": 21,
+          "supports": [
+            "Dialla's Desire"
+          ]
+        },
+        "Despair": {
+          "level": 22,
+          "supports": [
+            "Chaos Mastery",
+            "Dialla's Desire",
+            "SupportBlasphemyPlayer"
+          ]
+        },
+        "Radiance": {
+          "level": 28,
+          "supports": [
+            "Fire Mastery",
+            "Ignite III",
+            "Magnified Area II",
+            "Scouring Flame",
+            "Swift Affliction II"
+          ]
+        },
+        "Time of Need": {
+          "level": 20,
+          "supports": [
+            "Cooldown Recovery II"
+          ]
+        },
+        "Withering Presence": {
+          "level": 20,
+          "supports": [
+            "Prolonged Duration I"
+          ]
+        }
+      },
+      "id": "V4_Triple_Peak.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            316,
+            57,
+            157
+          ],
+          "dry": {
+            "Chaos": 15789,
+            "Cold": 30443,
+            "Fire": 30443,
+            "Lightning": 30443,
+            "Physical": 12167
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59130.879307782,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 3948,
+          "light": 88,
+          "model": 953055.39772872,
+          "move": 1.269,
+          "native": 814657.91423016,
+          "numeric_floor": true,
+          "one_ignite": 1674047.1205458,
+          "radius": 3.7,
+          "regen": 311.1,
+          "req": [
+            122,
+            55,
+            157
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 0,
+          "total": 121
+        },
+        {
+          "attributes": [
+            316,
+            57,
+            157
+          ],
+          "dry": {
+            "Chaos": 15789,
+            "Cold": 30443,
+            "Fire": 30443,
+            "Lightning": 30443,
+            "Physical": 12167
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59130.879307782,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 3948,
+          "light": 88,
+          "model": 1000708.1676152,
+          "move": 1.269,
+          "native": 855390.80994167,
+          "numeric_floor": true,
+          "one_ignite": 1757749.4765731,
+          "radius": 3.7,
+          "regen": 311.1,
+          "req": [
+            122,
+            55,
+            157
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 1,
+          "total": 121
+        },
+        {
+          "attributes": [
+            316,
+            57,
+            157
+          ],
+          "dry": {
+            "Chaos": 15789,
+            "Cold": 30443,
+            "Fire": 30443,
+            "Lightning": 30443,
+            "Physical": 12167
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59130.879307782,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 3948,
+          "light": 88,
+          "model": 1096013.707388,
+          "move": 1.269,
+          "native": 936856.60136468,
+          "numeric_floor": true,
+          "one_ignite": 1925154.1886277,
+          "radius": 3.7,
+          "regen": 311.1,
+          "req": [
+            122,
+            55,
+            157
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 3,
+          "total": 121
+        },
+        {
+          "attributes": [
+            316,
+            57,
+            157
+          ],
+          "dry": {
+            "Chaos": 15789,
+            "Cold": 30443,
+            "Fire": 30443,
+            "Lightning": 30443,
+            "Physical": 12167
+          },
+          "duration": 1.7565055762082,
+          "ehp": 59130.879307782,
+          "free": 13,
+          "hit_recoup_pct": 0,
+          "hp": 3948,
+          "light": 88,
+          "model": 1429583.0965931,
+          "move": 1.269,
+          "native": 1221986.8713452,
+          "numeric_floor": true,
+          "one_ignite": 2511070.6808187,
+          "radius": 3.7,
+          "regen": 311.1,
+          "req": [
+            122,
+            55,
+            157
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 10,
+          "total": 121
+        }
+      ],
+      "tree": {
+        "ascendancy": 8,
+        "disconnected": [],
+        "points": 123
+      },
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": true,
+        "Withering Presence": true
+      },
+      "kind": "winners"
+    },
+    {
+      "applied": {
+        "Blasphemy": {
+          "level": 17,
+          "supports": [
+            "Dialla's Desire"
+          ]
+        },
+        "Despair": {
+          "level": 18,
+          "supports": [
+            "Chaos Mastery",
+            "Dialla's Desire",
+            "SupportBlasphemyPlayer"
+          ]
+        },
+        "Radiance": {
+          "level": 28,
+          "supports": [
+            "Fire Mastery",
+            "Ignite III",
+            "Magnified Area II",
+            "Scouring Flame",
+            "Swift Affliction II"
+          ]
+        },
+        "Time of Need": {
+          "level": 20,
+          "supports": [
+            "Cooldown Recovery II"
+          ]
+        },
+        "Withering Presence": {
+          "level": 16,
+          "supports": [
+            "Prolonged Duration I"
+          ]
+        }
+      },
+      "id": "V4_Triple_NoBoons.xml",
+      "input_custom_count": 1,
+      "rows": [
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 15673,
+            "Cold": 30227,
+            "Fire": 30227,
+            "Lightning": 30227,
+            "Physical": 12167
+          },
+          "duration": 1.8975903614458,
+          "ehp": 60524.843370914,
+          "free": 3,
+          "hit_recoup_pct": 6,
+          "hp": 3919,
+          "light": 88,
+          "model": 873356.95622448,
+          "move": 1.269,
+          "native": 746532.84376944,
+          "numeric_floor": true,
+          "one_ignite": 1657273.7422332,
+          "radius": 3.7,
+          "regen": 306.2,
+          "req": [
+            122,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 0,
+          "total": 111
+        },
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 15673,
+            "Cold": 30227,
+            "Fire": 30227,
+            "Lightning": 30227,
+            "Physical": 12167
+          },
+          "duration": 1.8975903614458,
+          "ehp": 60524.843370914,
+          "free": 3,
+          "hit_recoup_pct": 6,
+          "hp": 3919,
+          "light": 88,
+          "model": 917024.8040357,
+          "move": 1.269,
+          "native": 783859.48595791,
+          "numeric_floor": true,
+          "one_ignite": 1740137.4293449,
+          "radius": 3.7,
+          "regen": 306.2,
+          "req": [
+            122,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 1,
+          "total": 111
+        },
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 15673,
+            "Cold": 30227,
+            "Fire": 30227,
+            "Lightning": 30227,
+            "Physical": 12167
+          },
+          "duration": 1.8975903614458,
+          "ehp": 60524.843370914,
+          "free": 3,
+          "hit_recoup_pct": 6,
+          "hp": 3919,
+          "light": 88,
+          "model": 1004360.4996582,
+          "move": 1.269,
+          "native": 858512.77033486,
+          "numeric_floor": true,
+          "one_ignite": 1905864.8035682,
+          "radius": 3.7,
+          "regen": 306.2,
+          "req": [
+            122,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 3,
+          "total": 111
+        },
+        {
+          "attributes": [
+            369,
+            62,
+            117
+          ],
+          "dry": {
+            "Chaos": 15673,
+            "Cold": 30227,
+            "Fire": 30227,
+            "Lightning": 30227,
+            "Physical": 12167
+          },
+          "duration": 1.8975903614458,
+          "ehp": 60524.843370914,
+          "free": 3,
+          "hit_recoup_pct": 6,
+          "hp": 3919,
+          "light": 88,
+          "model": 1310035.4343367,
+          "move": 1.269,
+          "native": 1119799.2656542,
+          "numeric_floor": true,
+          "one_ignite": 2485910.6133498,
+          "radius": 3.7,
+          "regen": 306.2,
+          "req": [
+            122,
+            55,
+            116
+          ],
+          "res": [
+            90,
+            90,
+            90,
+            75
+          ],
+          "spent": 108,
+          "stacks": 10,
+          "total": 111
+        }
+      ],
+      "tree": {
+        "ascendancy": 8,
+        "disconnected": [],
+        "points": 123
+      },
+      "enabled_persistent": {
+        "Blasphemy": true,
+        "Despair": true,
+        "Time of Need": true,
+        "Withering Presence": true
+      },
+      "kind": "winnersNoBoons"
+    }
+  ],
+  "planner_native_planner": [
+    {
+      "ascendancy_matched": true,
+      "client": false,
+      "disconnected_passives": 0,
+      "file": "V4_Auto_Double_Boon_B17_D17.xml",
+      "full_meta_roundtrip": false,
+      "unknown_passives": 0,
+      "unknown_skills": 0
+    },
+    {
+      "ascendancy_matched": true,
+      "client": false,
+      "disconnected_passives": 0,
+      "file": "V4_Auto_Double_Boon_B19_D18.xml",
+      "full_meta_roundtrip": false,
+      "unknown_passives": 0,
+      "unknown_skills": 0
+    }
+  ],
+  "planner_native_plannerTriple": [
+    {
+      "ascendancy_matched": true,
+      "client": false,
+      "disconnected_passives": 0,
+      "file": "V4_Triple_NoBoons.xml",
+      "full_meta_roundtrip": false,
+      "unknown_passives": 0,
+      "unknown_skills": 0
+    },
+    {
+      "ascendancy_matched": true,
+      "client": false,
+      "disconnected_passives": 0,
+      "file": "V4_Triple_Ordinary.xml",
+      "full_meta_roundtrip": false,
+      "unknown_passives": 0,
+      "unknown_skills": 0
+    },
+    {
+      "ascendancy_matched": true,
+      "client": false,
+      "disconnected_passives": 0,
+      "file": "V4_Triple_Peak.xml",
+      "full_meta_roundtrip": false,
+      "unknown_passives": 0,
+      "unknown_skills": 0
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "G000",
+  "source": "B070",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "883e77acfde66e2a7d0f887554a66f6b99a88d21db8045c5cbe8c057f26df6d2"
+ },
+ {
+  "id": "G001",
+  "source": "B071",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "a28d97618646404525d9dacefabf91bd3a81791af3f00ba9750b116be79f771c"
+ },
+ {
+  "id": "G002",
+  "source": "B072",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "488882c5c7042025d0254e197af7d6262f3eb124e2d767686d9746bac7435e8d"
+ },
+ {
+  "id": "G003",
+  "source": "B073",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "2cf6bd0709a1a6b51225eda0979bac10ceb14f5e921480a48fc1fd198f545b93"
+ },
+ {
+  "id": "G004",
+  "source": "B082",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "2d6ad4458be8f9fba7f0b711326802cce5d4e681dc27460a6bdc216fed4a704a"
+ },
+ {
+  "id": "G005",
+  "source": "B083",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "603d6ba024e89592b9f96055c3135ce17ee145a0e9f363891fc73cdf3bcb8cef"
+ },
+ {
+  "id": "G006",
+  "source": "B084",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "0b5a1b4f4da73fda036a714b9c9faae564c1f92494caf2d1c9881a96f55cb63f"
+ },
+ {
+  "id": "G007",
+  "source": "B085",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "75c16f2b94f915ae11b1881411c8a4512b77f043c10973528ef30b7a09965d99"
+ },
+ {
+  "id": "G008",
+  "source": "B094",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "a740114f24768b459b387d1a6fb8a339b4253af11b60fa560f9cccda02b4244f"
+ },
+ {
+  "id": "G009",
+  "source": "B095",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "0f72b292e8c9d82fb6c3dcdd7a0fc6c32592a50284f56408d1c4377a21363ee6"
+ },
+ {
+  "id": "G010",
+  "source": "B096",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "fa2742182960a38754240ad5c961a6a4c34486228c5696341204d4c779b8e8da"
+ },
+ {
+  "id": "G011",
+  "source": "B097",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "42035218c635fca3dc496938ced38a9358f51d106bd3608779c4f6ec8ee8830a"
+ },
+ {
+  "id": "G012",
+  "source": "B106",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "0e6051752e14ce15b25a29b1dfc8532548b9294e0f205d375fe1d1de603a6e27"
+ },
+ {
+  "id": "G013",
+  "source": "B107",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "9c29813fc8b6febdc9df4560f43108333287d3643bb68c313c9e4a647543fee6"
+ },
+ {
+  "id": "G014",
+  "source": "B108",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "5bac4d6111df5c7385caaee88237075a9566f9e5c4e9317a4f21639e3fb83a83"
+ },
+ {
+  "id": "G015",
+  "source": "B109",
+  "replace_illegal_shared_AncientAugment": "Perfect Body Rune",
+  "sha256": "b899bee0ea3121d78a59387749f11e79b4ad51a1df81ce6aa8526d23f0efa1a7"
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "paired_controls_by_phase": {
+  "a": 88,
+  "cond": 110,
+  "bridge": 32,
+  "def": 22,
+  "tattoo": 3
+ },
+ "distinct_published_paired_controls": 230,
+ "stable_only_single_item_loss": 144,
+ "fully_matched_all_numeric_fields": true,
+ "scope": "PoB simulations only; choice unavailable in a given save is not granted; gear safety differs from skill legality",
+ "joint_builds_2engines": 8,
+ "joint_requirements_and_reservation_pass": 8,
+ "extended_stage_95_100_paired_rows": 4,
+ "extended_XML_native_gates": 4
+}

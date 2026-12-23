@@ -1,0 +1,15 @@
+test_clean (test_verify_release_v33.Tests.test_clean) ... ok
+test_code_drift_even_with_valid_decompression (test_verify_release_v33.Tests.test_code_drift_even_with_valid_decompression) ... ok
+test_collisions (test_verify_release_v33.Tests.test_collisions) ... ok
+test_executable_triple_positive (test_verify_release_v33.Tests.test_executable_triple_positive) ... ok
+test_inc_missing_triple (test_verify_release_v33.Tests.test_inc_missing_triple) ... ok
+test_link_reject (test_verify_release_v33.Tests.test_link_reject) ... ok
+test_manifest_valid_bad_wrong_coverage (test_verify_release_v33.Tests.test_manifest_valid_bad_wrong_coverage) ... ok
+test_notes_drift_even_when_json_valid (test_verify_release_v33.Tests.test_notes_drift_even_when_json_valid) ... ok
+test_parent_absolute_and_windows_invalid (test_verify_release_v33.Tests.test_parent_absolute_and_windows_invalid) ... ok
+test_preservation_requires_temporally_previous_original (test_verify_release_v33.Tests.test_preservation_requires_temporally_previous_original) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.210s
+
+OK

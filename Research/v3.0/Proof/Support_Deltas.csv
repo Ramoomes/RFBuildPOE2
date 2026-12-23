@@ -1,0 +1,15 @@
+name,family,kind,source_id,uncut_min_or_tier,attribute_weights,additional_spirit,native_evidence
+Magnified Area II,MagnifiedAreaSupportTwo,Support,Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo,3,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Efficiency II,EfficiencySupportTwo,Support,Metadata/Items/Gems/SkillGemEfficiencySupportTwo,4,100/0/0,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Firestorm,Firestorm,Spell,Metadata/Items/Gems/SkillGemFirestorm,11,0/0/100,,tier from current PoB Gems.lua; link and activated scope checked separately
+Controlled Destruction,ControlledDestructionSupport,Support,Metadata/Items/Gems/SkillGemControlledDestructionSupport,1,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Elemental Focus,ElementalFocusSupport,Support,Metadata/Items/Gems/SkillGemElementalFocusSupport,3,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Ignite III,IgniteSupportThree,Support,Metadata/Items/Gems/SkillGemIgniteSupportThree,5,100/0/0,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Eternal Flame I,IgniteDurationSupport,Support,Metadata/Items/Gems/SkillGemIgniteDurationSupport,1,100/0/0,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Eternal Flame II,IgniteDurationSupportTwo,Support,Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo,3,100/0/0,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Fire Mastery,FireMasterySupport,Support,Metadata/Items/Gems/SkillGemFireMasterySupport,5,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Cooldown Recovery I,CooldownRecoverySupport,Support,Metadata/Items/Gems/SkillGemCooldownRecoverySupport,3,0/100/0,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Considered Casting,ConsideredCastingSupport,Support,Metadata/Items/Gems/SkillGemConsideredCastingSupport,2,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Boundless Energy I,BoundlessEnergySupport,Support,Metadata/Items/Gems/SkillGemBoundlessEnergySupport,2,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Boundless Energy II,BoundlessEnergySupportTwo,Support,Metadata/Items/Gems/SkillGemBoundlessEnergySupportTwo,4,0/0/100,0,tier from current PoB Gems.lua; link and activated scope checked separately
+Warm Blooded,WarmBloodedSupport,Support,Metadata/Items/Gems/SkillGemWarmBloodedSupport,3,0/100/0,15,tier from current PoB Gems.lua; link and activated scope checked separately

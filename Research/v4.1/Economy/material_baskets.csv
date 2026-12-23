@@ -1,0 +1,31 @@
+utc_start,basket,units,coin,known_subtotal,closed_materials_total,div_equiv,missing,finished_gear,gold_buyout
+2026-12-23T11:00:00+00:00,Third support socket,"{""Lesser Jeweller's Orb"": 1}",Chaos,0.01544402,0.01544402,0.00060996,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Third support socket,"{""Lesser Jeweller's Orb"": 1}",Exalted,0.04094166,0.04094166,0.00013861,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Third support socket,"{""Lesser Jeweller's Orb"": 1}",Divine,0E-8,UNKNOWN,UNKNOWN,Lesser Jeweller's Orb,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Fourth support socket,"{""Greater Jeweller's Orb"": 1}",Chaos,0.11237079,0.11237079,0.00443810,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Fourth support socket,"{""Greater Jeweller's Orb"": 1}",Exalted,1.93387697,1.93387697,0.00654720,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Fourth support socket,"{""Greater Jeweller's Orb"": 1}",Divine,0.00967458,0.00967458,0.00967458,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Fifth optional socket,"{""Perfect Jeweller's Orb"": 1}",Chaos,11.40958841,11.40958841,0.45062354,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Fifth optional socket,"{""Perfect Jeweller's Orb"": 1}",Exalted,135.10488246,135.10488246,0.45740168,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Fifth optional socket,"{""Perfect Jeweller's Orb"": 1}",Divine,0.47979725,0.47979725,0.47979725,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Body,"{""Greater Body Rune"": 1}",Chaos,0.44712991,0.44712991,0.01765947,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Body,"{""Greater Body Rune"": 1}",Exalted,2.57903226,2.57903226,0.00873139,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Body,"{""Greater Body Rune"": 1}",Divine,0.07692308,0.07692308,0.07692308,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Body,"{""Body Rune"": 1}",Chaos,1.62500000,1.62500000,0.06417964,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Body,"{""Body Rune"": 1}",Exalted,9.22916667,9.22916667,0.03124562,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Body,"{""Body Rune"": 1}",Divine,0E-8,UNKNOWN,UNKNOWN,Body Rune,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Iron,"{""Greater Iron Rune"": 1}",Chaos,0.21375956,0.21375956,0.00844247,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Iron,"{""Greater Iron Rune"": 1}",Exalted,2.64237689,2.64237689,0.00894585,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Iron,"{""Greater Iron Rune"": 1}",Divine,0.01590668,0.01590668,0.01590668,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Iron,"{""Iron Rune"": 1}",Chaos,2.35000000,2.35000000,0.09281363,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Iron,"{""Iron Rune"": 1}",Exalted,16.57475083,16.57475083,0.05611432,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Iron,"{""Iron Rune"": 1}",Divine,0.14285714,0.14285714,0.14285714,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Desert,"{""Greater Desert Rune"": 1}",Chaos,0.17647059,0.17647059,0.00696973,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Desert,"{""Greater Desert Rune"": 1}",Exalted,0.59872102,0.59872102,0.00202699,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One Greater Desert,"{""Greater Desert Rune"": 1}",Divine,0E-8,UNKNOWN,UNKNOWN,Greater Desert Rune,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Desert,"{""Desert Rune"": 1}",Chaos,0.66666667,0.66666667,0.02633011,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Desert,"{""Desert Rune"": 1}",Exalted,3.68817204,3.68817204,0.01248642,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,One ordinary Desert,"{""Desert Rune"": 1}",Divine,0E-8,UNKNOWN,UNKNOWN,Desert Rune,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Two equipment sockets,"{""Artificer's Orb"": 2}",Chaos,0.17381145,0.17381145,0.00686471,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Two equipment sockets,"{""Artificer's Orb"": 2}",Exalted,1.57849197,1.57849197,0.00534403,,UNKNOWN,UNKNOWN
+2026-12-23T11:00:00+00:00,Two equipment sockets,"{""Artificer's Orb"": 2}",Divine,0.01883239,0.01883239,0.01883239,,UNKNOWN,UNKNOWN

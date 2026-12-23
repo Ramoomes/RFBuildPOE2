@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2><Build level="100" characterLevelAutoMode="false" className="Warrior" ascendClassName="None" viewMode="TREE" mainSocketGroup="1" targetVersion="0_1" />
+  <Tree activeSpec="1"><Spec title="Market_H63_Fire4_v29" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,38646,1913,4665,61534,7721,3936,13397,1207,38323,6015,51248,39594,53294,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,38876,61490,8600,27439,22975,49023,12817,22967,37629,55933,32194,28002,49938,30494,11741,39131,47931,32474,31290,32764,21213,37258,28304,21762,28175,64471,8493,54099,2847,55802,58814,26952,59661,12245,53329,64724,11525,53030,29611,41768,28982,20874,1200,2617,13326,55188,52669,52125,54282,52746,54148,48026,10835,53367,20785,45824,9762,10783,38564,2491,55888,49256,14342,23940,7960,41646,14091,23993,42981,11753,43461,25990,25753,14205,19598,51048,49231,5049,11153,23788,44707,51735,6689,45599,24912,11916,63209,5852,9988,8525,61039,14960,57959,63401,48537,60913,9997,34570,46213,17386,49308,14354,55625,48343,44745" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015,54232,41646,51048" intNodes="16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,38876" strNodes="61490,8600,27439,22975,37629,55933,32194,28002,49938,30494,11741,39131,47931,32474,37258,28304,21762,28175,64471,8493,54099,2847,55802,58814,29611,41768,28982,20874,1200,52125,54282" />
+      </Overrides>
+      <Sockets>
+        <Socket nodeId="20785" itemId="375" />
+        <Socket nodeId="2491" itemId="376" />
+        <Socket nodeId="7960" itemId="377" />
+        <Socket nodeId="11753" itemId="378" />
+        <Socket nodeId="19598" itemId="379" />
+        <Socket nodeId="23788" itemId="380" />
+        <Socket nodeId="24912" itemId="381" />
+      </Sockets>
+    </Spec>
+  </Tree><Items activeItemSet="1"><Item id="361">
+Rarity: NORMAL
+Ornate Plate
+Quality: 20
+Sockets: S S S
+Rune: Greater Body Rune
+Rune: Greater Body Rune
+Rune: Perfect Iron Rune
+Implicits: 3
+{enchant}{rune}+150 to maximum Life
+{enchant}{rune}20% increased Armour, Evasion and Energy Shield
+Regenerate 2.5% of maximum Life per second
+Corrupted
+</Item>
+    <Item id="362">
+Rarity: UNIQUE
+Duskblight
+Bold Sabatons
+Item Level: 82
+Implicits: 1
+Grants Skill: Level 5 Impurity
+25% increased Movement Speed
+135% increased Armour and Evasion
+29% increased Light Radius
++45% of Armour also applies to Chaos Damage
+45% of Evasion Rating also grants Chaos Damage reduction
+</Item>
+    <Item id="363">
+Rarity: RARE
+Ember Grasp v29
+Vaal Mitts
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Soul Core of Puhuarte
+Implicits: 1
+{enchant}{rune}+2% to Maximum Fire Resistance
++130 to maximum Life
+84% increased Armour
++180 to Armour
++34% to Fire Resistance
++23% to Chaos Resistance
++27% to Cold Resistance
+</Item>
+    <Item id="364">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+98% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="365">
+Rarity: UNIQUE
+Ashcaller
+Searing Wand
+Quality: 20
+Sockets: S S
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Implicits: 3
+{enchant}{rune}Gain 32% of Damage as Extra Fire Damage
+Grants Skill: Level 18 Burning Effigy
+Grants Skill: Level 18 Spirits of Ngamahu
+Gain 50% of Damage as Extra Fire Damage
+54% more Spell Fire Damage
+The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted
+Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu
++1 to maximum Fire Infusions
+Corrupted
+</Item>
+    <Item id="366">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+LevelReq: 52
+Implicits: 1
++12 to Spirit
+12% increased Rarity of Items found
++4 to Level of all Fire Skills
+35% increased Mana Regeneration Rate
+Take 100 Fire Damage when you Ignite an Enemy
+</Item>
+    <Item id="367">
+Rarity: UNIQUE
+Solerai's Radiance
+Plate Belt
+Requires Level 45
+Item Level: 81
+Implicits: 4
+{corrupted}+3% to Maximum Fire Resistance
+Grants Skill: Level 17 Blazing Glare
+Has 1 Charm Slot
++160 to Armour
++40% to Fire Resistance
+19% increased Light Radius
+Ignites you inflict on Blinded targets deal Damage 90% faster
+Targets Blinded by you cannot inflict Damaging Ailments
+Corrupted
+</Item>
+    <Item id="368">
+Rarity: RARE
+Ember Loop v29
+Ruby Ring
+Item Level: 82
+Implicits: 1
++29% to Fire Resistance
++130 to maximum Life
+36% increased Fire Damage
++34% to Fire Resistance
++22 to Intelligence
+15% increased Light Radius
+22% increased Mana Regeneration Rate
+</Item>
+    <Item id="369">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+Implicits: 1
++13% to Chaos Resistance
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+95% increased Ignite Magnitude
+60% reduced Ignite Duration on Enemies
+Withered does not expire on Enemies Ignited by you
+Withered you inflict also increases Fire Hit Damage Taken
+25% increased Mana Regeneration Rate
+</Item>
+    <Item id="370">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="371">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="372">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="373">
+Rarity: UNIQUE
+Chernobog's Pillar
+Blacksteel Tower Shield
+Sockets: S
+Rune: Ox Idol
+Implicits: 3
+{enchant}{rune}15% increased Block chance
+{corrupted}15% increased Block chance
+Grants Skill: Raise Shield
+125% increased Armour
+Gain 1% of damage as Fire damage per 1% Chance to Block
++35% to Fire Resistance
++26% to Chaos Resistance
++175 to Stun Threshold
+Corrupted
+</Item>
+    <Item id="374">
+Rarity: NORMAL
+Grounding Charm
+</Item>
+    <Item id="375">
+Rarity: RARE
+Kitava Blueprint 1
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
++1% to Maximum Fire Resistance
+</Item>
+    <Item id="376">
+Rarity: RARE
+Kitava Blueprint 2
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
+8% increased Life Regeneration rate
+</Item>
+    <Item id="377">
+Rarity: RARE
+Kitava Blueprint 3
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
+8% increased Life Regeneration rate
+</Item>
+    <Item id="378">
+Rarity: RARE
+Kitava Blueprint 4
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
+8% increased Life Regeneration rate
+</Item>
+    <Item id="379">
+Rarity: RARE
+Kitava Blueprint 5
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
+8% increased Life Regeneration rate
+</Item>
+    <Item id="380">
+Rarity: RARE
+Kitava Blueprint 6
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
+8% increased Life Regeneration rate
+</Item>
+    <Item id="381">
+Rarity: RARE
+Kitava Blueprint 7
+Ruby
+Implicits: 0
+6% increased Block chance
+11% increased Fire Damage
+8% increased Life Regeneration rate
+</Item>
+    <ItemSet id="1" title="Market_H63_Fire4_v29">
+      <Slot name="Body Armour" itemId="361" active="false" />
+      <Slot name="Boots" itemId="362" active="false" />
+      <Slot name="Gloves" itemId="363" active="false" />
+      <Slot name="Helmet" itemId="364" active="false" />
+      <Slot name="Weapon 1" itemId="365" active="false" />
+      <Slot name="Amulet" itemId="366" active="false" />
+      <Slot name="Belt" itemId="367" active="false" />
+      <Slot name="Ring 1" itemId="368" active="false" />
+      <Slot name="Ring 2" itemId="369" active="false" />
+      <Slot name="Charm 1" itemId="370" active="false" />
+      <Slot name="Flask 1" itemId="371" active="false" />
+      <Slot name="Flask 2" itemId="372" active="false" />
+      <Slot name="Weapon 2" itemId="373" active="false" />
+      <Slot name="Charm 2" itemId="374" active="false" />
+    </ItemSet>
+  </Items><Skills activeSkillSet="1"><SkillSet id="1" title="Market_H63_Fire4_v29">
+      <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:364:Radiant Grief, Lace Hood" slot="Helmet">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="20" quality="0" enabled="true" />
+        <Gem nameSpec="Ignite III" skillId="SupportIgnitePlayerThree" gemId="Metadata/Items/Gems/SupportGemIgnitionThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Searing Flame III" skillId="SupportDeadlyIgnitesPlayerThree" gemId="Metadata/Items/Gems/SupportGemSearingFlameThree" variantId="DeadlyIgnitesSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Eternal Flame II" skillId="SupportIgniteDurationPlayerTwo" gemId="Metadata/Items/Gems/SupportGemEternalFlameTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gem/SupportGemSwiftAfflictionTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Concentrated Area" skillId="SupportConcentratedAreaPlayer" gemId="Metadata/Items/Gems/SupportGemConcentratedEffect" variantId="ConcentratedAreaSupport" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="14" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality II" gemId="Metadata/Items/Gems/SupportGemVitalityTwo" skillId="SupportVitalityPlayerTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="false" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gem/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="4" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="false" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Despair" gemId="Metadata/Items/Gems/SkillGemDespair" skillId="DespairPlayer" variantId="Despair" level="7" quality="0" enabled="true" />
+      </Skill>
+    </SkillSet>
+  </Skills><Config activeConfigSet="1"><ConfigSet id="1" title="Market_H63_Fire4_v29">
+      <Input name="resistancePenalty" number="-60" />
+      <Input name="enemyLevel" number="83" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
+      <Input name="questInterlude 2Khari CrossingMolten Shrine" boolean="true" />
+      <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
+    </ConfigSet>
+  </Config></PathOfBuilding2>

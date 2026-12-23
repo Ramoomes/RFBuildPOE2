@@ -1,0 +1,85 @@
+﻿budget,role,recommendation,nominal_reservation,evidence_and_limits
+0,balanced,No extra reservation,0,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+0,boss,No reservation,0,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+0,campaign,No reservation,0,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+0,damage,No extra reservation,0,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+0,map_automatic,No reservation,0,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+0,survival,No extra reservation,0,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+15,balanced,"Radiance [Scouring Flame, Eternal Flame II, Magnified Area II, Swift Affliction II, Clarity I]",10,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+15,boss,"Clarity I if repeatedly casting, otherwise no reservation",10,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+15,campaign,Clarity I when spare Radiance socket,10,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+15,damage,No extra reservation,0,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+15,map_automatic,Cannibalism I on an existing persistent skill / skip if only costly DPS slot,15,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+15,survival,"Radiance [Scouring Flame, Eternal Flame II, Magnified Area II, Swift Affliction II, Herbalism I]",15,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+30,balanced,Time of Need 20 [],30,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+30,boss,"Withering Presence L4+, or Time of Need for cleanse",30,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+30,campaign,Time of Need L8 if actual drop; earlier Vitality I or Withering Presence L4,30,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+30,damage,Withering Presence 20 [],30,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+30,map_automatic,"Withering Presence when packs survive in Presence, else avoid long-ramp budget",30,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+30,survival,Time of Need 20 [],30,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+40,balanced,Time of Need 20 [Clarity I],40,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+40,boss,Withering Presence + Clarity I for short casting cycles,40,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+40,campaign,Remain on Time of Need if available; add Clarity I when spell economy matters,40,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+40,damage,Withering Presence 20 [],30,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+40,map_automatic,One legal recovery buff; do not spend on a redundant global effect,30,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+40,survival,Time of Need 20 [],30,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+45,balanced,Time of Need 20 [Clarity I],40,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+45,boss,"Withering Presence + Clarity I, no on-kill assumption",40,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+45,campaign,Time of Need + Herbalism I when both are obtained,45,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+45,damage,Withering Presence 20 [],30,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+45,map_automatic,Time of Need + Cannibalism I against dense packs,45,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+45,survival,Time of Need 20 [Herbalism I],45,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+50,balanced,Time of Need 20 [Vitality I],50,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+50,boss,Withering Presence + Clarity II if tier IV and mana constrained,50,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+50,campaign,Time of Need + Vitality I; no upgrade to Vitality II before tier IV,50,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+50,damage,Withering Presence 20 [Clarity II],50,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+50,map_automatic,Withering Presence + Vitality I for clear when stacks are possible,50,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+50,survival,Time of Need 20 [Vitality I],50,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+60,balanced,Time of Need 20 [] + Withering Presence 20 [],60,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+60,boss,"Withering Presence + Time of Need, manual curse if desired",60,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+60,campaign,Time of Need + Withering Presence only if 60 truly unlocked; substitute L4 aura when needed,60,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+60,damage,Blasphemy 20 [Despair 20],60,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+60,map_automatic,"One in-range offensive Blasphemy Curse, matching true Ignite type",60,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+60,survival,Blasphemy 20 [Enfeeble 20],60,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+75,balanced,Time of Need 20 [Clarity I] + Withering Presence 20 [],70,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+75,boss,Time + Withering + Clarity I; retain one Curse via manual casting,70,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+75,campaign,Time of Need + Withering Presence + Herbalism I or skip spare support,75,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+75,damage,Blasphemy 20 [Despair 20],60,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+75,map_automatic,Blasphemy matched curse + Cannibalism I against packs,75,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+75,survival,"Blasphemy 20 [Enfeeble 20, Herbalism I]",75,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+80,balanced,Time of Need 20 [Vitality I] + Withering Presence 20 [],80,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+80,boss,Withering Presence + Time + Vitality I,80,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+80,campaign,Time + Withering + Vitality I only when all gates reached,80,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+80,damage,"Blasphemy 20 [Despair 20, Clarity II]",80,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+80,map_automatic,Blasphemy matched curse + Vitality I,80,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+80,survival,"Blasphemy 20 [Enfeeble 20, Vitality I]",80,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+90,balanced,Withering Presence 20 [] + Blasphemy 20 [Enfeeble 20],90,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+90,boss,"Blasphemy + Withering, conditional stated; no boss adds assumed",90,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+90,campaign,Lategame target only: Time of Need + Blasphemy with one matching curse,90,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+90,damage,Withering Presence 20 [] + Blasphemy 20 [Despair 20],90,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+90,map_automatic,Blasphemy + Withering when survivors need ramp,90,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+90,survival,Time of Need 20 [] + Blasphemy 20 [Enfeeble 20],90,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+100,balanced,Withering Presence 20 [Clarity I] + Blasphemy 20 [Enfeeble 20],100,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+100,boss,Withering + Blasphemy + Clarity I,100,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+100,campaign,Only if built: Time + Blasphemy + Clarity I,100,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+100,damage,Withering Presence 20 [Clarity I] + Blasphemy 20 [Despair 20],100,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+100,map_automatic,Blasphemy + Withering + Clarity I if manual support is used,100,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+100,survival,Time of Need 20 [] + Blasphemy 20 [Enfeeble 20],90,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+120,balanced,Withering Presence 20 [Vitality I] + Blasphemy 20 [Despair 20],110,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+120,boss,Blasphemy + Withering + Time for prolonged encounters,120,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+120,campaign,No campaign dependency: use only as current gear permits,0,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+120,damage,Withering Presence 20 [] + Time of Need 20 [] + Blasphemy 20 [Despair 20],120,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+120,map_automatic,Blasphemy + Withering + Time; choose clear benefit not a new click,120,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+120,survival,"Time of Need 20 [Clarity I, Vitality I] + Blasphemy 20 [Enfeeble 20]",120,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+150,balanced,Withering Presence 20 [Vitality I] + Time of Need 20 [] + Blasphemy 20 [Despair 20],140,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+150,boss,Blasphemy + Time + Withering + Vitality I,140,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+150,campaign,No campaign dependency: do not buy endgame Spirit gear solely to meet this band,0,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+150,damage,Withering Presence 20 [Vitality I] + Time of Need 20 [] + Blasphemy 20 [Despair 20],140,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+150,map_automatic,"Blasphemy + Time + Withering + Cannibalism I, reserve 135 only",135,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+150,survival,"Time of Need 20 [Clarity II, Vitality II] + Blasphemy 20 [Enfeeble 20]",150,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+180,balanced,Withering Presence 20 [Vitality II] + Time of Need 20 [] + Blasphemy 20 [Despair 20],160,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+180,boss,Blasphemy + Time + Withering + Vitality II; keep spare 20,160,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+180,campaign,No campaign dependency,0,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+180,damage,Withering Presence 20 [Vitality II] + Time of Need 20 [] + Blasphemy 20 [Despair 20],160,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.
+180,map_automatic,Same 160 Spirit combination; do not waste unneeded slots or double globals,160,"Source/cost-validated components, not exhaustive new combined native replay; check gear, actual gem and slot."
+180,survival,"Time of Need 20 [Clarity II, Vitality II] + Blasphemy 20 [Enfeeble 20]",150,A/B v2.4 reference; v2.5 Wither also scales plain Fire DoT.

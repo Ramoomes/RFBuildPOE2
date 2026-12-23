@@ -1,0 +1,11 @@
+target,candidate,legal_gate,resist75_gate,active,light,radius,duration,EHP,dry_phys,regen,move,exact_basket_verified,gold_current_verified,item_lines,price_scope
+1D,Gold100,True,True,11611.1853,13844.10555,3.6,4.7988505747126,24469.927388219,4648,353.5,1.15,False,False,13,Keep historical incremental cost separate; read report before using this tracking tier.
+2D,D2,True,True,12730.8753,15179.12055,3.6,4.7988505747126,25822.455935749,4784,268,1.15,False,False,13,Keep historical incremental cost separate; read report before using this tracking tier.
+5D,D5,True,True,22210.79289,26482.099215,3.6,4.3189655172414,25822.455935749,4784,268,1.15,False,False,13,Keep historical incremental cost separate; read report before using this tracking tier.
+10D,Repair_Q048_G2_C0_FF4,True,True,32293.62045,37950.146325,3.4,4.65,17731.978461454,6235,104.5,1.175,False,False,16,Keep historical incremental cost separate; read report before using this tracking tier.
+20D,Repair_Q048_G0_C0_FF4,True,True,42021.84285,50185.321875,3.5,4.65,27850.601800321,8140,117.9,1.269,False,False,16,Keep historical incremental cost separate; read report before using this tracking tier.
+50D,Anoint_S024_Ash1_C1_noVoices,True,True,111508.694349,134943.546972,3.7,4.8058252427184,38761.92761237,8454,114.8,1.269,False,False,20,Keep historical incremental cost separate; read report before using this tracking tier.
+100D,Anoint_S017_Ash1_C0_noVoices,True,True,118725.194016,149418.354969,3.7,5.1885245901639,37207.801108418,11693,218.4,1.31,False,False,20,Keep historical incremental cost separate; read report before using this tracking tier.
+200D,Joint_S024_noVoices_Ash1,True,True,174188.307345,210796.01166,3.7,4.8058252427184,46071.000776656,11253,155.4,1.269,False,False,20,Keep historical incremental cost separate; read report before using this tracking tier.
+500D,Q048,True,True,433617.186678,513656.058864,3.7,5.0529661016949,45529.873228343,9302,160,1.269,False,False,26,Keep historical incremental cost separate; read report before using this tracking tier.
+unbounded,T006,True,True,1402894.90224,1618907.48448,2.4,3.0668789808917,16738.236201461,2991,100.4,1.35,False,False,32,Keep historical incremental cost separate; read report before using this tracking tier.

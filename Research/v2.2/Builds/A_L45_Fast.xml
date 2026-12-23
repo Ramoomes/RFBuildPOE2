@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="45" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="45 | v2.2 • REC+ • быстрая аппликация" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,5852,9988,8525,61039,14960,57959,34570,46213,17386,49308,14354" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="56608,54282,48631,22616,14654,58295,47263" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,37612,13279,2864,54818,15182" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Full Plate
+Quality: 15
+Sockets: S
+Rune: Greater Body Rune
+Implicits: 1
+{enchant}{rune}+75 to maximum Life
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track
+Trimmed Greaves
+Implicits: 0
+20% increased Movement Speed
++45 to maximum Life
++23% to Cold Resistance
++23% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Ember Grip
+Moulded Mitts
+Implicits: 0
++45 to maximum Life
++23% to Lightning Resistance
++23% to Fire Resistance
++10% to Chaos Resistance
+40% increased Armour
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+98% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+The Searing Touch
+Pyrophyte Staff
+LevelReq: 16
+Sockets: S S
+Implicits: 1
+Grants Skill: Level 18 Solar Orb
+58% more Spell Fire Damage
+15% increased Cast Speed
+100% increased Flammability Magnitude
+100% increased Ignite Magnitude
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+{crafted}Gain 12% of Damage as Extra Fire Damage
+{crafted}Gain 12% of Damage as Extra Fire Damage
+</Item>
+    <Item id="6">
+Rarity: RARE
+Ember Thread
+Lapis Amulet
+Implicits: 1
++15 to Intelligence
++45 to maximum Life
++10 to Intelligence
++23% to Lightning Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Cord
+Rawhide Belt
+Implicits: 2
+Has 1 Charm Slot
+35% increased Life Recovery from Flasks
++45 to maximum Life
++20 to Strength
++23% to Cold Resistance
++10% to Chaos Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Kitava Ember Loop
+Sapphire Ring
+Implicits: 1
++25% to Cold Resistance
+21% increased Fire Damage
++50 to maximum Life
++26% to Lightning Resistance
++16 to Intelligence
+21% increased Mana Regeneration Rate
+15% increased Light Radius
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+LevelReq: 25
+Implicits: 1
++12% to Chaos Resistance
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+88% increased Ignite Magnitude
+63% reduced Ignite Duration on Enemies
+Withered does not expire on Enemies Ignited by you
+Withered you inflict also increases Fire Hit Damage Taken
+25% increased Mana Regeneration Rate
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Gargantuan Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Gargantuan Mana Flask
+</Item>
+    <Item id="13">
+Rarity: RARE
+Kitava Ember Bulwark
+Crucible Tower Shield
+Implicits: 1
+Grants Skill: Raise Shield
+22% increased Block chance
+65% increased Armour
++50 to maximum Life
++26% to Fire Resistance
++15% to Chaos Resistance
+</Item>
+    <ItemSet id="1" title="45 | v2.2 • REC+ • быстрая аппликация">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="0" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="45 | v2.2 • REC+ • быстрая аппликация">
+      <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Swift Affliction II" gemId="Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo" skillId="SupportSwiftAfflictionPlayerTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Searing Flame III" gemId="Metadata/Items/Gems/SupportGemSearingFlameThree" skillId="SupportDeadlyIgnitesPlayerThree" variantId="DeadlyIgnitesSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Magnified Area II" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" skillId="SupportMagnifiedAreaPlayerTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" label="Автоматическое восстановление" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="8" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality I" gemId="Metadata/Items/Gems/SupportGemVitality" skillId="SupportVitalityPlayer" variantId="VitalitySupport" level="1" quality="0" enabled="true" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="45 | v2.2 • REC+ • быстрая аппликация">
+      <Input name="resistancePenalty" number="-20" />
+      <Input name="enemyLevel" number="45" />
+      <Input name="enemyIsBoss" string="Boss" />
+      <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="false" />
+      <Input name="questInterlude 2Khari CrossingMolten Shrine" boolean="false" />
+      <Input name="questInterlude 3Kriar VillageLythara" boolean="false" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF — Campaign &amp; Endgame Edition v1.0
+
+Warrior → Smith of Kitava. Соло, торговая лига. Radiance — поджог от шлема, не Righteous Fire и не Fire Spell. Быстрый маршрут использует одно активное умение до уровня 16; далее персонаж наносит основной урон, пока враг в радиусе. Не стойте в телеграфированных ударах боссов.
+
+Как открыть этап: выберите Loadouts в верхней панели. Введите уровень из названия вручную; автоуровень отключён. Условие получения восхождения — завершённое испытание, а не достижение уровня. Если квестовая награда ещё не получена, пропустите последние точки; раздел progress/ содержит порядок 1–100. Все тела Smith’s Masterwork только NORMAL. Боевой сценарий без приспешников союзников, убийств недавно и гарантированного ослепления.
+
+Первое приобретение — обычный Radiant Grief Lace Hood с высоким максимальным уровнем Radiance; не путать с Runemastered Lace Hood. Навык даёт сам шлем: не покупать отдельный камень и не пытаться вставить Radiance в обычный слот. Поддержки покупаются отдельно; не покупайте дорогую пятую ячейку до карт. Экипировка с именем Ember — воспроизводимые торговые шаблоны, не ссылки на существующие лоты. Сопротивления проверяйте ПОСЛЕ штрафа главы.
+
+Уровень 40: Searing Heat.
+
+Дерево: 47 обычных очков с указанными наградами. Ближайшие пройденные узлы: Relentless, Burn Away, Battle-hardened, Hard to Kill, Searing Heat, Relentless Vindicator, Radial Force, Devoted Protector, Prism Guard. Восхождение: Leather Bindings, Tantalum Alloy.
+
+Особенности: Radiance; Ignite II, Magnified Area I, Fire Attunement. Держитесь на ближней границе радиуса, уклоняйтесь в сторону. Solar Orb до перехода со стаффа можно применять вручную. В позднем варианте дополнительный урон оружейных умений не суммирован. Elemental Weakness выключен в базовой оценке: на боссе можно вручную включить и поддерживать проклятие.
+
+Покупки: обычный Radiant Grief требует 25 Dex; The Searing Touch — 31 Int. Lapis Amulet: +15 Int на базе и +10 Int в суффиксе. Если не хватает атрибутов, не переключайтесь.
+
+Защита: жизнь, холод и молния на перчатках, обуви и кольцах; к картам довести каждое стихийное сопротивление до 75%. Не учитывайте флаконы как постоянную регенерацию.
+
+Переход: только после получения следующих предметов, очков и ячеек. Не приписывайте радиусу срабатывания бонусы только для атак или заклинаний.
+
+Экипировка и восстановление
+
+После 40: белый нагрудник с качеством и одной Greater Body Rune. Руна не меняет редкость; проверьте требование 30 уровня. С 52: Time of Need с Vitality I только после двух наград +30 Spirit. Его периодическое излечение не заменяет непрерывную регенерацию; на картах сохраните Thawing Charm в первом слоте. Предпочтения: закрыть холод и молнию с ботинок и колец, добавить хаос в перчатках, поясе и кольцах.
+
+С 65: заменить посох на Ashcaller + Chernobog’s Pillar только при 80 Int и необходимой силе для щита. Вариант посоха работает без щита и всё ещё распространяет поджог. Не складывать урон Burning Effigy или Spirits of Ngamahu с Radiance по умолчанию. На 90: вариант Зачистка ставит Fiery Death вместо Swift Affliction II и переключает тип противника на рядового. Вариант Щадящий снимает Fireflower и убирает самоурон; можно менять и раньше при опасной плотности.
+
+Безопасность Fireflower: 100 необработанного огня за применение поджога; при 75% сопротивления это до 25 здоровья за событие без других защит. Потолок событий/с при полном использовании регенерации не является безопасной квотой: оставляйте запас на входящий урон. Одиночный босс и большая пачка дают разный поток событий.
+
+Бюджет и недоступные покупки: если +3 Fireflower, пять ячеек, высокоуровневый шлем или предмет с нужными редкими суффиксами дороже остатка, используйте предыдущий этап. Не покупайте новый комплект перед каждой меткой уровня: меняйте только те слоты, которые ещё не закрывают требование. Порядок уровней и результаты расчётов включены в архив.</Notes>
+</PathOfBuilding2>

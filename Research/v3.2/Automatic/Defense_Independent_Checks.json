@@ -1,0 +1,12 @@
+{
+  "review": "Independent 1s integration; all scheduled inputs occur at integer seconds, exact within-step death",
+  "rows": 126,
+  "profiles": 18,
+  "tolerances": "0.00055s / 0.0051 HP (CSV rounding)",
+  "differences": [],
+  "source_sha256": {
+    "Inputs_Pinnacle.csv": "f9d08504eb06a1e4d98ce939482711b586b760a53023febd75ffd17cffaa1ef5",
+    "Protection_180s.csv": "765d03c936f3fcf993d36f332bc1ed6de0aac1d21aaa73fc6c20fe0f651edd50"
+  },
+  "limits": "post-mitigation MODEL only, not actual boss, guard, timing or live"
+}

@@ -1,0 +1,57 @@
+﻿id,name,native_tier,db_tiers,stable_dev_exact,interpretation
+Metadata/Items/Gems/SkillGemAdmixtureSupport,Admixture,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemAlignmentSupportThree,Alignment III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemArmourBreakSupportThree,Armour Break III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemArmourBreakSupportTwo,Armour Break II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemAutoReloadSupport,Auto Reload,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBarbsSupportThree,Barbs III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport,Bhatair's Vengeance,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBleedSupport,Bleed I,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBleedSupportFour,Bleed IV,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBleedSupportThree,Bleed III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBleedSupportTwo,Bleed II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBlindsideSupport,Blindside,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBloodlustSupport,Bloodlust,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBountySupportTwo,Bounty II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBranchingFissuresSupport,Branching Fissures I,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemBranchingFissuresSupportTwo,Branching Fissures II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemCommandmentSupport,Commandment,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemCommiserateSupport,Commiserate,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemCracklingBarrierSupport,Crackling Barrier,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemDauntlessSupport,Dauntless,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemEmpoweredCullSupport,Murderous Intent,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemEnergyShieldOnShockKillSupport,Shock Siphon,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemExciseSupport,Excise,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemExecrateSupport,Execrate,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo,Fire Penetration II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemIncisionSupport,Incision,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemInfernalLegionSupportThree,Infernal Legion III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemLifeFlaskSupport,Life Bounty,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemLockdownSupport,Lockdown,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemLundarasGaleSupport,Lundara's Gale,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemMaladySupport,Malady,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemManaFlaskSupport,Mana Bounty,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemOverextendSupport,Overextend,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemOverreachSupport,Overreach,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPersistentGroundSupportThree,Persistent Ground III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPinSupportThree,Pin III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPinSupportTwo,Pin II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPinpointCritical,Pinpoint Critical,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPoisonSupport,Poison I,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPoisonSupportThree,Poison III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPoisonSupportTwo,Poison II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo,Practical Magic II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemReinforcedTotemsSupport,Reinforced Totems I,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemReinforcedTotemsSupportTwo,Reinforced Totems II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemRemnantPotencySupportThree,Remnant Potency III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemRendingApexSupport,Rending Apex,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemRustedSpikesSupport,Rusted Spikes,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemShockConductionSupportTwo,Shock Conduction II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemSparSupport,Spar,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemStormchainSupport,Stormchain,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemSyzygySupport,Syzygy,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemUpwellingSupport,Upwelling I,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemUpwellingSupportTwo,Upwelling II,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemUrgentTotemsSupportThree,Urgent Totems III,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemVolatilitySupport,Volatility,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.
+Metadata/Items/Gems/SkillGemZarokhsRevoltSupport,Zarokh's Revolt,,[1],True,Keep separate; investigate current game availability or metadata naming before promotion.

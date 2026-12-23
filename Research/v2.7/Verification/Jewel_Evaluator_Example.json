@@ -1,0 +1,59 @@
+{
+  "name_private": "Example Ruby",
+  "base": "Ruby",
+  "corrupted": false,
+  "attr_lines": [
+    {
+      "raw": "10% increased Magnitude of Bleeding you inflict",
+      "id": "JewelBleedingEffect",
+      "phase": "auxiliary_only",
+      "scope": "Only where another skill can inflict Bleeding; zero on Radiance.",
+      "pool_status": "natural_positive_weight",
+      "side": "Prefix"
+    },
+    {
+      "raw": "12% increased Fire Damage",
+      "id": "JewelFireDamage",
+      "phase": "formation",
+      "scope": "Pre-conversion Fire/Elemental/general damage; remains useful on Blackflame; not Chaos damage taken.",
+      "pool_status": "natural_positive_weight",
+      "side": "Prefix"
+    },
+    {
+      "raw": "14% increased Flammability Magnitude",
+      "id": "JewelIgniteChance",
+      "phase": "application",
+      "scope": "Only supports application in selected controls; it is not magnitude of the Ignite or measured pulse probability. Other fire-hit sources can benefit.",
+      "pool_status": "natural_positive_weight",
+      "side": "Suffix"
+    },
+    {
+      "raw": "12% increased Critical Damage Bonus",
+      "id": "JewelCriticalDamage",
+      "phase": "auxiliary_only",
+      "scope": "Only applicable critical hits. Radiance has no native crit; may benefit e.g. an actual auxiliary crit hit.",
+      "pool_status": "natural_positive_weight",
+      "side": "Suffix"
+    }
+  ],
+  "prefixes": 2,
+  "suffixes": 2,
+  "possible_excess_or_group_collision": false,
+  "mechanics": {
+    "damage_inc": 12.0,
+    "flammability": 14.0
+  },
+  "stage_reference": "L29",
+  "native_active_additive_delta_pct": 7.6256,
+  "native_active_additive_estimate": 697.93,
+  "flammability_stat_added": 14.0,
+  "model_scope": "Additive estimate to named archived reference under same native condition, not an exact jewel substitution or real Ignite cadence. No market estimate. Assumes values are already the copied effective stats.",
+  "route_points": 2,
+  "minimum_proven_benchmark_pct_per_point": null,
+  "optimistic_max_points_before_route_benefits": null,
+  "route_decision": "prefer the existing path unless its intermediate passives clearly earn their points",
+  "decision_ru": "сохранить; проверить в уже доступном слоте",
+  "campaign_ru": "Сравнить с доступным узлом и не тратиться на неподтверждённый апгрейд.",
+  "endgame_ru": "Проверить атрибуты, капы, истощённый max hit и нативное фактическое замещение; неизвестные строки не оцениваются.",
+  "cheap_upgrade_ru": "Искать второй полезный мод (Fire/Elemental и Ignite/общая Magnitude). Не портить хороший предмет случайной перековкой без цены и запаса."
+}

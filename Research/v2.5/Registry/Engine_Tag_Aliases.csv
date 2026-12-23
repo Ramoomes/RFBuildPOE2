@@ -1,0 +1,25 @@
+﻿pob_id,name,raw_Stable_required,raw_Dev_required,semantics_equal
+Metadata/Items/Gems/SkillGemAncestralAidSupport,Ancestral Aid,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemAncestralCallSupport,Ancestral Call I,"[""MeleeSingleTarget"", ""SpecialAncestralBoost""]","[""Strike"", ""SpecialAncestralBoost""]",True
+Metadata/Items/Gems/SkillGemAncestralCallSupportThree,Ahuana's Aid,"[""MeleeSingleTarget"", ""SpecialAncestralBoost""]","[""Strike"", ""SpecialAncestralBoost""]",True
+Metadata/Items/Gems/SkillGemAncestralCallSupportTwo,Ancestral Call II,"[""MeleeSingleTarget"", ""SpecialAncestralBoost""]","[""Strike"", ""SpecialAncestralBoost""]",True
+Metadata/Items/Gems/SkillGemBarbsSupport,Barbs I,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemBarbsSupportThree,Barbs III,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemBarbsSupportTwo,Barbs II,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemBeheadSupport,Behead I,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemBeheadSupportTwo,Behead II,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemEinharsBeastriteSupport,Einhar's Beastrite,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemImpactShockwaveSupport,Impact Shockwave,"[""MeleeSingleTarget"", ""Wind"", ""Attack"", ""AND"", ""OR"", ""Damage"", ""AND""]","[""Strike"", ""Wind"", ""Attack"", ""AND"", ""OR"", ""Damage"", ""AND""]",True
+Metadata/Items/Gems/SkillGemImpalingBladeSupport,Impaling Blade I,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemImpalingBladeSupportThree,Impaling Blade III,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemImpalingBladeSupportTwo,Impaling Blade II,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemMinionMeleeSplashSupport,Minion Splash I,"[""CreatesMinion"", ""MeleeSingleTarget"", ""AND""]","[""CreatesMinion"", ""Strike"", ""AND""]",True
+Metadata/Items/Gems/SkillGemMinionMeleeSplashSupportTwo,Minion Splash II,"[""CreatesMinion"", ""MeleeSingleTarget"", ""AND""]","[""CreatesMinion"", ""Strike"", ""AND""]",True
+Metadata/Items/Gems/SkillGemPracticedComboSupport,Practiced Combo,"[""Attack"", ""MeleeSingleTarget"", ""AND""]","[""Attack"", ""Strike"", ""AND""]",True
+Metadata/Items/Gems/SkillGemSevirasHungerSupport,Silas' Hunger,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemStunforgedSupport,Stunforged,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemStyrnsFerocitySupport,Styrn's Ferocity,"[""Attack"", ""Damage"", ""OR"", ""RequiresShield"", ""AND""]","[""Attack"", ""Damage"", ""OR"", ""ShieldSkill"", ""AND""]",True
+Metadata/Items/Gems/SkillGemVampirismSupport,Vampirism,"[""MeleeSingleTarget""]","[""Strike""]",True
+Metadata/Items/Gems/SkillGemVanguardSupport,Vanguard I,"[""Attack"", ""RequiresShield"", ""AND""]","[""Attack"", ""ShieldSkill"", ""AND""]",True
+Metadata/Items/Gems/SkillGemVanguardSupportTwo,Vanguard II,"[""Attack"", ""RequiresShield"", ""AND""]","[""Attack"", ""ShieldSkill"", ""AND""]",True
+Metadata/Items/Gems/SkillGemVolcanicEruptionSupport,Volcanic Eruption,"[""MeleeSingleTarget""]","[""Strike""]",True

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "L016_AreaAffixes_v28.xml",
+    "sha256": "e4d2a39fbe0b9d24d544abc62e866879da4b184f03a6d93fece092fbd257fb02",
+    "base": "L016.xml",
+    "base_sha256": "90719002f47df603861b58aba2aed019e97db2b39fbe976131b6942b063da4a6",
+    "zone": 15,
+    "modified": {
+      "2": {
+        "15% increased Movement Speed": "10% increased Movement Speed"
+      },
+      "3": {},
+      "6": {},
+      "7": {},
+      "8": {
+        "+13 to Intelligence": "+12 to Intelligence"
+      },
+      "9": {
+        "+13 to Intelligence": "+12 to Intelligence"
+      }
+    }
+  },
+  {
+    "file": "L065_AreaAffixes_v28.xml",
+    "sha256": "a6db41467eda6e12bc850bad2f87477a671eca76a88578ce495cc2af4d8a461c",
+    "base": "L065.xml",
+    "base_sha256": "84e25593e3827dc4db05377b197f4ed6ea8c25d12a85d8075634e51ba9500d95",
+    "zone": 61,
+    "modified": {
+      "2": {},
+      "3": {},
+      "7": {},
+      "8": {
+        "30% increased Fire Damage": "28% increased Fire Damage"
+      },
+      "13": {
+        "27% increased Block chance": "24% increased Block chance",
+        "+22% to Chaos Resistance": "+19% to Chaos Resistance"
+      }
+    }
+  }
+]

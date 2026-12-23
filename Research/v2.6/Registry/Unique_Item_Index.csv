@@ -1,0 +1,508 @@
+id,title,base,slot,league_label,variants,versions,hint_tags
+amulet:1,Bonemeld,Gold Amulet,Amulet,Conquerors of Wraeclast,0,0,armour;attributes;defence;minion;onkill
+amulet:2,Dreadroar,Bloodstone Amulet,Amulet,Conquerors of Wraeclast,0,0,armour;defence;life;onkill;recovery;skill
+amulet:3,Fellflight,Stellar Amulet,Amulet,Conquerors of Wraeclast,0,0,ailment;attributes;charge;onkill;skill
+amulet:4,Hinekora's Will,Stellar Amulet,Amulet,Conquerors of Wraeclast,0,0,attributes;onkill;skill
+amulet:5,Nighthowl,Lunar Amulet,Amulet,Conquerors of Wraeclast,0,0,ailment;bleed;defence;es;life;movement;onkill;resistance;skill
+amulet:6,Reins of the Lord,Scarlet Pendant,Amulet,Conquerors of Wraeclast,0,0,ailment;armour;bleed;conversion;defence;life;onkill
+amulet:7,The Anvil,Bloodstone Amulet,Amulet,,3,0,armour;defence;life;movement;onkill
+amulet:8,Astramentis,Stellar Amulet,Amulet,,2,0,attributes
+amulet:9,Beacon of Azis,Solar Amulet,Amulet,,0,0,light;mana;resistance;spirit
+amulet:10,Carnage Heart,Amber Amulet,Amulet,,0,4,attributes;life;resistance
+amulet:11,Choir of the Storm,Jade Amulet,Amulet,,2,0,attributes;onkill;resistance;skill;trigger
+amulet:12,Defiance of Destiny,Jade Amulet,Amulet,,4,0,attributes;life;recovery;regen
+amulet:13,The Everlasting Gaze,Azure Amulet,Amulet,,0,3,defence;es;mana;onkill;regen;skill
+amulet:14,Eventide Petals,Veridical Chain,Amulet,Runes of Aldur,0,0,attributes;life;light;onkill;resistance;skill
+amulet:15,Eye of Chayula,Gold Amulet,Amulet,,2,0,attributes;life
+amulet:16,Fireflower,Solar Amulet,Amulet,,2,0,ignite;onkill;regen;spirit
+amulet:17,Fixation of Yix,Stellar Amulet,Amulet,,0,0,attributes;life;presence
+amulet:18,Hinekora's Sight,Stellar Amulet,Amulet,Rise of the Abyssal,0,2,attributes;defence;evasion;onkill;skill
+amulet:19,Idol of Uldurn,Crimson Amulet,Amulet,,0,2,attributes;life;onkill;presence;regen;spirit
+amulet:20,Igniferis,Crimson Amulet,Amulet,,0,2,light;onkill;recovery;regen;resistance;skill
+amulet:21,Immaculate Adherence,Solar Amulet,Amulet,Runes of Aldur,0,2,defence;es;onkill;spirit
+amulet:22,Ligurium Talisman,Lapis Amulet,Amulet,,0,2,attributes;defence;es;onkill;regen;skill;spirit
+amulet:23,The Pandemonius,Lapis Amulet,Amulet,,0,3,attributes;onhit;onkill;resistance;skill
+amulet:24,Revered Resin,Amber Amulet,Amulet,,0,2,attributes;charge;life;recovery
+amulet:25,Rondel of Fragility,Lunar Amulet,Amulet,,0,2,defence;es;onkill;resistance;skill
+amulet:26,Serpent's Egg,Gold Amulet,Amulet,,6,2,attributes;charge;onkill;regen;resistance
+amulet:27,Stone of Lazhwar,Lapis Amulet,Amulet,Dawn of the Hunt,0,2,attributes;mana
+amulet:28,Surefooted Sigil,Jade Amulet,Amulet,,0,2,attributes;evasion;life;onkill
+amulet:29,Strugglescream,Stellar Amulet,Amulet,,2,0,attributes
+amulet:30,Ungil's Harmony,Azure Amulet,Amulet,,2,0,life;mana;regen
+amulet:31,Vile Communion,Lapis Amulet,Amulet,Conquerors of Wraeclast,0,0,attributes;charge;onkill
+amulet:32,Xoph's Blood,Amber Amulet,Amulet,,0,4,attributes;life;presence;resistance
+amulet:33,Yoke of Suffering,Bloodstone Amulet,Amulet,Dawn of the Hunt,2,0,ailment;ignite;life;resistance
+belt:1,Belmund's Bandolier,Loaded Belt,Belt,Conquerors of Wraeclast,0,0,armour;attributes;defence;evasion;onkill
+belt:2,Bijouborne,Double Belt,Belt,Dawn of the Hunt,0,2,attributes;charge;mana;onkill;skill
+belt:3,Birthright Buckle,Wide Belt,Belt,,0,2,armour;charge;defence;recovery
+belt:4,Byrnabas,Wide Belt,Belt,,2,3,charge;mana;onkill;regen;resistance;skill
+belt:5,Cat O' Nine Tails,Utility Belt,Belt,Runes of Aldur,0,2,life;recovery;regen
+belt:6,Coward's Legacy,Mail Belt,Belt,,0,2,attributes;charge;curse;life;movement;recovery
+belt:7,Darkness Enthroned,Fine Belt,Belt,Rise of the Abyssal,5,2,armour;charge
+belt:8,Siegebreaker,Ornate Belt,Belt,Conquerors of Wraeclast,0,0,attributes;charge;life;minion;onkill;regen;skill
+belt:9,Solerai's Radiance,Plate Belt,Belt,Conquerors of Wraeclast,0,0,ailment;armour;defence;ignite;light;onkill;resistance;skill
+belt:10,The Gnashing Sash,Wide Belt,Belt,Dawn of the Hunt,0,0,charge;life;recovery;resistance
+belt:11,Goregirdle,Plate Belt,Belt,Dawn of the Hunt,0,3,armour;attributes;defence;regen
+belt:12,Headhunter,Heavy Belt,Belt,,0,2,attributes;life;onkill
+belt:13,Molten Tenet,Plate Belt,Belt,,0,4,armour;attributes;defence;presence;resistance
+belt:14,Ingenuity,Utility Belt,Belt,,0,4,charge;recovery
+belt:15,Keelhaul,Linen Belt,Belt,,0,3,charge;onkill;recovery;skill;trigger
+belt:16,Mageblood,Utility Belt,Belt,Runes of Aldur,14,2,recovery
+belt:17,Meginord's Girdle,Rawhide Belt,Belt,,0,2,attributes;charge;onkill;recovery;resistance
+belt:18,Midnight Braid,Linen Belt,Belt,,0,2,mana;recovery;resistance
+belt:19,Ryslatha's Coil,Ornate Belt,Belt,,0,2,charge;life;recovery
+belt:20,Shavronne's Satchel,Fine Belt,Belt,,0,2,attributes;charge;es;recovery
+belt:21,Soul Tether,Long Belt,Belt,,0,2,attributes;defence;es;recovery
+belt:22,Umbilicus Immortalis,Rawhide Belt,Belt,Rise of the Abyssal,0,2,attributes;charge;life;minion;onkill;recovery
+belt:23,Waistgate,Heavy Belt,Belt,Dawn of the Hunt,0,2,life;mana;recovery
+belt:24,Zerphi's Genesis,Heavy Belt,Belt,,0,4,ailment;attributes;charge;onkill
+body:1,Atziri's Splendour,Sacrificial Regalia,Body Armour,Fate of the Vaal,11,0,armour;attributes;conversion;defence;es;evasion;onkill;resistance
+body:2,Blackbraid,Fur Plate,Body Armour,,3,0,armour;attributes;defence;resistance
+body:3,Bramblejack,Rusted Cuirass,Body Armour,,2,0,defence;evasion;life;regen
+body:4,The Brass Dome,Champion Cuirass,Body Armour,,0,5,armour;defence;presence;resistance
+body:5,Edyrn's Tusks,Iron Cuirass,Body Armour,,0,3,armour;bleed;defence;spirit
+body:6,Geofri's Sanctuary,Revered Vestments,Body Armour,Runes of Aldur,0,2,armour;conversion;curse;defence;es;regen;resistance
+body:7,Greed's Embrace,Vaal Cuirass,Body Armour,,0,0,armour;defence;movement;resistance
+body:8,The Leviathan,Chieftain Cuirass,Body Armour,Conquerors of Wraeclast,0,0,armour;charge;defence;resistance;spirit
+body:9,The Road Warrior,Raider Plate,Body Armour,,2,0,ailment;armour;attributes;bleed;defence;regen;resistance
+body:10,Kaom's Heart,Conqueror Plate,Body Armour,,0,3,life;spirit
+body:11,The Biting Gale,Full Plate,Body Armour,,0,2,armour;charge;defence;life;mana;recovery;resistance
+body:12,Titanrot Cataphract,Maraketh Cuirass,Body Armour,,0,3,armour;attributes;defence;onkill;regen;skill
+body:13,Wandering Reliquary,Steel Plate,Body Armour,,2,0,armour;attributes;defence;mana
+body:14,Ashrend,Pathfinder Coat,Body Armour,,0,3,attributes;ignite;life;onkill;resistance;skill
+body:15,The Auspex,Exquisite Vest,Body Armour,Runes of Aldur,0,2,armour;attributes;defence;evasion;life;movement;onkill;presence;skill
+body:16,Briskwrap,Rhoahide Coat,Body Armour,,0,4,attributes;charge;defence;evasion;presence;recovery;resistance
+body:17,Bristleboar,Leather Vest,Body Armour,,0,3,defence;evasion;life;regen
+body:18,Dustbloom,Studded Vest,Body Armour,,0,2,charge;defence;es;evasion;life;recovery;regen;resistance
+body:19,Foxshade,Quilted Vest,Body Armour,,0,2,attributes;defence;evasion;movement
+body:20,Hyrri's Ire,Adorned Coat,Body Armour,Dawn of the Hunt,0,4,ailment;attributes;bleed;defence;evasion
+body:21,Quatl's Molt,Serpentscale Coat,Body Armour,,0,4,ailment;defence;evasion;life;onkill;regen;resistance;skill
+body:22,Queen of the Forest,Smuggler Coat,Body Armour,,3,0,defence;evasion;movement;resistance
+body:23,The Rat Cage,Scout's Vest,Body Armour,,0,0,attributes;defence;evasion;life
+body:24,Sands of Silk,Shrouded Vest,Body Armour,Dawn of the Hunt,0,0,attributes;defence;evasion;mana;onkill;recovery;resistance;skill
+body:25,The Wanderer,Leather Vest,Body Armour,Conquerors of Wraeclast,0,0,ailment;armour;movement
+body:26,Yriel's Fostering,Strider Vest,Body Armour,Dawn of the Hunt,0,2,ailment;bleed;defence;evasion;life;onkill;spirit
+body:27,Bitterbloom,Feathered Robe,Body Armour,,0,0,charge;defence;es;mana
+body:28,The Black Doubt,Hexer's Robe,Body Armour,,2,0,attributes;defence;es;mana;recovery;resistance
+body:29,Cloak of Defiance,Havoc Raiment,Body Armour,Dawn of the Hunt,0,3,defence;es;mana;onkill;regen
+body:30,Cloak of Flame,Silk Robe,Body Armour,,2,0,ailment;defence;es;ignite;resistance
+body:31,The Covenant,Altar Robe,Body Armour,,2,0,defence;es;life;onkill;skill
+body:32,Ghostwrithe,Tattered Robe,Body Armour,,3,0,conversion;defence;es;life;resistance
+body:33,Gloamgown,Elementalist Robe,Body Armour,Dawn of the Hunt,0,0,charge;defence;es;resistance;spirit
+body:34,Necromantle,Bone Raiment,Body Armour,,2,0,defence;es;life;mana;minion;resistance
+body:35,Prayers for Rain,Keth Raiment,Body Armour,,2,0,attributes;charge;defence;es;resistance
+body:36,Silks of Veneration,Arcane Raiment,Body Armour,Dawn of the Hunt,0,3,attributes;charge;defence;es;regen;resistance;spirit
+body:37,Temporalis,Silk Robe,Body Armour,,2,0,defence;es;onkill;resistance
+body:38,Tetzlapokal's Desire,Votive Raiment,Body Armour,,2,0,attributes;charge;defence;es;resistance
+body:39,Vis Mortis,Scholar's Raiment,Body Armour,Dawn of the Hunt,0,0,defence;es;life;mana;minion
+body:40,Daresso's Defiance,Gladiator Armour,Body Armour,Conquerors of Wraeclast,0,0,armour;attributes;charge;defence;evasion
+body:41,The Barrow Dweller,Rogue Armour,Body Armour,,2,0,armour;defence;evasion;resistance
+body:42,Belly of the Beast,Explorer Armour,Body Armour,,0,3,armour;defence;evasion;life;recovery
+body:43,Coat of Red,Chain Mail,Body Armour,,0,0,ailment;armour;bleed;defence;evasion;life
+body:44,The Coming Calamity,Heroic Armour,Body Armour,Dawn of the Hunt,0,3,armour;life;onkill;presence;resistance;skill
+body:45,Doryani's Prototype,Scale Mail,Body Armour,,0,2,armour;defence;evasion;life;presence;resistance
+body:46,The Fallen Formation,Lamellar Mail,Body Armour,Dawn of the Hunt,3,2,armour;attributes;defence;evasion;life;mana;onkill;presence;recovery;regen;skill;spirit
+body:47,Irongrasp,Knight Armour,Body Armour,,0,3,armour;attributes;defence;evasion
+body:48,Lightning Coil,Ancestral Mail,Body Armour,Rise of the Abyssal,0,2,armour;attributes;charge;defence;evasion;life;onkill;resistance;skill
+body:49,Pariah's Embrace,Cloaked Mail,Body Armour,,3,0,armour;attributes;defence;evasion;onkill;regen;spirit
+body:50,Perfidy,Knight Armour,Body Armour,,2,0,armour;defence;evasion;presence
+body:51,Pragmatism,Maji Platemail,Body Armour,,0,2,armour;charge;defence;evasion;resistance
+body:52,The Sunken Vessel,Knight Armour,Body Armour,Runes of Aldur,0,0,armour;defence;evasion;life;recovery
+body:53,Widow's Reign,Knight Armour,Body Armour,Dawn of the Hunt,2,0,ailment;armour;defence;evasion;life;resistance
+body:54,Couture of Crimson,Gilded Vestments,Body Armour,,2,0,ailment;armour;bleed;defence;es;life
+body:55,Decree of Loyalty,Ancient Mail,Body Armour,Runes of Aldur,0,2,armour;attributes;defence;es;life;resistance
+body:56,Enfolding Dawn,Pilgrim Vestments,Body Armour,,0,2,armour;defence;es;resistance;spirit
+body:57,Reverie,Shaman Mantle,Body Armour,,0,4,armour;charge;defence;es;onkill;recovery;resistance;skill
+body:58,Icetomb,Mail Vestments,Body Armour,,0,2,armour;attributes;defence;es;mana;onkill;resistance;skill
+body:59,The Mutable Star,Cleric Vestments,Body Armour,Dawn of the Hunt,0,0,ailment;armour;bleed;charge;defence;es;ignite;regen
+body:60,Sacrosanctum,Corvus Mantle,Body Armour,Dawn of the Hunt,0,3,armour;attributes;defence;es;minion;onkill;resistance;spirit
+body:61,Soul Mantle,Sacrificial Mantle,Body Armour,Dawn of the Hunt,2,0,armour;attributes;curse;defence;es;spirit
+body:62,The Unleashed,Revered Vestments,Body Armour,Runes of Aldur,0,2,armour;attributes;curse;defence;es;onhit;resistance
+body:63,Voll's Protector,Plated Vestments,Body Armour,,3,0,armour;charge;defence;es;mana;resistance
+body:64,Waveshaper,Tideseer Mantle,Body Armour,Dawn of the Hunt,0,0,armour;charge;defence;es;mana;regen;resistance;spirit
+body:65,Apron of Emiran,Hermit Garb,Body Armour,,0,2,ailment;attributes;bleed;defence;es;evasion;life;onkill;skill
+body:66,Cospri's Will,Assassin Garb,Body Armour,Rise of the Abyssal,0,2,curse;defence;es;evasion;movement;onkill;presence;resistance;skill;wither
+body:67,Sorrowshroud,Ascetic Garb,Body Armour,Conquerors of Wraeclast,0,0,armour;attributes;defence;es;evasion;onkill
+body:68,Vow of Naoma,Wayfarer Jacket,Body Armour,,0,3,defence;es;evasion;onkill;resistance;skill
+body:69,Forgotten Warden,Primal Markings,Body Armour,Runes of Aldur,0,2,attributes;defence;es;evasion;life;minion;onkill;skill;spirit
+body:70,Gloomform,Waxed Jacket,Body Armour,,0,3,ailment;attributes;defence;es;evasion;light;onkill;presence;resistance;skill
+body:71,Redflare Conduit,Anchorite Garb,Body Armour,,0,3,ailment;charge;defence;es;evasion;mana;onhit;resistance
+body:72,Sierran Inheritance,Marabout Garb,Body Armour,,4,0,ailment;charge;defence;es;evasion;resistance
+body:73,Zerphi's Serape,Reckoner Jacket,Body Armour,Dawn of the Hunt,0,2,attributes;defence;es;evasion;life;mana;regen
+body:74,Morior Invictus,Grand Regalia,Body Armour,,29,0,armour;attributes;defence;es;evasion;life;mana;regen;resistance;spirit
+body:75,Skin of the Loyal,Garment,Body Armour,,0,0,ailment;armour;defence;es;evasion;resistance
+body:76,Tabula Rasa,Garment,Body Armour,Dawn of the Hunt,0,0,
+boots:1,Atziri's Step,Cinched Boots,Boots,Fate of the Vaal,0,0,defence;evasion;life;movement
+boots:2,Birth of Fury,Stone Greaves,Boots,,0,3,armour;defence;ignite;life;movement;onkill;resistance;skill
+boots:3,Corpsewade,Iron Greaves,Boots,,0,0,armour;attributes;defence;movement;onkill;skill;trigger
+boots:4,Kaom's Roots,Monument Greaves,Boots,Conquerors of Wraeclast,0,0,life;onkill;skill;trigger
+boots:5,The Infinite Pursuit,Bronze Greaves,Boots,,0,3,ailment;armour;defence;life;movement;onkill;skill
+boots:6,Legionstride,Rough Greaves,Boots,,0,3,armour;defence;movement
+boots:7,Torchoak Step,Reefsteel Greaves,Boots,Conquerors of Wraeclast,0,0,armour;defence;ignite;life;movement;resistance
+boots:8,Trampletoe,Trimmed Greaves,Boots,,0,3,armour;attributes;defence;movement;onkill
+boots:9,Briarpatch,Laced Boots,Boots,,2,0,life;movement
+boots:10,Bushwhack,Lizardscale Boots,Boots,,0,0,attributes;defence;evasion;movement
+boots:11,Gamblesprint,Embossed Boots,Boots,,2,0,attributes;defence;evasion;movement;resistance
+boots:12,Seven-League Step,Featherweight Boots,Boots,Conquerors of Wraeclast,0,0,movement
+boots:13,Thunderstep,Studded Boots,Boots,,0,3,defence;evasion;movement;onkill;resistance;skill;trigger
+boots:14,Bones of Ullr,Lattice Sandals,Boots,,3,0,defence;es;life;mana;minion;movement;onkill
+boots:15,Luminous Pace,Straw Sandals,Boots,,2,0,attributes;charge;defence;es;movement
+boots:16,Wanderlust,Wrapped Sandals,Boots,,0,0,attributes;defence;es;movement
+boots:17,Windscream,Feathered Sandals,Boots,,0,3,attributes;curse;defence;es;movement;onkill
+boots:18,Wondertrap,Silk Slippers,Boots,,2,0,attributes;defence;es;movement
+boots:19,Darkray Vectors,Braced Sabatons,Boots,,0,0,armour;charge;defence;evasion;light;movement;resistance
+boots:20,Duskblight,Bold Sabatons,Boots,Conquerors of Wraeclast,0,0,armour;defence;evasion;light;movement;onkill;skill
+boots:21,The Knight-errant,Mail Sabatons,Boots,,0,3,ailment;armour;defence;evasion;movement
+boots:22,Obern's Bastion,Stacked Sabatons,Boots,,0,2,ailment;armour;defence;evasion;onkill;recovery;regen;skill
+boots:23,Shankgonne,Covered Sabatons,Boots,Rise of the Abyssal,0,0,armour;defence;evasion;onkill;resistance;skill
+boots:24,Decree of Flight,Ancient Leggings,Boots,Runes of Aldur,0,0,armour;defence;es;movement
+boots:25,Wake of Destruction,Secured Leggings,Boots,,2,0,ailment;armour;defence;es;movement
+boots:26,Beetlebite,Threaded Shoes,Boots,,0,2,bleed;defence;es;evasion;movement;onkill;presence;skill
+boots:27,Ghostmarch,Threaded Shoes,Boots,,2,0,defence;es;evasion;mana;movement;resistance
+boots:28,Nightwalker,Frayed Shoes,Boots,Conquerors of Wraeclast,0,0,defence;es;evasion;movement;onkill;skill
+boots:29,Powertread,Hunting Shoes,Boots,,0,4,attributes;charge;defence;es;evasion;movement;onkill;skill
+boots:30,Ab Aeterno,Grand Cuisses,Boots,,0,4,armour;defence;es;evasion;movement;onkill
+bow:1,Death's Harp,Dualstring Bow,Bow,,0,6,onkill;weapon
+bow:2,Doomfletch,Composite Bow,Bow,Dawn of the Hunt,2,0,attributes;regen;weapon
+bow:3,Fairgraves' Curse,Artillery Bow,Bow,Rise of the Abyssal,0,2,ailment;curse;ignite;onkill;recovery;skill
+bow:4,Ironbound,Warden Bow,Bow,Runes of Aldur,0,0,armour;defence;weapon
+bow:5,Periphery,Heartwood Shortbow,Bow,Runes of Aldur,0,0,ignite;onkill;skill
+bow:6,Lioneye's Glare,Heavy Bow,Bow,Dawn of the Hunt,0,3,attributes;onkill;presence
+bow:7,Quill Rain,Shortbow,Bow,,0,0,attributes
+bow:8,Slivertongue,Zealot Bow,Bow,Dawn of the Hunt,0,0,
+bow:9,Splinterheart,Recurve Bow,Bow,,2,0,
+bow:10,The Flame of Hope,Tribal Bow,Bow,Conquerors of Wraeclast,0,0,ailment;ignite;onkill;skill;weapon
+bow:11,Voltaxic Rift,Fanatic Bow,Bow,Dawn of the Hunt,2,0,ailment;conversion
+bow:12,Widowhail,Crude Bow,Bow,,0,0,
+bow:13,Windripper,Greatbow,Bow,Conquerors of Wraeclast,0,0,ailment;onkill;resistance;skill;weapon
+crossbow:1,Ancestral Arbalest,Piercing Crossbow,Crossbow,Conquerors of Wraeclast,0,0,onkill;spirit;weapon
+crossbow:2,Double Vision,Dyad Crossbow,Crossbow,Rise of the Abyssal,0,2,onkill;skill;trigger
+crossbow:3,The Last Lament,Desolate Crossbow,Crossbow,Dawn of the Hunt,0,2,onkill;recovery;skill
+crossbow:4,Mist Whisper,Makeshift Crossbow,Crossbow,,2,0,ailment;onkill
+crossbow:5,Penance,Conscripted Instrument,Crossbow,Conquerors of Wraeclast,0,0,life;onkill;skill;weapon
+crossbow:6,Rampart Raptor,Tense Crossbow,Crossbow,,0,0,
+crossbow:7,Redemption,Trarthan Cannon,Crossbow,Runes of Aldur,0,2,onkill;recovery;weapon
+dagger:1,Belmund's Bane,Winged Dagger,Dagger,Conquerors of Wraeclast,0,0,onkill;recovery;skill;weapon
+dagger:2,Seske's Spoon,Crone Knife,Dagger,Conquerors of Wraeclast,0,0,onkill;recovery
+dagger:3,Viper's Pledge,Bloodletting Dagger,Dagger,Conquerors of Wraeclast,0,0,ailment;bleed;onhit;onkill;presence;regen;skill;weapon
+dagger:4,Winter's Bite,Glass Shank,Dagger,Conquerors of Wraeclast,0,2,ailment;weapon
+flask:1,Blood of the Warrior,Gargantuan Life Flask,Flask,Rise of the Abyssal,0,0,recovery
+flask:2,Olroth's Resolve,Ultimate Life Flask,Flask,,0,4,charge;recovery;regen
+flask:3,Opportunity,Ultimate Life Flask,Flask,Runes of Aldur,0,0,charge;onkill;recovery
+flask:4,Cradle of Blood,Anemic Flask,Flask,Conquerors of Wraeclast,0,0,charge;life;onkill;recovery
+flask:5,Lavianga's Spirits,Gargantuan Mana Flask,Flask,Fate of the Vaal,0,0,recovery;spirit
+flask:6,Melting Maelstrom,Ultimate Mana Flask,Flask,,0,3,recovery
+flask:7,Uhtred's Chalice,Transcendent Mana Flask,Flask,Runes of Aldur,0,0,charge;mana;recovery
+flask:8,Arakaali's Gift,Antidote Charm,Charm,Dawn of the Hunt,0,2,recovery
+flask:9,Beira's Anguish,Dousing Charm,Charm,Dawn of the Hunt,0,0,ailment;charge;ignite;life;onkill
+flask:10,The Black Cat,Grounding Charm,Charm,Dawn of the Hunt,0,0,
+flask:11,Breath of the Mountains,Sapphire Charm,Charm,Dawn of the Hunt,0,0,charge
+flask:12,The Fall of the Axe,Silver Charm,Charm,Dawn of the Hunt,0,0,
+flask:13,For Utopia,Stone Charm,Charm,,0,0,armour;defence
+flask:14,Forsaken Bangle,Amethyst Charm,Charm,Dawn of the Hunt,0,0,
+flask:15,Nascent Hope,Thawing Charm,Charm,Dawn of the Hunt,0,0,charge;es;onkill
+flask:16,Ngamahu's Chosen,Ruby Charm,Charm,Dawn of the Hunt,0,0,charge
+flask:17,Rite of Passage,Golden Charm,Charm,Dawn of the Hunt,9,0,onkill;spirit
+flask:18,Sanguis Heroum,Staunching Charm,Charm,Dawn of the Hunt,0,0,bleed;charge
+flask:19,Valako's Roar,Topaz Charm,Charm,Dawn of the Hunt,0,0,charge
+focus:1,Apep's Supremacy,Voodoo Focus,Focus,Dawn of the Hunt,2,0,ailment;charge;defence;es;onhit
+focus:2,Carrion Call,Engraved Focus,Focus,,2,0,defence;es;life;minion;regen;resistance
+focus:3,Deathrattle,Twig Focus,Focus,,0,2,attributes;charge;defence;es;onkill
+focus:4,Effigy of Cruelty,Antler Focus,Focus,Dawn of the Hunt,0,4,attributes;defence;es;resistance
+focus:5,The Eternal Spark,Crystal Focus,Focus,,0,3,defence;es;recovery;regen;resistance
+focus:6,Rathpith Globe,Sacred Focus,Focus,Dawn of the Hunt,0,3,defence;es;life;onkill
+focus:7,Serpent's Lesson,Tonal Focus,Focus,,0,0,life;mana
+focus:8,Threaded Light,Woven Focus,Focus,,0,0,defence;es;light;regen;spirit
+generated:1,Against the Darkness,Time-Lost Diamond,Jewel,,23,3,ignite;life;mana;onkill;resistance;spirit
+generated:2,From Nothing,Diamond,Jewel,,39,0,wither
+generated:3,Prism of Belief,Diamond,Jewel,,320,0,ailment;armour;charge;minion;onkill;presence;spirit;wither
+generated:4,Megalomaniac,Diamond,Jewel,,958,0,armour;bleed;charge;curse;defence;minion;movement;onkill;presence;recovery;regen;resistance;spirit;trigger;wither
+generated:5,Flesh Crucible,Diamond,Jewel,,44,0,armour;es;evasion;life;mana;movement;spirit;wither
+generated:6,Grip of Kulemak,Abyssal Signet,Ring,Rise of the Abyssal,91,0,ailment;armour;charge;curse;es;evasion;ignite;life;light;mana;minion;onhit;onkill;presence;recovery;regen;resistance;spirit;trigger;wither
+generated:7,Heart of the Well,Diamond,Jewel,Rise of the Abyssal,73,0,ailment;armour;bleed;charge;conversion;es;evasion;jewel;life;mana;minion;movement;onhit;onkill;presence;recovery;regen;resistance;trigger
+generated:8,Loreweave,Ornate Ringmail,Body Armour,Runes of Aldur,98,0,armour;bleed;conversion;curse;ignite;jewel;life;mana;minion;onhit;onkill;presence;recovery;resistance;spirit;wither
+gloves:1,Atziri's Acuity,Moulded Mitts,Gloves,,0,3,armour;attributes;defence;life;onkill;skill
+gloves:2,Caged Mammoth,Titan Mitts,Gloves,Conquerors of Wraeclast,0,0,armour;defence;onkill
+gloves:3,Dreadfist,Bolstered Mitts,Gloves,Dawn of the Hunt,0,0,armour;defence
+gloves:4,Facebreaker,Stocky Mitts,Gloves,Runes of Aldur,0,0,armour;defence
+gloves:5,Hateforge,Moulded Mitts,Gloves,,2,0,armour;charge;defence;onhit
+gloves:6,Lochtonial Caress,Tempered Mitts,Gloves,,2,0,armour;charge;defence;life;mana;onkill;presence
+gloves:7,Empire's Grasp,Titan Mitts,Gloves,Dawn of the Hunt,0,2,armour;attributes;defence;onkill
+gloves:8,The Celestial Brace,Destroyer Mitts,Gloves,Conquerors of Wraeclast,0,0,armour;defence
+gloves:9,Treefingers,Riveted Mitts,Gloves,,0,4,armour;attributes;defence
+gloves:10,Grip of Winter,Firm Bracers,Gloves,,2,0,ailment;defence;evasion;resistance
+gloves:11,Horror's Flight,Engraved Bracers,Gloves,Runes of Aldur,0,0,attributes;defence;evasion;onkill;skill
+gloves:12,Idle Hands,Sectioned Bracers,Gloves,,0,2,attributes;defence;es;evasion;mana;onkill;skill
+gloves:13,Maligaro's Virtuosity,Fine Bracers,Gloves,,2,0,attributes;defence;evasion
+gloves:14,Northpaw,Suede Bracers,Gloves,,3,0,defence;evasion
+gloves:15,Snakebite,Spined Bracers,Gloves,,2,0,ailment;defence;evasion;onhit;regen;resistance
+gloves:16,Candlemaker,Sombre Gloves,Gloves,,0,3,defence;es;onkill;resistance;skill
+gloves:17,Demon Stitcher,Intricate Gloves,Gloves,,0,0,defence;es;life
+gloves:18,Doedre's Tenure,Stitched Gloves,Gloves,,0,3,attributes;defence;es
+gloves:19,Essentia Sanguis,Furtive Wraps,Gloves,Dawn of the Hunt,0,0,attributes;conversion;defence;es;evasion;resistance
+gloves:20,Kitoko's Current,Jewelled Gloves,Gloves,,0,0,attributes;defence;es;jewel
+gloves:21,Leopold's Applause,Embroidered Gloves,Gloves,Dawn of the Hunt,0,0,defence;es;mana;resistance
+gloves:22,Nightscale,Pauascale Gloves,Gloves,Dawn of the Hunt,0,2,attributes;defence;es;onkill;regen;resistance;skill
+gloves:23,Painter's Servant,Torn Gloves,Gloves,,2,0,conversion;resistance
+gloves:24,Pledge of Absolution,Burnished Gauntlets,Gloves,,0,2,armour;attributes;defence;evasion
+gloves:25,Aurseize,Layered Gauntlets,Gloves,,0,0,armour;defence;evasion;life;onkill
+gloves:26,Death Articulated,Ornate Gauntlets,Gloves,Dawn of the Hunt,0,0,armour;defence;evasion;life;regen;resistance
+gloves:27,Deathblow,Doubled Gauntlets,Gloves,,0,3,armour;defence;evasion;onkill
+gloves:28,Jarngreipr,Ringmail Gauntlets,Gloves,,2,0,armour;attributes;defence;evasion;life;onkill
+gloves:29,Valako's Vice,Plate Gauntlets,Gloves,Dawn of the Hunt,0,0,armour;attributes;conversion;defence;evasion;resistance
+gloves:30,Blueflame Bracers,Goldcast Cuffs,Gloves,,0,3,ailment;armour;attributes;conversion;defence;es;ignite;onkill;resistance;skill
+gloves:31,Gravebind,Rope Cuffs,Gloves,,2,0,armour;defence;es;onkill;presence;resistance
+gloves:32,The Master's Reach,Tethering Bands,Gloves,,0,0,armour;attributes;defence;es;life;onkill;skill
+gloves:33,The Prisoner's Manacles,Kalguuran Cuffs,Gloves,Dawn of the Hunt,0,0,armour;attributes;defence;es;life;regen;resistance
+gloves:34,Shackles of the Wretched,Aged Cuffs,Gloves,,0,0,ailment;armour;curse;defence;es;ignite
+gloves:35,Blessed Bonds,Linen Wraps,Gloves,,0,0,defence;es;evasion;onkill
+gloves:36,Dreamer's Benediction,Spiral Wraps,Gloves,Conquerors of Wraeclast,0,0,attributes;curse;defence;es;evasion;onkill;skill
+gloves:37,Hand of Wisdom and Action,Spiral Wraps,Gloves,,2,0,attributes
+gloves:38,Killjoy,Buckled Wraps,Gloves,,0,3,defence;es;evasion;life;onkill;recovery
+gloves:39,Plaguefinger,Gauze Wraps,Gloves,,3,0,ailment;defence;es;evasion;onhit
+gloves:40,Thunderfist,Utility Wraps,Gloves,Rise of the Abyssal,0,0,defence;es;evasion;onkill;resistance;skill
+gloves:41,Sine Aequo,Grand Manchettes,Gloves,,0,3,armour;defence;es;evasion;onkill
+helmet:1,Abyssus,Goliath Greathelm,Helmet,Conquerors of Wraeclast,0,0,armour;attributes;defence;onkill
+helmet:2,Black Sun Crest,Wrapped Greathelm,Helmet,,0,0,armour;attributes;defence;light
+helmet:3,Blood Price,Fierce Greathelm,Helmet,Dawn of the Hunt,0,2,armour;defence;life;presence;regen
+helmet:4,Corona of the Red Sun,Warrior Greathelm,Helmet,,0,3,armour;defence;ignite;life;light;presence;recovery;resistance
+helmet:5,Deidbell,Elite Greathelm,Helmet,,2,0,armour;attributes;defence;onkill
+helmet:6,Ezomyte Peak,Soldier Greathelm,Helmet,,0,3,armour;defence;evasion;life;regen
+helmet:7,Horns of Brynden,Rusted Greathelm,Helmet,,2,0,armour;attributes;defence
+helmet:8,Thrillsteel,Spired Greathelm,Helmet,,0,0,
+helmet:9,Wings of Caelyn,Rusted Greathelm,Helmet,,2,0,armour;attributes;defence
+helmet:10,Alpha's Howl,Plumed Cap,Helmet,,0,2,defence;evasion;onkill;presence;resistance;skill;spirit
+helmet:11,The Black Insignia,Corsair Cap,Helmet,Dawn of the Hunt,0,2,defence;evasion;resistance
+helmet:12,Constricting Command,Viper Cap,Helmet,Dawn of the Hunt,2,0,attributes;life;regen
+helmet:13,Elevore,Hunter Hood,Helmet,,0,4,attributes;charge;defence;evasion;life
+helmet:14,Goldrim,Felt Cap,Helmet,,0,0,defence;evasion;resistance
+helmet:15,Heatshiver,Velvet Cap,Helmet,Dawn of the Hunt,0,0,defence;evasion;mana;resistance
+helmet:16,Innsmouth,Shabby Hood,Helmet,,2,0,defence;evasion;mana;regen;resistance
+helmet:17,Myris Uxor,Covert Hood,Helmet,,0,2,defence;evasion;mana
+helmet:18,Radiant Grief,Lace Hood,Helmet,,0,3,defence;evasion;ignite;life;light;onkill;presence;resistance;skill
+helmet:19,Starkonja's Head,Leatherbound Hood,Helmet,Dawn of the Hunt,0,0,attributes;defence;evasion
+helmet:20,Atziri's Disdain,Gold Circlet,Helmet,,2,0,defence;es;life;mana
+helmet:21,Crown of Eyes,Vermeil Circlet,Helmet,Dawn of the Hunt,0,0,attributes;defence;es;resistance
+helmet:22,Crown of Thorns,Twig Circlet,Helmet,,0,0,defence;es;onkill
+helmet:23,The Devouring Diadem,Wicker Tiara,Helmet,,2,0,attributes;defence;es;life;recovery;resistance
+helmet:24,Forbidden Gaze,Chain Tiara,Helmet,,2,0,defence;es;light;resistance
+helmet:25,Indigon,Magus Tiara,Helmet,Dawn of the Hunt,0,2,defence;es;mana;onkill;recovery;regen
+helmet:26,Mask of the Stitched Demon,Feathered Tiara,Helmet,,0,0,defence;es;regen;resistance
+helmet:27,Sandstorm Visage,Chain Tiara,Helmet,,3,0,attributes;defence;es;presence
+helmet:28,Scold's Bridle,Jade Tiara,Helmet,Dawn of the Hunt,0,0,defence;es;mana;onkill
+helmet:29,Visage of Ayah,Beaded Circlet,Helmet,,2,0,defence;es;resistance
+helmet:30,Assailum,Closed Helm,Helmet,,2,0,armour;defence;evasion;onkill
+helmet:31,The Bringer of Rain,Decorated Helm,Helmet,Dawn of the Hunt,3,0,armour;defence;evasion;regen
+helmet:32,Decree of Acuity,Ancient Visor,Helmet,Runes of Aldur,0,0,armour;attributes;defence;evasion
+helmet:33,Erian's Cobble,Guarded Helm,Helmet,,2,0,armour;attributes;defence;es;evasion;life;mana;regen;resistance
+helmet:34,Greymake,Brimmed Helm,Helmet,,2,0,attributes
+helmet:35,Ironride,Visored Helm,Helmet,,2,0,armour;defence;evasion;life;mana;resistance
+helmet:36,The Honoured Dead,Closed Helm,Helmet,Conquerors of Wraeclast,0,0,armour;defence;evasion;life;movement;resistance
+helmet:37,The Smiling Knight,Cowled Helm,Helmet,,2,0,armour;bleed;defence;evasion
+helmet:38,The Vile Knight,Shielded Helm,Helmet,,0,0,armour;defence;evasion;presence;regen
+helmet:39,Bronzebeard,Horned Crown,Helmet,,2,0,ailment;armour;defence;es;ignite;life;movement
+helmet:40,Cornathaum,Heavy Crown,Helmet,,0,0,attributes;light
+helmet:41,Crown of the Pale King,Cultist Crown,Helmet,,2,0,armour;defence;es;life
+helmet:42,Crown of the Victor,Iron Crown,Helmet,,2,0,onkill
+helmet:43,The Deepest Tower,Spiritbone Crown,Helmet,Dawn of the Hunt,0,0,armour;defence;es;life;light;presence;resistance;spirit
+helmet:44,Keeper of the Arc,Spiritbone Crown,Helmet,,0,4,armour;defence;es;regen;spirit
+helmet:45,The Hallowed Monarch,Lavish Crown,Helmet,Conquerors of Wraeclast,0,0,armour;attributes;defence;es;light;minion;onkill;resistance;skill
+helmet:46,Vestige of Darkness,Tenebrous Crown,Helmet,Runes of Aldur,0,0,ailment;armour;attributes;defence;es;presence
+helmet:47,Veil of the Night,Martyr Crown,Helmet,,0,0,attributes;life;light;resistance
+helmet:48,Atsak's Sight,Veiled Mask,Helmet,,2,0,ailment;attributes;defence;es;evasion
+helmet:49,Fidelio,Shaded Mask,Helmet,Conquerors of Wraeclast,0,0,attributes;defence;es;evasion;onkill;presence;skill;trigger
+helmet:50,Glimpse of Chaos,Tribal Mask,Helmet,,0,0,life;mana;resistance
+helmet:51,The Hollow Mask,Hewn Mask,Helmet,,3,0,life;onkill;presence;resistance;skill
+helmet:52,Leer Cast,Hooded Mask,Helmet,,2,0,attributes;life;mana;presence
+helmet:53,Mask of the Sanguimancer,Face Mask,Helmet,,0,0,attributes;defence;es;evasion
+helmet:54,Mind of the Council,Death Mask,Helmet,Dawn of the Hunt,0,2,defence;es;evasion;mana;resistance
+helmet:55,The Three Dragons,Solid Mask,Helmet,,0,0,ailment;defence;es;evasion;ignite;resistance
+helmet:56,The Vertex,Tribal Mask,Helmet,,3,0,attributes;defence;es;evasion;onkill;resistance
+helmet:57,Solus Ipse,Grand Visage,Helmet,,0,2,armour;attributes;defence;es;evasion;light;mana;onkill
+jewel:1,The Adorned,Diamond,Jewel,,2,3,jewel;onkill
+jewel:2,Controlled Metamorphosis,Diamond,Jewel,,8,2,resistance
+jewel:3,Grand Spectrum,Ruby,Jewel,,0,0,life
+jewel:4,Grand Spectrum,Emerald,Jewel,,0,0,spirit
+jewel:5,Grand Spectrum,Sapphire,Jewel,,2,0,resistance
+jewel:6,Split Personality,Ruby,Jewel,Runes of Aldur,6,0,onkill
+jewel:7,Voices,Sapphire,Jewel,Runes of Aldur,3,0,jewel
+jewel:8,Pale Sovereign's Demand,Diamond,Jewel,Conquerors of Wraeclast,98,0,charge
+jewel:9,Heroic Tragedy,Timeless Jewel,Jewel,,3,0,jewel
+jewel:10,Undying Hate,Timeless Jewel,Jewel,,5,0,jewel
+mace:1,Brutus' Lead Sprinkler,Morning Star,One Hand Mace,Runes of Aldur,0,2,armour;attributes;onhit;onkill;skill;trigger;weapon
+mace:2,Brynhand's Mark,Wooden Club,One Hand Mace,,2,0,attributes
+mace:3,Frostbreath,Slim Mace,One Hand Mace,,0,2,weapon
+mace:4,Marohi Erqi,Totemic Greatclub,Two Hand Mace,Rise of the Abyssal,0,0,onhit
+mace:5,Mjolner,Torment Club,One Hand Mace,Dawn of the Hunt,2,0,onkill;skill
+mace:6,Nebuloch,Execratus Hammer,One Hand Mace,Dawn of the Hunt,0,2,charge
+mace:7,Olrovasara,Torment Club,One Hand Mace,,0,2,onhit
+mace:8,Sadist's Mercy,Flanged Mace,One Hand Mace,Runes of Aldur,0,0,onkill;presence;skill;weapon
+mace:9,Sculpted Suffering,Warpick,One Hand Mace,Dawn of the Hunt,0,2,armour;onkill;weapon
+mace:10,Seeing Stars,Marching Mace,One Hand Mace,,0,4,
+mace:11,Trenchtimbre,Spiked Club,One Hand Mace,,0,4,minion;onkill;weapon
+mace:12,Wylund's Stake,Smithing Hammer,One Hand Mace,,0,2,armour;attributes;onhit;resistance
+mace:13,Brain Rattler,Studded Greatclub,Two Hand Mace,,0,2,weapon
+mace:14,Chober Chaber,Leaden Greathammer,Two Hand Mace,,3,0,mana;minion;onkill;spirit
+mace:15,The Empty Roar,Cultist Greathammer,Two Hand Mace,Dawn of the Hunt,0,0,ailment;bleed;onhit
+mace:16,The Hammer of Faith,Giant Maul,Two Hand Mace,Dawn of the Hunt,0,3,regen;resistance
+mace:17,Hoghunt,Felled Greatclub,Two Hand Mace,,0,2,attributes
+mace:18,Hrimnor's Hymn,Oak Greathammer,Two Hand Mace,,0,2,attributes;onkill
+mace:19,Quecholli,Crumbling Maul,Two Hand Mace,,0,2,attributes;onkill;weapon
+mace:20,Serle's Grit,Kalguuran Forgehammer,One Hand Mace,Runes of Aldur,0,0,attributes;onkill;skill
+mace:21,Tidebreaker,Pointed Maul,Two Hand Mace,Dawn of the Hunt,0,2,attributes;onkill;skill;trigger;weapon
+mace:22,Twisted Empyrean,Aberrant Sledge,Two Hand Mace,Runes of Aldur,0,0,mana;onkill;skill;weapon
+mace:23,Trephina,Forge Maul,Two Hand Mace,,0,2,onhit
+mace:24,Shyaba,Temple Maul,Two Hand Mace,Dawn of the Hunt,0,0,light
+quiver:1,Asphyxia's Wrath,Broadhead Quiver,Quiver,,2,0,resistance
+quiver:2,Beyond Reach,Visceral Quiver,Quiver,,0,0,ailment
+quiver:3,Blackgleam,Fire Quiver,Quiver,,2,0,ailment;ignite;mana
+quiver:4,Cadiro's Gambit,Primed Quiver,Quiver,Dawn of the Hunt,0,0,
+quiver:5,Drillneck,Penetrating Quiver,Quiver,Fate of the Vaal,0,0,defence;evasion;life
+quiver:6,Spinehail,Penetrating Quiver,Quiver,Conquerors of Wraeclast,0,0,minion;onkill
+quiver:7,The Lethal Draw,Sacral Quiver,Quiver,Dawn of the Hunt,2,0,charge;life;recovery
+quiver:8,Murkshaft,Toxic Quiver,Quiver,Dawn of the Hunt,0,2,ailment;onhit;onkill;skill
+quiver:9,Rearguard,Blunt Quiver,Quiver,Dawn of the Hunt,2,0,armour;defence
+quiver:10,The Thaumic Draw,Volant Quiver,Quiver,Conquerors of Wraeclast,0,0,mana;onkill;recovery;skill
+ring:1,Andvarius,Gold Ring,Ring,,0,0,attributes;resistance
+ring:2,Berek's Grip,Two-Stone Ring,Ring,Runes of Aldur,0,0,attributes;onkill;resistance
+ring:3,Berek's Pass,Two-Stone Ring,Ring,Runes of Aldur,0,0,attributes;ignite;life;onkill;regen;resistance
+ring:4,Berek's Respite,Two-Stone Ring,Ring,Runes of Aldur,0,0,attributes;ignite;onkill;resistance
+ring:5,Blackflame,Amethyst Ring,Ring,,0,2,ailment;ignite;regen;resistance;wither
+ring:6,Blackheart,Iron Ring,Ring,,2,0,armour;onhit;regen
+ring:7,Blistering Bond,Ruby Ring,Ring,,2,0,ailment;bleed;life;resistance
+ring:8,The Burrower,Topaz Ring,Ring,,2,0,regen;resistance
+ring:9,Bursting Decay,Unset Ring,Ring,Dawn of the Hunt,0,0,life;onkill;resistance
+ring:10,Call of the Brotherhood,Topaz Ring,Ring,,0,0,ailment;attributes;conversion;regen;resistance
+ring:11,Cracklecreep,Ruby Ring,Ring,,0,0,ignite;regen;resistance
+ring:12,Death Rush,Emerald Ring,Ring,,0,0,defence;evasion;onkill
+ring:13,Doedre's Damning,Lazuli Ring,Ring,,0,0,curse;mana;onkill;resistance
+ring:14,Dream Fragments,Sapphire Ring,Ring,,3,0,mana;regen;resistance
+ring:15,Eshtera's Path,Ring,Ring,,2,0,attributes;jewel;resistance
+ring:16,Evergrasping Ring,Pearl Ring,Ring,Dawn of the Hunt,0,0,mana;presence
+ring:17,Gifts from Above,Prismatic Ring,Ring,Dawn of the Hunt,0,0,light;onkill;resistance
+ring:18,Glowswarm,Lazuli Ring,Ring,,0,3,charge;mana;recovery
+ring:19,Heartbound Loop,Pearl Ring,Ring,,0,0,life;minion;regen
+ring:20,Icefang Orbit,Iron Ring,Ring,Dawn of the Hunt,0,2,ailment;attributes;onhit
+ring:21,Kalandra's Touch,Ring,Ring,,0,0,
+ring:22,Levinstone,Topaz Ring,Ring,,2,0,ailment;mana;onkill;resistance
+ring:23,Ming's Heart,Amethyst Ring,Ring,,0,0,armour;defence;es;evasion;life;resistance
+ring:24,Original Sin,Amethyst Ring,Ring,,0,3,conversion;presence;resistance
+ring:25,Perandus Seal,Gold Ring,Ring,,0,0,attributes;mana
+ring:26,Polcirkeln,Sapphire Ring,Ring,,0,0,attributes;mana;resistance
+ring:27,Prized Pain,Iron Ring,Ring,Dawn of the Hunt,2,0,attributes;onkill
+ring:28,Safrin's Resolve,Ring,Ring,,2,0,attributes;jewel;resistance
+ring:29,Seed of Cataclysm,Lazuli Ring,Ring,,0,3,mana;onkill;resistance
+ring:30,Snakepit,Pearl Ring,Ring,,0,0,
+ring:31,The Taming,Prismatic Ring,Ring,Runes of Aldur,0,0,ailment;ignite;onkill;resistance
+ring:32,Thief's Torment,Emerald Ring,Ring,,0,0,curse;resistance
+ring:33,Veilpiercer,Amethyst Ring,Ring,Runes of Aldur,0,0,attributes;curse;mana;presence;resistance
+ring:34,Venopuncture,Iron Ring,Ring,Dawn of the Hunt,0,2,ailment;attributes;bleed;onkill
+ring:35,Ventor's Gamble,Gold Ring,Ring,,2,0,life;resistance;spirit
+ring:36,Vigilant View,Emerald Ring,Ring,Dawn of the Hunt,0,0,attributes;defence;evasion
+ring:37,Whisper of the Brotherhood,Sapphire Ring,Ring,,0,0,attributes;conversion;onkill;regen;resistance
+ring:38,Zaida's Longevity,Ring,Ring,,2,0,attributes;jewel;resistance
+sceptre:1,Death's Hand,Clasped Sceptre,Sceptre,Conquerors of Wraeclast,0,0,ailment;life;minion;onkill;skill;spirit
+sceptre:2,Hand of Weeping Black,Rattling Sceptre,Sceptre,Conquerors of Wraeclast,0,0,charge;es;life;minion;onkill;presence;skill;spirit
+sceptre:3,The Dark Defiler,Rattling Sceptre,Sceptre,,2,0,attributes;mana;minion;onkill;regen;skill
+sceptre:4,Font of Power,Omen Sceptre,Sceptre,,0,0,mana;onkill;presence;regen;skill;spirit
+sceptre:5,Guiding Palm,Shrine Sceptre,Sceptre,,6,0,attributes;light;onkill;presence;regen;skill
+sceptre:6,Guiding Palm of the Eye,Shrine Sceptre,Sceptre,Dawn of the Hunt,0,2,attributes;light;onkill;presence;regen;skill;spirit
+sceptre:7,Guiding Palm of the Heart,Shrine Sceptre,Sceptre,Dawn of the Hunt,0,2,attributes;light;onkill;presence;regen;skill;spirit
+sceptre:8,Guiding Palm of the Mind,Shrine Sceptre,Sceptre,Dawn of the Hunt,0,2,attributes;light;onkill;presence;regen;skill;spirit
+sceptre:9,Palm of the Dreamer,Shrine Sceptre,Sceptre,Dawn of the Hunt,0,2,attributes;light;onkill;presence;skill;spirit
+sceptre:10,Sacred Flame,Shrine Sceptre,Sceptre,,0,2,life;onkill;presence;regen;resistance;skill;spirit
+sceptre:11,Sylvan's Effigy,Stoic Sceptre,Sceptre,Runes of Aldur,0,0,attributes;onkill;presence;regen;skill;spirit
+sceptre:12,The Sands of Time,Chronal Sceptre,Sceptre,Conquerors of Wraeclast,0,0,onkill;regen;skill;spirit;trigger
+shield:1,Chernobog's Pillar,Blacksteel Tower Shield,Shield,Dawn of the Hunt,0,0,armour;defence;onkill;resistance;skill
+shield:2,Dionadair,Splintered Tower Shield,Shield,,0,2,armour;attributes;defence;onkill;regen;skill
+shield:3,Doomgate,Braced Tower Shield,Shield,,0,3,armour;defence;onkill;resistance;skill
+shield:4,Lycosidae,Rampart Tower Shield,Shield,,0,3,armour;defence;onkill;skill
+shield:5,Nightfall,Glacial Fortress,Shield,Runes of Aldur,0,0,armour;defence;onkill;resistance;skill
+shield:6,Redblade Banner,Heraldric Tower Shield,Shield,Dawn of the Hunt,0,3,armour;attributes;defence;onkill;presence;skill
+shield:7,The Surrender,Vaal Tower Shield,Shield,,0,2,armour;defence;life;onkill;recovery;skill
+shield:8,Svalinn,Crucible Tower Shield,Shield,,0,4,armour;defence;onkill;skill
+shield:9,The Wailing Wall,Effigial Tower Shield,Shield,,0,0,armour;defence;movement;onkill;skill
+shield:10,Window to Paradise,Barricade Tower Shield,Shield,Dawn of the Hunt,0,0,armour;defence;mana;onkill;resistance;skill
+shield:11,Wulfsbane,Painted Tower Shield,Shield,,0,2,attributes;life;onkill;skill
+shield:12,Bloodbarrier,Iron Buckler,Shield,Dawn of the Hunt,0,3,life;onkill;regen;resistance;skill
+shield:13,Calgyra's Arc,Ornate Buckler,Shield,Dawn of the Hunt,0,0,armour;attributes;defence;evasion;mana;onkill;skill
+shield:14,Dunkelhalt,Leather Buckler,Shield,Dawn of the Hunt,0,2,defence;evasion;onkill;skill
+shield:15,Kaltenhalt,Ridged Buckler,Shield,Rise of the Abyssal,0,0,ailment;conversion;defence;evasion;onkill;resistance;skill
+shield:16,Nocturne,Wooden Buckler,Shield,Dawn of the Hunt,0,0,mana;onkill;resistance;skill
+shield:17,Rondel de Ezo,Plated Buckler,Shield,Dawn of the Hunt,0,0,attributes;curse;defence;evasion;onkill;regen;skill
+shield:18,Silverthorne,Spiked Buckler,Shield,Dawn of the Hunt,0,0,curse;defence;evasion;onkill;resistance;skill
+shield:19,Stalwart Ode,Laminate Buckler,Shield,,0,0,defence;es;evasion;onkill;resistance;skill
+shield:20,Sunsplinter,Array Buckler,Shield,Dawn of the Hunt,15,2,defence;evasion;onkill;resistance;skill
+shield:21,Arvil's Wheel,Hardwood Targe,Shield,,0,3,armour;defence;evasion;life;mana;onkill;skill
+shield:22,Eyes of the Runefather,Venerable Defender,Shield,Runes of Aldur,0,2,armour;defence;evasion;onkill;resistance;skill
+shield:23,Feathered Fortress,Crescent Targe,Shield,,0,3,attributes;movement;onkill;resistance;skill
+shield:24,Merit of Service,Pelage Targe,Shield,,0,3,armour;defence;evasion;onkill;presence;skill
+shield:25,Aegis Aurora,Deified Crest Shield,Shield,,0,0,armour;defence;es;onkill;recovery;resistance;skill
+shield:26,Alkem Eira,Blazon Crest Shield,Shield,,0,3,armour;defence;es;mana;onkill;skill
+shield:27,Crest of Ardura,Jingling Crest Shield,Shield,,0,0,armour;attributes;defence;es;onkill;recovery;regen;skill
+shield:28,Mahuxotl's Machination,Omen Crest Shield,Shield,,0,3,armour;defence;es;onkill;resistance;skill
+shield:29,Oaksworn,Sigil Crest Shield,Shield,,0,3,armour;defence;es;onkill;regen;resistance;skill;spirit
+shield:30,Prism Guardian,Intricate Crest Shield,Shield,Dawn of the Hunt,0,3,armour;attributes;defence;es;life;onkill;resistance;skill;spirit
+shield:31,Rise of the Phoenix,Omen Crest Shield,Shield,,0,0,life;onkill;regen;resistance;skill
+shield:32,Saffell's Frame,Emblem Crest Shield,Shield,,0,0,onkill;resistance;skill
+spear:1,Atziri's Contempt,Pronged Spear,Spear,Fate of the Vaal,0,2,onhit;onkill;presence;skill
+spear:2,Chainsting,Hunting Spear,Spear,Dawn of the Hunt,0,0,onhit;onkill;skill;weapon
+spear:3,Daevata's Wind,War Spear,Spear,Dawn of the Hunt,0,0,defence;evasion;onkill;skill;weapon
+spear:4,Riptide,Seaglass Spear,Spear,Conquerors of Wraeclast,0,0,ailment;attributes;charge;onkill;skill
+spear:5,The Ordained,Grand Spear,Spear,Runes of Aldur,0,2,onkill;presence;recovery;skill;weapon
+spear:6,Saitha's Spear,Barbed Spear,Spear,Dawn of the Hunt,0,0,ailment;bleed;ignite;onhit;onkill;skill;weapon
+spear:7,Splinter of Lorrata,Hardwood Spear,Spear,Dawn of the Hunt,0,2,ailment;onhit;onkill;skill;weapon
+spear:8,Skysliver,Winged Spear,Spear,Dawn of the Hunt,0,0,ailment;onkill;skill
+spear:9,Spire of Ire,Helix Spear,Spear,Dawn of the Hunt,0,3,charge;onkill;recovery;skill;trigger
+spear:10,Tangletongue,Forked Spear,Spear,Dawn of the Hunt,0,3,attributes;conversion;onkill;skill
+spear:11,Tyranny's Grip,Ironhead Spear,Spear,Dawn of the Hunt,0,0,attributes;onhit;onkill;skill
+staff:1,Atziri's Rule,Reflecting Staff,Staff,Fate of the Vaal,0,0,attributes;life;onkill;skill
+staff:2,Ervig's Cane,Druidic Staff,Staff,Conquerors of Wraeclast,0,0,onkill;skill
+staff:3,Screamcatcher,Roaring Staff,Staff,Conquerors of Wraeclast,0,0,attributes;onkill;skill;trigger
+staff:4,The Burden of Shadows,Chiming Staff,Staff,,0,0,conversion;onkill;skill
+staff:5,Dusk Vigil,Ashen Staff,Staff,,0,3,onkill;regen;skill;trigger
+staff:6,Earthbound,Voltaic Staff,Staff,,0,3,ailment;onkill;regen;skill;trigger
+staff:7,The Raven's Flock,Perching Staff,Staff,Runes of Aldur,0,0,attributes;minion;onhit;onkill;skill;spirit
+staff:8,The Searing Touch,Pyrophyte Staff,Staff,,0,3,ailment;ignite;onkill;skill
+staff:9,Sire of Shards,Chiming Staff,Staff,Dawn of the Hunt,0,2,light;onkill;resistance;skill
+staff:10,Taryn's Shiver,Gelid Staff,Staff,,0,3,ailment;onkill;skill
+staff:11,The Watcher in the Dark,Rotwood Oar,Staff,Conquerors of Wraeclast,12,0,curse;life;minion;onkill;presence;regen;resistance;skill;spirit
+staff:12,The Whispering Ice,Permafrost Staff,Staff,Dawn of the Hunt,2,0,attributes;onhit;onkill;resistance;skill
+staff:13,Ako's Answer,Barrier Quarterstaff,Staff,Conquerors of Wraeclast,0,0,ailment;onkill;weapon
+staff:14,The Blood Thorn,Wrapped Quarterstaff,Staff,,2,0,ailment;attributes;bleed;onhit
+staff:15,Collapsing Horizon,Aeonic Quarterstaff,Staff,,0,0,curse;onkill;trigger
+staff:16,Duality,Warding Quarterstaff,Staff,Runes of Aldur,0,0,onkill
+staff:17,Matsya,Crescent Quarterstaff,Staff,,0,3,onkill;regen;spirit
+staff:18,Nazir's Judgement,Steelpoint Quarterstaff,Staff,,0,3,onhit
+staff:19,Pillar of the Caged God,Long Quarterstaff,Staff,,0,2,weapon
+staff:20,The Sentry,Gothic Quarterstaff,Staff,,0,3,ailment;ignite;light;resistance
+staff:21,The Unborn Lich,Ravenous Staff,Staff,Rise of the Abyssal,28,4,ailment;bleed;conversion;curse;life;mana;minion;onkill;recovery;resistance;skill;spirit
+sword:1,Benevolence,Commander Sword,One Hand Sword,Conquerors of Wraeclast,0,0,ailment;ignite;onkill;skill;weapon
+sword:2,Bluetongue,Shortsword,One Hand Sword,Conquerors of Wraeclast,0,0,onkill;skill
+sword:3,Elysium,Sickle Sword,One Hand Sword,Conquerors of Wraeclast,0,0,armour;onhit;onkill;skill;weapon
+sword:4,Greentusk,Sanctuary Sword,One Hand Sword,Conquerors of Wraeclast,0,0,attributes;onhit;onkill;skill
+sword:5,Redbeak,Shortsword,One Hand Sword,Conquerors of Wraeclast,0,2,onkill;skill
+sword:6,Agnar,Vampiric Longsword,Two Hand Sword,Conquerors of Wraeclast,0,0,onkill;recovery;resistance;skill;weapon
+sword:7,Edge of Confluence,Arced Blade,Two Hand Sword,Conquerors of Wraeclast,0,0,
+sword:8,Hiltless,Arced Blade,Two Hand Sword,Conquerors of Wraeclast,0,0,life
+sword:9,Makoto,Cursed Blade,Two Hand Sword,Conquerors of Wraeclast,0,0,curse;onkill;skill
+sword:10,Oro's Sacrifice,Twilight Longsword,Two Hand Sword,Conquerors of Wraeclast,0,0,ailment;charge;ignite;jewel;onkill;skill;weapon
+sword:11,Sable Edge,Covetous Blade,Two Hand Sword,Conquerors of Wraeclast,0,0,ailment;attributes;bleed;onkill;skill
+sword:12,Shiversting,Bastard Sword,Two Hand Sword,Conquerors of Wraeclast,0,0,ailment;onkill;skill
+talisman:1,Amor Mandragora,Changeling Talisman,Talisman,Fate of the Vaal,0,0,attributes;onkill;presence
+talisman:2,The Flesh Poppet,Vicious Talisman,Talisman,Fate of the Vaal,0,0,attributes;presence
+talisman:3,Fury of the King,Ashbark Talisman,Talisman,Fate of the Vaal,0,0,ailment;attributes;onkill;presence;skill
+talisman:4,Hysseg's Claw,Familial Talisman,Talisman,Fate of the Vaal,0,0,attributes;minion;movement;onkill;skill
+talisman:5,Spiteful Floret,Nettle Talisman,Talisman,Runes of Aldur,0,2,ailment;attributes;bleed;onhit;onkill;skill
+talisman:6,Surge of the Tide,Lumbering Talisman,Talisman,Runes of Aldur,0,0,armour;attributes;defence;onkill
+wand:1,Adonia's Ego,Siphoning Wand,Wand,Dawn of the Hunt,0,0,charge;mana;onkill;resistance;skill
+wand:2,Ashcaller,Searing Wand,Wand,Conquerors of Wraeclast,0,0,onkill;skill;spirit
+wand:3,Cursecarver,Acrid Wand,Wand,Dawn of the Hunt,5,2,curse;onkill;regen;skill
+wand:4,Enezun's Charge,Volatile Wand,Wand,,0,2,charge;onkill;skill
+wand:5,Grasp of Undeath,Galvanic Wand,Wand,Conquerors of Wraeclast,0,0,life;minion;onkill;skill;trigger
+wand:6,Lifesprig,Attuned Wand,Wand,,0,2,life;mana;onkill;regen;skill
+wand:7,Liminal Coil,Twisted Wand,Wand,Runes of Aldur,0,2,curse;onkill;skill
+wand:8,Runeseeker's Call,Runic Fork,Wand,Runes of Aldur,0,2,onkill;skill
+wand:9,Sanguine Diviner,Bone Wand,Wand,,0,2,bleed;conversion;onkill;skill
+wand:10,Shattered Moon,Frigid Wand,Wand,Conquerors of Wraeclast,0,0,ailment;bleed;onhit;onkill;skill;trigger
+wand:11,The Wicked Quill,Withered Wand,Wand,Dawn of the Hunt,0,2,mana;onhit;onkill;resistance;skill;wither

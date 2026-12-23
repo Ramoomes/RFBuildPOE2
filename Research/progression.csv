@@ -4,3 +4,319 @@ version,candidate,engine,scenario,active_ignite_dps,full_ignite_damage,ignite_du
 2.1,E0027,Stable,L83 Pinnacle,222992,,,,,5974,reported model
 2.1,D0049,Dev,L83 Pinnacle,273079,1284968,4.705,3.7,47698,6338,reported model
 2.1,E0031,Dev,L83 Pinnacle,309982,1714152,5.530,3.7,46482,6430,hypothetical gear
+2.2,N0002,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,292370.449,1490686.945,5.098623853211,,37991.111,9311,technical; cost unverified
+2.2,N0002,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,347820.017,1773403.434,5.098623853211,3.7,37991.111,9311,technical; cost unverified
+2.2,Y001,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,663835.494,1773013.864,2.6708633093525,,26123.12,6495,technical; cost unverified
+2.2,Y001,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,787624.49,2103637.351,2.6708633093525,3.7,26123.12,6495,technical; cost unverified
+2.2,Y005,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,862987.465,2304921.556,2.6708633093525,,26123.12,6495,technical; cost unverified
+2.2,Y005,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1023913.406,2734732.748,2.6708633093525,2.4,26123.12,6495,technical; cost unverified
+2.2,Y009,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,925748.073,2472546.562,2.6708633093525,,26123.12,6495,technical; cost unverified
+2.2,Y009,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1098377.324,2933615.696,2.6708633093525,2.4,26123.12,6495,technical; cost unverified
+2.2,Y017,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,986452.865,2634680.763,2.6708633093525,,23775.97,6219,technical; cost unverified
+2.2,Y017,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1159082.116,3095749.897,2.6708633093525,2.4,23775.97,6219,technical; cost unverified
+2.2,Y021,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,1000646.431,2634680.763,2.6329787234043,,23775.97,6219,seasonal diagnostic
+2.2,Y021,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1175759.557,3095749.897,2.6329787234043,2.4,23775.97,6219,seasonal diagnostic
+2.2,Ancient Aegis,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,290036.039,1603856.007,5.52985,3.7,48847,6492,existing E0027 gear; no new purchase
+2.2,WideLong,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,620653.101,3058383.673,4.927686,3.7,26123,6495,technical; cost unverified
+2.3,M023,Stable 0.27.0 native,L83 Pinnacle neutral,682030.067,4420142.229,6.4808612440191,1.7,26123.12,6495,technical; cost/cadence unverified
+2.3,M023,Dev fe64d19 native,L83 Pinnacle neutral,682030.067,4420142.229,6.4808612440191,1.7,26123.12,6495,technical; cost/cadence unverified
+2.3,M023,external Light model,L83 Pinnacle neutral,803013.958,5204222.039,6.4808612440191,2.4,26123.12,6495,technical; cost/cadence unverified
+2.3,Q048,Stable 0.27.0 native,L83 Pinnacle neutral,433617.187,2191052.945,5.0529661016949,2.9,45529.873,9302,technical; cost/cadence unverified
+2.3,Q048,Dev fe64d19 native,L83 Pinnacle neutral,433617.187,2191052.945,5.0529661016949,2.9,45529.873,9302,technical; cost/cadence unverified
+2.3,Q048,external Light model,L83 Pinnacle neutral,513656.059,2595486.653,5.0529661016949,3.7,45529.873,9302,technical; cost/cadence unverified
+2.3,R009,Stable 0.27.0 native,L83 Pinnacle neutral,877541.539,4435601.689,5.0545774647887,2.9,16585.968,2962,technical; cost/cadence unverified
+2.3,R009,Dev fe64d19 native,L83 Pinnacle neutral,877541.539,4435601.689,5.0545774647887,2.9,16585.968,2962,technical; cost/cadence unverified
+2.3,R009,external Light model,L83 Pinnacle neutral,1018880.088,5150008.333,5.0545774647887,3.7,16585.968,2962,technical; cost/cadence unverified
+2.3,R027,Stable 0.27.0 native,L83 Pinnacle neutral,970239.589,3045130.94,3.1385350318471,2.9,16585.968,2962,technical; cost/cadence unverified
+2.3,R027,Dev fe64d19 native,L83 Pinnacle neutral,970239.589,3045130.94,3.1385350318471,2.9,16585.968,2962,technical; cost/cadence unverified
+2.3,R027,external Light model,L83 Pinnacle neutral,1126508.266,3535585.658,3.1385350318471,3.7,16585.968,2962,technical; cost/cadence unverified
+2.3,R067,Stable 0.27.0 native,L83 Pinnacle neutral,1385023.63,4302508.888,3.1064516129032,1.7,15988.803,2987,technical; cost/cadence unverified
+2.3,R067,Dev fe64d19 native,L83 Pinnacle neutral,1385023.63,4302508.888,3.1064516129032,1.7,15988.803,2987,technical; cost/cadence unverified
+2.3,R067,external Light model,L83 Pinnacle neutral,1598284.459,4964993.336,3.1064516129032,2.4,15988.803,2987,technical; cost/cadence unverified
+2.3,R070,Stable 0.27.0 native,L83 Pinnacle neutral,1310030.81,4069547.324,3.1064516129032,1.7,16738.236,2991,technical; cost/cadence unverified
+2.3,R070,Dev fe64d19 native,L83 Pinnacle neutral,1310030.81,4069547.324,3.1064516129032,1.7,16738.236,2991,technical; cost/cadence unverified
+2.3,R070,external Light model,L83 Pinnacle neutral,1523291.64,4732031.772,3.1064516129032,2.4,16738.236,2991,technical; cost/cadence unverified
+2.3,S017,Stable 0.27.0 native,L83 Pinnacle neutral,360036.086,2003679.086,5.5652173913043,2.9,45302.361,13400,technical; cost/cadence unverified
+2.3,S017,Dev fe64d19 native,L83 Pinnacle neutral,360036.086,2003679.086,5.5652173913043,2.9,45302.361,13400,technical; cost/cadence unverified
+2.3,S017,external Light model,L83 Pinnacle neutral,439558.619,2446239.272,5.5652173913043,3.7,45302.361,13400,technical; cost/cadence unverified
+2.3,S024,Stable 0.27.0 native,L83 Pinnacle neutral,408839.775,2065853.523,5.0529661016949,2.9,49940.707,11253,technical; cost/cadence unverified
+2.3,S024,Dev fe64d19 native,L83 Pinnacle neutral,408839.775,2065853.523,5.0529661016949,2.9,49940.707,11253,technical; cost/cadence unverified
+2.3,S024,external Light model,L83 Pinnacle neutral,484305.129,2447177.398,5.0529661016949,3.7,49940.707,11253,technical; cost/cadence unverified
+2.3,S029,Stable 0.27.0 native,L83 Pinnacle neutral,275463.951,1533016.772,5.5652173913043,2.9,63292.375,15291,technical; cost/cadence unverified
+2.3,S029,Dev fe64d19 native,L83 Pinnacle neutral,275463.951,1533016.772,5.5652173913043,2.9,63292.375,15291,technical; cost/cadence unverified
+2.3,S029,external Light model,L83 Pinnacle neutral,336306.717,1871619.991,5.5652173913043,3.7,63292.375,15291,technical; cost/cadence unverified
+2.3,T006,Stable 0.27.0 native,L83 Pinnacle neutral,1402894.902,4302508.888,3.0668789808917,1.7,16738.236,2991,technical; cost/cadence unverified
+2.3,T006,Dev fe64d19 native,L83 Pinnacle neutral,1402894.902,4302508.888,3.0668789808917,1.7,16738.236,2991,technical; cost/cadence unverified
+2.3,T006,external Light model,L83 Pinnacle neutral,1618907.484,4964993.336,3.0668789808917,2.4,16738.236,2991,technical; cost/cadence unverified
+2.3,T018,Stable 0.27.0 native,L83 Pinnacle neutral,962298.055,4856168.398,5.0464285714286,2.9,16738.236,2991,technical; cost/cadence unverified
+2.3,T018,Dev fe64d19 native,L83 Pinnacle neutral,962298.055,4856168.398,5.0464285714286,2.9,16738.236,2991,technical; cost/cadence unverified
+2.3,T018,external Light model,L83 Pinnacle neutral,1110469.16,5603903.296,5.0464285714286,3.7,16738.236,2991,technical; cost/cadence unverified
+2.3,T006_L20_Heightened_10Wither,Stable 0.27.0 native,L83 Pinnacle conditional curse/Wither,2946079.295,9035268.665,3.0668789808917,1.7,16298.35,2909,conditional; not sustained or client verified
+2.3,T006_L20_Heightened_10Wither,Dev fe64d19 native,L83 Pinnacle conditional curse/Wither,2946079.295,9035268.665,3.0668789808917,1.7,16298.35,2909,conditional; not sustained or client verified
+2.3,T006_L20_Heightened_10Wither,external Light model,L83 Pinnacle conditional curse/Wither,3399705.717,10426486.006,3.0668789808917,2.4,16298.35,2909,conditional; not sustained or client verified
+2.3,T006_AuraWither13_Vit1,Stable 0.27.0 native,L83 Pinnacle conditional curse/Wither,2441037.13,7486365.465,3.0668789808917,1.7,16738.236,2991,conditional; not sustained or client verified
+2.3,T006_AuraWither13_Vit1,Dev fe64d19 native,L83 Pinnacle conditional curse/Wither,2441037.13,7486365.465,3.0668789808917,1.7,16738.236,2991,conditional; not sustained or client verified
+2.3,T006_AuraWither13_Vit1,external Light model,L83 Pinnacle conditional curse/Wither,2816899.023,8639088.405,3.0668789808917,2.4,16738.236,2991,conditional; not sustained or client verified
+2.1-recheck-2.4,E0027,0.27.0 native,L83 neutral pinned A/B,241234.56396,,5.529850746,2.9,,,historical value 290036 was corrected Light; preserve original row
+2.4,D018,Stable 0.27.0 native,L83 Pinnacle neutral,416269.779744,2115728.3224935057,5.0825892857143,2.9,51487.227321545,11588,post-ignite; full basket unknown
+2.4,D018,Dev fe64d19 native,L83 Pinnacle neutral,416269.779744,2115728.3224935057,5.0825892857143,2.9,51487.227321545,11588,post-ignite; full basket unknown
+2.4,D018,external Light model,L83 Pinnacle neutral,493106.595072,2506258.296828007,5.0825892857143,3.7,51487.227321545,11588,post-ignite; full basket unknown
+2.4,A022,Stable 0.27.0 native,L83 Pinnacle neutral,465151.043292,2350392.453922493,5.0529661016949,2.9,45529.873228343,9302,post-ignite; full basket unknown
+2.4,A022,Dev fe64d19 native,L83 Pinnacle neutral,465151.043292,2350392.453922493,5.0529661016949,2.9,45529.873228343,9302,post-ignite; full basket unknown
+2.4,A022,external Light model,L83 Pinnacle neutral,551010.566496,2784237.7141799917,5.0529661016949,3.7,45529.873228343,9302,post-ignite; full basket unknown
+2.4,A033,Stable 0.27.0 native,L83 Pinnacle neutral,438569.946516,2216079.0729674934,5.0529661016949,2.9,49940.707289231,11253,post-ignite; full basket unknown
+2.4,A033,Dev fe64d19 native,L83 Pinnacle neutral,438569.946516,2216079.0729674934,5.0529661016949,2.9,49940.707289231,11253,post-ignite; full basket unknown
+2.4,A033,external Light model,L83 Pinnacle neutral,519523.019808,2625132.2081399923,5.0529661016949,3.7,49940.707289231,11253,post-ignite; full basket unknown
+2.4,E053,Stable 0.27.0 native,L83 Pinnacle neutral,365815.055424,1859287.6812510053,5.0825892857143,3.3,51487.227321545,11588,post-ignite; full basket unknown
+2.4,E053,Dev fe64d19 native,L83 Pinnacle neutral,365815.055424,1859287.6812510053,5.0825892857143,3.3,51487.227321545,11588,post-ignite; full basket unknown
+2.4,E053,external Light model,L83 Pinnacle neutral,433338.726912,2202482.770488006,5.0825892857143,4,51487.227321545,11588,post-ignite; full basket unknown
+2.4,F013,Stable 0.27.0 native,L83 Pinnacle neutral,231320.411712,1198167.4450395,5.1796875,2.9,72633.493168547,18441,post-ignite; full basket unknown
+2.4,F013,Dev fe64d19 native,L83 Pinnacle neutral,231320.411712,1198167.4450395,5.1796875,2.9,72633.493168547,18441,post-ignite; full basket unknown
+2.4,F013,external Light model,L83 Pinnacle neutral,286425.535968,1483594.76833425,5.1796875,3.7,72633.493168547,18441,post-ignite; full basket unknown
+2.4,F007,Stable 0.27.0 native,L83 Pinnacle neutral,249486.936192,1409211.3661469999,5.6484375,2.9,74891.758461259,17830,post-ignite; full basket unknown
+2.4,F007,Dev fe64d19 native,L83 Pinnacle neutral,249486.936192,1409211.3661469999,5.6484375,2.9,74891.758461259,17830,post-ignite; full basket unknown
+2.4,F007,external Light model,L83 Pinnacle neutral,304592.060448,1720469.2164367498,5.6484375,3.7,74891.758461259,17830,post-ignite; full basket unknown
+2.4,E009,Stable 0.27.0 native,L83 Pinnacle neutral,1529518.027908,4099010.893263024,2.6799363057325,1.7,15305.786068317,2724,post-ignite; full basket unknown
+2.4,E009,Dev fe64d19 native,L83 Pinnacle neutral,1529518.027908,4099010.893263024,2.6799363057325,1.7,15305.786068317,2724,post-ignite; full basket unknown
+2.4,E009,external Light model,L83 Pinnacle neutral,1757318.585256,4709501.877366028,2.6799363057325,2.4,15305.786068317,2724,post-ignite; full basket unknown
+2.4,E019,Stable 0.27.0 native,L83 Pinnacle neutral,1780762.639929,4772330.450637778,2.6799363057325,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E019,Dev fe64d19 native,L83 Pinnacle neutral,1780762.639929,4772330.450637778,2.6799363057325,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E019,external Light model,L83 Pinnacle neutral,2045982.607578,5483103.070945532,2.6799363057325,2.4,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E018,Stable 0.27.0 native,L83 Pinnacle neutral,1772596.108023,5335396.894678434,3.0099337748344,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E018,Dev fe64d19 native,L83 Pinnacle neutral,1772596.108023,5335396.894678434,3.0099337748344,1.7,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,E018,external Light model,L83 Pinnacle neutral,2036599.783686,6130030.474736924,3.0099337748344,2.4,15305.786068317,2724,technical; double Fireflower exact roll unverified
+2.4,C020,Stable 0.27.0 native,L83 Pinnacle neutral,1122965.534808,5920710.077178009,5.2723880597015,2.9,16738.236201461,2991,technical; double Fireflower exact roll unverified
+2.4,C020,Dev fe64d19 native,L83 Pinnacle neutral,1122965.534808,5920710.077178009,5.2723880597015,2.9,16738.236201461,2991,technical; double Fireflower exact roll unverified
+2.4,C020,external Light model,L83 Pinnacle neutral,1295875.625616,6832359.17535601,5.2723880597015,3.7,16738.236201461,2991,technical; double Fireflower exact roll unverified
+2.4,E044,Stable 0.27.0 native,L83 Pinnacle neutral,749399.51268,3781791.1122030215,5.0464285714286,3.6,16738.236201461,2991,post-ignite; full basket unknown
+2.4,E044,Dev fe64d19 native,L83 Pinnacle neutral,749399.51268,3781791.1122030215,5.0464285714286,3.6,16738.236201461,2991,post-ignite; full basket unknown
+2.4,E044,external Light model,L83 Pinnacle neutral,864789.28536,4364097.357906025,5.0464285714286,4.2,16738.236201461,2991,post-ignite; full basket unknown
+2.4,E019_manual,external Light model,manual Despair/Heightened + ten Wither,4327253,,,,,2724,"conditional, not sustained; exact item unverified"
+2.5,M000,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,416269.779744,2115728.3224935057,5.0825892857143,,56381.402864072,12703,depleted Phys 10125; exact price and game rate unconfirmed
+2.5,M000,external Light model,L83 Pinnacle neutral before stack/curse,493106.595072,2506258.296828007,5.0825892857143,3.7,56381.402864072,12703,depleted Phys 10125; exact price and game rate unconfirmed
+2.5,M003,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,297374.17788,1592095.5984960136,5.3538461538462,,72572.295302669,16096,depleted Phys 10733; exact price and game rate unconfirmed
+2.5,M003,external Light model,L83 Pinnacle neutral before stack/curse,356718.586185,1909816.4306520165,5.3538461538462,3.7,72572.295302669,16096,depleted Phys 10733; exact price and game rate unconfirmed
+2.5,M004,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,294554.79144,1577001.0372480135,5.3538461538462,,61261.257500685,15003,depleted Phys 11297; exact price and game rate unconfirmed
+2.5,M004,external Light model,L83 Pinnacle neutral before stack/curse,353336.55903,1891709.5775760163,5.3538461538462,3.7,61261.257500685,15003,depleted Phys 11297; exact price and game rate unconfirmed
+2.5,M002,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,231320.411712,1198167.4450395,5.1796875,,71653.638171089,18536,depleted Phys 10749; exact price and game rate unconfirmed
+2.5,M002,external Light model,L83 Pinnacle neutral before stack/curse,286425.535968,1483594.76833425,5.1796875,3.7,71653.638171089,18536,depleted Phys 10749; exact price and game rate unconfirmed
+2.5,L001,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,412066.296096,2094363.7415415058,5.0825892857143,,50764.122501255,12703,depleted Phys 10125; exact price and game rate unconfirmed
+2.5,L001,external Light model,L83 Pinnacle neutral before stack/curse,488127.214848,2480950.152252007,5.0825892857143,3.7,50764.122501255,12703,depleted Phys 10125; exact price and game rate unconfirmed
+2.5,K115,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,1546630.06173,4144870.0539675243,2.6799363057325,,15497.53136173,2760,depleted Phys 2760; exact price and game rate unconfirmed
+2.5,K115,external Light model,L83 Pinnacle neutral before stack/curse,1776979.21986,4762191.1258350285,2.6799363057325,2.4,15497.53136173,2760,depleted Phys 2760; exact price and game rate unconfirmed
+2.5,K117,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,1800688.020807,4825729.202258279,2.6799363057325,,15497.53136173,2760,hypothetical Fireflower +6/+1; depleted Phys 2760; exact price and game rate unconfirmed
+2.5,K117,external Light model,L83 Pinnacle neutral before stack/curse,2068875.598374,5544454.828126533,2.6799363057325,2.4,15497.53136173,2760,hypothetical Fireflower +6/+1; depleted Phys 2760; exact price and game rate unconfirmed
+2.5,K121,Stable 0.27 / Dev matched (neutral),L83 Pinnacle neutral before stack/curse,1135619.38971,5987426.110672508,5.2723880597015,,16918.702359968,3024,hypothetical Fireflower +6/+1; depleted Phys 3024; exact price and game rate unconfirmed
+2.5,K121,external Light model,L83 Pinnacle neutral before stack/curse,1310477.87442,6909347.89759501,5.2723880597015,3.7,16918.702359968,3024,hypothetical Fireflower +6/+1; depleted Phys 3024; exact price and game rate unconfirmed
+2.6,R26G000,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,416269.78,2115728.322,5.082589,,59400.85,13135,new Life + attribute reroute
+2.6,R26G000,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,493106.595,2506258.297,5.082589,3.7,59400.85,13135,new Life + attribute reroute
+2.6,R26G004,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,333360.964,1645767.479,4.936893,,68341.61,15014,Ruby Grand Spectrum x3
+2.6,R26G004,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,399741.375,1973480.478,4.936893,3.7,68341.61,15014,Ruby Grand Spectrum x3
+2.6,R26G005,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,333360.964,1645767.479,4.936893,,61819.36,13645,Grand Spectrum x3 + Vitality
+2.6,R26G005,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,399741.375,1973480.478,4.936893,3.7,61819.36,13645,Grand Spectrum x3 + Vitality
+2.6,R26G008,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,333360.964,1645767.479,4.936893,,62420.77,13774,Flesh quality only ring before corruption
+2.6,R26G008,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,397553.01,1962676.753,4.936893,3.7,62420.77,13774,Flesh quality only ring before corruption
+2.6,NBT_M000_1_0,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,416269.78,2115728.322,5.082589,,59002.59,11648,Duskblight + Greater Glacial
+2.6,NBT_M000_1_0,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,518437.413,2635004.442,5.082589,3.9,59002.59,11648,Duskblight + Greater Glacial
+2.6,NBT_K115_1_2,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,1538074.045,4121940.474,2.679936,,13750.93,2317,Duskblight + rare jewel cold corruption
+2.6,NBT_K115_1_2,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,1842668.086,4938233.104,2.679936,2.5,13750.93,2317,Duskblight + rare jewel cold corruption
+2.6,XOPH_FIRE,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,114453.33,719676.409,6.287946,,68737.26,15387,Xoph + reflected ring; neutral QA scenario distinct from resist axis
+2.6,XOPH_FIRE,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,137460.488,864344.186,6.287946,3.6,68737.26,15387,Xoph + reflected ring; neutral QA scenario distinct from resist axis
+2.6,Y003,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,416269.78,2115728.322,5.082589,,56833.73,12703,five-point transfer; actual gold unknown
+2.6,Y003,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,493106.595,2506258.297,5.082589,3.7,56833.73,12703,five-point transfer; actual gold unknown
+2.6,W013,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,417216.306,2139643.081,5.128378,,57698.33,12909,exact sourced Heart variant not market verified
+2.6,W013,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,494227.835,2534587.342,5.128378,3.7,57698.33,12909,exact sourced Heart variant not market verified
+2.6,Z008,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,246628.599,1297832.461,5.262295,,68257.35,16374,three Ruby Grand Spectrum and paid Ancient Aegis
+2.6,Z008,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,300064.795,1579029.495,5.262295,3.7,68257.35,16374,three Ruby Grand Spectrum and paid Ancient Aegis
+2.6,Portable_M000_five_greater_FF2,Stable 0.27.0 / Dev fe64d19 native,L83 Pinnacle,166356.476,852757.763,5.126087,,48826.91,11759,no CoW belt Bloodmark or Pale; not future-drop promise
+2.6,Portable_M000_five_greater_FF2,Stable 0.27.0 / Dev fe64d19 Light model,L83 Pinnacle,195345.328,1001357.136,5.126087,3.7,48826.91,11759,no CoW belt Bloodmark or Pale; not future-drop promise
+2.7,EC27_G000_gloves_dropAilment,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,389250.2403,1978399.101,5.08258929,,59400.847,13135,exact basket unobserved
+2.7,EC27_G000_gloves_dropAilment,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,466087.0556,2368929.075,5.08258929,3.7,59400.847,13135,exact basket unobserved
+2.7,F00,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,384677.8768,2115728.322,5.5,,59400.847,13135,exact basket unobserved
+2.7,F00,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,455683.3267,2506258.297,5.5,3.7,59400.847,13135,exact basket unobserved
+2.7,G000_reactive_short,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,375613.4519,2065873.985,5.5,,55506.447,12311,exact basket unobserved
+2.7,G000_reactive_short,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,457897.9403,2518438.672,5.5,3.8,55506.447,12311,exact basket unobserved
+2.7,G005_reactive_long,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,260311.8214,1860046.288,7.14545455,,58153.79,12872,exact basket unobserved
+2.7,G005_reactive_long,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,321829.7136,2299619.59,7.14545455,3.8,58153.79,12872,exact basket unobserved
+2.7,J_bal_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,425690.4969,2285772.886,5.36956522,,59400.847,13135,exact basket unobserved
+2.7,J_bal_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,500043.3476,2685015.367,5.36956522,3.7,59400.847,13135,exact basket unobserved
+2.7,J_bal_fast_1_7_0,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,457800.1561,2189479.007,4.7826087,,59400.847,13135,exact basket unobserved
+2.7,J_bal_fast_1_7_0,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,534663.2819,2557085.261,4.7826087,3.7,59400.847,13135,exact basket unobserved
+2.7,J_deep_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,340875.4147,1785537.886,5.23809524,,62243.077,13735,exact basket unobserved
+2.7,J_deep_fast_1_4_0,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,404833.4821,2120556.335,5.23809524,3.7,62243.077,13735,exact basket unobserved
+2.7,TX_fast_fast,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1974961.1468,2122768.749,1.07484076,,13750.931,2317,exact basket unobserved
+2.7,TX_fast_fast,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2316835.6801,2490229.433,1.07484076,2.5,13750.931,2317,exact basket unobserved
+2.7,TX_long_long,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1509524.4434,5292770.08,3.50625,,13750.931,2317,exact basket unobserved
+2.7,TX_long_long,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,1770829.8192,6208972.054,3.50625,2.5,13750.931,2317,exact basket unobserved
+2.7,V27_G000_aegis,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,359554.1963,1977548.079,5.5,,60510.901,13267,exact basket unobserved
+2.7,V27_G000_aegis,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,425922.2122,2342572.167,5.5,3.7,60510.901,13267,exact basket unobserved
+2.7,V27_G000_reserve,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,355536.3974,1955450.185,5.5,,59517.996,13059,exact basket unobserved
+2.7,V27_G000_reserve,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,421162.7912,2316395.352,5.5,3.7,59517.996,13059,exact basket unobserved
+2.7,Width27,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,401012.7869,2452347.428,6.11538462,,60757.993,11987,exact basket unobserved
+2.7,Width27,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,494146.2749,3021894.527,6.11538462,3.9,60757.993,11987,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_ignite_sapphire_q20_n6,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,431495.6013,2193114.92,5.08258929,,59400.847,13135,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_ignite_sapphire_q20_n6,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,506004.3294,2571812.183,5.08258929,3.7,59400.847,13135,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_q20_n6,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,415614.1298,2162492.269,5.203125,,59400.847,13135,exact basket unobserved
+2.7,EC27_Rare_Repaired_hybrid_q20_n6,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,500988.5899,2606706.257,5.203125,3.7,59400.847,13135,exact basket unobserved
+2.7,TL27_Capped_Technical_Diamond,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1787668.2328,3356147.845,1.87738854,,13750.931,2317,exact basket unobserved
+2.7,TL27_Capped_Technical_Diamond,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2094487.8869,3932167.546,1.87738854,2.5,13750.931,2317,exact basket unobserved
+2.7,TL27_Capped_Technical_Sapphire,Stable 0.27.0 / Dev fe64d19f native,L83 Pinnacle,1800242.1072,3173356.708,1.76273885,,14128.991,2317,exact basket unobserved
+2.7,TL27_Capped_Technical_Sapphire,Stable 0.27.0 / Dev fe64d19f Light model,L83 Pinnacle,2107476.6558,3714930.984,1.76273885,2.5,14128.991,2317,exact basket unobserved
+2.8,N28_PEAK_sixPerfect,Stable+Dev,L83 Pinnacle neutral,2397220,3607281,1.505,2.5,13751,2317,technical HOLD model
+2.8,SixP_LONG_DnFerSL_o2n6,Stable+Dev,L83 Pinnacle neutral,1082424,14053765,12.9836,2.5,13751,2317,technical HOLD separate one-ignite
+2.8,V28_PEAK_Contact20,Stable+Dev,L83 Despair20 plus 10 actually achieved Wither,4243079,6384888,1.505,2.5,13751,2317,conditional HOLD model
+2.8,V28_LONG_Contact20,Stable+Dev,L83 Despair20 plus 10 actually achieved Wither,2546916,22796981,8.9508,2.5,13751,2317,conditional HOLD separate one-ignite
+2.9,Deep_618K,PoB 0.27.0 / fe64d19f external Light,neutral L83 Pinnacle while ignited,618758.040303,1409828.446260,2.278481013,3.7,56201.630286,12057,LAB HOLD actual cadence unverified
+2.9,Deep_618K,PoB 0.27.0 / fe64d19f native,neutral L83 Pinnacle active native,532465.318359,1213212.117780,2.278481013,2.9,56201.630286,12057,LAB HOLD native radius and active
+2.9,K29_manual_18_armor_reg,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle already affected by Despair18 no Wither,780709.749598,1778832.340857,2.278481013,3.7,54766.945015,12104,LAB HOLD applied manual curse not neutral
+2.9,K29_aura_18_armorVT_reg,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle inside active Blasphemy and Despair18,675319.361916,1346364.550655,1.993670886,3.7,54766.945015,12104,LAB HOLD aura contact range not neutral
+2.9,Wide__Five_Petals,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle neutral radius test,158356.014336,686621.780910,4.335937500,5.1,61368.760000,10022,LAB HOLD full caps while ignited
+2.9,Masterwork_Recovery_Paid8,PoB 0.27.0 / fe64d19f external Light,L83 Pinnacle white Ornate with 663.7 regen,391018.000000,,,3.7,55315,8158,LAB HOLD
+3.0,Deep_A196_Mageblood_680,Stable 0.27.0 / Dev 4ca8cb20 external Light,L83 neutral while ignited,679825.411434,1321882.744455,1.9444444444,3.7,57979.0582,12098,LAB HOLD exact gear and server cadence unknown
+3.0,Deep_A196_Mageblood_680,Stable 0.27.0 / Dev 4ca8cb20 native,L83 neutral native,587810.825492,1142965.494011,1.9444444444,2.9,57979.0582,12098,LAB HOLD native
+3.0,Deep_Refined_673,Stable 0.27.0 / Dev 4ca8cb20 external Light,L83 neutral while ignited,673020.257774,1277116.754209,1.8975903614,3.7,56557.01,12135,LAB HOLD gear and server cadence
+3.0,Deep_Refined_Long_592,Stable 0.27.0 / Dev 4ca8cb20 external Light,L83 neutral while ignited longer,591933.48,2493418,4.21233,3.7,56557.01,12135,LAB HOLD longer effect
+3.0,R7_Plain_Neural_PlusOne,Stable 0.27.0 / Dev 4ca8cb20 external Light,L83 neutral short while ignited,123512.098320,160565.727816,1.3,3.7,26050,6727,Rules PASS no current full market quote
+3.1,K31P_133,Stable fe64d19f / Dev 4ca8cb20 native,L83 Pinnacle neutral while ignited,661003.6831125,1161056.65528126,1.7565055762082,,58544.568197374,12040,LAB HOLD exact kit; no LIVE; radius shown only in MODEL
+3.1,K31P_133,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 Pinnacle neutral while ignited,764322.1984125,1342536.20353127,1.7565055762082,3.7,58544.568197374,12040,LAB HOLD exact kit; no LIVE; radius shown only in MODEL
+3.1,K31P_134,Stable fe64d19f / Dev 4ca8cb20 native,L83 Pinnacle neutral while ignited,587285.8002375,2266824.89840627,3.8598326359833,,58544.568197374,12040,LAB HOLD exact kit; no LIVE; radius shown only in MODEL
+3.1,K31P_134,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 Pinnacle neutral while ignited,679081.8045375,2621142.11165628,3.8598326359833,3.7,58544.568197374,12040,LAB HOLD exact kit; no LIVE; radius shown only in MODEL
+3.1,K31P_135,Stable fe64d19f / Dev 4ca8cb20 native,L83 Pinnacle neutral while ignited,651174.6320625,1161056.65528123,1.7830188679245,,60917.082923212,12537,LAB HOLD exact kit; no LIVE; radius shown only in MODEL
+3.1,K31P_135,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 Pinnacle neutral while ignited,752956.8125625,1342536.20353123,1.7830188679245,3.7,60917.082923212,12537,LAB HOLD exact kit; no LIVE; radius shown only in MODEL
+3.2,MP2_F_RecM,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,677727.160656,1190431.53684001,1.7565055762082,,58544.568197374,12040,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP2_F_RecM,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,792862.276752,1392667.01028002,1.7565055762082,3.7,58544.568197374,12040,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP3_S_Freeze,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,698450.62716,1245350.64653998,1.7830188679245,,59799.001270805,12306,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP3_S_Freeze,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,814859.06502,1452909.08762998,1.7830188679245,3.7,59799.001270805,12306,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MPR_0,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,672044.68149,1198268.34718498,1.7830188679245,,60917.082923212,12537,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MPR_0,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,786214.43433,1401835.17064498,1.7830188679245,3.8,60917.082923212,12537,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MPT_Long_HybridQ,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,962440.472565,12495948.43067995,12.983606557377,,13750.931155226,2317,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MPT_Long_HybridQ,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,1150575.0399,14938613.63279994,12.983606557377,2.5,13750.931155226,2317,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MPT_Peak_HybridQ,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,2312732.627205,3480147.02660626,1.5047770700637,,13750.931155226,2317,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MPT_Peak_HybridQ,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,2752042.90647,4141211.06148752,1.5047770700637,2.5,13750.931155226,2317,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_F_M7,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,708993.278136,1245350.64654002,1.7565055762082,,58544.568197374,12040,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_F_M7,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,827158.824492,1452909.08763002,1.7565055762082,3.7,58544.568197374,12040,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_L_M7,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,629923.395816,2431398.88134002,3.8598326359833,,58544.568197374,12040,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_L_M7,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,734910.628452,2836632.02823003,3.8598326359833,3.7,58544.568197374,12040,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_S_2V6GM,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,536148.1125,1001304.28124999,1.8675889328063,,60521.663802239,12456,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_S_2V6GM,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,630510.1803,1177533.83474998,1.8675889328063,3.7,60521.663802239,12456,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_S_M7,Stable fe64d19f / Dev 4ca8cb20 native,L83 neutral while ignited,698450.62716,1245350.64653998,1.7830188679245,,60917.082923212,12537,LAB HOLD exact kit; no LIVE; technical cases not protected
+3.2,MP_S_M7,Stable fe64d19f / Dev 4ca8cb20 external Light,L83 neutral while ignited,814859.06502,1452909.08762998,1.7830188679245,3.7,60917.082923212,12537,LAB HOLD exact kit; no LIVE; technical cases not protected
+4.0,V4_Auto_Boon_1009k,Stable fe64d19f / Dev e18d730c native,Pinnacle L83 within auto aura; zero Wither,864971.79932592,1519327.7887788187,1.7565055762082,,58544.568197374,12040,LAB numeric dry gates PASS; complete exact gear HOLD; live cadence unknown
+4.0,V4_Auto_Boon_1009k,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83 within auto aura; zero Wither,1009133.7658802,1772549.0869085514,1.7565055762082,3.7,58544.568197374,12040,LAB numeric dry gates PASS; complete exact gear HOLD; live cadence unknown
+4.0,V4_Auto_Double_Boon_1026k,Stable fe64d19f / Dev e18d730c native,Pinnacle L83 within auto aura; zero Wither,879151.66488864,1544234.8017096191,1.7565055762082,,59294.501013012,12201,LAB numeric dry gates PASS; complete exact gear HOLD; live cadence unknown
+4.0,V4_Auto_Double_Boon_1026k,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83 within auto aura; zero Wither,1025676.9423701,1801607.268661257,1.7565055762082,3.7,59294.501013012,12201,LAB numeric dry gates PASS; complete exact gear HOLD; live cadence unknown
+4.0,V4_Manual_Despair_S18,Stable fe64d19f / Dev e18d730c native,Pinnacle L83 already manually cursed,921954.8278512,1643862.853432774,1.7830188679245,,60221.690675984,12395,LAB numeric dry gates PASS; complete exact gear HOLD; live cadence unknown
+4.0,V4_Manual_Despair_S18,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83 already manually cursed,1075613.9658264,1917839.9956715698,1.7830188679245,3.7,60221.690675984,12395,LAB numeric dry gates PASS; complete exact gear HOLD; live cadence unknown
+4.0-final,V4_Auto_Double_Boon_B17_D17,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; within aura; zero Wither,872061.73210728,1531781.295244219,1.7565055762082,,60398.947523316,12429,LAB numeric gate PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Auto_Double_Boon_B17_D17,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; within aura; zero Wither,1017405.3541252,1787078.1777849921,1.7565055762082,3.7,60398.947523316,12429,LAB numeric gate PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Auto_Double_Boon_B19_D18,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; within aura; zero Wither,879151.66488864,1544234.8017096191,1.7565055762082,,59676.284991883,12282,LAB numeric gate PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Auto_Double_Boon_B19_D18,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; within aura; zero Wither,1025676.9423701,1801607.268661257,1.7565055762082,3.7,59676.284991883,12282,LAB numeric gate PASS; full gear HOLD; live unmeasured
+4.0-final,MPR_6_reconstructed,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; neutral; restored historical fixture,656720.43957,1170944.9347049815,1.7830188679245,4.2,60917.082923212,12537,Reconstruction; matches historical numeric row; full gear HOLD
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 0 explicitly conditional,949717.36820142,1668183.8530675704,1.7565055762082,3.7,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 0 explicitly conditional,811804.61506326,1425939.3331501675,1.7565055762082,,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 1 explicitly conditional,997203.23661149,1751593.0457209472,1.7565055762082,3.7,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 1 explicitly conditional,852394.84581642,1497236.2998076708,1.7565055762082,,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 3 explicitly conditional,1092174.9734316,1918411.4310276483,1.7565055762082,3.7,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 3 explicitly conditional,933575.30732275,1639830.2331226943,1.7565055762082,,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 10 explicitly conditional,1424576.0523021,2502275.779601303,1.7565055762082,3.7,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Ordinary,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 10 explicitly conditional,1217706.9225949,2138908.9997252687,1.7565055762082,,60221.690675984,12395,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 0 explicitly conditional,953055.39772872,1674047.1205458206,1.7565055762082,3.7,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 0 explicitly conditional,814657.91423016,1430951.1690474176,1.7565055762082,,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 1 explicitly conditional,1000708.1676152,1757749.476573189,1.7565055762082,3.7,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 1 explicitly conditional,855390.80994167,1502498.7274997921,1.7565055762082,,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 3 explicitly conditional,1096013.707388,1925154.1886276447,1.7565055762082,3.7,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 3 explicitly conditional,936856.60136468,1645593.8444045233,1.7565055762082,,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 10 explicitly conditional,1429583.0965931,2511070.6808187664,1.7565055762082,3.7,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_Peak,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 10 explicitly conditional,1221986.8713452,2146426.7535710563,1.7565055762082,,59130.879307782,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 0 explicitly conditional,873356.95622448,1657273.7422332147,1.8975903614458,3.7,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 0 explicitly conditional,746532.84376944,1416613.5288396126,1.8975903614458,,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 1 explicitly conditional,917024.8040357,1740137.429344868,1.8975903614458,3.7,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 1 explicitly conditional,783859.48595791,1487444.2052815894,1.8975903614458,,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 3 explicitly conditional,1004360.4996582,1905864.803568288,1.8975903614458,3.7,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 3 explicitly conditional,858512.77033486,1629105.558165562,1.8975903614458,,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c external Light,Pinnacle L83; in auto aura; Wither 10 explicitly conditional,1310035.4343367,2485910.613349784,1.8975903614458,3.7,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.0-final,V4_Triple_NoBoons,Stable fe64d19f / Dev e18d730c native,Pinnacle L83; in auto aura; Wither 10 explicitly conditional,1119799.2656542,2124920.293259495,1.8975903614458,,60524.843370914,12167,LAB numeric gates PASS; full gear HOLD; live unmeasured
+4.1,Practical_L45_B,Stable/Dev native active,Medium Boss L45; zero Wither; no curse; early gear model,1338.60552,7603.64359999995,5.6802721088435,,3664.6548269068,1322,paired numeric gates; real game and market unmeasured
+4.1,Practical_L45_B,Stable/Dev external Light,Medium Boss L45; zero Wither; no curse; early gear model,1525.67772,8666.2646,5.6802721088435,2.8,3664.6548269068,1322,paired numeric gates; real game and market unmeasured
+4.1,Practical_L50_B,Stable/Dev native active,Medium Boss L50; zero Wither; no curse; early gear model,1801.0587,10230.503499999933,5.6802721088435,,3708.2422356341,1383,paired numeric gates; real game and market unmeasured
+4.1,Practical_L50_B,Stable/Dev external Light,Medium Boss L50; zero Wither; no curse; early gear model,2052.75945,11660.23225,5.6802721088435,2.8,3708.2422356341,1383,paired numeric gates; real game and market unmeasured
+4.1,Practical_L55_B,Stable/Dev native active,Medium Boss L55; zero Wither; no curse; early gear model,2663.648,14632.540000000057,5.4934210526316,,4547.2072106904,1556,paired numeric gates; real game and market unmeasured
+4.1,Practical_L55_B,Stable/Dev external Light,Medium Boss L55; zero Wither; no curse; early gear model,3019.328,16586.44,5.4934210526316,3,4547.2072106904,1556,paired numeric gates; real game and market unmeasured
+4.1,Practical_L60_B,Stable/Dev native active,Medium Boss L60; zero Wither; no curse; early gear model,3115.6998,17115.850875000066,5.4934210526316,,4968.7554912187,1657,paired numeric gates; real game and market unmeasured
+4.1,Practical_L60_B,Stable/Dev external Light,Medium Boss L60; zero Wither; no curse; early gear model,3531.7428,19401.35025,5.4934210526316,3,4968.7554912187,1657,paired numeric gates; real game and market unmeasured
+4.1,Practical_L65_B,Stable/Dev native active,Medium Boss L65; zero Wither; no curse; early gear model,4233.6636,20316.718999999815,4.7988505747126,,6175.9505726232,1954,paired numeric gates; real game and market unmeasured
+4.1,Practical_L65_B,Stable/Dev external Light,Medium Boss L65; zero Wither; no curse; early gear model,4924.6176,23632.504,4.7988505747126,3.6,6175.9505726232,1954,paired numeric gates; real game and market unmeasured
+4.1,Practical_L70_B,Stable/Dev native active,Medium Boss L70; zero Wither; no curse; early gear model,5651.8506,27122.386499999753,4.7988505747126,,6142.370112854,2039,paired numeric gates; real game and market unmeasured
+4.1,Practical_L70_B,Stable/Dev external Light,Medium Boss L70; zero Wither; no curse; early gear model,6457.1661,30986.97525,4.7988505747126,3.6,6142.370112854,2039,paired numeric gates; real game and market unmeasured
+4.1,Practical_L75_B,Stable/Dev native active,Medium Boss L75; zero Wither; no curse; early gear model,7292.3313,34994.80824999968,4.7988505747126,,9030.0707065408,3140,paired numeric gates; real game and market unmeasured
+4.1,Practical_L75_B,Stable/Dev external Light,Medium Boss L75; zero Wither; no curse; early gear model,8331.39405,39981.115125,4.7988505747126,3.6,9030.0707065408,3140,paired numeric gates; real game and market unmeasured
+4.1,Practical_L80_B,Stable/Dev native active,Medium Boss L80; zero Wither; no curse; early gear model,9452.5031,44341.798250000415,4.6910112359551,,8884.6871687102,3259,paired numeric gates; real game and market unmeasured
+4.1,Practical_L80_B,Stable/Dev external Light,Medium Boss L80; zero Wither; no curse; early gear model,10799.36235,50659.930125,4.6910112359551,3.6,8884.6871687102,3259,paired numeric gates; real game and market unmeasured
+4.1,Practical_L85_B,Stable/Dev native active,Medium Boss L80; zero Wither; no curse; early gear model,10964.0791,51432.61825000049,4.6910112359551,,12622.288366877,3506,paired numeric gates; real game and market unmeasured
+4.1,Practical_L85_B,Stable/Dev external Light,Medium Boss L80; zero Wither; no curse; early gear model,12526.31835,58761.100125,4.6910112359551,3.6,12622.288366877,3506,paired numeric gates; real game and market unmeasured
+4.1,Practical_L90_B,Stable/Dev native active,Medium Boss L80; zero Wither; no curse; early gear model,10964.0791,51432.61825000049,4.6910112359551,,13175.089317251,3641,paired numeric gates; real game and market unmeasured
+4.1,Practical_L90_B,Stable/Dev external Light,Medium Boss L80; zero Wither; no curse; early gear model,12526.31835,58761.100125,4.6910112359551,3.6,13175.089317251,3641,paired numeric gates; real game and market unmeasured
+4.2,Adaptive_floor_L16,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",31.6344,230.6675,7.2916666666667,2.7,567.43291732482,375,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L20,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",46.8384,341.53,7.2916666666667,2.7,613.76171101147,463,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L25,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",62.97928,423.899,6.7307692307692,2.7,719.58332756438,558,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L30,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",85.96224,578.592,6.7307692307692,2.7,1032.0882991198,724,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L35,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",112.22848,755.384,6.7307692307692,2.7,1098.1766978045,825,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L40,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",278.719056,2038.2516,7.312925170068,2.7,1150.8236373272,904,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L45,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",957.78144,5440.4592,5.6802721088435,2.7,1833.1261388148,965,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L50,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",1190.112,6760.16,5.6802721088435,2.7,1749.5813848324,1026,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L55,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",1720.9731,9775.5955,5.6802721088435,2.9,2095.4351364639,1128,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L60,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",2012.2977,11430.3985,5.6802721088435,2.9,2051.0298795918,1230,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L65,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",2858.76084,13718.7661,4.7988505747126,3.1,2295.2392787297,1424,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L70,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",3764.01672,18062.9538,4.7988505747126,3.1,2309.3399745302,1509,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L75,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",4863.27564,23338.1331,4.7988505747126,3.1,3028.8173998238,2190,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L80,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",6356.66124,29819.1693,4.6910112359551,3.1,3052.0011204462,2304,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L85,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",7372.75644,34585.6833,4.6910112359551,3.1,4434.1500175766,2552,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L90,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",7372.75644,34585.6833,4.6910112359551,3.1,4697.275403235,2682,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_floor_L95,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",7372.75644,34585.6833,4.6910112359551,3.1,5480.0091009703,2893,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_nested_L95_native,Stable/Dev native active,same floor and target; nested no-refund route,6680.47884,31338.201300000295,4.6910112359551,,5480.0091009703,2893,paired; no game claim
+4.2,Adaptive_floor_L100,Stable/Dev external Light,"Medium Boss min(L,80); no gear attr/Spirit rolls, acquired quest scenario; 2 supports; zero Wither",7372.75644,34585.6833,4.6910112359551,3.1,6307.256341793,3073,paired; floor lacks resistance cap; not live map safe
+4.2,Adaptive_nested_L100_native,Stable/Dev native active,same floor and target; nested no-refund route,6680.47884,31338.201300000295,4.6910112359551,,6307.256341793,3073,paired; no game claim
+4.3,L016_floor,Stable+Dev,"zero Wither, active ignite; different example gear",31.6344,230.6675,7.2916666666667,2.7,567.43291732482,375,MODEL; no market/client confirmation
+4.3,L016_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",62.8992,458.64,7.2916666666667,2.7,1536.4546712464,541,MODEL; no market/client confirmation
+4.3,L020_floor,Stable+Dev,"zero Wither, active ignite; different example gear",46.8384,341.53,7.2916666666667,2.7,613.76171101147,463,MODEL; no market/client confirmation
+4.3,L020_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",117.61008,857.5735,7.2916666666667,2.9,1539.494014783,630,MODEL; no market/client confirmation
+4.3,L025_floor,Stable+Dev,"zero Wither, active ignite; different example gear",62.97928,423.899,6.7307692307692,2.7,719.58332756438,558,MODEL; no market/client confirmation
+4.3,L025_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",157.90684,1062.8345,6.7307692307692,2.9,1710.1863667012,724,MODEL; no market/client confirmation
+4.3,L030_floor,Stable+Dev,"zero Wither, active ignite; different example gear",85.96224,578.592,6.7307692307692,2.7,1032.0882991198,724,MODEL; no market/client confirmation
+4.3,L030_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",210.6286,1417.6925,6.7307692307692,2.9,2891.5335620325,983,MODEL; no market/client confirmation
+4.3,L035_floor,Stable+Dev,"zero Wither, active ignite; different example gear",112.22848,755.384,6.7307692307692,2.7,1098.1766978045,825,MODEL; no market/client confirmation
+4.3,L035_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",282.9918,1904.7525,6.7307692307692,2.9,3130.5017981381,1162,MODEL; no market/client confirmation
+4.3,L040_floor,Stable+Dev,"zero Wither, active ignite; different example gear",278.719056,2038.2516,7.312925170068,2.7,1150.8236373272,904,MODEL; no market/client confirmation
+4.3,L040_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",382.536924,2797.4639,7.312925170068,2.9,3721.290686573,1312,MODEL; no market/client confirmation
+4.3,L045_floor,Stable+Dev,"zero Wither, active ignite; different example gear",957.78144,5440.4592,5.6802721088435,2.7,1833.1261388148,965,MODEL; no market/client confirmation
+4.3,L045_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",1525.67772,8666.2646,5.6802721088435,2.8,3664.6548269068,1322,MODEL; no market/client confirmation
+4.3,L050_floor,Stable+Dev,"zero Wither, active ignite; different example gear",1190.112,6760.16,5.6802721088435,2.7,1749.5813848324,1026,MODEL; no market/client confirmation
+4.3,L050_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",2052.75945,11660.23225,5.6802721088435,2.8,3708.2422356341,1383,MODEL; no market/client confirmation
+4.3,L055_floor,Stable+Dev,"zero Wither, active ignite; different example gear",1720.9731,9775.5955,5.6802721088435,2.9,2095.4351364639,1128,MODEL; no market/client confirmation
+4.3,L055_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",2920.008,16586.44,5.6802721088435,3,4547.2072106904,1556,MODEL; no market/client confirmation
+4.3,L060_floor,Stable+Dev,"zero Wither, active ignite; different example gear",2012.2977,11430.3985,5.6802721088435,2.9,2051.0298795918,1230,MODEL; no market/client confirmation
+4.3,L060_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",3531.7428,19401.35025,5.4934210526316,3,4968.7554912187,1657,MODEL; no market/client confirmation
+4.3,L065_floor,Stable+Dev,"zero Wither, active ignite; different example gear",2858.76084,13718.7661,4.7988505747126,3.1,2295.2392787297,1424,MODEL; no market/client confirmation
+4.3,L065_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",4924.6176,23632.504,4.7988505747126,3.6,6175.9505726232,1954,MODEL; no market/client confirmation
+4.3,L070_floor,Stable+Dev,"zero Wither, active ignite; different example gear",3764.01672,18062.9538,4.7988505747126,3.1,2309.3399745302,1509,MODEL; no market/client confirmation
+4.3,L070_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",6457.1661,30986.97525,4.7988505747126,3.6,6176.770696627,2045,MODEL; no market/client confirmation
+4.3,L075_floor,Stable+Dev,"zero Wither, active ignite; different example gear",4863.27564,23338.1331,4.7988505747126,3.1,3028.8173998238,2190,MODEL; no market/client confirmation
+4.3,L075_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",8331.39405,39981.115125,4.7988505747126,3.6,9030.0707065408,3140,MODEL; no market/client confirmation
+4.3,L080_floor,Stable+Dev,"zero Wither, active ignite; different example gear",6356.66124,29819.1693,4.6910112359551,3.1,3052.0011204462,2304,MODEL; no market/client confirmation
+4.3,L080_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",10799.36235,50659.930125,4.6910112359551,3.6,8884.6871687102,3259,MODEL; no market/client confirmation
+4.3,L085_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,4434.1500175766,2552,MODEL; no market/client confirmation
+4.3,L085_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,12622.288366877,3506,MODEL; no market/client confirmation
+4.3,L090_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,4697.275403235,2682,MODEL; no market/client confirmation
+4.3,L090_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,13175.089317251,3641,MODEL; no market/client confirmation
+4.3,L095_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,5480.0091009703,2893,MODEL; no market/client confirmation
+4.3,L095_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,15248.28676253,3871,MODEL; no market/client confirmation
+4.3,L100_floor,Stable+Dev,"zero Wither, active ignite; different example gear",7372.75644,34585.6833,4.6910112359551,3.1,6307.256341793,3073,MODEL; no market/client confirmation
+4.3,L100_recommended,Stable+Dev,"zero Wither, active ignite; different example gear",12526.31835,58761.100125,4.6910112359551,3.6,17634.285308275,4057,MODEL; no market/client confirmation
+4.4,L065_AshHeart_DeV1_Replace1,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",6720.800688,38971.309545,5.7986111111111,3.8,11455.529863124,1996,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_AshHeart_DeV1_Replace2,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",5413.978332,25980.87303,4.7988505747126,3.8,11455.529863124,1996,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_AshHeart_DeV1_Replace2_od_all_A48,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",5413.978332,25980.87303,4.7988505747126,3.8,11830.391905234,2056,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_AshHeart_DeV1_Replace3,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",8120.967498,15635.196045,1.9252873563218,3.8,11455.529863124,1996,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_AshHeart_DeV1_Spread,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",8120.967498,38971.309545,4.7988505747126,3.4,11455.529863124,1996,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_AshHeart_DeV1_Spread_od_all_A48,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",8120.967498,38971.309545,4.7988505747126,3.4,11830.391905234,2056,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_AshWhite_OD_Spread,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",6491.54763,31151.967075,4.7988505747126,3.2,11188.678917893,1954,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"
+4.4,L065_TST_Core_Main_od_noWP_A48,Stable+Dev,"L65 ordinary target, 0 Wither, different weapon/Spirit where explicit",6057.279648,29067.97992,4.7988505747126,3.6,11563.540960003,2014,"SILVER MODEL; conditional cap and market UNKNOWN, not LIVE"

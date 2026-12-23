@@ -1,0 +1,49 @@
+spirit_budget,objective,link_codes,reserved_q0,free_q0,interpretation
+60,AutoChaos,D,60,0,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+100,AutoChaos,D W,90,10,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+125,AutoChaos,D W T,120,5,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+148,AutoChaos,D W T V1,140,8,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+175,AutoChaos,D W T V2,160,15,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+200,AutoChaos,D W T V2,160,40,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+250,AutoChaos,D W T V2,160,90,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+300,AutoChaos,D W T V2,160,140,Blackflame and enemy inside curse aura; W stacks ramp only if present and retained. Cheap 60 alternative W+T if no useful curse or missing INT.
+60,Endurance,T V1,50,10,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+100,Endurance,T W V2,100,0,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+125,Endurance,E T V1,110,15,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+148,Endurance,E T V2,130,18,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+175,Endurance,E T W V2,160,15,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+200,Endurance,E T W V2,160,40,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+250,Endurance,E T W V2,160,90,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+300,Endurance,E T W V2,160,140,"V1=1%,V2=2% maximum life/s before modifiers. E in place of D, not a second curse. Periodic T separately; E is conditional enemy damage reduction."
+60,Clear,T C,45,15,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+100,Clear,D W,90,10,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+125,Clear,D W C,105,20,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+148,Clear,D W T C,135,13,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+175,Clear,D W T V2 C,175,0,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+200,Clear,D W T V2 C,175,25,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+250,Clear,D W T V2 C,175,75,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+300,Clear,D W T V2 C,175,125,C helps only after kills; prefer immunity to downtime over blind DPS. D only if pack survives first contact; no claim of measured map speed.
+60,Balanced,T W,60,0,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+100,Balanced,T W V2,100,0,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+125,Balanced,D T W,120,5,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+148,Balanced,D T W V1,140,8,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+175,Balanced,D T W V2,160,15,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+200,Balanced,D T W V2,160,40,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+250,Balanced,D T W V2,160,90,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+300,Balanced,D T W V2,160,140,Do not remove healing/cleanse by default; conditional new Deep alternatives in native files.
+60,BossChaos,D,60,0,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+100,BossChaos,D W,90,10,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+125,BossChaos,D W T,120,5,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+148,BossChaos,D W T V1,140,8,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+175,BossChaos,D W T V2,160,15,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+200,BossChaos,D W T V2,160,40,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+250,BossChaos,D W T V2,160,90,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+300,BossChaos,D W T V2,160,140,"No C; W ramp, target level cap, res, immunity and time within range matter. Manual D is an alternative, not a second simultaneous curse."
+60,NormalPacks,T C,45,15,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+100,NormalPacks,T W C V1,95,5,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+125,NormalPacks,T W C V2,115,10,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+148,NormalPacks,T W C V2,115,33,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+175,NormalPacks,D W T V2 C,175,0,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+200,NormalPacks,D W T V2 C,175,25,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+250,NormalPacks,D W T V2 C,175,75,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."
+300,NormalPacks,D W T V2 C,175,125,"Until packs survive first application, avoid extra equipment merely to afford a curse. C is not unconditional regen."

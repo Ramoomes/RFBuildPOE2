@@ -1,0 +1,2 @@
+# Diagnostic conditions, not default gameplay
+These XMLs enable explicit Withered stack scenarios in PoB. The underlying skills and attributes were tested; the 10-stack burst is not unconditional and needs attack contact over time. Manual peak uses Despair with Heightened Curse, not a permanent autonomous aura. Do not compare these .pob codes to neutral general maps or assume Wither has ramped on entry. For neutral tree/gear use ../R067.xml or ../R070.xml.

@@ -1,0 +1,33 @@
+{
+  "approval": "APPROVED",
+  "plan_version": "1.0",
+  "execution_status": "PARTIALLY_BLOCKED",
+  "baseline_commit": "172f7a306251ca3898d208638ab9c54dbef4f78a",
+  "last_verified_commit": "831507280e1fe76c0b29d7e009a20e3fea2a4961",
+  "main_readback": "0fafffbec65fd5963b525d36625c5aff96c7f524",
+  "current_checkpoint": "v3.4: практическая прогрессия и Human Edition 2.0; выводы v3.3 сохранены",
+  "tasks_file": "TASKS.csv",
+  "evidence": "EVIDENCE.csv",
+  "resource_limits": "Только Dot Cloud и внутренние агенты; денежные действия не разрешены; остаток квоты неизвестен.",
+  "next_action": "Выбирать карточку с учётом текущей экипировки. Для следующей технической итерации нужно новое доказательство; не повторять защищённый миллион на тех же данных.",
+  "blocked": [
+    "Инженерный критерий №2: полный защищённый комплект с одновременным доказательством предметов не установлен.",
+    "MARKET: точная текущая цена готового комплекта отсутствует.",
+    "LIVE: частота применения, игра и Planner в клиенте не проверялись."
+  ],
+  "owner_manual_actions": [],
+  "delivery_receipt": "../v3.3/Proof/DELIVERY_RU.md",
+  "outcome_gates": {
+    "engineering": "9/10",
+    "protected_750k_model": "v3.2 baseline passes numbers only; no new fully evidenced ≥750k build",
+    "protected_1M_model": "UNMET; no warranted new architecture sweep",
+    "full_gear": "HOLD for the protected whole set; exact historical donor alternative verified with compromises",
+    "market_full_baskets": 0,
+    "live": "NOT_PERFORMED",
+    "verified_practical": 45,
+    "verified_research": 8
+  },
+  "report": "../v3.3/REPORT.md",
+  "practical_followup": "../v3.4/RESUME.md",
+  "practical_release_receipt": "../v3.4/QA/RELEASE.md"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.4",
+  "status": "PARTIALLY_BLOCKED",
+  "main_profiles": 22,
+  "primary_xml_code_planner_exact_v43": 66,
+  "fallback_exact_v42": 66,
+  "optional_transitions": 14,
+  "helper_sha256": "bbeec851b141cd4fec5f70b5a1eea3409295fa87e1b8159c8ed11d6e4f8bff8b",
+  "base_archive_sha256": "a1b039a404770c5dcf62382a6820c7778f5f40e9ccde78e50184d6487292d92c",
+  "client_tested": false
+}

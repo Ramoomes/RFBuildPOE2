@@ -1,0 +1,9 @@
+Item Class: Jewels
+Rarity: Rare
+Example Ruby
+Ruby
+--------
+10% increased Magnitude of Bleeding you inflict
+12% increased Fire Damage
+14% increased Flammability Magnitude
+12% increased Critical Damage Bonus

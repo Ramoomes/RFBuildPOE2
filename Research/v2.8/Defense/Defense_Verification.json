@@ -1,0 +1,12 @@
+{
+  "stable": 132,
+  "reopened_public": 2,
+  "cross_engine_dev": 29,
+  "extra_stable": 25,
+  "extra_cross_engine_dev": 7,
+  "recap_stable": 6,
+  "recap_cross_engine_dev": 6,
+  "all_reopened_unique": 162,
+  "errors": 0,
+  "assertions": "passed"
+}

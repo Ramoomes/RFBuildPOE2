@@ -1,0 +1,24 @@
+id	hypothesis	result	why_or_retest
+H01	Flat native +3 Light changes Radiance DPS	Rejected native	Changes Light stat only; keep corrected model separate
+H02	Gloomform plus Solerai universally improves M000	Rejected	Active spike but sub-4k drained and uncapped, short duration
+H03	Original Sin additive with negative chaos res	Rejected	Enemy resistance is overridden; fixed 0 can be worse
+H04	20 recent Sentry ignites permanent or 3x final DPS	Rejected	Needs 20 actual successes in 4 seconds, additive faster; native branch unresolved
+H05	Frostflame independent automatic Cold DoT	Rejected	Actual separate Cold hits; disables refreshing current Ignite
+H06	Saitha doubles every new Ignite while just walking	Rejected	Needs successful spear hit and Bleed aggravation; carry-over unobserved
+H07	Loreweave guaranteed optimum triple from 60 rings	Not established	Independent variants supported, no exact current co-roll or probabilities
+H08	Sacred Flame native Ignite reads lower cold resistance	Rejected native	Hit-only lowering; in-game Ignite wording unresolved
+H09	Helm skill can inherit attack-only weapon magnitude	Rejected scope	The skill is sourced from helm, not an attack with weapon
+H10	Solerai's Spite naturally consumes Radiance each pulse	Rejected scope	Requires hit with spell cast yourself, and consumes existing Ignite
+H11	Beira and Radiance can be summed as independent Ignites	Rejected	Competing ignites, only separately strong layers count
+H12	Current ATD small-node 1% life	Rejected legacy	Current stat is +flat Life; percentage predates 0.2
+H13	Rawhide Flesh Catalyst quality	Rejected slot	Ordinary belts not eligible; manually importing text can inflate PoB
+H14	Prism of Belief +3 to item-granted Radiance	Rejected	Current generated variant pool excludes item skill
+H15	Unique or radius benefits in Sinister Jewels	Rejected scope	Sinister do not accept unique or transmit radius/Adorned effect
+H16	Any 5-6 lines of explicit ring text guarantee fracture legal	Rejected	Need four eligible affixes, hybrid two lines = one, Desecrated excluded
+H17	High-ilvl fractured owner ring upgrade using Sanguar Oil	Rejected	Double gate: ilvl <=35 and no preexisting fracture
+H18	Modify M000 q20 ring with additional ordinary Neural	Rejected	Already included and corrupted
+H19	Fake boss curse at zero blocks	Rejected timing	PoB shows cursed despite trigger=0; use uncursed output
+H20	Corpsewade automatically uses boss-scaled corpse with no adds	Rejected	Reviving Undead alternate legal resource, only actual minion Life inputs
+H21	Bloodmark both sides on one belt	Rejected slot	One Bloodmark per item
+H22	No cash market receipt means cost equals zero	Rejected evidentiary	Unknown price, not zero
+H23	All PoB-listed uniques live-obtainable	Rejected scope	Template includes past versions, separate catalogue and future checks

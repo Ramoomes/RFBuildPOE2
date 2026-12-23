@@ -1,0 +1,390 @@
+{
+  "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev": "e18d730c3521b3845ae0e251cbc07a4b3c8db9c7",
+  "native_rows_equal": [
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15617,
+        "Cold": 39122,
+        "Fire": 39122,
+        "Lightning": 39122,
+        "Physical": 12792
+      },
+      "ehp": 101254.92022349,
+      "file": "MP_F_M7",
+      "level": 83,
+      "life": 3905,
+      "light_inc": 88,
+      "model": 827158.824492,
+      "model_duration": 1.7565055762082,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 708993.278136,
+      "one_ignite": 1452909.08763,
+      "regen": 306.6,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "None",
+      "threshold": 74191,
+      "tooltip": 708993.278136
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15617,
+        "Cold": 39122,
+        "Fire": 39122,
+        "Lightning": 39122,
+        "Physical": 12792
+      },
+      "ehp": 80048.679284065,
+      "file": "MP_F_M7",
+      "level": 83,
+      "life": 3905,
+      "light_inc": 88,
+      "model": 827158.824492,
+      "model_duration": 1.7565055762082,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 708993.278136,
+      "one_ignite": 1452909.08763,
+      "regen": 306.6,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Boss",
+      "threshold": 74191,
+      "tooltip": 708993.278136
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15617,
+        "Cold": 30112,
+        "Fire": 30112,
+        "Lightning": 30112,
+        "Physical": 12040
+      },
+      "ehp": 58544.568197374,
+      "file": "MP_F_M7",
+      "level": 83,
+      "life": 3905,
+      "light_inc": 88,
+      "model": 827158.824492,
+      "model_duration": 1.7565055762082,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 708993.278136,
+      "one_ignite": 1452909.08763,
+      "regen": 306.6,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Pinnacle",
+      "threshold": 74191,
+      "tooltip": 708993.278136
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 16313,
+        "Cold": 40862,
+        "Fire": 40862,
+        "Lightning": 40862,
+        "Physical": 13325
+      },
+      "ehp": 105368.24954082,
+      "file": "MP_S_M7",
+      "level": 83,
+      "life": 4079,
+      "light_inc": 88,
+      "model": 814859.06502,
+      "model_duration": 1.7830188679245,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 698450.62716,
+      "one_ignite": 1452909.08763,
+      "regen": 317.1,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "None",
+      "threshold": 74191,
+      "tooltip": 698450.62716
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 16313,
+        "Cold": 40862,
+        "Fire": 40862,
+        "Lightning": 40862,
+        "Physical": 13325
+      },
+      "ehp": 83273.690932485,
+      "file": "MP_S_M7",
+      "level": 83,
+      "life": 4079,
+      "light_inc": 88,
+      "model": 814859.06502,
+      "model_duration": 1.7830188679245,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 698450.62716,
+      "one_ignite": 1452909.08763,
+      "regen": 317.1,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Boss",
+      "threshold": 74191,
+      "tooltip": 698450.62716
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 16313,
+        "Cold": 31450,
+        "Fire": 31450,
+        "Lightning": 31450,
+        "Physical": 12537
+      },
+      "ehp": 60917.082923212,
+      "file": "MP_S_M7",
+      "level": 83,
+      "life": 4079,
+      "light_inc": 88,
+      "model": 814859.06502,
+      "model_duration": 1.7830188679245,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 698450.62716,
+      "one_ignite": 1452909.08763,
+      "regen": 317.1,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Pinnacle",
+      "threshold": 74191,
+      "tooltip": 698450.62716
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15665,
+        "Cold": 39242,
+        "Fire": 39242,
+        "Lightning": 39242,
+        "Physical": 12828
+      },
+      "ehp": 101538.59810744,
+      "file": "V33_P_0V_Glove",
+      "level": 83,
+      "life": 3917,
+      "light_inc": 88,
+      "model": 395880.165408,
+      "model_duration": 1.4004149377593,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 322071.998976,
+      "one_ignite": 554396.4972,
+      "regen": 327.5,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "None",
+      "threshold": 74191,
+      "tooltip": 322071.998976
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15665,
+        "Cold": 39242,
+        "Fire": 39242,
+        "Lightning": 39242,
+        "Physical": 12828
+      },
+      "ehp": 80271.093880508,
+      "file": "V33_P_0V_Glove",
+      "level": 83,
+      "life": 3917,
+      "light_inc": 88,
+      "model": 395880.165408,
+      "model_duration": 1.4004149377593,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 322071.998976,
+      "one_ignite": 554396.4972,
+      "regen": 327.5,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Boss",
+      "threshold": 74191,
+      "tooltip": 322071.998976
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15665,
+        "Cold": 30204,
+        "Fire": 30204,
+        "Lightning": 30204,
+        "Physical": 12075
+      },
+      "ehp": 58708.189902604,
+      "file": "V33_P_0V_Glove",
+      "level": 83,
+      "life": 3917,
+      "light_inc": 88,
+      "model": 395880.165408,
+      "model_duration": 1.4004149377593,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 322071.998976,
+      "one_ignite": 554396.4972,
+      "regen": 327.5,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Pinnacle",
+      "threshold": 74191,
+      "tooltip": 322071.998976
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15813,
+        "Cold": 39612,
+        "Fire": 39612,
+        "Lightning": 39612,
+        "Physical": 12943
+      },
+      "ehp": 102413.27158297,
+      "file": "V33_P_0V_Decay_Protect_life",
+      "level": 83,
+      "life": 3954,
+      "light_inc": 88,
+      "model": 423056.5702935,
+      "model_duration": 1.4004149377593,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 352413.3479295,
+      "one_ignite": 592454.74055625,
+      "regen": 329.9,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "None",
+      "threshold": 74191,
+      "tooltip": 352413.3479295
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15813,
+        "Cold": 39612,
+        "Fire": 39612,
+        "Lightning": 39612,
+        "Physical": 12943
+      },
+      "ehp": 80956.87221954,
+      "file": "V33_P_0V_Decay_Protect_life",
+      "level": 83,
+      "life": 3954,
+      "light_inc": 88,
+      "model": 423056.5702935,
+      "model_duration": 1.4004149377593,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 352413.3479295,
+      "one_ignite": 592454.74055625,
+      "regen": 329.9,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Boss",
+      "threshold": 74191,
+      "tooltip": 352413.3479295
+    },
+    {
+      "chance_native": 100,
+      "dry": {
+        "Chaos": 15813,
+        "Cold": 30489,
+        "Fire": 30489,
+        "Lightning": 30489,
+        "Physical": 12182
+      },
+      "ehp": 59212.690160397,
+      "file": "V33_P_0V_Decay_Protect_life",
+      "level": 83,
+      "life": 3954,
+      "light_inc": 88,
+      "model": 423056.5702935,
+      "model_duration": 1.4004149377593,
+      "model_radius": 3.7,
+      "move": 1.269,
+      "native": 352413.3479295,
+      "one_ignite": 592454.74055625,
+      "regen": 329.9,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "spirit_free": 11,
+      "target": "Pinnacle",
+      "threshold": 74191,
+      "tooltip": 352413.3479295
+    }
+  ]
+}

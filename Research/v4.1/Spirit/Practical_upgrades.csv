@@ -1,0 +1,11 @@
+level,fixture,total_spirit,reserved,remaining,T_spirit_gem,T_min_char,T_req_STR,T_req_INT,T_hp_pulse,T_period_CDR_only,T_supports,W_spirit_gem,W_min_char,W_req_INT,W_pulse_s,W_supports,permanent_regen_before,permanent_regen_after,native_before,native_after,MODEL_before,MODEL_after
+45,S45_B0,60,60,0,11,41,58,24,194,6.9231,Cooldown Recovery I,11,41,74,1.6,Prolonged Duration II,74.3,74.3,1338.60552,1338.60552,1525.67772,1525.67772
+50,S50_B0,60,60,0,12,46,64,26,226,6.3571,Cooldown Recovery II,12,46,82,1.58,Prolonged Duration II,78,78,1801.0587,1801.0587,2052.75945,2052.75945
+55,S55_B0,60,60,0,13,52,72,29,262,6.2857,Cooldown Recovery II,13,52,92,1.56,Prolonged Duration II,86.3,86.3,2576.028,2576.028,2920.008,2920.008
+60,S60_B0,60,60,0,14,58,80,32,301,6.2143,Cooldown Recovery II,14,58,103,1.54,Prolonged Duration II,92.5,92.5,3115.6998,3115.6998,3531.7428,3531.7428
+65,S65_V2,100,100,0,15,64,88,35,344,6.1429,Cooldown Recovery II + Vitality II,15,64,113,1.52,Prolonged Duration II,108.8,151.1,4233.6636,4233.6636,4924.6176,4924.6176
+70,S70_V2,100,100,0,16,66,91,36,392,6.0714,Cooldown Recovery II + Vitality II,15,64,113,1.52,Prolonged Duration II,112.7,156.5,4934.3877,4934.3877,5739.7032,5739.7032
+75,S75_V2,100,100,0,17,72,98,39,443,6.0,Cooldown Recovery II + Vitality II,15,64,113,1.52,Prolonged Duration II,259.8,329.6,7292.3313,7292.3313,8331.39405,8331.39405
+80,S80_V2,100,100,0,18,78,106,42,500,5.9286,Cooldown Recovery II + Vitality II,15,64,113,1.52,Prolonged Duration II,268.1,340.1,8469.3804,8469.3804,9676.1574,9676.1574
+85,S85_V2,100,100,0,19,84,114,45,561,5.8571,Cooldown Recovery II + Vitality II,15,64,113,1.52,Prolonged Duration II,287.5,364.7,10048.545,10048.545,11480.3325,11480.3325
+90,S90_V2,100,100,0,20,90,122,48,628,5.7857,Cooldown Recovery II + Vitality II,15,64,113,1.52,Prolonged Duration II,338.7,429.6,10048.545,10048.545,11480.3325,11480.3325

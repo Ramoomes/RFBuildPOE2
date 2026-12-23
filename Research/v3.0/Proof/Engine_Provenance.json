@@ -1,0 +1,37 @@
+{
+  "date_utc": "2026-12-21T05:34:06.078780+00:00",
+  "official": [
+    "https://pathofexile2.com/en/community/post/15409",
+    "https://pathofexile2.com/community/post/683/comment/1453"
+  ],
+  "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+  "data_sha256": {
+    "src/Data/Gems.lua": {
+      "stable": "3f090b4ad6f120230ac4884e0d38ac4d33b1a98c9f6ebbcad01a15f7c80b204b",
+      "dev": "3f090b4ad6f120230ac4884e0d38ac4d33b1a98c9f6ebbcad01a15f7c80b204b"
+    },
+    "src/TreeData/1_0/tree.json": {
+      "stable": "82b41b3901ee115d76930d1eab0d6de63bb92e89a22981ae308c7830c1530f1a",
+      "dev": "82b41b3901ee115d76930d1eab0d6de63bb92e89a22981ae308c7830c1530f1a"
+    },
+    "src/Modules/CalcOffence.lua": {
+      "stable": "72738d02bd817a358e615d7b1649eee466ccdb8a438f8a98e4b2d2dfbbefedba",
+      "dev": "72738d02bd817a358e615d7b1649eee466ccdb8a438f8a98e4b2d2dfbbefedba"
+    },
+    "src/Data/ModRunes.lua": {
+      "stable": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "dev": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab"
+    },
+    "src/Data/Uniques/flask.lua": {
+      "stable": "7afa399588ab69f879ab1464010acf2c5e0a0c7a55f1764c7ea117b5bb4aefc1",
+      "dev": "7afa399588ab69f879ab1464010acf2c5e0a0c7a55f1764c7ea117b5bb4aefc1"
+    },
+    "src/Data/Uniques/belt.lua": {
+      "stable": "8f89abd442ea9b212852ced693e622c5d3b3b12ae43e4f0d18dfb1bdd6e638d3",
+      "dev": "8f89abd442ea9b212852ced693e622c5d3b3b12ae43e4f0d18dfb1bdd6e638d3"
+    }
+  },
+  "host_sha": "9b66ca292f1779a00700c140e5dc75eb0ba3a36c4615312747c1b59329d1d1fa",
+  "distinction": "Native A/B replays; not a client test and not inferred from patch dates."
+}

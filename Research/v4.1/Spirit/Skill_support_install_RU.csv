@@ -1,0 +1,19 @@
+skill,support,cut_support_tier,min_uncut_parent,character_gate_for_base,parent_attr_at_min,support_extra_attr_capacity,support_gem_level,socket_index_or_condition,replaces,spirit_delta_q0,purpose_and_limit
+Time of Need,Cooldown Recovery I,III,Spirit 8,26,38 STR + 17 INT,5 DEX,1,1,empty,0,+30% recovery of periodic blessing cooldown; not permanent regen
+Time of Need,Cooldown Recovery II,IV,Spirit 8,26,38 STR + 17 INT,5 DEX,1,1,Cooldown Recovery I,0,+40% instead of +30%; change immediately on receiving actual tier
+Time of Need,Vitality I,I,Spirit 8,26,38 STR + 17 INT,5 STR,1,2 if spare,empty,20,1% maximum Life per second before modifiers; leave free if insufficient Spirit
+Time of Need,Vitality II,IV,Spirit 8,26,38 STR + 17 INT,5 STR,1,2 if spare,Vitality I,40,2% maximum Life/s; upgrade uses 20 more than I; do not stack both
+Time of Need,Cannibalism I,III,Spirit 8,26,38 STR + 17 INT,5 STR,1,2 or 3 if unlocked,optional alternative to Vitality if kills are frequent,15,2% Life on Kill; zero benefit isolated boss
+Time of Need,Cannibalism II,IV,Spirit 8,26,38 STR + 17 INT,5 STR,1,2 or 3 if unlocked,Cannibalism I,30,3% Life on Kill; higher total but worse per Spirit
+Time of Need,Herbalism I,II,Spirit 8,26,38 STR + 17 INT,5 STR,1,2 or 3 if unlocked,optional alternative to Vitality,15,30% increased life flask healing only while using flask
+Time of Need,Herbalism II,IV,Spirit 8,26,38 STR + 17 INT,5 STR,1,2 or 3 if unlocked,Herbalism I,30,50% increased life flask healing; +15 vs I
+Withering Presence,Prolonged Duration I,I,Spirit 4,10,21 INT,5 STR,1,1,empty,0,+30% more effect duration; does not reduce application interval
+Withering Presence,Prolonged Duration II,III,Spirit 4,10,21 INT,5 STR,1,1,Prolonged Duration I,0,+35% more duration; useful only while retention matters
+Withering Presence,Clarity I,I,Spirit 4,10,21 INT,5 INT,1,2 if spare,empty,10,30% increased mana regeneration rate; no offensive mana is required to walk with Radiance
+Withering Presence,Clarity II,IV,Spirit 4,10,21 INT,5 INT,1,2 if spare,Clarity I,20,50% increased mana regeneration; 10 more than I
+Blasphemy,Despair (active nested),not a support,Spirit 8 + Skill 9,31,48 INT / 57 INT,see skill level,9 to attribute/target cap,1,empty,60 per curse,lower enemy chaos resist when curse affects target; needs Blackflame for Radiance
+Blasphemy,Chaos Mastery,V,Spirit 8 + Skill 9,31,48 INT / 57 INT,5 INT,1,2 in place before radius if target exceeds cap,empty,0,+1 effective Despair level; never treats uncut 15 as a cut 16 gem
+Blasphemy,Magnified Area I,I,Spirit 8 + Skill 9,31,48 INT / 57 INT,5 INT,1,2 if target cap met,empty,0,+35% AoE not +35% radius; does not increase Radiance range
+Blasphemy,Magnified Area II,III,Spirit 8 + Skill 9,31,48 INT / 57 INT,5 INT,1,2 if target cap met,Magnified Area I,0,+45% AoE; L65 B15/D15 measured 4.2 to 4.8 m; also available with separate Chaos Mastery given open slot
+Blasphemy,Heightened Curse,V,Spirit 8 + Skill 9,31,48 INT / 57 INT,5 INT,1,3 on harder targets if enough Spirit,optional in place of Magnified Area II,24 additional over bare 60,q0 84 for single curse; +25% increased effect not +25% more DPS
+Blasphemy,Hex Bloom,II,Spirit 8 + Skill 9,31,48 INT / 57 INT,5 INT,1,3 when useful on packs,optional in place of Heightened Curse,0,on death spread to one nearby enemy; no kill on isolated boss

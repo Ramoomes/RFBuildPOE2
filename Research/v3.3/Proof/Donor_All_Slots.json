@@ -1,0 +1,560 @@
+{
+  "source_sha256": "f50f26a79ed454a1032331ec05d08aa69e25e703b721ad192e5ebc4b81769e2a",
+  "archive": "History/Kitava_RF_v2.9_full.zip",
+  "entry": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+  "whole_item_evidence": [
+    {
+      "id": "G29_002_allcurrent",
+      "scope": "exact donors on published character(s); not structural-crafting proof, not simultaneous original possession or price",
+      "sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "sources": [
+        {
+          "id": 1,
+          "evidence": "XAERRR.19",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049",
+          "raw_original_sha": "f62b022252e92c250a8297e4063a5a8af6b7e44dc432855cee06c0244883da11",
+          "normalized_sha": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 2,
+          "evidence": "XAERRR.8",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "3c2781fdcde8ad9084af7c4af10abdcabd9882fa34858cf0a59f0ab1de4942c6",
+          "raw_original_sha": "b459b1edfa8cbf090760baafdac31e6cb2f3ee06e4d66899ea6a80aa550dab60",
+          "normalized_sha": "3c2781fdcde8ad9084af7c4af10abdcabd9882fa34858cf0a59f0ab1de4942c6",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 3,
+          "evidence": "PinkKitava.18",
+          "source_xml_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+          "recorded_source_matches": true,
+          "raw_sha": "7159ceabebec95554322099e4ca73de00387a86bbfc730a214635e2494f98892",
+          "raw_original_sha": "dc5f95d78d22491b148bd034e1411b4304d6ebe313ca2e02c920c12458020c9f",
+          "normalized_sha": "7159ceabebec95554322099e4ca73de00387a86bbfc730a214635e2494f98892",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 4,
+          "evidence": "Tingsta_COW.5",
+          "source_xml_sha256": "1821d68adc67bd9357be7e0e336dbb48908b3800389e28043252739b875731be",
+          "recorded_source_matches": true,
+          "raw_sha": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f",
+          "raw_original_sha": "d4f2960808af5b17770128fe575c3503c704ae5cfdf85d6fc6de3c5706513396",
+          "normalized_sha": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 5,
+          "evidence": "XAERRR.15",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "28199b620045d1192827602ff4b6e6196a77340f5c459c23eb47f45b06faef41",
+          "raw_original_sha": "59cd27c5e27bfc326ce20322014128b72d98a0e5b829916d80f81221c3bae697",
+          "normalized_sha": "28199b620045d1192827602ff4b6e6196a77340f5c459c23eb47f45b06faef41",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 6,
+          "evidence": "Tingsta_COW.7",
+          "source_xml_sha256": "1821d68adc67bd9357be7e0e336dbb48908b3800389e28043252739b875731be",
+          "recorded_source_matches": true,
+          "raw_sha": "61d3c7e0f451079c80b8fccb66da0fb9b21d31ed6e12b42a4c285b0e773ba383",
+          "raw_original_sha": "5ce3a8eafe111f413e6d1e2f57349450cea475c18bac4b4e83dea5abb3e7474f",
+          "normalized_sha": "61d3c7e0f451079c80b8fccb66da0fb9b21d31ed6e12b42a4c285b0e773ba383",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 7,
+          "evidence": "Froglet-Slim.12",
+          "source_xml_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+          "recorded_source_matches": true,
+          "raw_sha": "f11bcd4b8fdea59e37728a574f0da9f0ede7b8f3638089d3784141b78de3ea51",
+          "raw_original_sha": "1ddc53142151c8629f122cd4f1d6dabc2ba5438f0cb8a3fada549aa1bfd85e15",
+          "normalized_sha": "f11bcd4b8fdea59e37728a574f0da9f0ede7b8f3638089d3784141b78de3ea51",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 8,
+          "evidence": "Runeseeker-Icarus.19",
+          "source_xml_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+          "recorded_source_matches": true,
+          "raw_sha": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+          "raw_original_sha": "a74d1c2a09c2f3f7c50ec06d6ad5d122480628ac157f085bee551aac2d28b90d",
+          "normalized_sha": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 9,
+          "evidence": "PinkKitava.15",
+          "source_xml_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+          "recorded_source_matches": true,
+          "raw_sha": "0b40cf3262f79b12d7a9f097778c21e0921ed71952430c855d8743c3c5caed08",
+          "raw_original_sha": "5f7eb1bcdf60e829338891587b38418d5d0241c06e22e6dc69dbe65a8acc8faf",
+          "normalized_sha": "0b40cf3262f79b12d7a9f097778c21e0921ed71952430c855d8743c3c5caed08",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 13,
+          "evidence": "MEK_ZeroButton.13",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "03b3f136dc04bfc8f1a92ed0d979745fff3e58fe6b5634c640626fe2b7f27fde",
+          "raw_original_sha": "89593441fd38a4748d9e10a5336fb9f607150bbcf02d3780163229d3e4b23b41",
+          "normalized_sha": "03b3f136dc04bfc8f1a92ed0d979745fff3e58fe6b5634c640626fe2b7f27fde",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 15,
+          "evidence": "MEK_ZeroButton.3",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "6959d16668b447f28a6ee3a339532ca9c7bfd1edc566dae3ef364e309947f0e9",
+          "raw_original_sha": "7644be3bcbd63c97e6f7aac9549a2c5d77df3e31b38a7cdc066d832b8203ae5a",
+          "normalized_sha": "6959d16668b447f28a6ee3a339532ca9c7bfd1edc566dae3ef364e309947f0e9",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 16,
+          "evidence": "XAERRR.4",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "e1ab9d1ff95c12a598d61de5f250f153ec47c7ea4c2e2186d56d5172bb100e17",
+          "raw_original_sha": "b2a95785907e3dea378f12ebba63088bdb1ad7e4689051491d1bf062c2b5cbfd",
+          "normalized_sha": "e1ab9d1ff95c12a598d61de5f250f153ec47c7ea4c2e2186d56d5172bb100e17",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 17,
+          "evidence": "Froglet-Slim.2",
+          "source_xml_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+          "recorded_source_matches": true,
+          "raw_sha": "629e4915fcacb1096ccc5bbc4539a7deaaac310a8adab6fe8bff4824650f5c5f",
+          "raw_original_sha": "db2d587a56f013451a69b542edbeb88ec9585ddd9f2e204e557e3a5c7b80d7a7",
+          "normalized_sha": "629e4915fcacb1096ccc5bbc4539a7deaaac310a8adab6fe8bff4824650f5c5f",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 18,
+          "evidence": "MEK_ZeroButton.4",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "30e3b2e811e2fca25c2ff3c6b0665499e7be3f17d82541e2a6fe670b90ed7c9a",
+          "raw_original_sha": "dc2562fdefe140bf3c1e30c176ab40f04082ca4b850affbeade9b6cdf6fb1a78",
+          "normalized_sha": "30e3b2e811e2fca25c2ff3c6b0665499e7be3f17d82541e2a6fe670b90ed7c9a",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 19,
+          "evidence": "XAERRR.6",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "4a509d4926b13b0e91d971a597978fcf4e6afa449a51494df1728a795ce7821d",
+          "raw_original_sha": "071894914dbc667e8baaa472c247d41838ee2716cf8d1d516c634cae7fbcc654",
+          "normalized_sha": "4a509d4926b13b0e91d971a597978fcf4e6afa449a51494df1728a795ce7821d",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 20,
+          "evidence": "MsPloy.1",
+          "source_xml_sha256": "214ed0021214a943f601ef1062d6bae307c1eb4df64539b1ddeca7e6da5d2536",
+          "recorded_source_matches": true,
+          "raw_sha": "66548c2407239f8f58a23d77eec2d437e9afbe7de9a80c6c0f20eb7dbdfd7586",
+          "raw_original_sha": "82ef1ff6d4ce45c28d7143e2d58636d054f2344fc1923daec9b9babe91e52e36",
+          "normalized_sha": "66548c2407239f8f58a23d77eec2d437e9afbe7de9a80c6c0f20eb7dbdfd7586",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 21,
+          "evidence": "Voices-Erdo.2",
+          "source_xml_sha256": "e5106ce78324abc232edd56e8c44b29fc4317fa10b5509603454c8f07ce380f6",
+          "recorded_source_matches": true,
+          "raw_sha": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+          "raw_original_sha": "c9d08ea710f860f06c55d8a64dd55599e363b87f337923d1ceed8854d4201709",
+          "normalized_sha": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 22,
+          "evidence": "PinkKitava.4",
+          "source_xml_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+          "recorded_source_matches": true,
+          "raw_sha": "b5264d670b30b379805abd9619c66adfaf9b1da48566c2f48ae6e66d89e9dcef",
+          "raw_original_sha": "3dc7b590b8fa25840ab609f25e4d3388c20a72e82e06f3f69cdb655579f17bca",
+          "normalized_sha": "b5264d670b30b379805abd9619c66adfaf9b1da48566c2f48ae6e66d89e9dcef",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 23,
+          "evidence": "XAERRR.7",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "c296ad539f321891790699029c2802135825d8a58e190d0aa7a5127f80030667",
+          "raw_original_sha": "2619796f8d3ae716c9cb0c18363930edfe82a47ae6124fa52044b7ad4b61e759",
+          "normalized_sha": "c296ad539f321891790699029c2802135825d8a58e190d0aa7a5127f80030667",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 24,
+          "evidence": "Runeseeker-Icarus.5",
+          "source_xml_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+          "recorded_source_matches": true,
+          "raw_sha": "c5ed845105e6bdd03775bca4b048a76556157d7681ee34a670804818f75ebd5c",
+          "raw_original_sha": "e6e3dcd615b8af1d9f4051ccdb7a4650dda16ac79f3ddc3becbc2412aaec34cc",
+          "normalized_sha": "c5ed845105e6bdd03775bca4b048a76556157d7681ee34a670804818f75ebd5c",
+          "unique_non_reused": true,
+          "pass_": true
+        }
+      ],
+      "all_classified": true,
+      "source_comparison": "exact ordered text except upstream unique ID export whitespace",
+      "pass_": true
+    },
+    {
+      "id": "B29_014_KallG_t1_n0",
+      "scope": "exact donors on published character(s); not structural-crafting proof, not simultaneous original possession or price",
+      "sha256": "1af55a0abea33d6e74d1f997bb5354febcd07005750d38e9fb4d046286d06314",
+      "sources": [
+        {
+          "id": 1,
+          "evidence": "XAERRR.19",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "d68aab996d0990c85e819c45d22747b529f65c44d4a45fef15f660a97b4f8a39",
+          "raw_original_sha": "f62b022252e92c250a8297e4063a5a8af6b7e44dc432855cee06c0244883da11",
+          "normalized_sha": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 2,
+          "evidence": "KallGriefedHimself.13",
+          "source_xml_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+          "recorded_source_matches": true,
+          "raw_sha": "f4d0bd52363b6c5dff5f054038b8b0430af2a486553871bd0052c163ac260927",
+          "raw_original_sha": "8c2e19ca1e4e8f70dfb5868e33ef4b540806e603f4c542aae6ee7481231e000c",
+          "normalized_sha": "6533855caf164204382090a955c48af3bfcded74c4a149e6a8bfc7effe0cba13",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 3,
+          "evidence": "MEK_ZeroButton.7",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "1e54d0116465744edb5bcce710b2743e316e13da3aa2ae7e302a9f2ef05cf7c4",
+          "raw_original_sha": "f921e75c0336847b54819dfb656ae0d8fc22504185f782458de19fe8663dd76c",
+          "normalized_sha": "22f25d2da068d3bd5d4b3761cd0518c835dd7c007b92adadaba80ac8fe6d98e9",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 4,
+          "evidence": "Tingsta_COW.5",
+          "source_xml_sha256": "1821d68adc67bd9357be7e0e336dbb48908b3800389e28043252739b875731be",
+          "recorded_source_matches": true,
+          "raw_sha": "9ff5afb3e1ec6a02254a3264f80d8c218f9c55b09fabcabd2f3486578bf15c7e",
+          "raw_original_sha": "d4f2960808af5b17770128fe575c3503c704ae5cfdf85d6fc6de3c5706513396",
+          "normalized_sha": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 5,
+          "evidence": "XAERRR.15",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "28199b620045d1192827602ff4b6e6196a77340f5c459c23eb47f45b06faef41",
+          "raw_original_sha": "59cd27c5e27bfc326ce20322014128b72d98a0e5b829916d80f81221c3bae697",
+          "normalized_sha": "28199b620045d1192827602ff4b6e6196a77340f5c459c23eb47f45b06faef41",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 6,
+          "evidence": "Tingsta_COW.7",
+          "source_xml_sha256": "1821d68adc67bd9357be7e0e336dbb48908b3800389e28043252739b875731be",
+          "recorded_source_matches": true,
+          "raw_sha": "07a981ace7f6f9aba7fc9e22d9ed15dc1a2e95362bb540bc3bdb759b82250239",
+          "raw_original_sha": "5ce3a8eafe111f413e6d1e2f57349450cea475c18bac4b4e83dea5abb3e7474f",
+          "normalized_sha": "61d3c7e0f451079c80b8fccb66da0fb9b21d31ed6e12b42a4c285b0e773ba383",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 7,
+          "evidence": "Froglet-Slim.12",
+          "source_xml_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+          "recorded_source_matches": true,
+          "raw_sha": "26a751bf419f1209e65baf18345c2ad6c47955ed3690ee2dd7fb138a10d9ac39",
+          "raw_original_sha": "1ddc53142151c8629f122cd4f1d6dabc2ba5438f0cb8a3fada549aa1bfd85e15",
+          "normalized_sha": "f11bcd4b8fdea59e37728a574f0da9f0ede7b8f3638089d3784141b78de3ea51",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 8,
+          "evidence": "Runeseeker-Icarus.19",
+          "source_xml_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+          "recorded_source_matches": true,
+          "raw_sha": "6602ded3621bafde4f801840d4f2f9d760a43814f524c26ac342ae95f502f276",
+          "raw_original_sha": "a74d1c2a09c2f3f7c50ec06d6ad5d122480628ac157f085bee551aac2d28b90d",
+          "normalized_sha": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 9,
+          "evidence": "KallGriefedHimself.16",
+          "source_xml_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+          "recorded_source_matches": true,
+          "raw_sha": "723297d741f0c8a540c1fd152356c1d4136d4b18560dce258fbfbd4f9903e31e",
+          "raw_original_sha": "b5c8f30dbbbb0b5119db307c06a2eabbe87e67b2b1fb8f74684b2a4463135135",
+          "normalized_sha": "e8c9fc26c00e57affe08439601e6f72f7379403a2e3669d7bdc16612ff0c25b5",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 13,
+          "evidence": "MEK_ZeroButton.13",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "79c08fa6f537dadeb71e42bf64691e2b2de8b251e326ff7f8d99ddf8f229aa9e",
+          "raw_original_sha": "89593441fd38a4748d9e10a5336fb9f607150bbcf02d3780163229d3e4b23b41",
+          "normalized_sha": "03b3f136dc04bfc8f1a92ed0d979745fff3e58fe6b5634c640626fe2b7f27fde",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 15,
+          "evidence": "MEK_ZeroButton.3",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "6959d16668b447f28a6ee3a339532ca9c7bfd1edc566dae3ef364e309947f0e9",
+          "raw_original_sha": "7644be3bcbd63c97e6f7aac9549a2c5d77df3e31b38a7cdc066d832b8203ae5a",
+          "normalized_sha": "6959d16668b447f28a6ee3a339532ca9c7bfd1edc566dae3ef364e309947f0e9",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 16,
+          "evidence": "XAERRR.4",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "e1ab9d1ff95c12a598d61de5f250f153ec47c7ea4c2e2186d56d5172bb100e17",
+          "raw_original_sha": "b2a95785907e3dea378f12ebba63088bdb1ad7e4689051491d1bf062c2b5cbfd",
+          "normalized_sha": "e1ab9d1ff95c12a598d61de5f250f153ec47c7ea4c2e2186d56d5172bb100e17",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 17,
+          "evidence": "Froglet-Slim.2",
+          "source_xml_sha256": "ce8af433fc8c048ec50d33555ee6cfaae05109c18195e8e2d0a4655cfa840590",
+          "recorded_source_matches": true,
+          "raw_sha": "629e4915fcacb1096ccc5bbc4539a7deaaac310a8adab6fe8bff4824650f5c5f",
+          "raw_original_sha": "db2d587a56f013451a69b542edbeb88ec9585ddd9f2e204e557e3a5c7b80d7a7",
+          "normalized_sha": "629e4915fcacb1096ccc5bbc4539a7deaaac310a8adab6fe8bff4824650f5c5f",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 18,
+          "evidence": "MEK_ZeroButton.4",
+          "source_xml_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+          "recorded_source_matches": true,
+          "raw_sha": "30e3b2e811e2fca25c2ff3c6b0665499e7be3f17d82541e2a6fe670b90ed7c9a",
+          "raw_original_sha": "dc2562fdefe140bf3c1e30c176ab40f04082ca4b850affbeade9b6cdf6fb1a78",
+          "normalized_sha": "30e3b2e811e2fca25c2ff3c6b0665499e7be3f17d82541e2a6fe670b90ed7c9a",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 19,
+          "evidence": "XAERRR.6",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "4a509d4926b13b0e91d971a597978fcf4e6afa449a51494df1728a795ce7821d",
+          "raw_original_sha": "071894914dbc667e8baaa472c247d41838ee2716cf8d1d516c634cae7fbcc654",
+          "normalized_sha": "4a509d4926b13b0e91d971a597978fcf4e6afa449a51494df1728a795ce7821d",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 20,
+          "evidence": "MsPloy.1",
+          "source_xml_sha256": "214ed0021214a943f601ef1062d6bae307c1eb4df64539b1ddeca7e6da5d2536",
+          "recorded_source_matches": true,
+          "raw_sha": "66548c2407239f8f58a23d77eec2d437e9afbe7de9a80c6c0f20eb7dbdfd7586",
+          "raw_original_sha": "82ef1ff6d4ce45c28d7143e2d58636d054f2344fc1923daec9b9babe91e52e36",
+          "normalized_sha": "66548c2407239f8f58a23d77eec2d437e9afbe7de9a80c6c0f20eb7dbdfd7586",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 21,
+          "evidence": "Voices-Erdo.2",
+          "source_xml_sha256": "e5106ce78324abc232edd56e8c44b29fc4317fa10b5509603454c8f07ce380f6",
+          "recorded_source_matches": true,
+          "raw_sha": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+          "raw_original_sha": "c9d08ea710f860f06c55d8a64dd55599e363b87f337923d1ceed8854d4201709",
+          "normalized_sha": "3ab0098fbdb8328f3f828c7e6ef316a6322d25ca66bafe26c5a66f4260bacd28",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 22,
+          "evidence": "PinkKitava.4",
+          "source_xml_sha256": "8b4dd4c2b9bfed99d6f52ba1f5293f657c9073746f1f854c10dea9224cbd1498",
+          "recorded_source_matches": true,
+          "raw_sha": "b5264d670b30b379805abd9619c66adfaf9b1da48566c2f48ae6e66d89e9dcef",
+          "raw_original_sha": "3dc7b590b8fa25840ab609f25e4d3388c20a72e82e06f3f69cdb655579f17bca",
+          "normalized_sha": "b5264d670b30b379805abd9619c66adfaf9b1da48566c2f48ae6e66d89e9dcef",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 23,
+          "evidence": "XAERRR.7",
+          "source_xml_sha256": "51343be37f93544cb2eccd1b01f16696863daaaf5786478485503b28aa04367a",
+          "recorded_source_matches": true,
+          "raw_sha": "c296ad539f321891790699029c2802135825d8a58e190d0aa7a5127f80030667",
+          "raw_original_sha": "2619796f8d3ae716c9cb0c18363930edfe82a47ae6124fa52044b7ad4b61e759",
+          "normalized_sha": "c296ad539f321891790699029c2802135825d8a58e190d0aa7a5127f80030667",
+          "unique_non_reused": true,
+          "pass_": true
+        },
+        {
+          "id": 24,
+          "evidence": "Runeseeker-Icarus.5",
+          "source_xml_sha256": "ac1ab6a5b6018d0970eee4c8918bd1810c4684218f4539c1e03d649ce7d5b1b7",
+          "recorded_source_matches": true,
+          "raw_sha": "c5ed845105e6bdd03775bca4b048a76556157d7681ee34a670804818f75ebd5c",
+          "raw_original_sha": "e6e3dcd615b8af1d9f4051ccdb7a4650dda16ac79f3ddc3becbc2412aaec34cc",
+          "normalized_sha": "c5ed845105e6bdd03775bca4b048a76556157d7681ee34a670804818f75ebd5c",
+          "unique_non_reused": true,
+          "pass_": true
+        }
+      ],
+      "all_classified": true,
+      "source_comparison": "exact except restored affinity tag metadata",
+      "pass_": true
+    }
+  ],
+  "whole_item_substitutions": [
+    {
+      "source": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+      "file_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "item_xml_id": 9,
+      "item_normalized_sha256": "04626a868f4a1bc1f951dc5718d244b9c11a584ee21bd33c5ae7facfb865cfca",
+      "claim": "Sunsplinter 2 Fire +1 Cold +1 Lightning and Fire max +3, 2 augments",
+      "exact_record": "Rarity: UNIQUE\nSunsplinter\nArray Buckler\nEvasion: 627\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Soul Core of Zantipi\nRune: Soul Core of Ticaba\nLevelReq: 59\nImplicits: 3\n{enchant}{rune}Hits against you have 50% reduced Critical Damage Bonus\n{enchant}{rune}Convert 40% of Requirements to Intelligence\nGrants Skill: Parry\n287% increased Evasion Rating\n+2 to Level of all Fire Skills\n+1 to Level of all Cold Skills\n+1 to Level of all Lightning Skills\n+3% to Maximum Fire Resistance\n+1% to Maximum Cold Resistance\n+2% to Maximum Lightning Resistance\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+      "file_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "item_xml_id": 11,
+      "item_normalized_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b",
+      "claim": "Runemastered Runeseeker 100%, +300 Runic Ward, six Greater Desert",
+      "exact_record": "Rarity: UNIQUE\nRuneseeker's Call\nRunemastered Runic Fork\nBase Type Id: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3\nItem Level: 86\nQuality: 20\nSockets: S S S S S S\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nLevelReq: 65\nImplicits: 4\n{enchant}{rune}Gain 192% of Damage as Extra Fire Damage\n{enchant}{rune}Bonded: 360% increased Ignite Magnitude\n+300 to maximum Runic Ward\nGrants Skill: Level 20 The Stars Answer\nOnly Runes can be Socketed in this item\n100% increased effect of Socketed Runes\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+      "file_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "item_xml_id": 17,
+      "item_normalized_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b",
+      "claim": "Cloak 60%, life +38 implicit, exact two named augments, no +5% PDR",
+      "exact_record": "Rarity: UNIQUE\nCloak of Flame\nSilk Robe\nEnergy Shield: 120\nItem Level: 81\nQuality: 20\nSockets: S S\nRune: Emergent Possibility\nRune: Craiceann's Rune of Warding\nLevelReq: 60\nImplicits: 5\n{enchant}{rune}Bonded: +13% to Chaos Resistance\n{enchant}{rune}50% reduced effect of Curses on you\n{enchant}{rune}15% of Chaos Damage from Hits taken as Damage of a random Element\n{enchant}{rune}Bonded: 8% increased Curse Magnitudes\n{enchant}+38 to maximum Life\n+36 to maximum Energy Shield\n+47% to Fire Resistance\n40% reduced Ignite Duration on you\n60% of Physical Damage taken as Fire Damage\n25 to 35 Fire Thorns damage\nTwice Corrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "CoW20/League_Existence/Runeseeker-Ganja.xml",
+      "file_sha256": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "item_xml_id": 18,
+      "item_normalized_sha256": "14a43c870245366abab321a4dc97526095cdfdf37aca91d8230daa35d131a653",
+      "claim": "Fireflower +5 Fire, +12 Spirit, self-hit 125, Chakra",
+      "exact_record": "Rarity: UNIQUE\nFireflower\nSolar Amulet\nItem Level: 80\nLevelReq: 52\nImplicits: 4\n{enchant}Allocates Chakra of Sight\n{enchant}+14 to Strength\n{enchant}Life Flasks gain 0.08 charges per Second\n+12 to Spirit\n15% increased Rarity of Items found\n+5 to Level of all Fire Skills\n35% increased Mana Regeneration Rate\nTake 125 Fire Damage when you Ignite an Enemy\nTwice Corrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "Originals/MEK-Live.xml",
+      "file_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+      "item_xml_id": 6,
+      "item_normalized_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d",
+      "claim": "Fireflower +6 Fire, +13 Spirit, self-hit 126, Chakra",
+      "exact_record": "Rarity: UNIQUE\nFireflower\nSolar Amulet\nItem Level: 79\nLevelReq: 52\nImplicits: 2\n{enchant}Allocates Chakra of Sight\n+13 to Spirit\n15% increased Rarity of Items found\n+6 to Level of all Fire Skills\n33% increased Mana Regeneration Rate\nTake 126 Fire Damage when you Ignite an Enemy\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "Originals/MEK-Live.xml",
+      "file_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+      "item_xml_id": 13,
+      "item_normalized_sha256": "03b3f136dc04bfc8f1a92ed0d979745fff3e58fe6b5634c640626fe2b7f27fde",
+      "claim": "Sunsplinter 2 Fire +1 Cold +1 Lightning +3 max Fire, 2 augments",
+      "exact_record": "Rarity: UNIQUE\nSunsplinter\nArray Buckler\nEvasion: 480\nItem Level: 80\nQuality: 20\nSockets: S S\nRune: Soul Core of Atmohua\nRune: Soul Core of Atmohua\nLevelReq: 59\nImplicits: 2\n{enchant}{rune}Convert 80% of Requirements to Strength\nGrants Skill: Parry\n196% increased Evasion Rating\n+2 to Level of all Fire Skills\n+1 to Level of all Cold Skills\n+1 to Level of all Lightning Skills\n+3% to Maximum Fire Resistance\n+2% to Maximum Cold Resistance\n+1% to Maximum Lightning Resistance\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "Originals/MEK-Live.xml",
+      "file_sha256": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+      "item_xml_id": 15,
+      "item_normalized_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22",
+      "claim": "Runemastered Runeseeker 100%, six Perfect Desert, extra projectiles not Ward",
+      "exact_record": "Rarity: UNIQUE\nRuneseeker's Call\nRunemastered Runic Fork\nBase Type Id: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique1\nItem Level: 86\nQuality: 20\nSockets: S S S S S S\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nLevelReq: 65\nImplicits: 4\n{enchant}{rune}Gain 216% of Damage as Extra Fire Damage\n{enchant}{rune}Bonded: 360% increased Ignite Magnitude\n50% chance for Spell Skills to fire 2 additional Projectiles\nGrants Skill: Level 20 The Stars Answer\nOnly Runes can be Socketed in this item\n100% increased effect of Socketed Runes\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "Originals/KallGriefedHimself-Live.xml",
+      "file_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+      "item_xml_id": 7,
+      "item_normalized_sha256": "47194580f3889bd8fa27766917fa625d25ce50d915d49bd4cae7b79b681e8f09",
+      "claim": "Fireflower +6 Fire, +11 Spirit, self-hit 102, Magnum; not Chakra",
+      "exact_record": "Rarity: UNIQUE\nFireflower\nSolar Amulet\nItem Level: 80\nLevelReq: 52\nImplicits: 2\n{enchant}Allocates Magnum Opus\n+11 to Spirit\n10% increased Rarity of Items found\n+6 to Level of all Fire Skills\n32% increased Mana Regeneration Rate\nTake 102 Fire Damage when you Ignite an Enemy\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    },
+    {
+      "source": "Originals/KallGriefedHimself-Live.xml",
+      "file_sha256": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+      "item_xml_id": 8,
+      "item_normalized_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821",
+      "claim": "Runemastered Runeseeker 100%, 300 Ward, five Perfect Desert",
+      "exact_record": "Rarity: UNIQUE\nRuneseeker's Call\nRunemastered Runic Fork\nBase Type Id: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3\nItem Level: 86\nQuality: 18\nSockets: S S S S S\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nRune: Perfect Desert Rune\nLevelReq: 65\nImplicits: 4\n{enchant}{rune}Gain 180% of Damage as Extra Fire Damage\n{enchant}{rune}Bonded: 300% increased Ignite Magnitude\n+300 to maximum Runic Ward\nGrants Skill: Level 20 The Stars Answer\nOnly Runes can be Socketed in this item\n100% increased effect of Socketed Runes\nCorrupted",
+      "listing": "not_observed",
+      "craft_recipe": "not proved merely by item"
+    }
+  ],
+  "purchasability": "Not tested; archived public character copies, not market; point-in-time only"
+}

@@ -1,0 +1,279 @@
+﻿fixture,campaign_level,candidate_tier_ceiling,skill,input_gem_level,requested_supports,applied_supports,native_attr_compat,average_hit,native_totaldps,speed,time,cooldown,duration,radius,cost_per_cast,pob_cost_per_second,mana_regen,int,req_int,dex,req_dex,str,req_str
+A100_Despair_20_00,100,5,Despair,20,,,False,0,0,1.4285714285714,0.7,,9.009,3.5,178,,43.9,88,157,32,25,290,121
+A100_Despair_20_01,100,5,Despair,20,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,False,0,0,1.4285714285714,0.7,,9.009,3.9,162,,43.9,88,157,32,25,290,121
+A100_Despair_20_02,100,5,Despair,20,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,False,0,0,1.4285714285714,0.7,,11.715,3.5,150,,43.9,88,157,32,25,290,121
+A100_Despair_20_03,100,5,Despair,20,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,False,0,0,1.4285714285714,0.7,,9.009,3.5,150,,43.9,88,157,32,25,290,121
+A100_Despair_9_00,100,5,Despair,9,,,True,0,0,1.4285714285714,0.7,,8.415,2.5,89,,43.9,88,80,32,25,290,121
+A100_Despair_9_01,100,5,Despair,9,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.415,2.8,81,,43.9,88,80,32,25,290,121
+A100_Despair_9_02,100,5,Despair,9,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,10.923,2.5,75,,43.9,88,80,32,25,290,121
+A100_Despair_9_03,100,5,Despair,9,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,True,0,0,1.4285714285714,0.7,,8.415,2.5,75,,43.9,88,80,32,25,290,121
+A100_ElementalWeakness_20_00,100,5,Elemental Weakness,20,,,False,0,0,1.4285714285714,0.7,,9.207,3.5,198,,43.9,88,157,32,25,290,121
+A100_ElementalWeakness_20_01,100,5,Elemental Weakness,20,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,False,0,0,1.4285714285714,0.7,,9.207,3.9,180,,43.9,88,157,32,25,290,121
+A100_ElementalWeakness_20_02,100,5,Elemental Weakness,20,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,False,0,0,1.4285714285714,0.7,,11.979,3.5,166,,43.9,88,157,32,25,290,121
+A100_ElementalWeakness_20_03,100,5,Elemental Weakness,20,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,False,0,0,1.4285714285714,0.7,,9.207,3.5,167,,43.9,88,157,32,25,290,121
+A100_ElementalWeakness_7_00,100,5,Elemental Weakness,7,,,True,0,0,1.4285714285714,0.7,,8.415,2.5,89,,43.9,88,80,32,25,290,121
+A100_ElementalWeakness_7_01,100,5,Elemental Weakness,7,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.415,2.8,81,,43.9,88,80,32,25,290,121
+A100_ElementalWeakness_7_02,100,5,Elemental Weakness,7,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,10.923,2.5,75,,43.9,88,80,32,25,290,121
+A100_ElementalWeakness_7_03,100,5,Elemental Weakness,7,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,True,0,0,1.4285714285714,0.7,,8.415,2.5,75,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_20_00,100,5,Ember Fusillade,20,,,False,2370.8953,5927.23825,2.5,0.4,,1.32,,45,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_01,100,5,Ember Fusillade,20,Controlled Destruction,Controlled Destruction,False,2881,7202.5,2.5,0.4,,1.32,,45,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_02,100,5,Ember Fusillade,20,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,False,2881,8282.875,2.875,0.34782608695652,,1.32,,45,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_03,100,5,Ember Fusillade,20,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,False,3314.87,9530.25125,2.875,0.34782608695652,,1.32,,45,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_04,100,5,Ember Fusillade,20,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,False,2881,8282.875,2.875,0.34782608695652,,1.32,,32,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_05,100,5,Ember Fusillade,20,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,False,4487.91,9536.80875,2.125,0.47058823529412,,1.32,,51,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_06,100,5,Ember Fusillade,20,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,False,2881,8282.875,2.875,0.34782608695652,,1.32,,54,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_07,100,5,Ember Fusillade,20,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,False,3601.25,10353.59375,2.875,0.34782608695652,,1.32,,45,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_08,100,5,Ember Fusillade,20,Controlled Destruction / Rapid Casting II / Efficiency II,Controlled Destruction / Rapid Casting II / Efficiency II,False,2881,8643,3,0.33333333333333,,1.32,,27,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_20_09,100,5,Ember Fusillade,20,Controlled Destruction / Rapid Casting II / Fire Mastery,Controlled Destruction / Rapid Casting II / Fire Mastery,False,3278.75,9836.25,3,0.33333333333333,,1.32,,49,,43.9,88,157,32,25,290,121
+A100_EmberFusillade_5_00,100,5,Ember Fusillade,5,,,True,274.6797,686.69925,2.5,0.4,,1.32,,8,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_01,100,5,Ember Fusillade,5,Controlled Destruction,Controlled Destruction,True,333.68,834.2,2.5,0.4,,1.32,,8,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_02,100,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,333.68,959.33,2.875,0.34782608695652,,1.32,,8,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_03,100,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,383.99,1103.97125,2.875,0.34782608695652,,1.32,,8,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_04,100,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,333.68,959.33,2.875,0.34782608695652,,1.32,,6,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_05,100,5,Ember Fusillade,5,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,519.87,1104.72375,2.125,0.47058823529412,,1.32,,9,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_06,100,5,Ember Fusillade,5,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,333.68,959.33,2.875,0.34782608695652,,1.32,,9,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_07,100,5,Ember Fusillade,5,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,True,417.53,1200.39875,2.875,0.34782608695652,,1.32,,8,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_08,100,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting II / Efficiency II,Controlled Destruction / Rapid Casting II / Efficiency II,True,333.68,1001.04,3,0.33333333333333,,1.32,,5,,43.9,88,80,32,25,290,121
+A100_EmberFusillade_5_09,100,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting II / Fire Mastery,Controlled Destruction / Rapid Casting II / Fire Mastery,True,397.75,1193.25,3,0.33333333333333,,1.32,,10,,43.9,88,80,32,25,290,121
+A100_Firestorm_11_00,100,5,Firestorm,11,,,True,474.3631,2371.8155,0.71428571428571,1.4,,6.006,1.1,71,,43.9,88,80,32,25,290,121
+A100_Firestorm_11_01,100,5,Firestorm,11,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,True,576.2,2881,0.71428571428571,1.4,,6.006,1.1,50,,43.9,88,80,32,25,290,121
+A100_Firestorm_11_02,100,5,Firestorm,11,Controlled Destruction / Rapid Casting I / Prolonged Duration I,Controlled Destruction / Rapid Casting I / Prolonged Duration I,True,576.2,2881,0.82142857142857,1.2173913043478,,7.821,1.1,85,,43.9,88,80,32,25,290,121
+A100_Firestorm_11_03,100,5,Firestorm,11,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,True,829.04,4145.2,0.71428571428571,1.4,,6.006,1.1,48,,43.9,88,80,32,25,290,121
+A100_Firestorm_20_00,100,5,Firestorm,20,,,False,1637.0358,8185.179,0.71428571428571,1.4,,6.006,1.1,179,,43.9,88,157,32,25,290,121
+A100_Firestorm_20_01,100,5,Firestorm,20,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,False,1989.18,9945.9,0.71428571428571,1.4,,6.006,1.1,126,,43.9,88,157,32,25,290,121
+A100_Firestorm_20_02,100,5,Firestorm,20,Controlled Destruction / Rapid Casting I / Prolonged Duration I,Controlled Destruction / Rapid Casting I / Prolonged Duration I,False,1989.18,9945.9,0.82142857142857,1.2173913043478,,7.821,1.1,214,,43.9,88,157,32,25,290,121
+A100_Firestorm_20_03,100,5,Firestorm,20,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,False,2840.58,14202.9,0.71428571428571,1.4,,6.006,1.1,119,,43.9,88,157,32,25,290,121
+A100_Flameblast_13_00,100,5,Flameblast,13,,,False,2001.0996,4083.8767346939,4,0.25,,,,0,,43.9,88,92,32,25,290,121
+A100_Flameblast_13_01,100,5,Flameblast,13,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,False,2414.02,4926.5714285714,4,0.25,,,,0,,43.9,88,92,32,25,290,121
+A100_Flameblast_13_02,100,5,Flameblast,13,Controlled Destruction / Considered Casting / Rapid Casting I,Controlled Destruction / Considered Casting / Rapid Casting I,False,3250.8,6634.2857142857,3.92,0.25510204081633,,,,0,,43.9,88,92,32,25,290,121
+A100_Flameblast_13_03,100,5,Flameblast,13,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,False,3017.74,6158.6530612245,4.8,0.20833333333333,,,,0,,43.9,88,92,32,25,290,121
+A100_Flameblast_13_04,100,5,Flameblast,13,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,False,3489.02,7120.4489795918,4.8,0.20833333333333,,,,0,,43.9,88,92,32,25,290,121
+A100_Flameblast_20_00,100,5,Flameblast,20,,,False,5365.2132,10949.414693878,4,0.25,,,,0,,43.9,88,157,32,25,290,121
+A100_Flameblast_20_01,100,5,Flameblast,20,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,False,6471.93,13208.020408163,4,0.25,,,,0,,43.9,88,157,32,25,290,121
+A100_Flameblast_20_02,100,5,Flameblast,20,Controlled Destruction / Considered Casting / Rapid Casting I,Controlled Destruction / Considered Casting / Rapid Casting I,False,8714.81,17785.326530612,3.92,0.25510204081633,,,,0,,43.9,88,157,32,25,290,121
+A100_Flameblast_20_03,100,5,Flameblast,20,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,False,8090.45,16511.12244898,4.8,0.20833333333333,,,,0,,43.9,88,157,32,25,290,121
+A100_Flameblast_20_04,100,5,Flameblast,20,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,False,9283.27,18945.448979592,4.8,0.20833333333333,,,,0,,43.9,88,157,32,25,290,121
+A100_FrostBomb_1_00,100,5,Frost Bomb,1,,,True,45.8215,7.6292873792874,0.16650016650017,6.006,6.006,,2.7,9,,43.9,88,80,32,25,290,121
+A100_FrostBomb_1_01,100,5,Frost Bomb,1,Magnified Area I,Magnified Area I,True,45.8215,7.6292873792874,0.16650016650017,6.006,6.006,,3,11,,43.9,88,80,32,25,290,121
+A100_FrostBomb_1_02,100,5,Frost Bomb,1,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,True,45.8215,9.9180735930736,0.21645021645022,4.62,4.62,,3,15,,43.9,88,80,32,25,290,121
+A100_FrostBomb_1_03,100,5,Frost Bomb,1,Magnified Area I / Cooldown Recovery II,Magnified Area I / Cooldown Recovery II,True,45.8215,10.681002331002,0.23310023310023,4.29,4.29,,3,15,,43.9,88,80,32,25,290,121
+A100_FrostBomb_20_00,100,5,Frost Bomb,20,,,False,1509.906,251.3996003996,0.16650016650017,6.006,6.006,,3.5,99,,43.9,88,157,32,25,290,121
+A100_FrostBomb_20_01,100,5,Frost Bomb,20,Magnified Area I,Magnified Area I,False,1509.906,251.3996003996,0.16650016650017,6.006,6.006,,3.9,128,,43.9,88,157,32,25,290,121
+A100_FrostBomb_20_02,100,5,Frost Bomb,20,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,False,1509.906,326.81948051948,0.21645021645022,4.62,4.62,,3.9,167,,43.9,88,157,32,25,290,121
+A100_FrostBomb_20_03,100,5,Frost Bomb,20,Magnified Area I / Cooldown Recovery II,Magnified Area I / Cooldown Recovery II,False,1509.906,351.95944055944,0.23310023310023,4.29,4.29,,3.9,167,,43.9,88,157,32,25,290,121
+A100_OrbofStorms_20_00,100,5,Orb of Storms,20,,,False,574.761,718.45125,1.25,0.8,,12.012,6.3,129,,43.9,88,157,32,25,290,121
+A100_OrbofStorms_20_01,100,5,Orb of Storms,20,Prolonged Duration I,Prolonged Duration I,False,574.761,718.45125,1.25,0.8,,15.609,6.3,154,,43.9,88,157,32,25,290,121
+A100_OrbofStorms_20_02,100,5,Orb of Storms,20,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,False,574.761,718.45125,1.25,0.8,,15.609,7.1,201,,43.9,88,157,32,25,290,121
+A100_OrbofStorms_20_03,100,5,Orb of Storms,20,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,False,574.761,718.45125,1.25,0.8,,16.203,7.3,201,,43.9,88,157,32,25,290,121
+A100_OrbofStorms_5_00,100,5,Orb of Storms,5,,,True,53.977,67.47125,1.25,0.8,,12.012,6.3,23,,43.9,88,80,32,25,290,121
+A100_OrbofStorms_5_01,100,5,Orb of Storms,5,Prolonged Duration I,Prolonged Duration I,True,53.977,67.47125,1.25,0.8,,15.609,6.3,27,,43.9,88,80,32,25,290,121
+A100_OrbofStorms_5_02,100,5,Orb of Storms,5,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,53.977,67.47125,1.25,0.8,,15.609,7.1,35,,43.9,88,80,32,25,290,121
+A100_OrbofStorms_5_03,100,5,Orb of Storms,5,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,True,53.977,67.47125,1.25,0.8,,16.203,7.3,35,,43.9,88,80,32,25,290,121
+A16_EmberFusillade_5_00,16,1,Ember Fusillade,5,,,True,50.611,151.833,3,0.33333333333333,,1.32,,6,,8.4,58,31,27,25,63,21
+A16_EmberFusillade_5_01,16,1,Ember Fusillade,5,Controlled Destruction,Controlled Destruction,True,61.06,183.18,3,0.33333333333333,,1.32,,6,,8.4,58,31,27,25,63,21
+A16_EmberFusillade_5_02,16,1,Ember Fusillade,5,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,61.06,206.0775,3.375,0.2962962962963,,1.32,,6,,8.4,58,31,27,25,63,21
+A16_EmberFusillade_5_03,16,1,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,76.54,258.3225,3.375,0.2962962962963,,1.32,,6,,8.4,58,31,27,25,63,21
+A16_EmberFusillade_5_04,16,1,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,61.06,206.0775,3.375,0.2962962962963,,1.32,,5,,8.4,58,31,27,25,63,21
+A16_FrostBomb_1_00,16,1,Frost Bomb,1,,,True,8.6445,1.4393106893107,0.16650016650017,6.006,6.006,,2.4,9,,8.4,58,31,27,25,63,21
+A16_FrostBomb_1_01,16,1,Frost Bomb,1,Magnified Area I,Magnified Area I,True,8.6445,1.4393106893107,0.16650016650017,6.006,6.006,,2.7,11,,8.4,58,31,27,25,63,21
+A16_FrostBomb_5_00,16,1,Frost Bomb,5,,,True,27.37425,4.5578171828172,0.16650016650017,6.006,6.006,,2.5,18,,8.4,58,31,27,25,63,21
+A16_FrostBomb_5_01,16,1,Frost Bomb,5,Magnified Area I,Magnified Area I,True,27.37425,4.5578171828172,0.16650016650017,6.006,6.006,,2.9,23,,8.4,58,31,27,25,63,21
+A16_OrbofStorms_5_00,16,1,Orb of Storms,5,,,True,10.01,15.015,1.5,0.66666666666667,,12.012,5.6,23,,8.4,58,31,27,25,63,21
+A16_OrbofStorms_5_01,16,1,Orb of Storms,5,Prolonged Duration I,Prolonged Duration I,True,10.01,15.015,1.5,0.66666666666667,,15.609,5.6,27,,8.4,58,31,27,25,63,21
+A16_OrbofStorms_5_02,16,1,Orb of Storms,5,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,10.01,15.015,1.5,0.66666666666667,,15.609,6.4,35,,8.4,58,31,27,25,63,21
+A25_ElementalWeakness_7_00,25,2,Elemental Weakness,7,,,True,0,0,1.7142857142857,0.58333333333333,,8.217,2,76,,13,58,41,32,25,88,21
+A25_ElementalWeakness_7_01,25,2,Elemental Weakness,7,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.7142857142857,0.58333333333333,,8.217,2.3,69,,13,58,41,32,25,88,21
+A25_ElementalWeakness_7_02,25,2,Elemental Weakness,7,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.7142857142857,0.58333333333333,,10.692,2,64,,13,58,41,32,25,88,21
+A25_EmberFusillade_5_00,25,2,Ember Fusillade,5,,,True,63.0337,189.1011,3,0.33333333333333,,1.32,,6,,13,58,31,32,25,88,21
+A25_EmberFusillade_5_01,25,2,Ember Fusillade,5,Controlled Destruction,Controlled Destruction,True,76.54,229.62,3,0.33333333333333,,1.32,,6,,13,58,31,32,25,88,21
+A25_EmberFusillade_5_02,25,2,Ember Fusillade,5,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,76.54,258.3225,3.375,0.2962962962963,,1.32,,6,,13,58,31,32,25,88,21
+A25_EmberFusillade_5_03,25,2,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,92.88,313.47,3.375,0.2962962962963,,1.32,,6,,13,58,31,32,25,88,21
+A25_EmberFusillade_5_04,25,2,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,76.54,258.3225,3.375,0.2962962962963,,1.32,,5,,13,58,31,32,25,88,21
+A25_EmberFusillade_5_05,25,2,Ember Fusillade,5,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,126.42,322.371,2.55,0.3921568627451,,1.32,,6,,13,58,31,32,25,88,21
+A25_EmberFusillade_5_06,25,2,Ember Fusillade,5,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,76.54,258.3225,3.375,0.2962962962963,,1.32,,7,,13,58,31,32,25,88,21
+A25_EmberFusillade_7_00,25,2,Ember Fusillade,7,,,True,93.8604,281.5812,3,0.33333333333333,,1.32,,8,,13,58,41,32,25,88,21
+A25_EmberFusillade_7_01,25,2,Ember Fusillade,7,Controlled Destruction,Controlled Destruction,True,113.95,341.85,3,0.33333333333333,,1.32,,8,,13,58,41,32,25,88,21
+A25_EmberFusillade_7_02,25,2,Ember Fusillade,7,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,113.95,384.58125,3.375,0.2962962962963,,1.32,,8,,13,58,41,32,25,88,21
+A25_EmberFusillade_7_03,25,2,Ember Fusillade,7,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,138.89,468.75375,3.375,0.2962962962963,,1.32,,8,,13,58,41,32,25,88,21
+A25_EmberFusillade_7_04,25,2,Ember Fusillade,7,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,113.95,384.58125,3.375,0.2962962962963,,1.32,,6,,13,58,41,32,25,88,21
+A25_EmberFusillade_7_05,25,2,Ember Fusillade,7,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,188.34,480.267,2.55,0.3921568627451,,1.32,,9,,13,58,41,32,25,88,21
+A25_EmberFusillade_7_06,25,2,Ember Fusillade,7,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,113.95,384.58125,3.375,0.2962962962963,,1.32,,9,,13,58,41,32,25,88,21
+A25_FrostBomb_1_00,25,2,Frost Bomb,1,,,True,12.0345,2.0037462537463,0.16650016650017,6.006,6.006,,2.4,9,,13,58,31,32,25,88,21
+A25_FrostBomb_1_01,25,2,Frost Bomb,1,Magnified Area I,Magnified Area I,True,12.0345,2.0037462537463,0.16650016650017,6.006,6.006,,2.7,11,,13,58,31,32,25,88,21
+A25_FrostBomb_7_00,25,2,Frost Bomb,7,,,True,57.20625,9.5248501498501,0.16650016650017,6.006,6.006,,2.6,23,,13,58,41,32,25,88,21
+A25_FrostBomb_7_01,25,2,Frost Bomb,7,Magnified Area I,Magnified Area I,True,57.20625,9.5248501498501,0.16650016650017,6.006,6.006,,3,29,,13,58,41,32,25,88,21
+A25_OrbofStorms_5_00,25,2,Orb of Storms,5,,,True,14.267,21.4005,1.5,0.66666666666667,,12.012,5.6,23,,13,58,31,32,25,88,21
+A25_OrbofStorms_5_01,25,2,Orb of Storms,5,Prolonged Duration I,Prolonged Duration I,True,14.267,21.4005,1.5,0.66666666666667,,15.609,5.6,27,,13,58,31,32,25,88,21
+A25_OrbofStorms_5_02,25,2,Orb of Storms,5,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,14.267,21.4005,1.5,0.66666666666667,,15.609,6.4,35,,13,58,31,32,25,88,21
+A25_OrbofStorms_7_00,25,2,Orb of Storms,7,,,True,21.637,32.4555,1.5,0.66666666666667,,12.012,5.6,30,,13,58,41,32,25,88,21
+A25_OrbofStorms_7_01,25,2,Orb of Storms,7,Prolonged Duration I,Prolonged Duration I,True,21.637,32.4555,1.5,0.66666666666667,,15.609,5.6,36,,13,58,41,32,25,88,21
+A25_OrbofStorms_7_02,25,2,Orb of Storms,7,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,21.637,32.4555,1.5,0.66666666666667,,15.609,6.4,46,,13,58,41,32,25,88,21
+A35_Despair_9_00,35,3,Despair,9,,,True,0,0,1.7142857142857,0.58333333333333,,8.415,2.2,89,,17.3,79,57,32,25,139,34
+A35_Despair_9_01,35,3,Despair,9,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.7142857142857,0.58333333333333,,8.415,2.5,81,,17.3,79,57,32,25,139,34
+A35_Despair_9_02,35,3,Despair,9,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.7142857142857,0.58333333333333,,10.923,2.2,75,,17.3,79,57,32,25,139,34
+A35_ElementalWeakness_7_00,35,3,Elemental Weakness,7,,,True,0,0,1.7142857142857,0.58333333333333,,8.217,2,76,,17.3,79,41,32,25,139,34
+A35_ElementalWeakness_7_01,35,3,Elemental Weakness,7,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.7142857142857,0.58333333333333,,8.217,2.3,69,,17.3,79,41,32,25,139,34
+A35_ElementalWeakness_7_02,35,3,Elemental Weakness,7,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.7142857142857,0.58333333333333,,10.692,2,64,,17.3,79,41,32,25,139,34
+A35_ElementalWeakness_9_00,35,3,Elemental Weakness,9,,,True,0,0,1.7142857142857,0.58333333333333,,8.415,2.2,89,,17.3,79,57,32,25,139,34
+A35_ElementalWeakness_9_01,35,3,Elemental Weakness,9,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.7142857142857,0.58333333333333,,8.415,2.5,81,,17.3,79,57,32,25,139,34
+A35_ElementalWeakness_9_02,35,3,Elemental Weakness,9,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.7142857142857,0.58333333333333,,10.923,2.2,75,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_5_00,35,3,Ember Fusillade,5,,,True,76.8367,230.5101,3,0.33333333333333,,1.32,,6,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_01,35,3,Ember Fusillade,5,Controlled Destruction,Controlled Destruction,True,93.31,279.93,3,0.33333333333333,,1.32,,6,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_02,35,3,Ember Fusillade,5,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,93.31,314.92125,3.375,0.2962962962963,,1.32,,6,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_03,35,3,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,113.95,384.58125,3.375,0.2962962962963,,1.32,,6,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_04,35,3,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,93.31,314.92125,3.375,0.2962962962963,,1.32,,5,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_05,35,3,Ember Fusillade,5,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,153.94,392.547,2.55,0.3921568627451,,1.32,,6,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_06,35,3,Ember Fusillade,5,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,93.31,314.92125,3.375,0.2962962962963,,1.32,,7,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_5_07,35,3,Ember Fusillade,5,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,True,116.96,394.74,3.375,0.2962962962963,,1.32,,6,,17.3,79,31,32,25,139,34
+A35_EmberFusillade_9_00,35,3,Ember Fusillade,9,,,True,161.4951,484.4853,3,0.33333333333333,,1.32,,11,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_01,35,3,Ember Fusillade,9,Controlled Destruction,Controlled Destruction,True,196.51,589.53,3,0.33333333333333,,1.32,,11,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_02,35,3,Ember Fusillade,9,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,196.51,663.22125,3.375,0.2962962962963,,1.32,,11,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_03,35,3,Ember Fusillade,9,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,239.08,806.895,3.375,0.2962962962963,,1.32,,11,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_04,35,3,Ember Fusillade,9,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,196.51,663.22125,3.375,0.2962962962963,,1.32,,8,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_05,35,3,Ember Fusillade,9,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,323.79,825.6645,2.55,0.3921568627451,,1.32,,12,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_06,35,3,Ember Fusillade,9,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,196.51,663.22125,3.375,0.2962962962963,,1.32,,13,,17.3,79,57,32,25,139,34
+A35_EmberFusillade_9_07,35,3,Ember Fusillade,9,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,True,245.1,827.2125,3.375,0.2962962962963,,1.32,,11,,17.3,79,57,32,25,139,34
+A35_FrostBomb_1_00,35,3,Frost Bomb,1,,,True,14.60525,2.4317765567766,0.16650016650017,6.006,6.006,,2.4,9,,17.3,79,31,32,25,139,34
+A35_FrostBomb_1_01,35,3,Frost Bomb,1,Magnified Area I,Magnified Area I,True,14.60525,2.4317765567766,0.16650016650017,6.006,6.006,,2.7,11,,17.3,79,31,32,25,139,34
+A35_FrostBomb_1_02,35,3,Frost Bomb,1,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,True,14.60525,3.1613095238095,0.21645021645022,4.62,4.62,,2.7,15,,17.3,79,31,32,25,139,34
+A35_FrostBomb_9_00,35,3,Frost Bomb,9,,,True,95.56975,15.912379287379,0.16650016650017,6.006,6.006,,2.7,30,,17.3,79,57,32,25,139,34
+A35_FrostBomb_9_01,35,3,Frost Bomb,9,Magnified Area I,Magnified Area I,True,95.56975,15.912379287379,0.16650016650017,6.006,6.006,,3.1,39,,17.3,79,57,32,25,139,34
+A35_FrostBomb_9_02,35,3,Frost Bomb,9,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,True,95.56975,20.686093073593,0.21645021645022,4.62,4.62,,3.1,50,,17.3,79,57,32,25,139,34
+A35_OrbofStorms_5_00,35,3,Orb of Storms,5,,,True,16.28,24.42,1.5,0.66666666666667,,12.012,5.6,23,,17.3,79,31,32,25,139,34
+A35_OrbofStorms_5_01,35,3,Orb of Storms,5,Prolonged Duration I,Prolonged Duration I,True,16.28,24.42,1.5,0.66666666666667,,15.609,5.6,27,,17.3,79,31,32,25,139,34
+A35_OrbofStorms_5_02,35,3,Orb of Storms,5,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,16.28,24.42,1.5,0.66666666666667,,15.609,6.4,35,,17.3,79,31,32,25,139,34
+A35_OrbofStorms_5_03,35,3,Orb of Storms,5,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,True,16.28,24.42,1.5,0.66666666666667,,16.203,6.7,35,,17.3,79,31,32,25,139,34
+A35_OrbofStorms_9_00,35,3,Orb of Storms,9,,,True,35.519,53.2785,1.5,0.66666666666667,,12.012,5.6,39,,17.3,79,57,32,25,139,34
+A35_OrbofStorms_9_01,35,3,Orb of Storms,9,Prolonged Duration I,Prolonged Duration I,True,35.519,53.2785,1.5,0.66666666666667,,15.609,5.6,46,,17.3,79,57,32,25,139,34
+A35_OrbofStorms_9_02,35,3,Orb of Storms,9,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,35.519,53.2785,1.5,0.66666666666667,,15.609,6.4,60,,17.3,79,57,32,25,139,34
+A35_OrbofStorms_9_03,35,3,Orb of Storms,9,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,True,35.519,53.2785,1.5,0.66666666666667,,16.203,6.7,60,,17.3,79,57,32,25,139,34
+A50_Despair_12_00,50,4,Despair,12,,,True,0,0,1.4285714285714,0.7,,8.613,2.4,110,,26,108,82,32,25,145,64
+A50_Despair_12_01,50,4,Despair,12,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.613,2.7,101,,26,108,82,32,25,145,64
+A50_Despair_12_02,50,4,Despair,12,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,11.187,2.4,93,,26,108,82,32,25,145,64
+A50_Despair_9_00,50,4,Despair,9,,,True,0,0,1.4285714285714,0.7,,8.415,2.2,89,,26,108,80,32,25,145,64
+A50_Despair_9_01,50,4,Despair,9,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.415,2.5,81,,26,108,80,32,25,145,64
+A50_Despair_9_02,50,4,Despair,9,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,10.923,2.2,75,,26,108,80,32,25,145,64
+A50_ElementalWeakness_12_00,50,4,Elemental Weakness,12,,,True,0,0,1.4285714285714,0.7,,8.613,2.4,110,,26,108,82,32,25,145,64
+A50_ElementalWeakness_12_01,50,4,Elemental Weakness,12,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.613,2.7,101,,26,108,82,32,25,145,64
+A50_ElementalWeakness_12_02,50,4,Elemental Weakness,12,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,11.187,2.4,93,,26,108,82,32,25,145,64
+A50_ElementalWeakness_7_00,50,4,Elemental Weakness,7,,,True,0,0,1.4285714285714,0.7,,8.217,2,76,,26,108,80,32,25,145,64
+A50_ElementalWeakness_7_01,50,4,Elemental Weakness,7,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.217,2.3,69,,26,108,80,32,25,145,64
+A50_ElementalWeakness_7_02,50,4,Elemental Weakness,7,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,10.692,2,64,,26,108,80,32,25,145,64
+A50_EmberFusillade_12_00,50,4,Ember Fusillade,12,,,True,519.913,1299.7825,2.5,0.4,,1.32,,16,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_01,50,4,Ember Fusillade,12,Controlled Destruction,Controlled Destruction,True,632.1,1580.25,2.5,0.4,,1.32,,16,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_02,50,4,Ember Fusillade,12,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,632.1,1817.2875,2.875,0.34782608695652,,1.32,,16,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_03,50,4,Ember Fusillade,12,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,727.13,2090.49875,2.875,0.34782608695652,,1.32,,16,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_04,50,4,Ember Fusillade,12,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,632.1,1817.2875,2.875,0.34782608695652,,1.32,,12,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_05,50,4,Ember Fusillade,12,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,984.7,2092.4875,2.125,0.47058823529412,,1.32,,18,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_06,50,4,Ember Fusillade,12,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,632.1,1817.2875,2.875,0.34782608695652,,1.32,,19,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_07,50,4,Ember Fusillade,12,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,True,789.91,2270.99125,2.875,0.34782608695652,,1.32,,16,,26,108,82,32,25,145,64
+A50_EmberFusillade_12_08,50,4,Ember Fusillade,12,Controlled Destruction / Rapid Casting II / Efficiency II,Controlled Destruction / Rapid Casting II / Efficiency II,True,632.1,1896.3,3,0.33333333333333,,1.32,,10,,26,108,82,32,25,145,64
+A50_EmberFusillade_5_00,50,4,Ember Fusillade,5,,,True,154.5936,386.484,2.5,0.4,,1.32,,6,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_01,50,4,Ember Fusillade,5,Controlled Destruction,Controlled Destruction,True,187.48,468.7,2.5,0.4,,1.32,,6,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_02,50,4,Ember Fusillade,5,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,187.48,539.005,2.875,0.34782608695652,,1.32,,6,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_03,50,4,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,215.86,620.5975,2.875,0.34782608695652,,1.32,,6,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_04,50,4,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,187.48,539.005,2.875,0.34782608695652,,1.32,,5,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_05,50,4,Ember Fusillade,5,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,291.97,620.43625,2.125,0.47058823529412,,1.32,,6,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_06,50,4,Ember Fusillade,5,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,187.48,539.005,2.875,0.34782608695652,,1.32,,7,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_07,50,4,Ember Fusillade,5,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,True,234.78,674.9925,2.875,0.34782608695652,,1.32,,6,,26,108,80,32,25,145,64
+A50_EmberFusillade_5_08,50,4,Ember Fusillade,5,Controlled Destruction / Rapid Casting II / Efficiency II,Controlled Destruction / Rapid Casting II / Efficiency II,True,187.48,562.44,3,0.33333333333333,,1.32,,4,,26,108,80,32,25,145,64
+A50_Firestorm_11_00,50,4,Firestorm,11,,,True,293.0837,1465.4185,0.71428571428571,1.4,,6.006,1,57,,26,108,80,32,25,145,64
+A50_Firestorm_11_01,50,4,Firestorm,11,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,True,356.47,1782.35,0.71428571428571,1.4,,6.006,1,40,,26,108,80,32,25,145,64
+A50_Firestorm_11_02,50,4,Firestorm,11,Controlled Destruction / Rapid Casting I / Prolonged Duration I,Controlled Destruction / Rapid Casting I / Prolonged Duration I,True,356.47,1782.35,0.82142857142857,1.2173913043478,,7.821,1,68,,26,108,80,32,25,145,64
+A50_Firestorm_12_00,50,4,Firestorm,12,,,True,340.474,1702.37,0.71428571428571,1.4,,6.006,1,63,,26,108,82,32,25,145,64
+A50_Firestorm_12_01,50,4,Firestorm,12,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,True,413.66,2068.3,0.71428571428571,1.4,,6.006,1,45,,26,108,82,32,25,145,64
+A50_Firestorm_12_02,50,4,Firestorm,12,Controlled Destruction / Rapid Casting I / Prolonged Duration I,Controlled Destruction / Rapid Casting I / Prolonged Duration I,True,413.66,2068.3,0.82142857142857,1.2173913043478,,7.821,1,75,,26,108,82,32,25,145,64
+A50_FrostBomb_12_00,50,4,Frost Bomb,12,,,True,435.92575,72.58170995671,0.16650016650017,6.006,6.006,,2.8,42,,26,108,82,32,25,145,64
+A50_FrostBomb_12_01,50,4,Frost Bomb,12,Magnified Area I,Magnified Area I,True,435.92575,72.58170995671,0.16650016650017,6.006,6.006,,3.2,54,,26,108,82,32,25,145,64
+A50_FrostBomb_12_02,50,4,Frost Bomb,12,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,True,435.92575,94.356222943723,0.21645021645022,4.62,4.62,,3.2,70,,26,108,82,32,25,145,64
+A50_FrostBomb_12_03,50,4,Frost Bomb,12,Magnified Area I / Cooldown Recovery II,Magnified Area I / Cooldown Recovery II,True,435.92575,101.61439393939,0.23310023310023,4.29,4.29,,3.2,70,,26,108,82,32,25,145,64
+A50_FrostBomb_1_00,50,4,Frost Bomb,1,,,True,40.1715,6.6885614385614,0.16650016650017,6.006,6.006,,2.4,9,,26,108,80,32,25,145,64
+A50_FrostBomb_1_01,50,4,Frost Bomb,1,Magnified Area I,Magnified Area I,True,40.1715,6.6885614385614,0.16650016650017,6.006,6.006,,2.7,11,,26,108,80,32,25,145,64
+A50_FrostBomb_1_02,50,4,Frost Bomb,1,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,True,40.1715,8.6951298701299,0.21645021645022,4.62,4.62,,2.7,15,,26,108,80,32,25,145,64
+A50_FrostBomb_1_03,50,4,Frost Bomb,1,Magnified Area I / Cooldown Recovery II,Magnified Area I / Cooldown Recovery II,True,40.1715,9.363986013986,0.23310023310023,4.29,4.29,,2.7,15,,26,108,80,32,25,145,64
+A50_OrbofStorms_12_00,50,4,Orb of Storms,12,,,True,164.604,205.755,1.25,0.8,,12.012,5.6,55,,26,108,82,32,25,145,64
+A50_OrbofStorms_12_01,50,4,Orb of Storms,12,Prolonged Duration I,Prolonged Duration I,True,164.604,205.755,1.25,0.8,,15.609,5.6,66,,26,108,82,32,25,145,64
+A50_OrbofStorms_12_02,50,4,Orb of Storms,12,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,164.604,205.755,1.25,0.8,,15.609,6.4,85,,26,108,82,32,25,145,64
+A50_OrbofStorms_12_03,50,4,Orb of Storms,12,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,True,164.604,205.755,1.25,0.8,,16.203,6.7,85,,26,108,82,32,25,145,64
+A50_OrbofStorms_5_00,50,4,Orb of Storms,5,,,True,47.828,59.785,1.25,0.8,,12.012,5.6,23,,26,108,80,32,25,145,64
+A50_OrbofStorms_5_01,50,4,Orb of Storms,5,Prolonged Duration I,Prolonged Duration I,True,47.828,59.785,1.25,0.8,,15.609,5.6,27,,26,108,80,32,25,145,64
+A50_OrbofStorms_5_02,50,4,Orb of Storms,5,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,47.828,59.785,1.25,0.8,,15.609,6.4,35,,26,108,80,32,25,145,64
+A50_OrbofStorms_5_03,50,4,Orb of Storms,5,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,True,47.828,59.785,1.25,0.8,,16.203,6.7,35,,26,108,80,32,25,145,64
+A65_Despair_15_00,65,5,Despair,15,,,False,0,0,1.4285714285714,0.7,,8.811,3,134,,33.7,88,113,32,25,200,94
+A65_Despair_15_01,65,5,Despair,15,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,False,0,0,1.4285714285714,0.7,,8.811,3.4,122,,33.7,88,113,32,25,200,94
+A65_Despair_15_02,65,5,Despair,15,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,False,0,0,1.4285714285714,0.7,,11.451,3,112,,33.7,88,113,32,25,200,94
+A65_Despair_15_03,65,5,Despair,15,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,False,0,0,1.4285714285714,0.7,,8.811,3,113,,33.7,88,113,32,25,200,94
+A65_Despair_9_00,65,5,Despair,9,,,True,0,0,1.4285714285714,0.7,,8.415,2.5,89,,33.7,88,80,32,25,200,94
+A65_Despair_9_01,65,5,Despair,9,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.415,2.8,81,,33.7,88,80,32,25,200,94
+A65_Despair_9_02,65,5,Despair,9,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,10.923,2.5,75,,33.7,88,80,32,25,200,94
+A65_Despair_9_03,65,5,Despair,9,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,True,0,0,1.4285714285714,0.7,,8.415,2.5,75,,33.7,88,80,32,25,200,94
+A65_ElementalWeakness_15_00,65,5,Elemental Weakness,15,,,False,0,0,1.4285714285714,0.7,,8.811,3.1,151,,33.7,88,113,32,25,200,94
+A65_ElementalWeakness_15_01,65,5,Elemental Weakness,15,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,False,0,0,1.4285714285714,0.7,,8.811,3.5,138,,33.7,88,113,32,25,200,94
+A65_ElementalWeakness_15_02,65,5,Elemental Weakness,15,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,False,0,0,1.4285714285714,0.7,,11.451,3.1,127,,33.7,88,113,32,25,200,94
+A65_ElementalWeakness_15_03,65,5,Elemental Weakness,15,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,False,0,0,1.4285714285714,0.7,,8.811,3.1,127,,33.7,88,113,32,25,200,94
+A65_ElementalWeakness_7_00,65,5,Elemental Weakness,7,,,True,0,0,1.4285714285714,0.7,,8.415,2.5,89,,33.7,88,80,32,25,200,94
+A65_ElementalWeakness_7_01,65,5,Elemental Weakness,7,Magnified Area I / Efficiency I,Magnified Area I / Efficiency I,True,0,0,1.4285714285714,0.7,,8.415,2.8,81,,33.7,88,80,32,25,200,94
+A65_ElementalWeakness_7_02,65,5,Elemental Weakness,7,Efficiency I / Prolonged Duration I,Efficiency I / Prolonged Duration I,True,0,0,1.4285714285714,0.7,,10.923,2.5,75,,33.7,88,80,32,25,200,94
+A65_ElementalWeakness_7_03,65,5,Elemental Weakness,7,Heightened Curse / Efficiency II,Heightened Curse / Efficiency II,True,0,0,1.4285714285714,0.7,,8.415,2.5,75,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_15_00,65,5,Ember Fusillade,15,,,False,1230.7675,3076.91875,2.5,0.4,,1.32,,27,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_01,65,5,Ember Fusillade,15,Controlled Destruction,Controlled Destruction,False,1495.11,3737.775,2.5,0.4,,1.32,,27,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_02,65,5,Ember Fusillade,15,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,False,1495.11,4298.44125,2.875,0.34782608695652,,1.32,,27,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_03,65,5,Ember Fusillade,15,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,False,1720,4945,2.875,0.34782608695652,,1.32,,27,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_04,65,5,Ember Fusillade,15,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,False,1495.11,4298.44125,2.875,0.34782608695652,,1.32,,19,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_05,65,5,Ember Fusillade,15,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,False,2328.45,4947.95625,2.125,0.47058823529412,,1.32,,31,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_06,65,5,Ember Fusillade,15,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,False,1495.11,4298.44125,2.875,0.34782608695652,,1.32,,32,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_07,65,5,Ember Fusillade,15,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,False,1868.35,5371.50625,2.875,0.34782608695652,,1.32,,27,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_08,65,5,Ember Fusillade,15,Controlled Destruction / Rapid Casting II / Efficiency II,Controlled Destruction / Rapid Casting II / Efficiency II,False,1495.11,4485.33,3,0.33333333333333,,1.32,,17,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_15_09,65,5,Ember Fusillade,15,Controlled Destruction / Rapid Casting II / Fire Mastery,Controlled Destruction / Rapid Casting II / Fire Mastery,False,1703.23,5109.69,3,0.33333333333333,,1.32,,30,,33.7,88,113,32,25,200,94
+A65_EmberFusillade_5_00,65,5,Ember Fusillade,5,,,True,272.3792,680.948,2.5,0.4,,1.32,,8,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_01,65,5,Ember Fusillade,5,Controlled Destruction,Controlled Destruction,True,331.1,827.75,2.5,0.4,,1.32,,8,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_02,65,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting I,Controlled Destruction / Rapid Casting I,True,331.1,951.9125,2.875,0.34782608695652,,1.32,,8,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_03,65,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Fire Attunement,Controlled Destruction / Rapid Casting I / Fire Attunement,True,380.55,1094.08125,2.875,0.34782608695652,,1.32,,8,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_04,65,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting I / Efficiency I,Controlled Destruction / Rapid Casting I / Efficiency I,True,331.1,951.9125,2.875,0.34782608695652,,1.32,,6,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_05,65,5,Ember Fusillade,5,Controlled Destruction / Considered Casting / Fire Attunement,Controlled Destruction / Considered Casting / Fire Attunement,True,515.14,1094.6725,2.125,0.47058823529412,,1.32,,9,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_06,65,5,Ember Fusillade,5,Controlled Destruction / Rising Tempest / Rapid Casting I,Controlled Destruction / Rising Tempest / Rapid Casting I,True,331.1,951.9125,2.875,0.34782608695652,,1.32,,9,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_07,65,5,Ember Fusillade,5,Controlled Destruction / Elemental Focus / Rapid Casting I,Controlled Destruction / Elemental Focus / Rapid Casting I,True,413.23,1188.03625,2.875,0.34782608695652,,1.32,,8,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_08,65,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting II / Efficiency II,Controlled Destruction / Rapid Casting II / Efficiency II,True,331.1,993.3,3,0.33333333333333,,1.32,,5,,33.7,88,80,32,25,200,94
+A65_EmberFusillade_5_09,65,5,Ember Fusillade,5,Controlled Destruction / Rapid Casting II / Fire Mastery,Controlled Destruction / Rapid Casting II / Fire Mastery,True,394.31,1182.93,3,0.33333333333333,,1.32,,10,,33.7,88,80,32,25,200,94
+A65_Firestorm_11_00,65,5,Firestorm,11,,,True,469.7621,2348.8105,0.71428571428571,1.4,,6.006,1.1,71,,33.7,88,80,32,25,200,94
+A65_Firestorm_11_01,65,5,Firestorm,11,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,True,571.04,2855.2,0.71428571428571,1.4,,6.006,1.1,50,,33.7,88,80,32,25,200,94
+A65_Firestorm_11_02,65,5,Firestorm,11,Controlled Destruction / Rapid Casting I / Prolonged Duration I,Controlled Destruction / Rapid Casting I / Prolonged Duration I,True,571.04,2855.2,0.82142857142857,1.2173913043478,,7.821,1.1,85,,33.7,88,80,32,25,200,94
+A65_Firestorm_11_03,65,5,Firestorm,11,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,True,821.3,4106.5,0.71428571428571,1.4,,6.006,1.1,48,,33.7,88,80,32,25,200,94
+A65_Firestorm_15_00,65,5,Firestorm,15,,,False,827.7199,4138.5995,0.71428571428571,1.4,,6.006,1.1,109,,33.7,88,113,32,25,200,94
+A65_Firestorm_15_01,65,5,Firestorm,15,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,False,1005.77,5028.85,0.71428571428571,1.4,,6.006,1.1,77,,33.7,88,113,32,25,200,94
+A65_Firestorm_15_02,65,5,Firestorm,15,Controlled Destruction / Rapid Casting I / Prolonged Duration I,Controlled Destruction / Rapid Casting I / Prolonged Duration I,False,1005.77,5028.85,0.82142857142857,1.2173913043478,,7.821,1.1,130,,33.7,88,113,32,25,200,94
+A65_Firestorm_15_03,65,5,Firestorm,15,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Fire Mastery / Efficiency II,False,1438.35,7191.75,0.71428571428571,1.4,,6.006,1.1,73,,33.7,88,113,32,25,200,94
+A65_Flameblast_13_00,65,5,Flameblast,13,,,False,1982.5236,4045.9665306122,4,0.25,,,,0,,33.7,88,92,32,25,200,94
+A65_Flameblast_13_01,65,5,Flameblast,13,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,False,2391.23,4880.0612244898,4,0.25,,,,0,,33.7,88,92,32,25,200,94
+A65_Flameblast_13_02,65,5,Flameblast,13,Controlled Destruction / Considered Casting / Rapid Casting I,Controlled Destruction / Considered Casting / Rapid Casting I,False,3219.84,6571.1020408163,3.92,0.25510204081633,,,,0,,33.7,88,92,32,25,200,94
+A65_Flameblast_13_03,65,5,Flameblast,13,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,False,2988.93,6099.8571428571,4.8,0.20833333333333,,,,0,,33.7,88,92,32,25,200,94
+A65_Flameblast_13_04,65,5,Flameblast,13,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,False,3455.91,7052.8775510204,4.8,0.20833333333333,,,,0,,33.7,88,92,32,25,200,94
+A65_Flameblast_15_00,65,5,Flameblast,15,,,False,2641.0428,5389.8832653061,4,0.25,,,,0,,33.7,88,113,32,25,200,94
+A65_Flameblast_15_01,65,5,Flameblast,15,Controlled Destruction / Efficiency I,Controlled Destruction / Efficiency I,False,3185.87,6501.7755102041,4,0.25,,,,0,,33.7,88,113,32,25,200,94
+A65_Flameblast_15_02,65,5,Flameblast,15,Controlled Destruction / Considered Casting / Rapid Casting I,Controlled Destruction / Considered Casting / Rapid Casting I,False,4290.11,8755.3265306122,3.92,0.25510204081633,,,,0,,33.7,88,113,32,25,200,94
+A65_Flameblast_15_03,65,5,Flameblast,15,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Efficiency II,False,3982.23,8127,4.8,0.20833333333333,,,,0,,33.7,88,113,32,25,200,94
+A65_Flameblast_15_04,65,5,Flameblast,15,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,Controlled Destruction / Elemental Focus / Rapid Casting II / Fire Mastery / Efficiency II,False,4588.53,9364.3469387755,4.8,0.20833333333333,,,,0,,33.7,88,113,32,25,200,94
+A65_FrostBomb_15_00,65,5,Frost Bomb,15,,,False,755.26375,125.75154012654,0.16650016650017,6.006,6.006,,3.3,59,,33.7,88,113,32,25,200,94
+A65_FrostBomb_15_01,65,5,Frost Bomb,15,Magnified Area I,Magnified Area I,False,755.26375,125.75154012654,0.16650016650017,6.006,6.006,,3.7,76,,33.7,88,113,32,25,200,94
+A65_FrostBomb_15_02,65,5,Frost Bomb,15,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,False,755.26375,163.4770021645,0.21645021645022,4.62,4.62,,3.7,99,,33.7,88,113,32,25,200,94
+A65_FrostBomb_15_03,65,5,Frost Bomb,15,Magnified Area I / Cooldown Recovery II,Magnified Area I / Cooldown Recovery II,False,755.26375,176.05215617716,0.23310023310023,4.29,4.29,,3.7,99,,33.7,88,113,32,25,200,94
+A65_FrostBomb_1_00,65,5,Frost Bomb,1,,,True,45.2565,7.5352147852148,0.16650016650017,6.006,6.006,,2.7,9,,33.7,88,80,32,25,200,94
+A65_FrostBomb_1_01,65,5,Frost Bomb,1,Magnified Area I,Magnified Area I,True,45.2565,7.5352147852148,0.16650016650017,6.006,6.006,,3,11,,33.7,88,80,32,25,200,94
+A65_FrostBomb_1_02,65,5,Frost Bomb,1,Magnified Area I / Cooldown Recovery I,Magnified Area I / Cooldown Recovery I,True,45.2565,9.7957792207792,0.21645021645022,4.62,4.62,,3,15,,33.7,88,80,32,25,200,94
+A65_FrostBomb_1_03,65,5,Frost Bomb,1,Magnified Area I / Cooldown Recovery II,Magnified Area I / Cooldown Recovery II,True,45.2565,10.549300699301,0.23310023310023,4.29,4.29,,3,15,,33.7,88,80,32,25,200,94
+A65_OrbofStorms_15_00,65,5,Orb of Storms,15,,,False,287.485,359.35625,1.25,0.8,,12.012,6.3,77,,33.7,88,113,32,25,200,94
+A65_OrbofStorms_15_01,65,5,Orb of Storms,15,Prolonged Duration I,Prolonged Duration I,False,287.485,359.35625,1.25,0.8,,15.609,6.3,92,,33.7,88,113,32,25,200,94
+A65_OrbofStorms_15_02,65,5,Orb of Storms,15,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,False,287.485,359.35625,1.25,0.8,,15.609,7.1,120,,33.7,88,113,32,25,200,94
+A65_OrbofStorms_15_03,65,5,Orb of Storms,15,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,False,287.485,359.35625,1.25,0.8,,16.203,7.3,120,,33.7,88,113,32,25,200,94
+A65_OrbofStorms_5_00,65,5,Orb of Storms,5,,,True,53.977,67.47125,1.25,0.8,,12.012,6.3,23,,33.7,88,80,32,25,200,94
+A65_OrbofStorms_5_01,65,5,Orb of Storms,5,Prolonged Duration I,Prolonged Duration I,True,53.977,67.47125,1.25,0.8,,15.609,6.3,27,,33.7,88,80,32,25,200,94
+A65_OrbofStorms_5_02,65,5,Orb of Storms,5,Prolonged Duration I / Magnified Area I,Prolonged Duration I / Magnified Area I,True,53.977,67.47125,1.25,0.8,,15.609,7.1,35,,33.7,88,80,32,25,200,94
+A65_OrbofStorms_5_03,65,5,Orb of Storms,5,Prolonged Duration II / Magnified Area II,Prolonged Duration II / Magnified Area II,True,53.977,67.47125,1.25,0.8,,16.203,7.3,35,,33.7,88,80,32,25,200,94
+A20_SolarOrb_0_0,20,2,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement,,False,50.611,36.150714285714,1.45,0.68965517241379,,10.032,2.5,0,,11.9,58,31,27,25,73,21
+A20_SolarOrb_0_1,20,2,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement / Magnified Area I,,False,50.611,36.150714285714,1.45,0.68965517241379,,10.032,2.5,0,,11.9,58,31,27,25,73,21
+A35_SolarOrb_0_0,35,3,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement,,False,114.1048,81.503428571429,1.45,0.68965517241379,,10.032,2.5,0,,17.3,79,31,32,25,139,34
+A35_SolarOrb_0_1,35,3,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement / Magnified Area II,,False,114.1048,81.503428571429,1.45,0.68965517241379,,10.032,2.5,0,,17.3,79,31,32,25,139,34
+A50_SolarOrb_0_0,50,4,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement,,False,269.6186,192.58471428571,1.45,0.68965517241379,,10.032,2.5,0,,26,108,31,32,25,145,54
+A50_SolarOrb_0_1,50,4,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement / Magnified Area II,,False,269.6186,192.58471428571,1.45,0.68965517241379,,10.032,2.5,0,,26,108,31,32,25,145,54
+A65_SolarOrb_0_0,65,5,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement,,False,431.1137,307.93835714286,1.45,0.68965517241379,,10.032,2.8,0,,33.7,88,31,32,25,200,94
+A65_SolarOrb_0_1,65,5,Solar Orb,item-adaptive,Controlled Destruction / Fire Attunement / Magnified Area II,,False,431.1137,307.93835714286,1.45,0.68965517241379,,10.032,2.8,0,,33.7,88,31,32,25,200,94

@@ -1,0 +1,11 @@
+source,frame_0based,seconds,observed,attribution,unverified
+E44-02,1650,55.000,no boss HUD in selected crop,phase intro,no RF range entry available
+E44-02,1710,57.000,no boss HUD in selected crop,phase intro,no RF range entry available
+E44-02,1740,58.000,Lumerius the Saviour; Flammability 1 percent,multiple sources equipped,not source ID
+E44-02,1754,58.467,Flammability 4 percent; no second Ignite icon,player is shooting,not a non-hit test
+E44-02,1755,58.500,Flammability 11 percent; second icon slot starts expanding but image not legible,transition frame,do not call decisive
+E44-02,1756,58.533,Flammability 11 percent; distinct separate orange Ignite icon,mixed hit and passive; not necessarily the exact actor skill,not measured RF first-contact delay
+E44-02,1757,58.567,Flammability 11 percent and distinct separate Ignite icon persists,mixed hit and passive,not measured RF first-contact delay
+E44-02,1800,60.000,Flammability 100 percent and Ignite icon; boss life still substantial,mixed source,no per-skill DPS or hit attribution
+E44-02,2040,68.000,small boss health bar; previous negative effects no longer shown in crop,phase/target state unresolved,do not infer kill from loss of debuffs
+E44-02,2370,79.000,full red boss bar again after earlier low bar,phase transition confounds kill time,no helmet-only boss DPS

@@ -1,0 +1,52 @@
+{
+  "FRONTIER_V4": {
+    "chill_immune": false,
+    "dry": {
+      "Chaos": 16313,
+      "Cold": 31450,
+      "Fire": 31450,
+      "Lightning": 31450,
+      "Physical": 12537
+    },
+    "duration": 1.7830188679245,
+    "ehp": 60917.082923212,
+    "free": 11,
+    "freeze_immune": false,
+    "id": "MPR_6_reconstructed",
+    "life": 4079,
+    "model": 656720.43957,
+    "move": 1.269,
+    "native": 561355.09521,
+    "phys_mitigated_recoup": 0,
+    "radius": 4.2,
+    "recoup": 0,
+    "recoup_type_specific": {
+      "Chaos": 0,
+      "Cold": 0,
+      "Fire": 0,
+      "Lightning": 0,
+      "Physical": 0
+    },
+    "regen": 317.1,
+    "res": [
+      90,
+      90,
+      90,
+      75
+    ],
+    "total": 111
+  },
+  "RADIUS_IMPORT": {
+    "ascendancy": true,
+    "disconnected": 0,
+    "exact_code": true,
+    "unknown_passives": 0,
+    "unknown_skills": 0
+  },
+  "scope": "Reconstructed from four-jewel source and archived radius.py; numeric historical MPR_6 matched, not the historical raw XML byte image and not bought or played.",
+  "sha256": {
+    "MPR_6_reconstructed.xml": "64b503b833e9d53c23203a381417a82e2ad73c9282cbff584a236bc568fddd54",
+    "MPR_6_reconstructed.build": "cfa0dd707861523a721dd3ad7c240fdcc26745183a3dd958091c2ca7577da1d8",
+    "MPR_6_reconstructed.pob.txt": "4adc56ee858a04d31acf9f4459944fb209234dc6f828abb3e9296c735969d212"
+  }
+}

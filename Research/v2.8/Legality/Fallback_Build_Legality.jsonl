@@ -1,0 +1,2 @@
+{"active_slots": 9, "asc": 0, "attributes": [43, 27, 56], "issues": [], "level": 16, "main": "RadiancePlayer", "n": 1, "nativeActive": 66.8304, "path": "L016_AreaAffixes_v28.xml", "points": 15, "required": [21, 25, 31], "spirit": 0, "state": "PASS", "title": "016 | Public v2.5"}
+{"active_slots": 10, "asc": 6, "attributes": [195, 32, 88], "issues": [], "level": 65, "main": "RadiancePlayer", "n": 1, "nativeActive": 6167.84916, "path": "L065_AreaAffixes_v28.xml", "points": 82, "required": [94, 25, 80], "spirit": 52, "state": "PASS", "title": "065 | Public v2.5"}

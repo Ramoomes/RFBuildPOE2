@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="100 | v2.2 • FF+2 / без Legacy • цена неполная" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,38646,1913,4665,61534,7721,3936,13397,1207,38323,6015,51248,39594,53294,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,38876,61490,8600,27439,22975,37629,55933,32194,28002,49938,30494,11741,39131,47931,32474,31290,32764,21213,37258,28304,21762,28175,64471,8493,54099,2847,55802,58814,26952,59661,53329,64724,11525,53030,29611,41768,28982,20874,1200,2617,13326,55188,52669,52125,54282,52746,54148,48026,10835,53367,20785,45824,9762,10783,38564,2491,55888,49256,14342,23940,7960,41646,14091,23993,42981,11753,43461,25990,25753,14205,19598,51048,49231,5049,11153,23788,44707,51735,6689,45599,24912,5852,9988,34570,46213,17386,49308,14354,55625,48343,44745,440,6133,61039,14960,57959,9997,60913,13772,63401,48537,12245,39884,32845,31746,41012,11392,36325" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015,54232,41646,51048" intNodes="16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,38876" strNodes="61490,8600,27439,22975,37629,55933,32194,28002,49938,30494,11741,39131,47931,32474,37258,28304,21762,28175,64471,8493,54099,2847,55802,58814,29611,41768,28982,20874,1200,52125,54282" />
+      </Overrides>
+      <Sockets>
+        <Socket nodeId="20785" itemId="15" />
+        <Socket nodeId="2491" itemId="16" />
+        <Socket nodeId="7960" itemId="17" />
+        <Socket nodeId="11753" itemId="18" />
+        <Socket nodeId="19598" itemId="19" />
+        <Socket nodeId="23788" itemId="20" />
+        <Socket nodeId="24912" itemId="21" />
+      </Sockets>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Warlord Cuirass
+Quality: 20
+Sockets: S S S
+Rune: Perfect Body Rune
+Rune: Perfect Body Rune
+Rune: Perfect Body Rune
+Implicits: 2
+{enchant}{rune}+270 to maximum Life
++24% of Armour also applies to Elemental Damage
+Corrupted
+</Item>
+    <Item id="2">
+Rarity: RARE
+Vigil's March
+Vaal Greaves
+Quality: 20
+Sockets: S S
+Rune: Perfect Body Rune
+Rune: Perfect Body Rune
+Implicits: 1
+{enchant}{rune}+180 to maximum Life
++155 to maximum Life
+35% increased Movement Speed
+98% increased Armour
++38% to Cold Resistance
++37% to Lightning Resistance
++26% to Chaos Resistance
+Corrupted
+</Item>
+    <Item id="3">
+Rarity: RARE
+Kitava Decay Life
+Runeforged Ornate Mitts
+Armour: 319
+Runic Ward: 76
+Item Level: 82
+Quality: 20
+Sockets: S S
+Rune: Katla's Gloom
+Rune: Soul Core of Puhuarte
+LevelReq: 70
+Implicits: 3
+{enchant}{rune}+2% to Maximum Fire Resistance
+{enchant}{rune}Bonded: 25% reduced Effect of Non-Damaging Ailments on you
+{enchant}{rune}Can roll Decay modifiers
+{fractured}+146 to Armour
++159 to maximum Life
++41% to Lightning Resistance
+41% increased Ignite Magnitude
+{desecrated}11% increased Magnitude of Ailments you inflict
+{crafted}17% increased Rarity of Items found
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+98% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: RARE
+Brimstone Edge
+Volatile Wand
+Unique ID: 516fc0d75dee3e7465aa70e61d7bba77ef85818350ef1be9533e636530635688
+Item Level: 82
+Quality: 20
+Sockets: S S
+Rune: Perfect Desert Rune
+Rune: Perfect Desert Rune
+LevelReq: 50
+Implicits: 4
+{enchant}{rune}Gain 46% of Damage as Extra Fire Damage
+{enchant}{rune}Bonded: 76% increased Ignite Magnitude
+{enchant}Gain 14 Mana per enemy killed
+Grants Skill: Level 18 Volatile Dead
+Gain 29% of Damage as Extra Fire Damage
++4 to Level of all Fire Spell Skills
+21% increased Mana Regeneration Rate
+98% increased Flammability Magnitude
+15% increased Light Radius
+{desecrated}86% increased Elemental Damage
+{crafted}28% increased effect of Socketed Augment Items
+Corrupted
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+Item Level: 80
+LevelReq: 52
+Implicits: 2
+{enchant}Allocates Chakra of Sight
++14 to Spirit
+11% increased Rarity of Items found
++2 to Level of all Fire Skills
+38% increased Mana Regeneration Rate
+Take 100 Fire Damage when you Ignite an Enemy
+</Item>
+    <Item id="7">
+Rarity: RARE
+Vigil's Girdle
+Rawhide Belt
+Implicits: 3
+{corrupted}+3% to Maximum Fire Resistance
+Has 1 Charm Slot
+34% increased Life Recovery from Flasks
++175 to maximum Life
++318 to Armour
++35 to Strength
++27% to Chaos Resistance
++39% to Fire Resistance
+Corrupted
+</Item>
+    <Item id="8">
+Rarity: RARE
+Ember Loop 1
+Ruby Ring
+Catalyst: Neural
+CatalystQuality: 20
+Implicits: 1
++29% to Fire Resistance
++135 to maximum Life
+39% increased Fire Damage
++27% to Chaos Resistance
++33 to Strength
+{tags:resource,mana}15% increased Light Radius
+{tags:resource,mana}22% increased Mana Regeneration Rate
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+Implicits: 1
++13% to Chaos Resistance
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+95% increased Ignite Magnitude
+60% reduced Ignite Duration on Enemies
+Withered does not expire on Enemies Ignited by you
+Withered you inflict also increases Fire Hit Damage Taken
+25% increased Mana Regeneration Rate
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="13">
+Rarity: RARE
+Vigil's Shelter
+Blacksteel Tower Shield
+Quality: 20
+Sockets: S S
+Rune: Ox Idol
+Rune: Ox Idol
+Implicits: 2
+{enchant}{rune}30% increased Block chance
+Grants Skill: Raise Shield
++192 to maximum Life
+109% increased Armour
++277 to Armour
+8% additional Physical Damage Reduction
++3% to Maximum Fire Resistance
+Corrupted
+</Item>
+    <Item id="14">
+Rarity: NORMAL
+Grounding Charm
+</Item>
+    <Item id="15">
+Rarity: UNIQUE
+Heart of the Well
+Diamond
+Limited to: 1
+Implicits: 0
+{desecrated}Gain 15% of Damage as Extra Fire Damage
+{desecrated}60% increased Armour from Equipped Body Armour
+{desecrated}+1% to Maximum Fire Resistance
+{desecrated}10% increased Life Regeneration rate
+</Item>
+    <Item id="16">
+Rarity: UNIQUE
+Megalomaniac
+Diamond
+Limited to: 1
+Implicits: 3
+{enchant}Allocates Volcanic Skin
+{enchant}Allocates Lasting Trauma
+{enchant}Allocates Burnout
+Corrupted
+</Item>
+    <Item id="17">
+Rarity: RARE
+Kitava Jewel
+Ruby
+Implicits: 0
+12% increased Fire Damage
+12% increased Ignite Magnitude
+8% increased Life Regeneration rate
+</Item>
+    <Item id="18">
+Rarity: UNIQUE
+Against the Darkness
+Time-Lost Diamond
+Limited to: 1
+Radius: Small
+Implicits: 0
+Notable Passive Skills in Radius also grant Gain 4% of Damage as Extra Fire Damage
+Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance
+</Item>
+    <Item id="19">
+Rarity: RARE
+Kitava Jewel
+Emerald
+Implicits: 0
+10% increased Elemental Damage
+10% increased Magnitude of Ailments you inflict
+7% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 5% faster
+</Item>
+    <Item id="20">
+Rarity: RARE
+Kitava Jewel
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item>
+    <Item id="21">
+Rarity: RARE
+Kitava Jewel
+Emerald
+Implicits: 0
+12% increased Elemental Damage
+12% increased Magnitude of Ailments you inflict
+9% increased Duration of Ignite, Shock and Chill on Enemies
+Damaging Ailments deal damage 6% faster
+</Item>
+    <ItemSet id="1" title="100 | v2.2 • FF+2 / без Legacy • цена неполная">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="13" active="false" />
+      <Slot name="Charm 2" itemId="14" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="100 | v2.2 • FF+2 / без Legacy • цена неполная">
+      <Skill enabled="true" mainActiveSkill="1" includeInFullDPS="true" set1="true" set2="true" set3="true" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Ignite III" skillId="SupportIgnitePlayerThree" gemId="Metadata/Items/Gems/SupportGemIgnitionThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Searing Flame III" skillId="SupportDeadlyIgnitesPlayerThree" gemId="Metadata/Items/Gems/SupportGemSearingFlameThree" variantId="DeadlyIgnitesSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Eternal Flame II" skillId="SupportIgniteDurationPlayerTwo" gemId="Metadata/Items/Gems/SupportGemEternalFlameTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gem/SupportGemSwiftAfflictionTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="14" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality II" gemId="Metadata/Items/Gems/SupportGemVitalityTwo" skillId="SupportVitalityPlayerTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="false" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gem/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="4" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="false" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Despair" gemId="Metadata/Items/Gems/SkillGemDespair" skillId="DespairPlayer" variantId="Despair" level="7" quality="0" enabled="true" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="100 | v2.2 • FF+2 / без Legacy • цена неполная">
+      <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
+      <Input name="enemyLevel" number="83" />
+      <Input name="resistancePenalty" number="-60" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="enemySizePreset" string="Medium" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.0. Отбор из защиты: 35k EHP, 6k сухого физического, 3,8 м, 4 с. Стоимость не ограничивалась. ID G02_0263. Исправленный Active 134,258 показывает уже действующее воспламенение, не реальный устойчивый DPS. Проверка модели есть; покупок и испытаний в игре не было.</Notes>
+</PathOfBuilding2>

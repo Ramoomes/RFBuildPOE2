@@ -1,0 +1,32 @@
+[
+  {
+    "id": "V4_Triple_NoBoons",
+    "exact_xml_code": true,
+    "checksums": {
+      "V4_Triple_NoBoons.xml": "c4de443081c0c857f4f7b20be4af6bf45860d0c28c74fdba6c0c5472c19f8f3f",
+      "V4_Triple_NoBoons.pob.txt": "2c4f6958eb9e0ccf533f11ffead3b70bad42028d74f51135f25441e38c4f48ca",
+      "V4_Triple_NoBoons.build": "07cf9be51514ddf813a3743ce027cbd0b76548417d907c59d030f99c52ef07a0"
+    },
+    "post_review_change": "only Notes text in XML (verified by canonical XML tree comparison); planner instructional text clarified; final author native readback in Spirit/Evidence/Verification.json"
+  },
+  {
+    "id": "V4_Triple_Ordinary",
+    "exact_xml_code": true,
+    "checksums": {
+      "V4_Triple_Ordinary.xml": "38f809f223f450a6bbba11db4cbd3a45aeb05f417a02f0f9299d877052825548",
+      "V4_Triple_Ordinary.pob.txt": "eef3248f24550c03b661c3f08d2ca86aedebff271ca987d4599cf266e8054806",
+      "V4_Triple_Ordinary.build": "4ab6b9e7fb4fa1dd84f427274064a3e636ae692fa9285837f5f83f317075178d"
+    },
+    "post_review_change": "only Notes text in XML (verified by canonical XML tree comparison); planner instructional text clarified; final author native readback in Spirit/Evidence/Verification.json"
+  },
+  {
+    "id": "V4_Triple_Peak",
+    "exact_xml_code": true,
+    "checksums": {
+      "V4_Triple_Peak.xml": "aa673c4af460c15ed3e33e84c752d0dd4e180b6835f456ac0a729c47813944e8",
+      "V4_Triple_Peak.pob.txt": "86d9ed4bf0c12d691ca97bbe90071feb4a7e3e46a1e67608032c1c4a2f764dad",
+      "V4_Triple_Peak.build": "e70ffad5ffbaac52fcb41813749e46803a16ae286fc2572a8f2d6fea04724484"
+    },
+    "post_review_change": "only Notes text in XML (verified by canonical XML tree comparison); planner instructional text clarified; final author native readback in Spirit/Evidence/Verification.json"
+  }
+]

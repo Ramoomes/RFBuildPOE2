@@ -1,0 +1,443 @@
+{
+  "source": "pinned Path of Building export; FOV below is not a source of exact market offers",
+  "checkpoints": {
+    "v32": "7089572fab7982d8415827371d9c13b10d7a0ebc1633fd08e8d12e41a0c8e98f",
+    "v31": "8b66404e6a4f43582fb37329c2b0b239eb2d3bf4cb2cecf4115ae810057764c4",
+    "v29": "94667831b2fe5ec61830f45f6767444cd8d90d7ed998c39992a65a999d4fe079"
+  },
+  "mods": {
+    "DecayInfluenceIgniteMagnitude2": {
+      "id": "DecayInfluenceIgniteMagnitude2",
+      "data": "ModItem.lua",
+      "line": 2627,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"DecayInfluenceIgniteMagnitude2\"] = { type = \"Prefix\", affix = \"Katla's\", \"(35-50)% increased Ignite Magnitude\", statOrder = { 1293 }, level = 75, group = \"IgniteEffect\", weightKey = { \"decay\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_damage\", \"damage\", \"elemental\", \"fire\", \"ailment\" }, tradeHashes = { [3791899485] = { \"(35-50)% increased Ignite Magnitude\" }, } },"
+    },
+    "DecayInfluenceCurseMagnitude2": {
+      "id": "DecayInfluenceCurseMagnitude2",
+      "data": "ModItem.lua",
+      "line": 2644,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"DecayInfluenceCurseMagnitude2\"] = { type = \"Suffix\", affix = \"of Decay\", \"(22-29)% increased Curse Magnitudes\", statOrder = { 2667 }, level = 75, group = \"CurseEffectiveness\", weightKey = { \"decay\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"caster\", \"curse\" }, tradeHashes = { [2353576063] = { \"(22-29)% increased Curse Magnitudes\" }, } },"
+    },
+    "DecayInfluenceAilmentDuration2": {
+      "id": "DecayInfluenceAilmentDuration2",
+      "data": "ModItem.lua",
+      "line": 2637,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"DecayInfluenceAilmentDuration2\"] = { type = \"Suffix\", affix = \"of Decay\", \"(20-30)% increased Duration of Damaging Ailments on Enemies\", statOrder = { 6443 }, level = 75, group = \"DamagingAilmentDuration\", weightKey = { \"decay\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"ailment\" }, tradeHashes = { [1829102168] = { \"(20-30)% increased Duration of Damaging Ailments on Enemies\" }, } },"
+    },
+    "DecayInfluenceAilmentMagnitude2": {
+      "id": "DecayInfluenceAilmentMagnitude2",
+      "data": "ModItem.lua",
+      "line": 2633,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"DecayInfluenceAilmentMagnitude2\"] = { type = \"Prefix\", affix = \"Katla's\", \"(26-32)% increased Magnitude of Ailments you inflict\", statOrder = { 4571 }, level = 75, group = \"AilmentEffect\", weightKey = { \"decay\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"damage\", \"ailment\" }, tradeHashes = { [1303248024] = { \"(26-32)% increased Magnitude of Ailments you inflict\" }, } },"
+    },
+    "EssenceLocalRuneAndSoulCoreEffect1": {
+      "id": "EssenceLocalRuneAndSoulCoreEffect1",
+      "data": "ModItem.lua",
+      "line": 1550,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"EssenceLocalRuneAndSoulCoreEffect1\"] = { type = \"Suffix\", affix = \"of the Essence\", \"60% increased effect of Socketed Augment Items\", statOrder = { 176 }, level = 1, group = \"LocalSocketItemsEffect\", weightKey = { \"default\", }, weightVal = { 0 }, modTags = {  }, tradeHashes = { [2081918629] = { \"60% increased effect of Socketed Augment Items\" }, } },"
+    },
+    "IncreasedLife9": {
+      "id": "IncreasedLife9",
+      "data": "ModItem.lua",
+      "line": 91,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"IncreasedLife9\"] = { type = \"Prefix\", affix = \"Athlete's\", \"+(140-159) to maximum Life\", statOrder = { 1048 }, level = 60, group = \"IncreasedLife\", weightKey = { \"body_armour\", \"shield\", \"helmet\", \"gloves\", \"boots\", \"belt\", \"amulet\", \"default\", }, weightVal = { 1, 1, 1, 1, 1, 1, 1, 0 }, modTags = { \"resource\", \"life\" }, tradeHashes = { [3299347043] = { \"+(140-159) to maximum Life\" }, } },"
+    },
+    "IncreasedLife10": {
+      "id": "IncreasedLife10",
+      "data": "ModItem.lua",
+      "line": 92,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"IncreasedLife10\"] = { type = \"Prefix\", affix = \"Fecund\", \"+(160-179) to maximum Life\", statOrder = { 1048 }, level = 65, group = \"IncreasedLife\", weightKey = { \"body_armour\", \"shield\", \"helmet\", \"belt\", \"default\", }, weightVal = { 1, 1, 1, 1, 0 }, modTags = { \"resource\", \"life\" }, tradeHashes = { [3299347043] = { \"+(160-179) to maximum Life\" }, } },"
+    },
+    "IncreasedLife11": {
+      "id": "IncreasedLife11",
+      "data": "ModItem.lua",
+      "line": 93,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"IncreasedLife11\"] = { type = \"Prefix\", affix = \"Vigorous\", \"+(180-199) to maximum Life\", statOrder = { 1048 }, level = 70, group = \"IncreasedLife\", weightKey = { \"shield\", \"body_armour\", \"default\", }, weightVal = { 1, 1, 0 }, modTags = { \"resource\", \"life\" }, tradeHashes = { [3299347043] = { \"+(180-199) to maximum Life\" }, } },"
+    },
+    "LocalIncreasedPhysicalDamageReductionRatingPercent8_": {
+      "id": "LocalIncreasedPhysicalDamageReductionRatingPercent8_",
+      "data": "ModItem.lua",
+      "line": 241,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"LocalIncreasedPhysicalDamageReductionRatingPercent8_\"] = { type = \"Prefix\", affix = \"Impenetrable\", \"(101-110)% increased Armour\", statOrder = { 847 }, level = 75, group = \"LocalPhysicalDamageReductionRatingPercent\", weightKey = { \"int_armour\", \"str_dex_armour\", \"str_int_armour\", \"dex_armour\", \"dex_int_armour\", \"str_dex_int_armour\", \"body_armour\", \"shield\", \"default\", }, weightVal = { 0, 0, 0, 0, 0, 0, 1, 1, 0 }, modTags = { \"defences\", \"armour\" }, tradeHashes = { [1062208444] = { \"(101-110)% increased Armour\" }, } },"
+    },
+    "LocalIncreasedPhysicalDamageReductionRating7__": {
+      "id": "LocalIncreasedPhysicalDamageReductionRating7__",
+      "data": "ModItem.lua",
+      "line": 183,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"LocalIncreasedPhysicalDamageReductionRating7__\"] = { type = \"Prefix\", affix = \"Encased\", \"+(160-190) to Armour\", statOrder = { 841 }, level = 54, group = \"LocalPhysicalDamageReductionRating\", weightKey = { \"str_armour\", \"str_dex_int_armour\", \"default\", }, weightVal = { 1, 1, 0 }, modTags = { \"defences\", \"armour\" }, tradeHashes = { [3484657501] = { \"+(160-190) to Armour\" }, } },"
+    },
+    "IncreasedPhysicalDamageReductionRating10": {
+      "id": "IncreasedPhysicalDamageReductionRating10",
+      "data": "ModItem.lua",
+      "line": 136,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"IncreasedPhysicalDamageReductionRating10\"] = { type = \"Prefix\", affix = \"Unmoving\", \"+(312-351) to Armour\", statOrder = { 1042 }, level = 80, group = \"PhysicalDamageReductionRating\", weightKey = { \"belt\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"defences\", \"armour\" }, tradeHashes = { [809229260] = { \"+(312-351) to Armour\" }, } },"
+    },
+    "LocalBlockChance3": {
+      "id": "LocalBlockChance3",
+      "data": "ModItem.lua",
+      "line": 1197,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"LocalBlockChance3\"] = { type = \"Prefix\", affix = \"Adamant\", \"(25-30)% increased Block chance\", statOrder = { 840 }, level = 65, group = \"LocalIncreasedBlockPercentage\", weightKey = { \"shield\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"block\" }, tradeHashes = { [2481353198] = { \"(25-30)% increased Block chance\" }, } },"
+    },
+    "AdditionalPhysicalDamageReduction5_": {
+      "id": "AdditionalPhysicalDamageReduction5_",
+      "data": "ModItem.lua",
+      "line": 1264,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"AdditionalPhysicalDamageReduction5_\"] = { type = \"Suffix\", affix = \"of the Conservator\", \"8% additional Physical Damage Reduction\", statOrder = { 1171 }, level = 77, group = \"ReducedPhysicalDamageTaken\", weightKey = { \"str_shield\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"physical\" }, tradeHashes = { [3771516363] = { \"8% additional Physical Damage Reduction\" }, } },"
+    },
+    "MaximumFireResist3": {
+      "id": "MaximumFireResist3",
+      "data": "ModItem.lua",
+      "line": 1267,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"MaximumFireResist3\"] = { type = \"Suffix\", affix = \"of the Solar Storm\", \"+3% to Maximum Fire Resistance\", statOrder = { 1174 }, level = 81, group = \"MaximumFireResist\", weightKey = { \"shield\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"elemental\", \"fire\", \"resistance\" }, tradeHashes = { [4095671657] = { \"+3% to Maximum Fire Resistance\" }, } },"
+    },
+    "MovementVelocity6": {
+      "id": "MovementVelocity6",
+      "data": "ModItem.lua",
+      "line": 455,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"MovementVelocity6\"] = { type = \"Prefix\", affix = \"Hellion's\", \"35% increased Movement Speed\", statOrder = { 837 }, level = 82, group = \"MovementVelocity\", weightKey = { \"boots\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"speed\" }, tradeHashes = { [2250533757] = { \"35% increased Movement Speed\" }, } },"
+    },
+    "FireDamagePercent5": {
+      "id": "FireDamagePercent5",
+      "data": "ModItem.lua",
+      "line": 1418,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"FireDamagePercent5\"] = { type = \"Prefix\", affix = \"Volcanic\", \"(29-34)% increased Fire Damage\", statOrder = { 1032 }, level = 65, group = \"FireDamagePercentage\", weightKey = { \"ring\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_damage\", \"damage\", \"elemental\", \"fire\" }, tradeHashes = { [3962278098] = { \"(29-34)% increased Fire Damage\" }, } },"
+    },
+    "LightRadiusAndManaRegeneration3": {
+      "id": "LightRadiusAndManaRegeneration3",
+      "data": "ModItem.lua",
+      "line": 1194,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"LightRadiusAndManaRegeneration3\"] = { type = \"Suffix\", affix = \"of the Hearth\", \"(18-22)% increased Mana Regeneration Rate\", \"15% increased Light Radius\", statOrder = { 1223, 1286 }, level = 30, group = \"LightRadiusAndManaRegeneration\", weightKey = { \"wand\", \"staff\", \"sceptre\", \"ring\", \"default\", }, weightVal = { 1, 1, 1, 1, 0 }, modTags = { \"resource\", \"mana\" }, tradeHashes = { [1263695895] = { \"15% increased Light Radius\" }, [789117908] = { \"(18-22)% increased Mana Regeneration Rate\" }, } },"
+    },
+    "FireResist7": {
+      "id": "FireResist7",
+      "data": "ModItem.lua",
+      "line": 47,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"FireResist7\"] = { type = \"Suffix\", affix = \"of Magma\", \"+(36-40)% to Fire Resistance\", statOrder = { 1179 }, level = 71, group = \"FireResistance\", weightKey = { \"armour\", \"ring\", \"amulet\", \"belt\", \"default\", }, weightVal = { 1, 1, 1, 1, 0 }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"elemental\", \"fire\", \"resistance\" }, tradeHashes = { [3372524247] = { \"+(36-40)% to Fire Resistance\" }, } },"
+    },
+    "ColdResist7": {
+      "id": "ColdResist7",
+      "data": "ModItem.lua",
+      "line": 55,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"ColdResist7\"] = { type = \"Suffix\", affix = \"of the Ice\", \"+(36-40)% to Cold Resistance\", statOrder = { 1185 }, level = 71, group = \"ColdResistance\", weightKey = { \"armour\", \"ring\", \"amulet\", \"belt\", \"default\", }, weightVal = { 1, 1, 1, 1, 0 }, modTags = { \"cold_resistance\", \"elemental_resistance\", \"elemental\", \"cold\", \"resistance\" }, tradeHashes = { [4220027924] = { \"+(36-40)% to Cold Resistance\" }, } },"
+    },
+    "LifeRegeneration8_": {
+      "id": "LifeRegeneration8_",
+      "data": "ModItem.lua",
+      "line": 967,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"LifeRegeneration8_\"] = { type = \"Suffix\", affix = \"of Recuperation\", \"(18.1-23) Life Regeneration per second\", statOrder = { 1213 }, level = 58, group = \"LifeRegeneration\", weightKey = { \"body_armour\", \"helmet\", \"boots\", \"belt\", \"amulet\", \"default\", }, weightVal = { 1, 1, 1, 1, 1, 0 }, modTags = { \"flat_life_regen\", \"resource\", \"life\" }, tradeHashes = { [3325883026] = { \"(18.1-23) Life Regeneration per second\" }, } },"
+    },
+    "LifeRegeneration9": {
+      "id": "LifeRegeneration9",
+      "data": "ModItem.lua",
+      "line": 968,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"LifeRegeneration9\"] = { type = \"Suffix\", affix = \"of Resurgence\", \"(23.1-29) Life Regeneration per second\", statOrder = { 1213 }, level = 68, group = \"LifeRegeneration\", weightKey = { \"body_armour\", \"belt\", \"amulet\", \"default\", }, weightVal = { 1, 1, 1, 0 }, modTags = { \"flat_life_regen\", \"resource\", \"life\" }, tradeHashes = { [3325883026] = { \"(23.1-29) Life Regeneration per second\" }, } },"
+    },
+    "ChaosResist6": {
+      "id": "ChaosResist6",
+      "data": "ModItem.lua",
+      "line": 82,
+      "source_sha256": "6d765e23fd7da3b2731c809bfecb1e0ab9af0eb17d6ed855708580a50b2c31a0",
+      "mod": "[\"ChaosResist6\"] = { type = \"Suffix\", affix = \"of Bameth\", \"+(24-27)% to Chaos Resistance\", statOrder = { 1189 }, level = 81, group = \"ChaosResistance\", weightKey = { \"armour\", \"ring\", \"amulet\", \"belt\", \"default\", }, weightVal = { 1, 1, 1, 1, 0 }, modTags = { \"chaos_resistance\", \"chaos\", \"resistance\" }, tradeHashes = { [2923486259] = { \"+(24-27)% to Chaos Resistance\" }, } },"
+    },
+    "CorruptionMaximumFireResistance1": {
+      "id": "CorruptionMaximumFireResistance1",
+      "data": "ModCorrupted.lua",
+      "line": 28,
+      "source_sha256": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931",
+      "mod": "[\"CorruptionMaximumFireResistance1\"] = { type = \"Corrupted\", affix = \"\", \"+(1-3)% to Maximum Fire Resistance\", statOrder = { 1174 }, level = 1, group = \"MaximumFireResist\", weightKey = { \"belt\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"elemental\", \"fire\", \"resistance\" }, tradeHashes = { [4095671657] = { \"+(1-3)% to Maximum Fire Resistance\" }, } },"
+    },
+    "CorruptionAllDamage1": {
+      "id": "CorruptionAllDamage1",
+      "data": "ModCorrupted.lua",
+      "line": 62,
+      "source_sha256": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931",
+      "mod": "[\"CorruptionAllDamage1\"] = { type = \"Corrupted\", affix = \"\", \"(20-30)% increased Damage\", statOrder = { 1372 }, level = 1, group = \"AllDamage\", weightKey = { \"ring\", \"quiver\", \"default\", }, weightVal = { 1, 1, 0 }, modTags = { \"damage\" }, tradeHashes = { [2154246560] = { \"(20-30)% increased Damage\" }, } },"
+    },
+    "CorruptionAdditionalPhysicalDamageReduction1": {
+      "id": "CorruptionAdditionalPhysicalDamageReduction1",
+      "data": "ModCorrupted.lua",
+      "line": 12,
+      "source_sha256": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931",
+      "mod": "[\"CorruptionAdditionalPhysicalDamageReduction1\"] = { type = \"Corrupted\", affix = \"\", \"(3-5)% additional Physical Damage Reduction\", statOrder = { 1171 }, level = 1, group = \"ReducedPhysicalDamageTaken\", weightKey = { \"body_armour\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"physical\" }, tradeHashes = { [3771516363] = { \"(3-5)% additional Physical Damage Reduction\" }, } },"
+    },
+    "CorruptionLifeRegenerationRate1": {
+      "id": "CorruptionLifeRegenerationRate1",
+      "data": "ModCorrupted.lua",
+      "line": 46,
+      "source_sha256": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931",
+      "mod": "[\"CorruptionLifeRegenerationRate1\"] = { type = \"Corrupted\", affix = \"\", \"(15-25)% increased Life Regeneration rate\", statOrder = { 1216 }, level = 1, group = \"LifeRegenerationRate\", weightKey = { \"helmet\", \"ring\", \"default\", }, weightVal = { 1, 1, 0 }, modTags = { \"resource\", \"life\" }, tradeHashes = { [44972811] = { \"(15-25)% increased Life Regeneration rate\" }, } },"
+    },
+    "CorruptionLocalBlockChance1": {
+      "id": "CorruptionLocalBlockChance1",
+      "data": "ModCorrupted.lua",
+      "line": 48,
+      "source_sha256": "95070cda484875bf30bfd17d9499cea35fb7878690b8347629a6704f834b3931",
+      "mod": "[\"CorruptionLocalBlockChance1\"] = { type = \"Corrupted\", affix = \"\", \"(10-15)% increased Block chance\", statOrder = { 840 }, level = 1, group = \"LocalIncreasedBlockPercentage\", weightKey = { \"shield\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"block\" }, tradeHashes = { [2481353198] = { \"(10-15)% increased Block chance\" }, } },"
+    },
+    "CorruptionUpgradeMaximumFireResistance1": {
+      "id": "CorruptionUpgradeMaximumFireResistance1",
+      "data": "ModItemExclusive.lua",
+      "line": 5870,
+      "source_sha256": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314",
+      "mod": "[\"CorruptionUpgradeMaximumFireResistance1\"] = { affix = \"\", \"+(4-5)% to Maximum Fire Resistance\", statOrder = { 1174 }, level = 1, group = \"MaximumFireResist\", weightKey = { \"belt\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"elemental_resistance\", \"fire_resistance\", \"upgraded_corruption_mod\", \"elemental\", \"fire\", \"resistance\" }, tradeHashes = { [4095671657] = { \"+(4-5)% to Maximum Fire Resistance\" }, } },"
+    },
+    "CorruptionUpgradeAllDamage1": {
+      "id": "CorruptionUpgradeAllDamage1",
+      "data": "ModItemExclusive.lua",
+      "line": 5902,
+      "source_sha256": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314",
+      "mod": "[\"CorruptionUpgradeAllDamage1\"] = { affix = \"\", \"(40-60)% increased Damage\", statOrder = { 1372 }, level = 1, group = \"AllDamage\", weightKey = { \"ring\", \"quiver\", \"default\", }, weightVal = { 1, 1, 0 }, modTags = { \"upgraded_corruption_mod\", \"damage\" }, tradeHashes = { [2154246560] = { \"(40-60)% increased Damage\" }, } },"
+    },
+    "UniqueCanBeInstilled": {
+      "id": "UniqueCanBeInstilled",
+      "data": "ModItemExclusive.lua",
+      "line": 2072,
+      "source_sha256": "59117835fea5a6c9fa59d8a568fd1b076b81ec6d60979ee60140e0b1eb017314",
+      "mod": "[\"UniqueCanBeInstilled\"] = { affix = \"\", \"Raven-Touched\", statOrder = { 11395 }, level = 1, group = \"CanBeInstilled\", weightKey = { }, weightVal = {  }, modTags = {  }, tradeHashes = { [3198163869] = { \"Raven-Touched\" }, } },"
+    },
+    "ConquerorsBeltLeftRingEffect1": {
+      "id": "ConquerorsBeltLeftRingEffect1",
+      "data": "ModBloodmarked.lua",
+      "line": 57,
+      "source_sha256": "61d341e27823f237cf2a68857a0421f4ed1cf2c8bc7b1e2ff8f948a2830eb4d9",
+      "mod": "[\"ConquerorsBeltLeftRingEffect1\"] = { type = \"Suffix\", affix = \"of Blood\", \"(15-20)% increased bonuses gained from left Equipped Ring\", statOrder = { 6924 }, level = 65, group = \"IncreasedLeftRingBonuses\", weightKey = { \"belt\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"conquerors_vampire_mod\" }, tradeHashes = { [513747733] = { \"(15-20)% increased bonuses gained from left Equipped Ring\" }, } },"
+    },
+    "Metadata/Items/Currency/ConquerorsReforgeVampireJewellery": {
+      "id": "Metadata/Items/Currency/ConquerorsReforgeVampireJewellery",
+      "data": "CurrencyNames.lua",
+      "line": 51,
+      "source_sha256": "cce602031dbba9cdf56dd82efe49d329f4f5d346a5022da42e96b707a68c8728",
+      "mod": "[\"Metadata/Items/Currency/ConquerorsReforgeVampireJewellery\"] = \"Bloodvial of Sevira\","
+    },
+    "Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery": {
+      "id": "Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery",
+      "data": "CurrencyNames.lua",
+      "line": 221,
+      "source_sha256": "cce602031dbba9cdf56dd82efe49d329f4f5d346a5022da42e96b707a68c8728",
+      "mod": "[\"Metadata/Items/Currency/CurrencyIncursionMutateCorruptionEnchantJewellery\"] = \"Kamasa's Orb of Sacrifice\","
+    },
+    "Metadata/Items/Currency/CurrencyIncursionDoubleCorrupt": {
+      "id": "Metadata/Items/Currency/CurrencyIncursionDoubleCorrupt",
+      "data": "CurrencyNames.lua",
+      "line": 212,
+      "source_sha256": "cce602031dbba9cdf56dd82efe49d329f4f5d346a5022da42e96b707a68c8728",
+      "mod": "[\"Metadata/Items/Currency/CurrencyIncursionDoubleCorrupt\"] = \"Architect's Orb\","
+    },
+    "Atziri's Soul Core of Vitality": {
+      "id": "Atziri's Soul Core of Vitality",
+      "data": "ModRunes.lua",
+      "line": 692,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Atziri's Soul Core of Vitality\"] = {",
+      "excerpt": "\t[\"Atziri's Soul Core of Vitality\"] = {\n\t\t[\"body armour\"] = {\n\t\t\t\ttype = \"SoulCore\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"1% increased Maximum Life for each Corrupted Item Equipped\",\n\t\t\t\t\"Corrupting will always result in change\",\n\t\t\t\tstatOrder = { 3107, 11259 },\n\t\t\t\ttradeHashes = { [4169430079] = { \"1% increased Maximum Life for each Corrupted Item Equipped\" }, [2139847597] = { \"Corrupting will always result in change\" },  },\n\t\t\t\tisSocketBound = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t},"
+    },
+    "Tecrod's Gaze": {
+      "id": "Tecrod's Gaze",
+      "data": "ModRunes.lua",
+      "line": 1454,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Tecrod's Gaze\"] = {",
+      "excerpt": "\t[\"Tecrod's Gaze\"] = {\n\t\t[\"body armour\"] = {\n\t\t\t\ttype = \"AbyssalEye\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlimitId = \"AncientAugment\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"Regenerate 1.5% of maximum Life per second\",\n\t\t\t\tstatOrder = { 1929 },\n\t\t\t\ttradeHashes = { [836936635] = { \"Regenerate 1.5% of maximum Life per second\" },  },\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 60,\n\t\t},\n\t\t[\"gloves\"] = {\n\t\t\t\ttype = \"AbyssalEye\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlimitId = \"AncientAugment\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"25% increased Life Cost Efficiency\",\n\t\t\t\tstatOrder = { 5039 },\n\t\t\t\ttradeHashes = { [310945763] = { \"25% increased Life Cost Efficiency\" },  },\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 60,\n\t\t},\n\t\t[\"boots\"] = {\n\t\t\t\ttype = \"AbyssalEye\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlimitId = \"AncientAugment\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"10% increased Movement Speed when on Low Life\",\n\t\t\t\tstatOrder = { 1780 },\n\t\t\t\ttradeHashes = { [649025131] = { \"10% increased Movement Speed when on Low Life\" },  },\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 60,\n\t\t},\n\t},"
+    },
+    "Katla's Gloom": {
+      "id": "Katla's Gloom",
+      "data": "ModRunes.lua",
+      "line": 7654,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Katla's Gloom\"] = {",
+      "excerpt": "\t[\"Katla's Gloom\"] = {\n\t\t[\"gloves\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlocalMod = true,\n\t\t\t\t\"Can roll Decay modifiers\",\n\t\t\t\tstatOrder = { 11126 },\n\t\t\t\ttradeHashes = { [2547063279] = { \"Can roll Decay modifiers\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"25% reduced Effect of Non-Damaging Ailments on you\",\n\t\t\t\t\tstatOrder = { 9812 },\n\t\t\t\t},\n\t\t\t\tisSocketBound = true,\n\t\t\t\tlevelReq = 0,\n\t\t},\n\t},"
+    },
+    "Legacy of Greymake": {
+      "id": "Legacy of Greymake",
+      "data": "ModRunes.lua",
+      "line": 8010,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Legacy of Greymake\"] = {",
+      "excerpt": "\t[\"Legacy of Greymake\"] = {\n\t\t[\"helmet\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlimitId = \"AldursLegacyLimit1\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"+50 to all Attributes\",\n\t\t\t\tstatOrder = { 1367 },\n\t\t\t\ttradeHashes = { [2897413282] = { \"+50 to all Attributes\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"+1 Maximum Life per Level\",\n\t\t\t\t\tstatOrder = { 8005 },\n\t\t\t\t},\n\t\t\t\tisSocketBound = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 65,\n\t\t},\n\t},"
+    },
+    "Raven-Touched Shard": {
+      "id": "Raven-Touched Shard",
+      "data": "ModRunes.lua",
+      "line": 11268,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Raven-Touched Shard\"] = {",
+      "excerpt": "\t[\"Raven-Touched Shard\"] = {\n\t\t[\"helmet\"] = {\n\t\t\t\ttype = \"CongealedMist\",\n\t\t\t\tlimit = 1,\n\t\t\t\tlocalMod = true,\n\t\t\t\t\"Raven-Touched\",\n\t\t\t\tstatOrder = { 11395 },\n\t\t\t\ttradeHashes = { [3198163869] = { \"Raven-Touched\" },  },\n\t\t\t\tisSocketBound = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tlevelReq = 60,\n\t\t},\n\t},\n}"
+    },
+    "Perfect Body Rune": {
+      "id": "Perfect Body Rune",
+      "data": "ModRunes.lua",
+      "line": 3798,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Perfect Body Rune\"] = {",
+      "excerpt": "\t[\"Perfect Body Rune\"] = {\n\t\t[\"weapon\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = true,\n\t\t\t\t\"Leeches 8% of Physical Damage as Life\",\n\t\t\t\tstatOrder = { 1219 },\n\t\t\t\ttradeHashes = { [55876295] = { \"Leeches 8% of Physical Damage as Life\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"5% increased maximum Life\",\n\t\t\t\t\tstatOrder = { 1051 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t\t[\"wand\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"+75 to maximum Energy Shield\",\n\t\t\t\tstatOrder = { 1046 },\n\t\t\t\ttradeHashes = { [3489782002] = { \"+75 to maximum Energy Shield\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"5% increased maximum Life\",\n\t\t\t\t\tstatOrder = { 1051 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t\t[\"staff\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"+75 to maximum Energy Shield\",\n\t\t\t\tstatOrder = { 1046 },\n\t\t\t\ttradeHashes = { [3489782002] = { \"+75 to maximum Energy Shield\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"5% increased maximum Life\",\n\t\t\t\t\tstatOrder = { 1051 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t\t[\"armour\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"+90 to maximum Life\",\n\t\t\t\tstatOrder = { 1048 },\n\t\t\t\ttradeHashes = { [3299347043] = { \"+90 to maximum Life\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"+20 to maximum Life\",\n\t\t\t\t\t\"+20 to maximum Mana\",\n\t\t\t\t\tstatOrder = { 1048, 1054 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t},"
+    },
+    "Perfect Desert Rune": {
+      "id": "Perfect Desert Rune",
+      "data": "ModRunes.lua",
+      "line": 3534,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Perfect Desert Rune\"] = {",
+      "excerpt": "\t[\"Perfect Desert Rune\"] = {\n\t\t[\"weapon\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = true,\n\t\t\t\t\"Adds 17 to 20 Fire Damage\",\n\t\t\t\tstatOrder = { 832 },\n\t\t\t\ttradeHashes = { [709508406] = { \"Adds 17 to 20 Fire Damage\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"30% increased Ignite Magnitude\",\n\t\t\t\t\tstatOrder = { 1293 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t\t[\"wand\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"Gain 18% of Damage as Extra Fire Damage\",\n\t\t\t\tstatOrder = { 890 },\n\t\t\t\ttradeHashes = { [3015669065] = { \"Gain 18% of Damage as Extra Fire Damage\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"30% increased Ignite Magnitude\",\n\t\t\t\t\tstatOrder = { 1293 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t\t[\"staff\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"Gain 18% of Damage as Extra Fire Damage\",\n\t\t\t\tstatOrder = { 890 },\n\t\t\t\ttradeHashes = { [3015669065] = { \"Gain 18% of Damage as Extra Fire Damage\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"30% increased Ignite Magnitude\",\n\t\t\t\t\tstatOrder = { 1293 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t\t[\"armour\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"+22% to Fire Resistance\",\n\t\t\t\tstatOrder = { 1179 },\n\t\t\t\ttradeHashes = { [3372524247] = { \"+22% to Fire Resistance\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"+20 to maximum Life\",\n\t\t\t\t\t\"+20 to maximum Mana\",\n\t\t\t\t\tstatOrder = { 1048, 1054 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 50,\n\t\t},\n\t},"
+    },
+    "Greater Desert Rune": {
+      "id": "Greater Desert Rune",
+      "data": "ModRunes.lua",
+      "line": 2868,
+      "source_sha256": "c2fbdc6624b05cbcf24fca35c8304fbdd1deae628c20f654a00dca39117774ab",
+      "mod": "[\"Greater Desert Rune\"] = {",
+      "excerpt": "\t[\"Greater Desert Rune\"] = {\n\t\t[\"weapon\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = true,\n\t\t\t\t\"Adds 13 to 16 Fire Damage\",\n\t\t\t\tstatOrder = { 832 },\n\t\t\t\ttradeHashes = { [709508406] = { \"Adds 13 to 16 Fire Damage\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"30% increased Ignite Magnitude\",\n\t\t\t\t\tstatOrder = { 1293 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 30,\n\t\t},\n\t\t[\"wand\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"Gain 16% of Damage as Extra Fire Damage\",\n\t\t\t\tstatOrder = { 890 },\n\t\t\t\ttradeHashes = { [3015669065] = { \"Gain 16% of Damage as Extra Fire Damage\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"30% increased Ignite Magnitude\",\n\t\t\t\t\tstatOrder = { 1293 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 30,\n\t\t},\n\t\t[\"staff\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"Gain 16% of Damage as Extra Fire Damage\",\n\t\t\t\tstatOrder = { 890 },\n\t\t\t\ttradeHashes = { [3015669065] = { \"Gain 16% of Damage as Extra Fire Damage\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"30% increased Ignite Magnitude\",\n\t\t\t\t\tstatOrder = { 1293 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 30,\n\t\t},\n\t\t[\"armour\"] = {\n\t\t\t\ttype = \"Rune\",\n\t\t\t\tlocalMod = false,\n\t\t\t\t\"+18% to Fire Resistance\",\n\t\t\t\tstatOrder = { 1179 },\n\t\t\t\ttradeHashes = { [3372524247] = { \"+18% to Fire Resistance\" },  },\n\t\t\t\tbonded = {\n\t\t\t\t\t\"+20 to maximum Life\",\n\t\t\t\t\t\"+20 to maximum Mana\",\n\t\t\t\t\tstatOrder = { 1048, 1054 },\n\t\t\t\t},\n\t\t\t\tcanSocketInChakraSlots = true,\n\t\t\t\tcanSocketInUniqueItems = true,\n\t\t\t\tcanSocketInJewellery = true,\n\t\t\t\tcanSocketInCorruptedSanctified = true,\n\t\t\t\tlevelReq = 30,\n\t\t},\n\t},"
+    },
+    "Thawing Charm": {
+      "files": [
+        [
+          "flask.lua",
+          6
+        ]
+      ]
+    },
+    "Ultimate Life Flask": {
+      "files": [
+        [
+          "flask.lua",
+          217
+        ]
+      ]
+    },
+    "Ultimate Mana Flask": {
+      "files": [
+        [
+          "flask.lua",
+          308
+        ]
+      ]
+    },
+    "Chakra of Sight": {
+      "file": "TreeData/1_0/tree.lua",
+      "recipe": [
+        "Despair",
+        "Despair",
+        "Disgust"
+      ]
+    },
+    "Catalysis": {
+      "file": "TreeData/1_0/tree.lua",
+      "recipe": [
+        "Isolation",
+        "Isolation",
+        "Paranoia"
+      ]
+    }
+  },
+  "historical_whole_item_witnesses": {
+    "Ward6Greater": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "record_hash_published": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b",
+      "normalized_current_readback_sha256": "e116fdf7e9a0ad18172444a44663e342a8b8ccc0d06be93df47ddeadf21ea60b"
+    },
+    "Cloak60Life": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "record_hash_published": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b",
+      "normalized_current_readback_sha256": "9064a745cc8d54e6f1fe1c33d5bc000bb184b8c5154c3cc3e23f88bb2e5fc56b"
+    },
+    "Fireflower5Chakra": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "5e86be2f58d4a0f843bde70c1e0605aba8b55aa6f78090bdd42d95d5f1082ce7",
+      "record_hash_published": "14a43c870245366abab321a4dc97526095cdfdf37aca91d8230daa35d131a653",
+      "normalized_current_readback_sha256": "14a43c870245366abab321a4dc97526095cdfdf37aca91d8230daa35d131a653"
+    },
+    "Fireflower6Chakra126": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+      "record_hash_published": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d",
+      "normalized_current_readback_sha256": "d7046ec101abed75cb62dfd32d4d77068e88303f6317eaac9c2c036cb77b780d"
+    },
+    "Proj6Perfect": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "c42ea8e7ab215a814a8f3a95864953a707f39d89846c389b94384a26087d97eb",
+      "record_hash_published": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22",
+      "normalized_current_readback_sha256": "0a6832e79a6d123628dd2927780e8984d895770ff62be6fd28e3fbcf8da5eb22"
+    },
+    "Fireflower6Magnum102": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+      "record_hash_published": "47194580f3889bd8fa27766917fa625d25ce50d915d49bd4cae7b79b681e8f09",
+      "normalized_current_readback_sha256": "47194580f3889bd8fa27766917fa625d25ce50d915d49bd4cae7b79b681e8f09"
+    },
+    "Ward5Perfect": {
+      "archive_member": "Research/v2.9/Legality/Public_Exact_Item_Observations.json",
+      "original_hash": "3031ecf50fcabcd573f7134c89c9662034ce4ed7f241b7572754de1bcab965c5",
+      "record_hash_published": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821",
+      "normalized_current_readback_sha256": "865a32c45ad53a47ddb8845d2693dc61d5f8bfd0c1fc80d9c0d834e553d92821"
+    },
+    "CloakA": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "6e40fdeabfc247c29ebe0618015b6e8c08027c8c496754d998b8bdb92b756049"
+    },
+    "PlainRG20": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "3db233146d0e7c140b29f1249a56fe94ac8190eb2c8f788ed2c0cce0cd5be80f"
+    },
+    "ElementalBoots": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "3c2781fdcde8ad9084af7c4af10abdcabd9882fa34858cf0a59f0ab1de4942c6"
+    },
+    "PainClasp": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "f11bcd4b8fdea59e37728a574f0da9f0ede7b8f3638089d3784141b78de3ea51"
+    },
+    "DuskSpiral": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "bc0c86344c6237ecc7cec71cd4ecdae9e2f0ca130d8ec2eaf48db2b46b27c199"
+    },
+    "Blackflame120_75": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "0b40cf3262f79b12d7a9f097778c21e0921ed71952430c855d8743c3c5caed08"
+    },
+    "Sunsplinter": {
+      "archive_member": "Research/v2.9/Primary/Observed_Exact_Raw.xml",
+      "archive_member_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+      "normalized_current_readback_sha256": "03b3f136dc04bfc8f1a92ed0d979745fff3e58fe6b5634c640626fe2b7f27fde"
+    },
+    "VengeanceVise": {
+      "archive_member": "Research/v2.9/Primary/Selected_XML/B29_014_KallG_t1_n0.xml",
+      "archive_member_sha256": "1af55a0abea33d6e74d1f997bb5354febcd07005750d38e9fb4d046286d06314",
+      "normalized_current_readback_sha256": "1e54d0116465744edb5bcce710b2743e316e13da3aa2ae7e302a9f2ef05cf7c4"
+    },
+    "Blackflame127_64": {
+      "archive_member": "Research/v2.9/Primary/Selected_XML/B29_014_KallG_t1_n0.xml",
+      "archive_member_sha256": "1af55a0abea33d6e74d1f997bb5354febcd07005750d38e9fb4d046286d06314",
+      "normalized_current_readback_sha256": "723297d741f0c8a540c1fd152356c1d4136d4b18560dce258fbfbd4f9903e31e"
+    }
+  },
+  "market": "UNKNOWN",
+  "live": false
+}

@@ -1,0 +1,10 @@
+{
+  "native_profile_count_per_engine": 45,
+  "total_native_runs": 90,
+  "stable_dev_differences": 0,
+  "positive_free_spirit_or_zero": 45,
+  "preexisting_character_attribute_and_minimum_matching": 45,
+  "all_embedded_effective_skill_levels_match_native": true,
+  "baseline_actual_tree_and_gear_mutations": 0,
+  "source": "verify_native.lua / no LIVE; no player account"
+}

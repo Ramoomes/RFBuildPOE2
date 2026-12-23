@@ -1,0 +1,11 @@
+{
+  "import_result": "IMPORT_RESULT\t158922\t2973968\t286\t16 | Рекомендуемый (один маршрут)",
+  "switch_result": "SAVE30\t100 | v3.0 • LAB/HOLD · 680K protected cross-architecture\t13390\t57979.058197778",
+  "reopen_result": "REOPEN30\t286\t100 | v3.0 • LAB/HOLD · 680K protected cross-architecture\t16 | Рекомендуемый (один маршрут)",
+  "snapshot_digests": [
+    "fc03e4d3da5e090ddb63fceb0707258fdb67fd10380832059711e44f0f6f79a0",
+    "fc03e4d3da5e090ddb63fceb0707258fdb67fd10380832059711e44f0f6f79a0"
+  ],
+  "native_serialization_order_only": [],
+  "canonical_snapshot_equal": true
+}

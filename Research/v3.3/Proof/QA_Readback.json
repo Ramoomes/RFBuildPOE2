@@ -1,0 +1,19 @@
+{
+  "archive": "Kitava_RF_v3.3_full.zip",
+  "sha": "645cfc70ee8de420f39b5ef45d61d48c5007dfc403b94d0e73bd6b488ecd7261",
+  "bytes": 36149077,
+  "entries": 328,
+  "preserved_practical_entries": 216,
+  "exact_new_triplets": 8,
+  "economy_research_pairs": 3,
+  "history_chain": {
+    "3.2": "7089572fab7982d8415827371d9c13b10d7a0ebc1633fd08e8d12e41a0c8e98f",
+    "3.1": "8b66404e6a4f43582fb37329c2b0b239eb2d3bf4cb2cecf4115ae810057764c4",
+    "3.0": "c0812997469f50feb64ab168986267ad685c088d9498111c3facdfb34b933938",
+    "2.9": "94667831b2fe5ec61830f45f6767444cd8d90d7ed998c39992a65a999d4fe079",
+    "2.8": "5daf024d5049c9f89e161f526a068a616836795662144e6d0bd801249e8fe94f"
+  },
+  "rec_through_v28": 16,
+  "testzip": "PASS",
+  "live": false
+}

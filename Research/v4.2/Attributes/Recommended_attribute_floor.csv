@@ -1,0 +1,23 @@
+﻿level,STR,DEX,INT,profile,Ember,Time_of_Need,Withering,Blasphemy,Despair,Overwhelming,rule
+1,15,7,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+5,15,22,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+10,15,27,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+15,30,27,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+16,55,27,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+20,65,27,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+25,80,32,7,accepted_floor,0,0,0,0,0,0,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+30,105,32,12,accepted_floor,0,0,0,0,0,8,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+35,125,32,22,accepted_floor,0,9,4,0,0,9,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+40,125,32,42,accepted_floor,7,10,7,0,0,10,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+45,125,32,47,accepted_floor,7,11,7,0,0,11,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+50,125,32,67,accepted_floor,10,12,10,10,10,12,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+55,130,32,72,accepted_floor,10,13,10,10,10,13,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+60,150,32,72,accepted_floor,10,14,10,10,10,14,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+65,175,32,72,accepted_floor,10,15,10,10,10,15,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+70,185,32,72,accepted_floor,10,16,10,10,10,16,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+75,185,32,72,accepted_floor,10,17,10,10,10,17,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+80,195,32,72,accepted_floor,10,18,10,10,10,18,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+85,215,32,72,accepted_floor,10,19,10,10,10,19,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+90,230,32,72,accepted_floor,10,20,10,10,10,20,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+95,245,32,72,nested_L90,10,20,10,10,10,20,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six
+100,245,32,72,nested_L90,10,20,10,10,10,20,physical cap only; see Stage_Mounts and final acceptance; do not auto-mount all six

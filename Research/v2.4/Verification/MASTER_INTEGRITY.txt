@@ -1,0 +1,6 @@
+Kitava_RF_v2.4.xml SHA256 ce6a3c1c3c809edbec207f5fdd65a22a171cb107544fad8119c5dcb9d188c511
+Kitava_RF_v2.4_Import.txt SHA256 9c17338f69f405989afe939d3bec2dd20c3b027ee9287024eddb2a41c7f8984e
+Stable and Dev native import: 200 specs, historical L16 at start, 2,077,985 decoded bytes.
+Stable and Dev SaveDB/reopen: F013 retained as active L100; switched back to historical L16.
+Historical tree, item, skill and configuration sets canonical exact; 189 legacy sets and 2997 item objects unchanged; 16 historical standalone REC XMLs byte-identical.
+Legacy XML emits upstream missing old node warnings also present for historical loads; no new valid fixture relies on absent nodes. Native Ready checks and Planner structure don't imply a verified game UI.

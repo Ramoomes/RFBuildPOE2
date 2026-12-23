@@ -1,0 +1,25 @@
+test_active_not_permanent (test_legality30.Gates.test_active_not_permanent) ... ok
+test_belt_implicit_missing (test_legality30.Gates.test_belt_implicit_missing) ... ok
+test_belt_implicit_plural (test_legality30.Gates.test_belt_implicit_plural) ... ok
+test_lua_implicit_stale3 (test_legality30.Gates.test_lua_implicit_stale3) ... ok
+test_no_belt_cap (test_legality30.Gates.test_no_belt_cap) ... ok
+test_other_rune_not_own (test_legality30.Gates.test_other_rune_not_own) ... ok
+test_reject_duplicate_entries (test_legality30.Gates.test_reject_duplicate_entries) ... ok
+test_reject_highest_even_if_sparse (test_legality30.Gates.test_reject_highest_even_if_sparse) ... ok
+test_runeseeker_perfect_valid (test_legality30.Gates.test_runeseeker_perfect_valid) ... ok
+test_runeseeker_typed_soulcore (test_legality30.Gates.test_runeseeker_typed_soulcore) ... ok
+test_source_rune_forbidden (test_legality30.Gates.test_source_rune_forbidden) ... ok
+test_unverified_missing_native (test_legality30.Gates.test_unverified_missing_native) ... ok
+test_valid_three_only_if_other_slot (test_legality30.Gates.test_valid_three_only_if_other_slot) ... ok
+test_valid_two_equipped (test_legality30.Gates.test_valid_two_equipped) ... ok
+test_known_current_single_chakra_on_amulet (test_legality30.InstillGates.test_known_current_single_chakra_on_amulet) ... ok
+test_no_permission_for_arbitrary_other_slot (test_legality30.InstillGates.test_no_permission_for_arbitrary_other_slot) ... ok
+test_ordinary_unique_five (test_legality30.UpgradeGates.test_ordinary_unique_five) ... ok
+test_rare_upgrade_hold_six_explicit_without_proof (test_legality30.UpgradeGates.test_rare_upgrade_hold_six_explicit_without_proof) ... ok
+test_rare_upgrade_valid_five_explicit (test_legality30.UpgradeGates.test_rare_upgrade_valid_five_explicit) ... ok
+test_unique_cannot_claim_rare_only_upgrade (test_legality30.UpgradeGates.test_unique_cannot_claim_rare_only_upgrade) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK

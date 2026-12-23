@@ -1,0 +1,33 @@
+{
+  "catalogued_affix_records": 4259,
+  "catalogued_unique_pairs": 507,
+  "summaries": [
+    {
+      "file": "Kitava_RF_v2.7.xml",
+      "sha256": "94a2d1d90802ddf858050db1eecf5908a9c82b36d42207c4c8a582e16fa1d1f6",
+      "items": {
+        "PASS": 2704,
+        "UNVERIFIED": 1517,
+        "ILLEGAL": 8
+      },
+      "unique_raws": 437,
+      "native_items": 4229,
+      "native_builds": 235,
+      "loadouts": {
+        "PASS": 6,
+        "UNVERIFIED": 222,
+        "ILLEGAL": 7
+      }
+    }
+  ],
+  "item_totals": {
+    "PASS": 2704,
+    "UNVERIFIED": 1517,
+    "ILLEGAL": 8
+  },
+  "build_totals": {
+    "PASS": 6,
+    "UNVERIFIED": 222,
+    "ILLEGAL": 7
+  }
+}

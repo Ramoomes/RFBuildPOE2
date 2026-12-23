@@ -1,0 +1,98 @@
+{
+  "pins": {
+    "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+    "dev": "4ca8cb203a5220c38c9be970bf7124c62391b790"
+  },
+  "records": [
+    {
+      "id": "JewelAilmentEffect",
+      "file": "ModJewel.lua",
+      "line": 7,
+      "record": "[\"JewelAilmentEffect\"] = { type = \"Prefix\", affix = \"Acrimonious\", \"(8-12)% increased Magnitude of Ailments you inflict\", statOrder = { 4571 }, level = 1, group = \"AilmentEffect\", weightKey = { \"dexjewel\", \"intjewel\", \"jewel\", }, weightVal = { 1, 1, 0 }, modTags = { \"damage\", \"ailment\" }, tradeHashes = { [1303248024] = { \"(8-12)% increased Magnitude of Ailments you inflict\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L7"
+    },
+    {
+      "id": "JewelElementalDamage",
+      "file": "ModJewel.lua",
+      "line": 60,
+      "record": "[\"JewelElementalDamage\"] = { type = \"Prefix\", affix = \"Prismatic\", \"(8-12)% increased Elemental Damage\", statOrder = { 1951 }, level = 1, group = \"ElementalDamagePercent\", weightKey = { \"strjewel\", \"intjewel\", \"dexjewel\", \"jewel\", }, weightVal = { 1, 1, 1, 0 }, modTags = { \"elemental_damage\", \"damage\", \"elemental\", \"fire\", \"cold\", \"lightning\" }, tradeHashes = { [3141070085] = { \"(8-12)% increased Elemental Damage\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L60"
+    },
+    {
+      "id": "JewelAreaofEffect",
+      "file": "ModJewel.lua",
+      "line": 9,
+      "record": "[\"JewelAreaofEffect\"] = { type = \"Prefix\", affix = \"Blasting\", \"(4-6)% increased Area of Effect\", statOrder = { 1890 }, level = 1, group = \"AreaOfEffect\", weightKey = { \"strjewel\", \"intjewel\", \"jewel\", }, weightVal = { 1, 1, 0 }, modTags = {  }, tradeHashes = { [280731498] = { \"(4-6)% increased Area of Effect\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L9"
+    },
+    {
+      "id": "JewelFasterAilments",
+      "file": "ModJewel.lua",
+      "line": 67,
+      "record": "[\"JewelFasterAilments\"] = { type = \"Suffix\", affix = \"of Decrepifying\", \"Damaging Ailments deal damage (4-6)% faster\", statOrder = { 2630 }, level = 1, group = \"FasterAilmentDamageForJewel\", weightKey = { \"dexjewel\", \"intjewel\", \"jewel\", }, weightVal = { 1, 1, 0 }, modTags = { \"damage\", \"ailment\" }, tradeHashes = { [538241406] = { \"Damaging Ailments deal damage (4-6)% faster\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L67"
+    },
+    {
+      "id": "CraftedJewelPrefixEffect",
+      "file": "ModJewel.lua",
+      "line": 384,
+      "record": "[\"CraftedJewelPrefixEffect\"] = { type = \"Suffix\", affix = \"of Delirium\", \"(40-60)% increased Effect of Prefixes\", statOrder = { 8368 }, level = 1, group = \"LocalPrefixEffect\", weightKey = { \"jewel\", }, weightVal = { 0 }, modTags = {  }, tradeHashes = { [1443502073] = { \"(40-60)% increased Effect of Prefixes\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModJewel.lua#L384"
+    },
+    {
+      "id": "AbyssModJewelPrefixElementalDamageAilmentMagnitude",
+      "file": "ModVeiled.lua",
+      "line": 131,
+      "record": "[\"AbyssModJewelPrefixElementalDamageAilmentMagnitude\"] = { type = \"Prefix\", affix = \"Lightless\", \"(4-8)% increased Elemental Damage\", \"(4-8)% increased Magnitude of Ailments you inflict\", statOrder = { 1951, 4571 }, level = 1, group = \"HybridAbyssModJewelElementalDamageAilmentMagnitude\", weightKey = { \"strjewel\", \"intjewel\", \"dexjewel\", \"default\", }, weightVal = { 1, 1, 1, 0 }, modTags = { \"elemental_damage\", \"unveiled_mod\", \"damage\", \"elemental\", \"fire\", \"cold\", \"lightning\", \"ailment\" }, tradeHashes = { [1303248024] = { \"(4-8)% increased Magnitude of Ailments you inflict\" }, [3141070085] = { \"(4-8)% increased Elemental Damage\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModVeiled.lua#L131"
+    },
+    {
+      "id": "ConquerorsBootsImmuneToFreeze1",
+      "file": "ModBloodmarked.lua",
+      "line": 52,
+      "record": "[\"ConquerorsBootsImmuneToFreeze1\"] = { type = \"Suffix\", affix = \"of Blood\", \"Cannot be Frozen\", statOrder = { 1820 }, level = 65, group = \"CannotBeFrozen\", weightKey = { \"boots\", \"default\", }, weightVal = { 1, 0 }, modTags = { \"conquerors_ezomyte_mod\", \"elemental\", \"cold\", \"ailment\" }, tradeHashes = { [876831634] = { \"Cannot be Frozen\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModBloodmarked.lua#L52"
+    },
+    {
+      "id": "ColdResist7",
+      "file": "ModItem.lua",
+      "line": 55,
+      "record": "[\"ColdResist7\"] = { type = \"Suffix\", affix = \"of the Ice\", \"+(36-40)% to Cold Resistance\", statOrder = { 1185 }, level = 71, group = \"ColdResistance\", weightKey = { \"armour\", \"ring\", \"amulet\", \"belt\", \"default\", }, weightVal = { 1, 1, 1, 1, 0 }, modTags = { \"cold_resistance\", \"elemental_resistance\", \"elemental\", \"cold\", \"resistance\" }, tradeHashes = { [4220027924] = { \"+(36-40)% to Cold Resistance\" }, } },",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/ModItem.lua#L55"
+    },
+    {
+      "id": "Metadata/Items/Currency/AbyssalBenchTicketJewel",
+      "file": "CurrencyNames.lua",
+      "line": 18,
+      "record": "[\"Metadata/Items/Currency/AbyssalBenchTicketJewel\"] = \"Preserved Cranium\",",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/CurrencyNames.lua#L18"
+    },
+    {
+      "id": "Metadata/Items/Currency/CurrencyJewelQualityFire",
+      "file": "CurrencyNames.lua",
+      "line": 250,
+      "record": "[\"Metadata/Items/Currency/CurrencyJewelQualityFire\"] = \"Refined Xoph's Catalyst\",",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/CurrencyNames.lua#L250"
+    },
+    {
+      "id": "Metadata/Items/Currency/EndgameDistilledEmotion2",
+      "file": "CurrencyNames.lua",
+      "line": 443,
+      "record": "[\"Metadata/Items/Currency/EndgameDistilledEmotion2\"] = \"Potent Liquid Ferocity\",",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/CurrencyNames.lua#L443"
+    },
+    {
+      "id": "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost2",
+      "file": "CurrencyNames.lua",
+      "line": 446,
+      "record": "[\"Metadata/Items/Currency/EndgameDistilledEmotionTimeLost2\"] = \"Ancient Potent Liquid Ferocity\",",
+      "srcURL": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Data/CurrencyNames.lua#L446"
+    }
+  ],
+  "acquisition_urls": [
+    "https://poe2db.tw/us/Potent_Liquid_Ferocity",
+    "https://poe2db.tw/us/Preserved_Cranium",
+    "https://poe2db.tw/us/Refined_Xophs_Catalyst"
+  ],
+  "scope": "These records are a PoB data source, not a witnessed sale, crafting odds or an in-game test."
+}

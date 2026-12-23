@@ -1,0 +1,114 @@
+[
+  {
+    "id": "V33_D_Ganja6",
+    "xml": "8f07f59c37b63948521f8fb94d254880c0e9559941890d6e023942ecc7f90bd1",
+    "code": "90c2d6a0c6ca798f944393df73d9e8df62dcf08cf00a3bdf28a6613c08bed0c2",
+    "planner": "1e583c2ee842c94c2a251b0667539bc30d9cd6a53f6de684ddcc3c422e9a79bb",
+    "criteria": [
+      "native code read",
+      "native Planner tree and skills",
+      "Notes byte-equivalent",
+      "13 native Stable/Dev keys exact"
+    ],
+    "relational_rows_identical": [
+      "light",
+      "active",
+      "duration",
+      "radius",
+      "ehp",
+      "regen",
+      "pools",
+      "resists",
+      "attributes",
+      "spirit",
+      "points",
+      "asc",
+      "applied"
+    ],
+    "planner_limited": "does not physically own gear or guarantee item-granted groups/installation in actual client"
+  },
+  {
+    "id": "V33_D_MEK6P",
+    "xml": "64a0e2a76c06f5ac98502c2455bc24c943613c7b1daa2ac54bac4ecc8257cfcc",
+    "code": "28775b39502a2294d64ff0ea26e9e7dfdf5639ec22543021e26cb7cc688f0da0",
+    "planner": "899e19eb595b0cd86798214acde8aa9db29471f19418d24703926ec7ef572606",
+    "criteria": [
+      "native code read",
+      "native Planner tree and skills",
+      "Notes byte-equivalent",
+      "13 native Stable/Dev keys exact"
+    ],
+    "relational_rows_identical": [
+      "light",
+      "active",
+      "duration",
+      "radius",
+      "ehp",
+      "regen",
+      "pools",
+      "resists",
+      "attributes",
+      "spirit",
+      "points",
+      "asc",
+      "applied"
+    ],
+    "planner_limited": "does not physically own gear or guarantee item-granted groups/installation in actual client"
+  },
+  {
+    "id": "V33_D_Original",
+    "xml": "de31439115e99bee698a4d02c6746a7d964876543a1a112bcaa1e18dddc268e5",
+    "code": "f288bf0fca4bbd848a9ca4cc5e41c268569fc5b58be52c1eeee44003cee5e528",
+    "planner": "fbb01cc51b04567d14936a0e8514060bc5a1f89d2dde6246760dfe2e1e885028",
+    "criteria": [
+      "native code read",
+      "native Planner tree and skills",
+      "Notes byte-equivalent",
+      "13 native Stable/Dev keys exact"
+    ],
+    "relational_rows_identical": [
+      "light",
+      "active",
+      "duration",
+      "radius",
+      "ehp",
+      "regen",
+      "pools",
+      "resists",
+      "attributes",
+      "spirit",
+      "points",
+      "asc",
+      "applied"
+    ],
+    "planner_limited": "does not physically own gear or guarantee item-granted groups/installation in actual client"
+  },
+  {
+    "id": "V33_P_0V_Glove",
+    "xml": "9ab71f1a7786263343494e779e070bc20009bc219ceab115b169f98ef7b94d77",
+    "code": "7b1ef48c3869e839d8321759c6a453bf6eba902223c59a0695a039836596cd19",
+    "planner": "ba3042c0d3e3a4ddc49feeb1230e2ab3bcf6b96522724707fa8ba8cc7e569cb7",
+    "criteria": [
+      "native code read",
+      "native Planner tree and skills",
+      "Notes byte-equivalent",
+      "13 native Stable/Dev keys exact"
+    ],
+    "relational_rows_identical": [
+      "light",
+      "active",
+      "duration",
+      "radius",
+      "ehp",
+      "regen",
+      "pools",
+      "resists",
+      "attributes",
+      "spirit",
+      "points",
+      "asc",
+      "applied"
+    ],
+    "planner_limited": "does not physically own gear or guarantee item-granted groups/installation in actual client"
+  }
+]

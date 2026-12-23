@@ -1,0 +1,9 @@
+{
+ "engines_agree_fields": true,
+ "native_rows_each": 258,
+ "levels": 22,
+ "single_loss_cases_each": 170,
+ "item_stage_constraints": 170,
+ "catalogue_intersection": 49,
+ "note": "Compared exact result objects, not rounded numbers. Individual gear slots were unequipped in a copy. Levels cap raw gem without any gear boosts; report is not current owner evidence."
+}

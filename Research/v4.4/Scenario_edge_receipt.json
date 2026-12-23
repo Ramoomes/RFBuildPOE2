@@ -1,0 +1,264 @@
+{
+  "checks": {
+    "requires_dead_corpse": {
+      "asserted": {
+        "direct": 1,
+        "explosions": 0,
+        "dead_final": 0
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": null,
+        "n": 1,
+        "dead_final": 0,
+        "exit": 5.0,
+        "dead_exit": 0,
+        "dead_exit_6": 0,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 0,
+        "dead_2s": 0,
+        "dead_3s": 0,
+        "dead_5s": 0,
+        "direct": 1,
+        "spread": 0,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "fire_never_self_hits_corpse": {
+      "asserted": {
+        "explosions": 1,
+        "explosion_kills": 0,
+        "first_ignite": 0.7,
+        "first_death": 0.9
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 0.8999999999999999,
+        "n": 1,
+        "dead_final": 1,
+        "exit": 5.0,
+        "dead_exit": 1,
+        "dead_exit_6": 1,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 1,
+        "dead_2s": 1,
+        "dead_3s": 1,
+        "dead_5s": 1,
+        "direct": 1,
+        "spread": 0,
+        "explosions": 1,
+        "explosion_kills": 0
+      }
+    },
+    "no_preload_no_late_direct": {
+      "asserted": {
+        "direct": 0,
+        "explosions": 0
+      },
+      "observed": {
+        "first_ignite": null,
+        "first_death": null,
+        "n": 1,
+        "dead_final": 0,
+        "exit": 5.0,
+        "dead_exit": 0,
+        "dead_exit_6": 0,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 0,
+        "dead_2s": 0,
+        "dead_3s": 0,
+        "dead_5s": 0,
+        "direct": 0,
+        "spread": 0,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "collateral_without_ignite_no_chain": {
+      "asserted": {
+        "direct": 1,
+        "explosions": 1,
+        "explosion_kills": 1,
+        "dead_final": 2
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 0.8999999999999999,
+        "n": 3,
+        "dead_final": 2,
+        "exit": 5.0,
+        "dead_exit": 2,
+        "dead_exit_6": 2,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 2,
+        "dead_2s": 2,
+        "dead_3s": 2,
+        "dead_5s": 2,
+        "direct": 1,
+        "spread": 0,
+        "explosions": 1,
+        "explosion_kills": 1
+      }
+    },
+    "disabled_probability": {
+      "asserted": {
+        "explosions": 0,
+        "dead_final": 1
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 0.8999999999999999,
+        "n": 2,
+        "dead_final": 1,
+        "exit": 5.0,
+        "dead_exit": 1,
+        "dead_exit_6": 1,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 1,
+        "dead_2s": 1,
+        "dead_3s": 1,
+        "dead_5s": 1,
+        "direct": 1,
+        "spread": 0,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "donor_dies_before_spread": {
+      "asserted": {
+        "spread": 0,
+        "dead_final": 1
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 0.8999999999999999,
+        "n": 2,
+        "dead_final": 1,
+        "exit": 5.0,
+        "dead_exit": 1,
+        "dead_exit_6": 1,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 1,
+        "dead_2s": 1,
+        "dead_3s": 1,
+        "dead_5s": 1,
+        "direct": 1,
+        "spread": 0,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "living_donor_spreads": {
+      "asserted": {
+        "spread": 1,
+        "dead_final": 2
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 1.28,
+        "n": 2,
+        "dead_final": 2,
+        "exit": 5.0,
+        "dead_exit": 2,
+        "dead_exit_6": 2,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 0,
+        "dead_2s": 2,
+        "dead_3s": 2,
+        "dead_5s": 2,
+        "direct": 1,
+        "spread": 1,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "propagation_range": {
+      "asserted": {
+        "spread": 0,
+        "dead_final": 1
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 1.6,
+        "n": 2,
+        "dead_final": 1,
+        "exit": 5.0,
+        "dead_exit": 1,
+        "dead_exit_6": 1,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 0,
+        "dead_2s": 1,
+        "dead_3s": 1,
+        "dead_5s": 1,
+        "direct": 1,
+        "spread": 0,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "inherited_duration_limitation": {
+      "asserted": {
+        "spread": 1,
+        "dead_final": 0
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": null,
+        "n": 2,
+        "dead_final": 0,
+        "exit": 5.0,
+        "dead_exit": 0,
+        "dead_exit_6": 0,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 0,
+        "dead_2s": 0,
+        "dead_3s": 0,
+        "dead_5s": 0,
+        "direct": 1,
+        "spread": 1,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    },
+    "fresh_duration_alternative": {
+      "asserted": {
+        "spread": 1,
+        "dead_final": 1
+      },
+      "observed": {
+        "first_ignite": 0.7,
+        "first_death": 1.72,
+        "n": 2,
+        "dead_final": 1,
+        "exit": 5.0,
+        "dead_exit": 1,
+        "dead_exit_6": 1,
+        "dead_0.25s": 0,
+        "dead_0.5s": 0,
+        "dead_1s": 0,
+        "dead_2s": 1,
+        "dead_3s": 1,
+        "dead_5s": 1,
+        "direct": 1,
+        "spread": 1,
+        "explosions": 0,
+        "explosion_kills": 0
+      }
+    }
+  },
+  "factorial_rows": 576,
+  "independently_recomputed_2x2_contrasts": 1152,
+  "positive_exit": 6,
+  "negative_exit": 2,
+  "status": "SCENARIO_ONLY: frozen stationary positions, assumed first delay and one Ignite per target, bracketing propagation; no client observation"
+}

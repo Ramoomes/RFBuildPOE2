@@ -1,0 +1,11 @@
+id,dependency,criterion,status
+A,,Exact source archive and protected refs; owner latest policy,Passed
+B,A,Spirit source register by actual source/tier/category and campaign award,In_progress
+C,A;B,Arbitrary budget decision Pareto including individual attr/socket/uncut gates and loss,In_progress
+D,A;G,OP stat mapping plus distance diagnostics; first-contact and radiance selection,In_progress
+E,A,22 stage attribute resources and exact active/support gem gates,In_progress
+F,C;D;E,Conditional tree/asc/gear fallback without unnecessary refunds and loss checks,In_progress
+G,A,New external league delta and verified new interactions,In_progress
+H,C;D;E;F,22 universal primary profiles with adaptive in-card notes; compact guide/tool,Pending
+I,H,Independent native stable/dev, resource loss, exact code and Planner verification,Pending
+J,I,One verified archive published to research GitHub, status pointer and history unchanged,Pending

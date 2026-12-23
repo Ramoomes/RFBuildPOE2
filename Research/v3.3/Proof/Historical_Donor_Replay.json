@@ -1,0 +1,78 @@
+[
+  {
+    "id": "B29_014_KallG_t1_n0",
+    "source_xml_sha256": "1af55a0abea33d6e74d1f997bb5354febcd07005750d38e9fb4d046286d06314",
+    "scope": "historical whole donor mosaic, full-lot price and live unknown",
+    "matched_pins": true,
+    "configured_neutral": true,
+    "native": 420941.180088,
+    "model": 476747.775933,
+    "full_ignite": 646688.9687894806,
+    "duration": 1.3564593301435,
+    "max_drained": {
+      "Chaos": 9469,
+      "Cold": 14867,
+      "Fire": 13223,
+      "Lightning": 13996,
+      "Physical": 5459
+    },
+    "radius_m": 3.6,
+    "ehp": 21461.779648556,
+    "regen": 112.5,
+    "resists": [
+      85,
+      87,
+      86,
+      75
+    ],
+    "attributes": [
+      206,
+      62,
+      117
+    ],
+    "required": [
+      86,
+      55,
+      114
+    ],
+    "spirit": 10
+  },
+  {
+    "id": "G29_002_allcurrent",
+    "source_xml_sha256": "03bcdf153b2c0b0989b0a3e56f217c767ea3c910621b7e46d286b5cbc15145d1",
+    "scope": "historical whole donor mosaic, full-lot price and live unknown",
+    "matched_pins": true,
+    "configured_neutral": true,
+    "native": 288991.31157,
+    "model": 335177.13762,
+    "full_ignite": 317536.23563999945,
+    "duration": 0.94736842105263,
+    "max_drained": {
+      "Chaos": 10117,
+      "Cold": 14877,
+      "Fire": 13415,
+      "Lightning": 14108,
+      "Physical": 6064
+    },
+    "radius_m": 3.6,
+    "ehp": 24239.405199631,
+    "regen": 125,
+    "resists": [
+      83,
+      85,
+      84,
+      74
+    ],
+    "attributes": [
+      254,
+      62,
+      117
+    ],
+    "required": [
+      108,
+      55,
+      114
+    ],
+    "spirit": 10
+  }
+]

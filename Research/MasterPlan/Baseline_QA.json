@@ -1,0 +1,49 @@
+{
+  "a": {
+    "archive_sha256": "762318f7a346c2fab68d5732e7b2ae4ab57568a16ff3bf03cddb80c7ceb3c1a3",
+    "manifest_verified": 160,
+    "crc_ok": true
+  },
+  "z30": {
+    "archive_sha256": "c0812997469f50feb64ab168986267ad685c088d9498111c3facdfb34b933938",
+    "manifest_verified": 770,
+    "crc_ok": true
+  },
+  "z31": {
+    "archive_sha256": "8b66404e6a4f43582fb37329c2b0b239eb2d3bf4cb2cecf4115ae810057764c4",
+    "manifest_verified": 409,
+    "crc_ok": true
+  },
+  "retention": {
+    "historical_rec_exact": 16,
+    "adaptive_entries_exact": 161,
+    "nested_v30_exact": true
+  },
+  "adaptive_static_exact_triples": 45,
+  "v31_static_exact_triples": 24,
+  "historic_index_gap": {
+    "stages": 45,
+    "indexed": 38,
+    "missing": [
+      "Kitava-Adaptive-L040-ActIII-FourMolten",
+      "Kitava-Adaptive-L040-ActIII-FourRecovery",
+      "Kitava-Adaptive-L040-ActIII-TST-BF-B",
+      "Kitava-Adaptive-L100-Deep-Mageblood",
+      "Kitava-Adaptive-L100-Deep-Refined-Long",
+      "Kitava-Adaptive-L100-Long-H117",
+      "Kitava-Adaptive-L100-R7-PlusOne"
+    ],
+    "invalid_keys": []
+  },
+  "mapping": {
+    "ids": 71,
+    "references_verified": 140,
+    "status": {
+      "PASSED": 4,
+      "FIX_REQUIRED": 4,
+      "REVIEW": 63
+    },
+    "scope": "HISTORICAL MAP; not project acceptance; target new evidence separately"
+  },
+  "factor_reconciliation_residual": 0.0
+}

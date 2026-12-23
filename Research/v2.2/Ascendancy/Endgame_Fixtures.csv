@@ -1,0 +1,70 @@
+id,xml,asc_points,nodes,equipment_delta
+B00_control,Replay/B00_control.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,E0027 same gear
+B01_Internal,Replay/B01_Internal.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 110 60913,E0027 same gear
+B02_Dedication,Replay/B02_Dedication.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 64962 60913,E0027 same gear
+B03_Leather,Replay/B03_Leather.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 8525 60913,E0027 same gear
+B04_Heatproof,Replay/B04_Heatproof.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 25438 60913,E0027 same gear
+B05_Tribute,Replay/B05_Tribute.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 22908 60913,E0027 same gear
+B06_Straps,Replay/B06_Straps.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 49340 60913,E0027 same gear
+B07_Glory,Replay/B07_Glory.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 16276 60913,E0027 same gear
+B08_Thorns,Replay/B08_Thorns.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 20195 60913,E0027 same gear
+B09_no_Tantalum,Replay/B09_no_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 110 9997 13772 60913,E0027 same gear
+B10_no_Molten,Replay/B10_no_Molten.xml,8,5852 14960 57959 63401 48537 9988 61039 110 13772 60913,E0027 same gear
+B11_no_Life,Replay/B11_no_Life.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 110,E0027 same gear
+B12_Heat_of_Forge,Replay/B12_Heat_of_Forge.xml,8,5852 14960 57959 63401 48537 5386 22541 9988 61039 9997,E0027 same gear
+B13_Fire_small,Replay/B13_Fire_small.xml,8,5852 14960 57959 63401 48537 5386 9988 61039 9997 60913,E0027 same gear
+B14_Manifest,Replay/B14_Manifest.xml,8,5852 14960 57959 63401 48537 20895 47184 9988 61039 9997,E0027 same gear
+B15_Temper,Replay/B15_Temper.xml,8,5852 14960 57959 63401 48537 47236 60298 9988 61039 9997,E0027 same gear
+B16_without_Forged,Replay/B16_without_Forged.xml,8,5852 14960 57959 9988 61039 9997 13772 60913 110 8525,E0027 same gear
+B17_without_Forged_Damage,Replay/B17_without_Forged_Damage.xml,8,5852 14960 57959 5386 22541 9988 61039 9997 13772 60913,E0027 same gear
+B18_no_Coal,Replay/B18_no_Coal.xml,8,5852 9988 61039 9997 13772 60913 110 8525 25438 64962,E0027 same gear
+B19_no_Masterwork,Replay/B19_no_Masterwork.xml,8,5852 14960 57959 63401 48537 5386 22541 20895 47184,Skin of the Loyal modeled max roll
+B20_ChaosCrit,Replay/B20_ChaosCrit.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 64962 110,E0027 same gear
+B21_HeatCrit,Replay/B21_HeatCrit.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 25438 110,E0027 same gear
+B22_LeatherCrit,Replay/B22_LeatherCrit.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 8525 110,E0027 same gear
+B23_TributeCrit,Replay/B23_TributeCrit.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 22908 110,E0027 same gear
+B24_TributeFlow,Replay/B24_TributeFlow.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 22908 13772,E0027 same gear
+R1_keep_Tantalum,Replay/R1_keep_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,1 x Perfect Desert replacing Body; ()
+R1_drop_Tantalum,Replay/R1_drop_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 110 9997 13772 60913,1 x Perfect Desert replacing Body; ()
+R1_keep_Tantalum_gloveLightning,Replay/R1_keep_Tantalum_gloveLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('gloveLightning',)"
+R1_keep_Tantalum_gloveCold,Replay/R1_keep_Tantalum_gloveCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('gloveCold',)"
+R1_keep_Tantalum_bootCold,Replay/R1_keep_Tantalum_bootCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('bootCold',)"
+R1_keep_Tantalum_bootLightning,Replay/R1_keep_Tantalum_bootLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('bootLightning',)"
+R1_keep_Tantalum_beltFire,Replay/R1_keep_Tantalum_beltFire.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('beltFire',)"
+R1_keep_Tantalum_bootCold_gloveCold,Replay/R1_keep_Tantalum_bootCold_gloveCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('bootCold', 'gloveCold')"
+R1_keep_Tantalum_bootCold_gloveLightning,Replay/R1_keep_Tantalum_bootCold_gloveLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"1 x Perfect Desert replacing Body; ('bootCold', 'gloveLightning')"
+R2_keep_Tantalum,Replay/R2_keep_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,2 x Perfect Desert replacing Body; ()
+R2_drop_Tantalum,Replay/R2_drop_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 110 9997 13772 60913,2 x Perfect Desert replacing Body; ()
+R2_keep_Tantalum_gloveLightning,Replay/R2_keep_Tantalum_gloveLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('gloveLightning',)"
+R2_keep_Tantalum_gloveCold,Replay/R2_keep_Tantalum_gloveCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('gloveCold',)"
+R2_keep_Tantalum_bootCold,Replay/R2_keep_Tantalum_bootCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('bootCold',)"
+R2_keep_Tantalum_bootLightning,Replay/R2_keep_Tantalum_bootLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('bootLightning',)"
+R2_keep_Tantalum_beltFire,Replay/R2_keep_Tantalum_beltFire.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('beltFire',)"
+R2_keep_Tantalum_bootCold_gloveCold,Replay/R2_keep_Tantalum_bootCold_gloveCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('bootCold', 'gloveCold')"
+R2_keep_Tantalum_bootCold_gloveLightning,Replay/R2_keep_Tantalum_bootCold_gloveLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"2 x Perfect Desert replacing Body; ('bootCold', 'gloveLightning')"
+R3_keep_Tantalum,Replay/R3_keep_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,3 x Perfect Desert replacing Body; ()
+R3_drop_Tantalum,Replay/R3_drop_Tantalum.xml,8,5852 14960 57959 63401 48537 9988 110 9997 13772 60913,3 x Perfect Desert replacing Body; ()
+R3_keep_Tantalum_gloveLightning,Replay/R3_keep_Tantalum_gloveLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('gloveLightning',)"
+R3_keep_Tantalum_gloveCold,Replay/R3_keep_Tantalum_gloveCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('gloveCold',)"
+R3_keep_Tantalum_bootCold,Replay/R3_keep_Tantalum_bootCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('bootCold',)"
+R3_keep_Tantalum_bootLightning,Replay/R3_keep_Tantalum_bootLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('bootLightning',)"
+R3_keep_Tantalum_beltFire,Replay/R3_keep_Tantalum_beltFire.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('beltFire',)"
+R3_keep_Tantalum_bootCold_gloveCold,Replay/R3_keep_Tantalum_bootCold_gloveCold.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('bootCold', 'gloveCold')"
+R3_keep_Tantalum_bootCold_gloveLightning,Replay/R3_keep_Tantalum_bootCold_gloveLightning.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"3 x Perfect Desert replacing Body; ('bootCold', 'gloveLightning')"
+U_withForged,Replay/U_withForged.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"Replaces Chakra at build-design time, not on corrupted jewelry"
+U_withoutForged,Replay/U_withoutForged.xml,8,5852 14960 57959 9988 61039 9997 13772 60913 110 8525,"Replaces Chakra at build-design time, not on corrupted jewelry"
+U_withForged_extraRed,Replay/U_withForged_extraRed.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,"Replaces Chakra at build-design time, not on corrupted jewelry"
+U_withoutForged_extraRed,Replay/U_withoutForged_extraRed.xml,8,5852 14960 57959 9988 61039 9997 13772 60913 110 8525,"Replaces Chakra at build-design time, not on corrupted jewelry"
+M0_Kamasa_removeMana,Replay/M0_Kamasa_removeMana.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M0_Kamasa_removeFire,Replay/M0_Kamasa_removeFire.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M0_Kamasa_removeChaos,Replay/M0_Kamasa_removeChaos.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M0_Kamasa_removeArmour,Replay/M0_Kamasa_removeArmour.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M0_Kamasa_removeLife,Replay/M0_Kamasa_removeLife.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M0_Kamasa_removeStr,Replay/M0_Kamasa_removeStr.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M1_Kamasa_removeMana,Replay/M1_Kamasa_removeMana.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M2_Kamasa_removeMana,Replay/M2_Kamasa_removeMana.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+M3_Kamasa_removeMana,Replay/M3_Kamasa_removeMana.xml,8,5852 14960 57959 63401 48537 9988 61039 9997 13772 60913,Kamasa upgraded corruption plus a removed explicit; no price or availability claim
+N0_FireTravel_Cap90,Replay/N0_FireTravel_Cap90.xml,8,5852 14960 57959 63401 48537 5386 9988 61039 9997 60913,Sacrificial +12 Mana prefix already removed; fire travel instead of Flowing Metal
+N1_FireTravel_Cap90,Replay/N1_FireTravel_Cap90.xml,8,5852 14960 57959 63401 48537 5386 9988 61039 9997 60913,Sacrificial +12 Mana prefix already removed; fire travel instead of Flowing Metal
+N2_FireTravel_Cap90,Replay/N2_FireTravel_Cap90.xml,8,5852 14960 57959 63401 48537 5386 9988 61039 9997 60913,Sacrificial +12 Mana prefix already removed; fire travel instead of Flowing Metal
+N3_FireTravel_Cap90,Replay/N3_FireTravel_Cap90.xml,8,5852 14960 57959 63401 48537 5386 9988 61039 9997 60913,Sacrificial +12 Mana prefix already removed; fire travel instead of Flowing Metal

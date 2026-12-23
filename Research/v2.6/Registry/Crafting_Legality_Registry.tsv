@@ -1,0 +1,20 @@
+id	sequence	state	conditions	source
+CL01	Hearth ring before corruption -> Neural	SOURCE_AND_NATIVE	19/15 -> 22/18 on right-tag A/B only. No measured owner-client outcome.	https://poe2db.tw/us/Rings
+CL02	Eligible ilvl30-35 Kindling -> Sanguar Oil -> Reforge -> verify Hearth -> affix work -> Neural	RNG_QUALIFIED	Exact roll and remaining slots not assured. Already fractured not accepted.	https://poe2db.tw/us/Forgemarks
+CL03	High-ilvl rare Hearth and four eligible affixes -> Fracturing Orb -> verify -> finish -> Neural	RNG_QUALIFIED	Two Hearth lines constitute one affix. Desecrated cannot be target.	https://poe2db.tw/us/Fractured_Modifiers
+CL04	High-ilvl or already fractured -> Sanguar Oil	REJECTED	ilvl>35 or prior fracture independently blocks.	https://poe2db.tw/us/Forgemarks
+CL05	Ordinary unfractured Hearth -> Neural if preparation suitable	SOURCE_ONLY	Fracturing preserves crafting, not stronger Light. Suffix cap matters.	https://poe2db.tw/us/Rings
+CL06	Clean item -> ordinary marks and one Bloodmark on appropriate affixes -> one Reforge	EXACT_COMBO_UNOBSERVED	One Bloodmark total, all rolls and item class conditions apply.	https://poe2db.tw/us/Bloodmarks
+CL07	Previously fractured -> more Forgemark or Bloodmark	REJECTED	Do not stack left and right Bloodmarks on single belt.	https://poe2db.tw/us/Forgemarks
+CL08	Lock a non-desecrated affix -> desecrate an eligible slot -> verify precise reveal	CONDITIONAL	Do not proceed on fully occupied item without accounting for random loss. No fracture of desecrated.	https://poe2db.tw/us/Desecrated_Modifiers
+CL09	Refined Breach -> already present/roll Hearth -> Neural up to 45%	THEORETICAL_OUTPUT	19/15 -> 27/21 under measured floor; no market proof; fourth Gloam suffix unavailable.	https://poe2db.tw/us/Quality
+CL10	Breach + Essence of Breach -> keep +20 max quality -> maintain Hearth -> Neural	UNVERIFIED_FINAL_ROLL	At 65% predicted 31/24 only if all gates succeed. No after-fracture marks.	https://poe2db.tw/us/Fractured_Modifiers
+CL11	Finish clean item -> bring to max quality -> optional Vaal Catalysing Infuser as last stage	CONDITIONAL_RISK	Up to +10; can corrupt; risk and exact listing unknown.	https://poe2db.tw/us/Quality
+CL12	Omen Catalysing Exaltation -> Exalt -> replenish quality if eligible	CONDITIONAL_RISK	Consumes existing quality and does not guarantee chosen tags.	https://poe2db.tw/us/Quality
+CL13	Finish eligible rare jewelry -> Vaal -> eligible upgraded enchant via Kamasa	CONDITIONAL_RISK	One affix lost; no manually restoring sixth line. No Kamasa on shields or Fireflower.	https://poe2db.tw/us/Runes_of_Aldur
+CL14	Actual accepted base/socket count -> socket verified runes -> optional corruption	RNG_QUALIFIED	Treat expensive six-socket base separately; five documented prior; no Shaman Bonded gains.	https://poe2db.tw/us/Runeseekers_Call
+CL15	Eligible Vaal unique -> Cultivation or Architect per currency class	CONDITIONAL_RISK	Exact +6/+1 Fireflower unobserved; no proof of chance or perfect full basket.	https://poe2db.tw/us/Runes_of_Aldur
+CL16	Rare jewel -> allowed Raw Bloodstone OR compatible Delirium craft -> correct quality -> corruption	EXACT_COMBO_UNOBSERVED	Separate ordinary and Time-Lost affix limits. No guaranteed catalyst or mod after corruption.	https://poe2db.tw/us/Forgemarks
+CL17	Existing M000 Gloam q20 -> add Neural quality again	REJECTED	Baseline already q20 and corrupted, retaining native values.	https://poe2db.tw/us/Quality
+CL18	Flesh Catalyst -> ordinary Rawhide Belt	REJECTED	Rawhide is not catalyst jewelry; PoB accepting manually authored raw text is not permission in game. D005/D007 quarantined.	https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/fe64d19f40608af7595d4a737441c7651aa33e2f/src/Classes/ItemsTab.lua
+CL19	Eligible rare jewelry -> Sovereign Alloy -> verify replacement and caps	CONDITIONAL_RISK	20–30% explicit resistance magnitude local to item, removes existing affix; native parser unresolved; never add on six lines.	https://poe2db.tw/us/Sovereign_Alloy

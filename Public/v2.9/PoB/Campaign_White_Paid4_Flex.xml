@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="40" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="Act III · white Vaal · paid-4 recovery" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="1207,1913,2864,3936,4665,5852,6015,6898,7721,8406,8525,9988,9997,13279,13397,13505,14354,14654,14926,15182,16168,17386,22045,22616,25374,28510,30704,31903,34570,35265,35426,37612,38323,38646,39594,39884,44487,45137,45969,46213,47175,48305,48631,48670,49123,49308,50609,51248,51299,52746,53294,53589,54148,54232,54282,54818,56608,56910,58295,60913,61039,61534" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="56608,54282,48631,22616,14654,58295" strNodes="54232,16168,25374,53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,37612,13279,2864,54818,15182" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Vaal Cuirass
+Item Level: 40
+Quality: 20
+Sockets: S S
+Rune: Greater Body Rune
+Rune: Greater Body Rune
+Implicits: 2
+{enchant}{rune}+75 to maximum Life
+{enchant}{rune}+75 to maximum Life
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track
+Trimmed Greaves
+Item Level: 38
+Implicits: 0
+20% increased Movement Speed
++45 to maximum Life
++23% to Cold Resistance
++23% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Ember Grip
+Moulded Mitts
+Sockets: S
+Rune: Greater Glacial Rune
+Item Level: 38
+Implicits: 1
+{enchant}{rune}+18% to Cold Resistance
++45 to maximum Life
++23% to Lightning Resistance
++23% to Fire Resistance
++10% to Chaos Resistance
+40% increased Armour
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+80% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+The Searing Touch
+Pyrophyte Staff
+LevelReq: 16
+Sockets: S
+Rune: Desert Rune
+Implicits: 2
+{enchant}{rune}Gain 14% of Damage as Extra Fire Damage
+Grants Skill: Level 18 Solar Orb
+54% more Spell Fire Damage
+20% increased Cast Speed
+100% increased Flammability Magnitude
+100% increased Ignite Magnitude
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+</Item>
+    <Item id="6">
+Rarity: RARE
+Ember Thread
+Lapis Amulet
+Item Level: 38
+Implicits: 1
++15 to Intelligence
++45 to maximum Life
++10 to Intelligence
++23% to Lightning Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Cord
+Rawhide Belt
+Item Level: 38
+Implicits: 2
+Has 1 Charm Slot
+35% increased Life Recovery from Flasks
++45 to maximum Life
++23% to Cold Resistance
++10% to Chaos Resistance
++20% to Fire Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Ember Reserve
+Sapphire Ring
+Item Level: 32
+Implicits: 1
++25% to Cold Resistance
++38 to maximum Life
++18% to Lightning Resistance
++12 to Intelligence
++20% to Fire Resistance
+</Item>
+    <Item id="9">
+			Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+
+Item Level: 79
+LevelReq: 20
+Implicits: 1
++8% to Chaos Resistance
+25% increased Mana Regeneration Rate
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+99% increased Ignite Magnitude
+60% reduced Ignite Duration on Enemies
+Withered you inflict also increases Fire Hit Damage Taken
+Withered does not expire on Enemies Ignited by you
+			</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Gargantuan Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Gargantuan Mana Flask
+</Item>
+    <ItemSet id="1" title="Act III · white Vaal · paid-4 recovery">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="Act III · white Vaal · paid-4 recovery">
+      <Skill label="Radiance" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" enabled="true" includeInFullDPS="false" source="Item:4:Radiant Grief, Lace Hood" slot="Helmet">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Ignite II" gemId="Metadata/Items/Gems/SkillGemIgniteSupportTwo" skillId="SupportIgnitePlayerTwo" variantId="IgniteSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Eternal Flame II" gemId="Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo" skillId="SupportIgniteDurationPlayerTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill label="Ember Fusillade" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" enabled="true" includeInFullDPS="false">
+        <Gem nameSpec="Ember Fusillade" gemId="Metadata/Items/Gems/SkillGemEmberFusillade" skillId="EmberFusilladePlayer" variantId="EmberFusillade" level="7" quality="0" enabled="true" />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Fire Attunement" gemId="Metadata/Items/Gems/SkillGemAddedFireDamageSupport" skillId="SupportAddedFireDamagePlayer" variantId="AddedFireDamageSupport" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill label="Solar Orb" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" enabled="true" includeInFullDPS="false" source="Item:5:The Searing Touch, Pyrophyte Staff" slot="Weapon 1">
+        <Gem nameSpec="Solar Orb" gemId="Metadata/Items/Gems/SkillGemSolarOrb" skillId="SolarOrbPlayer" variantId="SolarOrb" level="18" quality="0" enabled="true" />
+        <Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SkillGemControlledDestructionSupport" skillId="SupportControlledDestructionPlayer" variantId="ControlledDestructionSupport" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Magnified Area I" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" skillId="SupportMagnifiedAreaPlayer" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill label="Time of Need" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" enabled="true" includeInFullDPS="false">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gems/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="10" quality="0" enabled="true" />
+        <Gem nameSpec="Cooldown Recovery I" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupport" skillId="SupportCooldownRecoveryPlayer" variantId="CooldownRecoverySupport" level="1" quality="0" enabled="true" />
+      </Skill>
+      <Skill label="Withering Presence" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" enabled="true" includeInFullDPS="false">
+        <Gem nameSpec="Withering Presence" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" skillId="WitheringPresencePlayer" variantId="WitheringPresence" level="4" quality="0" enabled="true" />
+        <Gem nameSpec="Prolonged Duration I" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" skillId="ProlongedDurationSupportPlayer" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="Act III · white Vaal · paid-4 recovery">
+      <Input name="resistancePenalty" number="-20" />
+      <Input name="enemyLevel" number="38" />
+      <Input name="enemyIsBoss" string="Boss" />
+    </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v2.9 · Four paid white-chest notables. Low raw cold and lightning margin; use only if actually capped. · Цифры модели не являются результатом игрового теста.</Notes>
+</PathOfBuilding2>

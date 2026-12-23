@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/v0.27.0",
+  "node_id": "REF_kwDONXxB97FyZWZzL3RhZ3MvdjAuMjcuMA",
+  "url": "https://api.github.com/repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/git/refs/tags/v0.27.0",
+  "object": {
+    "sha": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+    "type": "commit",
+    "url": "https://api.github.com/repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/git/commits/fe64d19f40608af7595d4a737441c7651aa33e2f"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "exchange": {
+    "sha": "47d2f63626ae6136189301772e4ba2f1bdbdbd740511b2f3d6ed491de47a7da7",
+    "league_rows": 3601,
+    "chaos_per_div": 25.435373459763703,
+    "ex_per_div": 294.85843761264744,
+    "6G_to_5G1P_add_ch": 29.77021011396011,
+    "6G_to_5G1P_add_active": 7604.402480999939,
+    "unpriced": 86
+  },
+  "cast_on_charm": {
+    "finite_rows": 2160,
+    "beneficial_pairs": 291,
+    "equal_pairs": 789,
+    "native_rows": {
+      "stable": 48,
+      "dev": 48
+    },
+    "R00_R04_R05_R06_rates_and_costs": "checked",
+    "no_external_event_or_paid_charge": "no trigger"
+  },
+  "windows": {
+    "rows": 12960,
+    "independent_phase_sample": 180,
+    "quadrature": 2048,
+    "pack_rows": 2592,
+    "post_success_crossovers": {
+      "K31P_133": "1.976987447698769",
+      "K31P_135": "2.0106382978723087"
+    },
+    "life_scenarios": 126
+  },
+  "jewel_intervention": {
+    "item_id_count_by_profile": {
+      "F_M7": 7,
+      "F_E7": 7,
+      "S_M7": 7,
+      "S_E7": 7
+    },
+    "tree_config_skill_itemset": "unaltered",
+    "market": "not established"
+  }
+}

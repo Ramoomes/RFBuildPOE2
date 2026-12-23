@@ -1,0 +1,34 @@
+{
+  "plan": "MASTER PLAN 2.0",
+  "checkpoint": "6661e40c0ff564b4b0a8e5ede1f41ba6de355e5a",
+  "branch": "research/kitava-rf-v2.4",
+  "pr": 1,
+  "status": "PARTIALLY_BLOCKED",
+  "scope": "V4 experimental checkpoint; no production, no new historical rows rewritten",
+  "track": {
+    "source_pins_and_baselines": "PASSED",
+    "external_register": "PASSED_SNAPSHOT_NOT_LIVE_CALC",
+    "paired_Radiance_scaling": "PASSED_DIAGNOSTIC",
+    "first_contact": "PASSED_CONDITIONAL_MODEL",
+    "spirit_and_curse": "PASSED_CONDITIONAL_NATIVE_AND_RESERVATION",
+    "independent_triggers": "PASSED_NATIVE_NEGATIVE_NO_LIVE_CREDIT",
+    "defence_and_clear": "PASSED_NATIVE_AND_SYNTHETIC",
+    "campaign": "PASSED_ED_OPTIONAL_NO_FORCED_CHANGE",
+    "economy_materials": "PASSED_SETTLED_HOURLY",
+    "whole_set_legality_market": "BLOCKED_NO_CURRENT_FULL_BASKET",
+    "client_timing": "BLOCKED_NOT_MEASURED",
+    "protected_1000000": "AUTO_CONDITIONAL_MODEL_PASSED; NEUTRAL_MARKET_LIVE_UNCONFIRMED",
+    "source_message_tail": "TRUNCATED_AT_19_ARCHETYPE_2"
+  },
+  "protected": [
+    "main",
+    "Live/",
+    "REC v1.3",
+    "previous releases"
+  ],
+  "next": [
+    "Verify observable Radiance cadence / CoEA only on legal isolated instance if possible",
+    "Try new full cold compensation only after real compatible armour and recovery source",
+    "Recheck external deltas before any following targeted direction"
+  ]
+}

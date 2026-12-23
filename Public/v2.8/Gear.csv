@@ -1,0 +1,9 @@
+checkpoint,slot_or_option,safe_roll_guidance,why,status
+L016_AreaAffixes_v28,Rings,12 each Intelligence at ilvl15,13–16 Intelligence needs ilvl22,alternate stage fixture
+L016_AreaAffixes_v28,Boots,10% movement not 15% at ilvl15,area-level affix ceiling,alternate stage fixture
+Act3_TimeOfNeed_L35,Radiant Grief,keep item-granted Radiance without changing actual roll,core automatic skill,campaign fixture with observed mechanics
+Act3_TimeOfNeed_L35,The Searing Touch,keep staff and use free item Solar Orb as a separate manual option,avoid premature replacement,campaign fixture
+Act3_TimeOfNeed_Withering_L40,Rare resistance gear,match actual Level requirements; ilvl38 for 23% typed examples,full elemental caps in fixture with exact suffixes,campaign fixture
+L065_AreaAffixes_v28,Ring and shield,Ring 28% fire; Shield 24% block and 19% chaos,modeled for area61 not guaranteed drops,alternate stage fixture
+Early Maps,Rune budget,compare Greater before Perfect and measure exact caps,price/defense tradeoff reported at research stage,optional cost check
+Endgame Research,Rare exact rolls,exclude archived overflow and all HOLD profiles from purchase list,model acceptance differs from acquisition,technical only

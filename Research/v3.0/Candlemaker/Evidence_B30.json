@@ -1,0 +1,13 @@
+{
+  "native_raw_comparisons": 21,
+  "additional_qualified_or_deliberate_negatives": 6,
+  "matched_dual_engine_fixtures": 14,
+  "matched_numeric_fields": 20,
+  "parsed_resistance_checks": 4,
+  "parsed_attribute_source_checks": 2,
+  "records": 61,
+  "pure_char_gate_failures_deliberate": 4,
+  "global_aldur_illegal_control": 1,
+  "no_changed_game_files_or_clients": true,
+  "note": "61 native rows; include repeated variables/deliberate negatives, not a count of gameplay tests"
+}

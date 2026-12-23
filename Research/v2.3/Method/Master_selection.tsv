@@ -1,0 +1,15 @@
+Q048	Широкий баланс 9.3k	primary/xml/Q048.xml
+Q064	Широкий физический щит 11k	primary/xml/Q064.xml
+S005	Физическая защита 15k	primary/xml/S005.xml
+S017	Компромисс 13.4k и 45k EHP	primary/xml/S017.xml
+S012	Широкий баланс 634k и 9.6k Phys	primary/xml/S012.xml
+R009	Широкий длинный Tabula	primary/xml/R009.xml
+R027	Широкий пик Tabula	primary/xml/R027.xml
+R045	Узкий пик Tabula с полными капами	primary/xml/R045.xml
+R067	Узкий чистый рекорд Tabula	primary/xml/R067.xml
+R070	Узкий рекорд Tabula с полными капами	primary/xml/R070.xml
+M009	Широкий Ignite 6.48s	lab/Finalists/D_Wide_Long_SlowBurn.xml
+M023	Узкий Ignite 6.48s	lab/Finalists/G_Compact_Long_SlowBurn.xml
+I_Flameblast5	Flameblast для босса	lab/Finalists/I_Compact_Flameblast5.xml
+S024	Карты 11.3k Phys и 49.9k EHP	primary/xml/S024.xml
+S029	Максимум защиты 15.3k	primary/xml/S029.xml

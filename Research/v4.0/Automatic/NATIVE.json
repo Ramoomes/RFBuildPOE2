@@ -1,0 +1,170 @@
+{
+  "default_grants.xml": {
+    "AverageHit": 13251.1689,
+    "EnergyPerSecond": 57.090909090909,
+    "Int": 117,
+    "LifeRegenRecovery": 205.4,
+    "ManaCost": 102,
+    "MaxEnergy": 60,
+    "ReqInt": 114,
+    "SkillTriggerRate": 0.90909090909091,
+    "Speed": 0.90909090909091,
+    "Spirit": 111,
+    "SpiritUnreserved": 11,
+    "activeList": [
+      "RadiancePlayer",
+      "MetaCastOnElementalAilmentPlayer",
+      "LivingBombPlayer",
+      "TriggeredFieryDeathPlayer",
+      "ManifestWeaponPlayer",
+      "MetaCastFireSpellOnHitPlayer",
+      "TheStarsAnswerPlayer",
+      "TheStarsAnswerCometPlayer",
+      "ShieldBlockPlayer",
+      "ThornsPlayer"
+    ],
+    "file": "default_grants.xml",
+    "info": "Cast on Elemental Ailment's Trigger: Raise Shield",
+    "main": "LivingBombPlayer",
+    "skilldata": 0.90909090909091,
+    "supports": [
+      "SupportMetaCastOnElementalAilmentPlayer",
+      "Fiery Death"
+    ],
+    "trigger": "Cast on Elemental Ailment"
+  },
+  "ember.xml": {
+    "AverageHit": 13251.1689,
+    "EnergyPerSecond": 42.625,
+    "Int": 117,
+    "LifeRegenRecovery": 205.4,
+    "ManaCost": 102,
+    "MaxEnergy": 60,
+    "ReqInt": 114,
+    "SkillTriggerRate": 0.625,
+    "Speed": 0.625,
+    "Spirit": 111,
+    "SpiritUnreserved": 11,
+    "activeList": [
+      "EmberFusilladePlayer",
+      "MetaCastOnElementalAilmentPlayer",
+      "LivingBombPlayer",
+      "TriggeredFieryDeathPlayer"
+    ],
+    "file": "ember.xml",
+    "info": "Cast on Elemental Ailment's Trigger: Ember Fusillade",
+    "main": "LivingBombPlayer",
+    "skilldata": 0.625,
+    "supports": [
+      "SupportMetaCastOnElementalAilmentPlayer",
+      "Fiery Death"
+    ],
+    "trigger": "Cast on Elemental Ailment"
+  },
+  "no_origin.xml": {
+    "AverageHit": 13251.1689,
+    "Int": 117,
+    "LifeRegenRecovery": 205.4,
+    "ManaCost": 102,
+    "ReqInt": 114,
+    "Speed": 1.6666666666667,
+    "Spirit": 111,
+    "SpiritUnreserved": 11,
+    "activeList": [
+      "MetaCastOnElementalAilmentPlayer",
+      "LivingBombPlayer",
+      "TriggeredFieryDeathPlayer"
+    ],
+    "file": "no_origin.xml",
+    "info": "No Cast on Elemental Ailment Triggering Skill Found",
+    "info2": "DPS reported assuming Self-Cast",
+    "main": "LivingBombPlayer",
+    "supports": [
+      "SupportMetaCastOnElementalAilmentPlayer",
+      "Fiery Death"
+    ],
+    "trigger": ""
+  },
+  "radiance.xml": {
+    "AverageHit": 13251.1689,
+    "Int": 117,
+    "LifeRegenRecovery": 205.4,
+    "ManaCost": 102,
+    "ReqInt": 114,
+    "Speed": 1.6666666666667,
+    "Spirit": 111,
+    "SpiritUnreserved": 11,
+    "activeList": [
+      "RadiancePlayer",
+      "MetaCastOnElementalAilmentPlayer",
+      "LivingBombPlayer",
+      "TriggeredFieryDeathPlayer"
+    ],
+    "file": "radiance.xml",
+    "info": "No Cast on Elemental Ailment Triggering Skill Found",
+    "info2": "DPS reported assuming Self-Cast",
+    "main": "LivingBombPlayer",
+    "supports": [
+      "SupportMetaCastOnElementalAilmentPlayer",
+      "Fiery Death"
+    ],
+    "trigger": ""
+  },
+  "radiance_ember.xml": {
+    "AverageHit": 13251.1689,
+    "EnergyPerSecond": 42.625,
+    "Int": 117,
+    "LifeRegenRecovery": 205.4,
+    "ManaCost": 102,
+    "MaxEnergy": 60,
+    "ReqInt": 114,
+    "SkillTriggerRate": 0.625,
+    "Speed": 0.625,
+    "Spirit": 111,
+    "SpiritUnreserved": 11,
+    "activeList": [
+      "RadiancePlayer",
+      "EmberFusilladePlayer",
+      "MetaCastOnElementalAilmentPlayer",
+      "LivingBombPlayer",
+      "TriggeredFieryDeathPlayer"
+    ],
+    "file": "radiance_ember.xml",
+    "info": "Cast on Elemental Ailment's Trigger: Ember Fusillade",
+    "main": "LivingBombPlayer",
+    "skilldata": 0.625,
+    "supports": [
+      "SupportMetaCastOnElementalAilmentPlayer",
+      "Fiery Death"
+    ],
+    "trigger": "Cast on Elemental Ailment"
+  },
+  "raise_shield.xml": {
+    "AverageHit": 13251.1689,
+    "EnergyPerSecond": 57.090909090909,
+    "Int": 117,
+    "LifeRegenRecovery": 205.4,
+    "ManaCost": 102,
+    "MaxEnergy": 60,
+    "ReqInt": 114,
+    "SkillTriggerRate": 0.90909090909091,
+    "Speed": 0.90909090909091,
+    "Spirit": 111,
+    "SpiritUnreserved": 11,
+    "activeList": [
+      "MetaCastOnElementalAilmentPlayer",
+      "LivingBombPlayer",
+      "TriggeredFieryDeathPlayer",
+      "ShieldBlockPlayer"
+    ],
+    "file": "raise_shield.xml",
+    "info": "Cast on Elemental Ailment's Trigger: Raise Shield",
+    "main": "LivingBombPlayer",
+    "skilldata": 0.90909090909091,
+    "supports": [
+      "SupportMetaCastOnElementalAilmentPlayer",
+      "Fiery Death"
+    ],
+    "trigger": "Cast on Elemental Ailment"
+  }
+}

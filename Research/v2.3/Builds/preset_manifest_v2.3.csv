@@ -1,0 +1,16 @@
+﻿Loadout,ID,Level,Title,Source,SHA256,Evidence
+175,Q048,100,100 | v2.3 • Широкий баланс 9.3k,Q048.xml,6414d04a26b8c15a36d97b7b7f89b1d7d2083891e19fd0d73d9736bb1b82e9b2,Native L83 Pinnacle; economy and game cadence unverified
+176,Q064,100,100 | v2.3 • Широкий физический щит 11k,Q064.xml,601869f9344458b54ae6fa07c8c6d7e9ad78c183c2d82a10069d32c8a2fc76c5,Native L83 Pinnacle; economy and game cadence unverified
+177,S005,100,100 | v2.3 • Физическая защита 15k,S005.xml,bab5e2c56bec49079b488e310da5e21393a64865d7e3094f110a2f3a59fd10f8,Native L83 Pinnacle; economy and game cadence unverified
+178,S017,100,100 | v2.3 • Компромисс 13.4k и 45k EHP,S017.xml,8ae20538ccb08965ac4fe12ffaa0d68033659e0ba4ce5fa0b1221ee3751db325,Native L83 Pinnacle; economy and game cadence unverified
+179,S012,100,100 | v2.3 • Широкий баланс 634k и 9.6k Phys,S012.xml,4bc6ac1e9052cd3e46b2f94b3dcba6c3b604d5a7ef0c00926eb4c8090913dd11,Native L83 Pinnacle; economy and game cadence unverified
+180,R009,100,100 | v2.3 • Широкий длинный Tabula,R009.xml,0de05b3060beed70c810cc4af5195c743363dbe71681c57f40b537ff68eb659d,Native L83 Pinnacle; economy and game cadence unverified
+181,R027,100,100 | v2.3 • Широкий пик Tabula,R027.xml,e5631c581df14e45270b432c21dca8a2b174b23df52db93d1e5e8faad79aa428,Native L83 Pinnacle; economy and game cadence unverified
+182,R045,100,100 | v2.3 • Узкий пик Tabula с полными капами,R045.xml,7b93a25805d7c6b13df3ae8754b56e6c76a0c3d3bdeecf455ce5b3d88212ed3c,Native L83 Pinnacle; economy and game cadence unverified
+183,R067,100,100 | v2.3 • Узкий чистый рекорд Tabula,R067.xml,fb75f5420c366af290c849cb20ff958041d0d47608b1669c69c12a545b1f7afc,Native L83 Pinnacle; economy and game cadence unverified
+184,R070,100,100 | v2.3 • Узкий рекорд Tabula с полными капами,R070.xml,d6a1b7e51c53d5fbb7217880817f47761004bb0609d7f4d80b98fa0ff7d2636a,Native L83 Pinnacle; economy and game cadence unverified
+185,M009,100,100 | v2.3 • Широкий Ignite 6.48s,D_Wide_Long_SlowBurn.xml,00b042b17a3b19987f8d6637c6aed5d1d9226a90db2e73de8c7b1362728bbb7a,Native L83 Pinnacle; economy and game cadence unverified
+186,M023,100,100 | v2.3 • Узкий Ignite 6.48s,G_Compact_Long_SlowBurn.xml,dc8b90dda7ad0439d003f444b70118f72f5ca60690e0634600a0003ab6740281,Native L83 Pinnacle; economy and game cadence unverified
+187,I_Flameblast5,100,100 | v2.3 • Flameblast для босса,I_Compact_Flameblast5.xml,d47b033f46fda6c4791734682c362d7b2a1b55e7f5735ea85a9d822200691ce7,Native L83 Pinnacle; economy and game cadence unverified
+188,S024,100,100 | v2.3 • Карты 11.3k Phys и 49.9k EHP,S024.xml,ea0e719cc270f6b69e30612491227a91bc5ccc4679a2ebcbbc6310f582fac6bb,Native L83 Pinnacle; resource-exhaustion sensitivity in primary report
+189,S029,100,100 | v2.3 • Максимум защиты 15.3k,S029.xml,cdd48e7cb5dbe240ce63aea506b9f590f58b6858cfc0b2568b8c89ded22fa0a6,Native L83 Pinnacle; resource-exhaustion sensitivity in primary report

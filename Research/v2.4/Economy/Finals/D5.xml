@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build level="100" targetVersion="0_1" className="Warrior" ascendClassName="Smith of Kitava" viewMode="TREE" characterLevelAutoMode="false" mainSocketGroup="1" />
+  <Tree activeSpec="1">
+    <Spec title="100 | Рекомендуемый (один маршрут)" treeVersion="1_0" classInternalId="6" ascendancyInternalId="Warrior3" nodes="47175,3936,13397,1207,38323,6015,51248,39594,53294,38646,1913,4665,61534,7721,54232,16168,25374,53589,48670,51299,35265,31903,45137,44487,39884,45969,28510,56910,14926,50609,35426,8406,48305,6898,30704,22045,13505,37612,13279,2864,54818,15182,56608,54282,52746,54148,48631,22616,14654,58295,23930,50629,24430,3601,47191,8554,47263,18448,30141,20874,1200,2617,13326,55188,52669,17517,13233,19873,28950,6872,33939,62034,28982,41768,29611,32474,31290,32764,21213,52125,2847,55802,58814,26952,59661,12245,47931,53329,64724,11525,53030,38876,61490,8600,27439,22975,49023,12817,22967,38707,49734,20115,51821,65509,41384,51672,31955,37258,28304,21762,32314,27256,29453,52880,16845,52298,52126,21885,1352,64870,34090,14655,372,11916,5852,9988,8525,61039,14960,57959,9997,60913,13772,64962,34570,46213,17386,49308,14354,55625,48343,44745" ascendClassId="3" classId="5" secondaryAscendClassId="0">
+      <Overrides>
+        <AttributeOverride dexNodes="13397,1207,38323,6015" intNodes="56608,54282,48631,22616,14654,58295,47263,18448,30141,20874,1200,54232,16168,25374" strNodes="53589,48670,51299,35265,31903,45969,28510,35426,8406,48305,37612,13279,2864,54818,15182,28982,41768,29611,32474,52125,2847,55802,58814,47931,38876,61490,8600,27439,22975,38707,49734,20115,51821,37258,28304,21762,16845,52298" />
+      </Overrides>
+    <Sockets /></Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Warlord Cuirass
+Item Level: 80
+LevelReq: 80
+Armour: 496
+Sockets: S S
+Rune: Greater Body Rune
+Rune: Greater Body Rune
+Implicits: 2
+{enchant}{rune}+150 to maximum Life
++21% of Armour also applies to Elemental Damage
+</Item>
+    <Item id="2">
+Rarity: RARE
+Ember Track
+Carved Greaves
+Implicits: 0
+25% increased Movement Speed
++75 to maximum Life
++30% to Cold Resistance
++30% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Corpse Paw
+Massive Mitts
+Item Level: 80
+LevelReq: 80
+Armour: 262
+Implicits: 0
+40% increased Armour
+Adds 2 to 45 Lightning damage to Attacks
++145 to maximum Life
++36% to Fire Resistance
++20% to Chaos Resistance
+Leech 8.02% of Physical Attack Damage as Life
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Radiant Grief
+Lace Hood
+LevelReq: 16
+Implicits: 1
+Grants Skill: Level 19 Radiance
+98% increased Evasion Rating
++31 to maximum Life
++32% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also
+apply to Ignite Magnitude
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+Ashcaller
+Searing Wand
+Item Level: 77
+LevelReq: 45
+Sockets: S S
+Rune: Greater Desert Rune
+Rune: Greater Desert Rune
+Implicits: 1
+{enchant}{rune}Gain 32% of Damage as Extra Fire Damage
+Gain 50% of Damage as Extra Fire Damage
+58% more Spell Fire Damage
+The next 2 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted
+Ancestral Boost has 23% increased effect on your skills per summoned Spirit of Ngamahu
++1 to maximum Fire Infusions
+Corrupted
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Fireflower
+Solar Amulet
+Item Level: 81
+LevelReq: 52
+Implicits: 1
++14 to Spirit
+13% increased Rarity of Items found
++4 to Level of all Fire Skills
+33% increased Mana Regeneration Rate
+Take 100 Fire Damage when you Ignite an Enemy
+Corrupted
+</Item>
+    <Item id="7">
+Rarity: RARE
+Ember Cord
+Rawhide Belt
+Implicits: 2
+Has 1 Charm Slot
+35% increased Life Recovery from Flasks
++75 to maximum Life
++25 to Strength
++30% to Cold Resistance
++15% to Chaos Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Dread Circle
+Prismatic Ring
+Item Level: 79
+LevelReq: 46
+Implicits: 1
++8% to all Elemental Resistances
++277 to Accuracy Rating
++99 to maximum Life
++17% to Chaos Resistance
+19% increased Mana Regeneration Rate
+15% increased Light Radius
+</Item>
+    <Item id="9">
+Rarity: UNIQUE
+Blackflame
+Amethyst Ring
+LevelReq: 25
+Implicits: 1
++12% to Chaos Resistance
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+88% increased Ignite Magnitude
+63% reduced Ignite Duration on Enemies
+Withered does not expire on Enemies Ignited by you
+Withered you inflict also increases Fire Hit Damage Taken
+25% increased Mana Regeneration Rate
+</Item>
+    <Item id="10">
+Rarity: NORMAL
+Thawing Charm
+</Item>
+    <Item id="11">
+Rarity: NORMAL
+Ultimate Life Flask
+</Item>
+    <Item id="12">
+Rarity: NORMAL
+Ultimate Mana Flask
+</Item>
+    <Item id="13">
+Rarity: RARE
+Grim Mark
+Tawhoan Tower Shield
+Item Level: 81
+LevelReq: 80
+Armour: 520
+Implicits: 0
+26% increased Block chance
++256 to Armour
++110 to maximum Life
+7% additional Physical Damage Reduction
++30% to Lightning Resistance
++15% to Chaos Resistance
+</Item>
+    <ItemSet id="1" title="65 | Рекомендуемый (один маршрут)">
+      <Slot name="Body Armour" itemId="1" active="false" />
+      <Slot name="Boots" itemId="2" active="false" />
+      <Slot name="Gloves" itemId="3" active="false" />
+      <Slot name="Helmet" itemId="4" active="false" />
+      <Slot name="Weapon 1" itemId="5" active="false" />
+      <Slot name="Amulet" itemId="6" active="false" />
+      <Slot name="Belt" itemId="7" active="false" />
+      <Slot name="Ring 1" itemId="8" active="false" />
+      <Slot name="Ring 2" itemId="9" active="false" />
+      <Slot name="Charm 1" itemId="10" active="false" />
+      <Slot name="Flask 1" itemId="11" active="false" />
+      <Slot name="Flask 2" itemId="12" active="false" />
+      <Slot name="Weapon 2" itemId="13" active="false" />
+    </ItemSet>
+  </Items>
+  <Skills activeSkillSet="1" defaultGemLevel="characterLevel" defaultGemQuality="0">
+    <SkillSet id="1" title="65 | Рекомендуемый (один маршрут)">
+      <Skill enabled="true" label="Radiance" mainActiveSkill="1" set1="true" set2="true" set3="true" slot="Helmet" source="Item:4:Radiant Grief, Lace Hood">
+        <Gem nameSpec="Radiance" gemId="Metadata/Items/Gems/SkillGemRadiance" skillId="RadiancePlayer" variantId="Radiance" level="19" quality="0" enabled="true" />
+        <Gem nameSpec="Ignite III" gemId="Metadata/Items/Gems/SupportGemIgnitionThree" skillId="SupportIgnitePlayerThree" variantId="IgniteSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Searing Flame III" gemId="Metadata/Items/Gems/SupportGemSearingFlameThree" skillId="SupportDeadlyIgnitesPlayerThree" variantId="DeadlyIgnitesSupportThree" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Magnified Area II" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" skillId="SupportMagnifiedAreaPlayerTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" />
+        <Gem nameSpec="Eternal Flame II" gemId="Metadata/Items/Gems/SupportGemEternalFlameTwo" skillId="SupportIgniteDurationPlayerTwo" variantId="IgniteDurationSupportTwo" level="1" quality="0" enabled="true" /><Gem nameSpec="Swift Affliction II" gemId="Metadata/Items/Gem/SupportGemSwiftAfflictionTwo" skillId="SupportSwiftAfflictionPlayerTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" /></Skill>
+      <Skill enabled="false" label="Босс: сначала набрать топливо, опционально" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Incinerate" gemId="Metadata/Items/Gems/SkillGemIncinerate" skillId="IncineratePlayer" variantId="Incinerate" level="9" quality="0" enabled="true" />
+      </Skill>
+      <Skill enabled="true" label="Автоматическое восстановление" mainActiveSkill="1" set1="true" set2="true" set3="true">
+        <Gem nameSpec="Time of Need" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" skillId="TimeOfNeedPlayer" variantId="TimeOfNeed" level="8" quality="0" enabled="true" />
+        <Gem nameSpec="Vitality I" gemId="Metadata/Items/Gems/SupportGemVitality" skillId="SupportVitalityPlayer" variantId="VitalitySupport" level="1" quality="0" enabled="true" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="65 | Рекомендуемый (один маршрут)">
+      <Input name="resistancePenalty" number="-50" />
+      <Input name="enemyLevel" number="65" />
+      <Input name="enemyIsBoss" string="Boss" />
+      <Input name="questInterlude 2Khari CrossingMolten Shrine" boolean="true" />
+      <Input name="questInterlude 3Kriar VillageLythara" boolean="true" />
+    <Input name="questAct 1ClearfellBeira" boolean="true" />
+      <Input name="questAct 1FreythornKing In The Mists" boolean="true" />
+      <Input name="questAct 1Ogham ManorCandlemass" boolean="true" />
+      <Input name="questAct 2Spires of DesharSisters of Garukhan Shrine" boolean="true" />
+      <Input name="questAct 3Azak BogIgnagduk" boolean="true" />
+      <Input name="questAct 3Jiquani's MachinariumBlackjaw" boolean="true" />
+      <Input name="questAct 4Eye of HinekoraSilent Hall" boolean="true" />
+      </ConfigSet>
+  </Config>
+  <Notes>Kitava RF v1.9 cumulative test, existing assumed REC65 gear plus listed actual offers; not an alteration to the original REC. Confidence and source tracks in Market/Progression. Player refund not included.</Notes>
+</PathOfBuilding2>

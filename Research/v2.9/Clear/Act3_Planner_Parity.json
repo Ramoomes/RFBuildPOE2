@@ -1,0 +1,14 @@
+[
+  {
+    "file": "Act3L40_FAST_ATTR_REFUND.build",
+    "matched_semantics": true,
+    "array_order_difference": "inventory slots keyed by inventory_id",
+    "known_nodes": 60
+  },
+  {
+    "file": "Act3L40_FLAM_ATTR_REFUND.build",
+    "matched_semantics": true,
+    "array_order_difference": "inventory slots keyed by inventory_id",
+    "known_nodes": 60
+  }
+]

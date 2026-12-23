@@ -1,0 +1,528 @@
+﻿english_name,type,gem_level,character_level,strength,dexterity,intelligence,spirit
+Time of Need,Spirit,8,26,38,0,17,30
+Time of Need,Spirit,9,31,45,0,19,30
+Time of Need,Spirit,10,36,51,0,22,30
+Time of Need,Spirit,11,41,58,0,24,30
+Time of Need,Spirit,12,46,64,0,26,30
+Time of Need,Spirit,13,52,72,0,29,30
+Time of Need,Spirit,14,58,80,0,32,30
+Time of Need,Spirit,15,64,88,0,35,30
+Time of Need,Spirit,16,66,91,0,36,30
+Time of Need,Spirit,17,72,98,0,39,30
+Time of Need,Spirit,18,78,106,0,42,30
+Time of Need,Spirit,19,84,114,0,45,30
+Time of Need,Spirit,20,90,122,0,48,30
+Withering Presence,Spirit,4,10,0,0,21,30
+Withering Presence,Spirit,5,14,0,0,28,30
+Withering Presence,Spirit,6,18,0,0,35,30
+Withering Presence,Spirit,7,22,0,0,41,30
+Withering Presence,Spirit,8,26,0,0,48,30
+Withering Presence,Spirit,9,31,0,0,57,30
+Withering Presence,Spirit,10,36,0,0,65,30
+Withering Presence,Spirit,11,41,0,0,74,30
+Withering Presence,Spirit,12,46,0,0,82,30
+Withering Presence,Spirit,13,52,0,0,92,30
+Withering Presence,Spirit,14,58,0,0,103,30
+Withering Presence,Spirit,15,64,0,0,113,30
+Withering Presence,Spirit,16,66,0,0,116,30
+Withering Presence,Spirit,17,72,0,0,126,30
+Withering Presence,Spirit,18,78,0,0,137,30
+Withering Presence,Spirit,19,84,0,0,147,30
+Withering Presence,Spirit,20,90,0,0,157,30
+Blasphemy,Spirit,8,26,0,0,48,60 per socketed curse; see native test
+Blasphemy,Spirit,9,31,0,0,57,60 per socketed curse; see native test
+Blasphemy,Spirit,10,36,0,0,65,60 per socketed curse; see native test
+Blasphemy,Spirit,11,41,0,0,74,60 per socketed curse; see native test
+Blasphemy,Spirit,12,46,0,0,82,60 per socketed curse; see native test
+Blasphemy,Spirit,13,52,0,0,92,60 per socketed curse; see native test
+Blasphemy,Spirit,14,58,0,0,103,60 per socketed curse; see native test
+Blasphemy,Spirit,15,64,0,0,113,60 per socketed curse; see native test
+Blasphemy,Spirit,16,66,0,0,116,60 per socketed curse; see native test
+Blasphemy,Spirit,17,72,0,0,126,60 per socketed curse; see native test
+Blasphemy,Spirit,18,78,0,0,137,60 per socketed curse; see native test
+Blasphemy,Spirit,19,84,0,0,147,60 per socketed curse; see native test
+Blasphemy,Spirit,20,90,0,0,157,60 per socketed curse; see native test
+Wind Dancer,Spirit,4,10,0,21,0,30
+Wind Dancer,Spirit,5,14,0,28,0,30
+Wind Dancer,Spirit,6,18,0,35,0,30
+Wind Dancer,Spirit,7,22,0,41,0,30
+Wind Dancer,Spirit,8,26,0,48,0,30
+Wind Dancer,Spirit,9,31,0,57,0,30
+Wind Dancer,Spirit,10,36,0,65,0,30
+Wind Dancer,Spirit,11,41,0,74,0,30
+Wind Dancer,Spirit,12,46,0,82,0,30
+Wind Dancer,Spirit,13,52,0,92,0,30
+Wind Dancer,Spirit,14,58,0,103,0,30
+Wind Dancer,Spirit,15,64,0,113,0,30
+Wind Dancer,Spirit,16,66,0,116,0,30
+Wind Dancer,Spirit,17,72,0,126,0,30
+Wind Dancer,Spirit,18,78,0,137,0,30
+Wind Dancer,Spirit,19,84,0,147,0,30
+Wind Dancer,Spirit,20,90,0,157,0,30
+Herald of Ash,Spirit,4,10,21,0,0,30
+Herald of Ash,Spirit,5,14,28,0,0,30
+Herald of Ash,Spirit,6,18,35,0,0,30
+Herald of Ash,Spirit,7,22,41,0,0,30
+Herald of Ash,Spirit,8,26,48,0,0,30
+Herald of Ash,Spirit,9,31,57,0,0,30
+Herald of Ash,Spirit,10,36,65,0,0,30
+Herald of Ash,Spirit,11,41,74,0,0,30
+Herald of Ash,Spirit,12,46,82,0,0,30
+Herald of Ash,Spirit,13,52,92,0,0,30
+Herald of Ash,Spirit,14,58,103,0,0,30
+Herald of Ash,Spirit,15,64,113,0,0,30
+Herald of Ash,Spirit,16,66,116,0,0,30
+Herald of Ash,Spirit,17,72,126,0,0,30
+Herald of Ash,Spirit,18,78,137,0,0,30
+Herald of Ash,Spirit,19,84,147,0,0,30
+Herald of Ash,Spirit,20,90,157,0,0,30
+Ghost Dance,Spirit,4,10,0,13,13,30
+Ghost Dance,Spirit,5,14,0,17,17,30
+Ghost Dance,Spirit,6,18,0,20,20,30
+Ghost Dance,Spirit,7,22,0,24,24,30
+Ghost Dance,Spirit,8,26,0,28,28,30
+Ghost Dance,Spirit,9,31,0,32,32,30
+Ghost Dance,Spirit,10,36,0,37,37,30
+Ghost Dance,Spirit,11,41,0,41,41,30
+Ghost Dance,Spirit,12,46,0,46,46,30
+Ghost Dance,Spirit,13,52,0,51,51,30
+Ghost Dance,Spirit,14,58,0,57,57,30
+Ghost Dance,Spirit,15,64,0,62,62,30
+Ghost Dance,Spirit,16,66,0,64,64,30
+Ghost Dance,Spirit,17,72,0,70,70,30
+Ghost Dance,Spirit,18,78,0,75,75,30
+Ghost Dance,Spirit,19,84,0,80,80,30
+Ghost Dance,Spirit,20,90,0,86,86,30
+Overwhelming Presence,Spirit,8,26,48,0,0,30
+Overwhelming Presence,Spirit,9,31,57,0,0,30
+Overwhelming Presence,Spirit,10,36,65,0,0,30
+Overwhelming Presence,Spirit,11,41,74,0,0,30
+Overwhelming Presence,Spirit,12,46,82,0,0,30
+Overwhelming Presence,Spirit,13,52,92,0,0,30
+Overwhelming Presence,Spirit,14,58,103,0,0,30
+Overwhelming Presence,Spirit,15,64,113,0,0,30
+Overwhelming Presence,Spirit,16,66,116,0,0,30
+Overwhelming Presence,Spirit,17,72,126,0,0,30
+Overwhelming Presence,Spirit,18,78,137,0,0,30
+Overwhelming Presence,Spirit,19,84,147,0,0,30
+Overwhelming Presence,Spirit,20,90,157,0,0,30
+Raging Spirits,Spirit,4,10,0,0,21,30
+Raging Spirits,Spirit,5,14,0,0,28,30
+Raging Spirits,Spirit,6,18,0,0,35,30
+Raging Spirits,Spirit,7,22,0,0,41,30
+Raging Spirits,Spirit,8,26,0,0,48,30
+Raging Spirits,Spirit,9,31,0,0,57,30
+Raging Spirits,Spirit,10,36,0,0,65,30
+Raging Spirits,Spirit,11,41,0,0,74,30
+Raging Spirits,Spirit,12,46,0,0,82,30
+Raging Spirits,Spirit,13,52,0,0,92,30
+Raging Spirits,Spirit,14,58,0,0,103,30
+Raging Spirits,Spirit,15,64,0,0,113,30
+Raging Spirits,Spirit,16,66,0,0,116,30
+Raging Spirits,Spirit,17,72,0,0,126,30
+Raging Spirits,Spirit,18,78,0,0,137,30
+Raging Spirits,Spirit,19,84,0,0,147,30
+Raging Spirits,Spirit,20,90,0,0,157,30
+Siphon Elements,Spirit,8,26,0,0,48,30
+Siphon Elements,Spirit,9,31,0,0,57,30
+Siphon Elements,Spirit,10,36,0,0,65,30
+Siphon Elements,Spirit,11,41,0,0,74,30
+Siphon Elements,Spirit,12,46,0,0,82,30
+Siphon Elements,Spirit,13,52,0,0,92,30
+Siphon Elements,Spirit,14,58,0,0,103,30
+Siphon Elements,Spirit,15,64,0,0,113,30
+Siphon Elements,Spirit,16,66,0,0,116,30
+Siphon Elements,Spirit,17,72,0,0,126,30
+Siphon Elements,Spirit,18,78,0,0,137,30
+Siphon Elements,Spirit,19,84,0,0,147,30
+Siphon Elements,Spirit,20,90,0,0,157,30
+Mana Remnants,Spirit,4,10,0,0,21,30
+Mana Remnants,Spirit,5,14,0,0,28,30
+Mana Remnants,Spirit,6,18,0,0,35,30
+Mana Remnants,Spirit,7,22,0,0,41,30
+Mana Remnants,Spirit,8,26,0,0,48,30
+Mana Remnants,Spirit,9,31,0,0,57,30
+Mana Remnants,Spirit,10,36,0,0,65,30
+Mana Remnants,Spirit,11,41,0,0,74,30
+Mana Remnants,Spirit,12,46,0,0,82,30
+Mana Remnants,Spirit,13,52,0,0,92,30
+Mana Remnants,Spirit,14,58,0,0,103,30
+Mana Remnants,Spirit,15,64,0,0,113,30
+Mana Remnants,Spirit,16,66,0,0,116,30
+Mana Remnants,Spirit,17,72,0,0,126,30
+Mana Remnants,Spirit,18,78,0,0,137,30
+Mana Remnants,Spirit,19,84,0,0,147,30
+Mana Remnants,Spirit,20,90,0,0,157,30
+Attrition,Spirit,4,10,13,13,0,30
+Attrition,Spirit,5,14,17,17,0,30
+Attrition,Spirit,6,18,20,20,0,30
+Attrition,Spirit,7,22,24,24,0,30
+Attrition,Spirit,8,26,28,28,0,30
+Attrition,Spirit,9,31,32,32,0,30
+Attrition,Spirit,10,36,37,37,0,30
+Attrition,Spirit,11,41,41,41,0,30
+Attrition,Spirit,12,46,46,46,0,30
+Attrition,Spirit,13,52,51,51,0,30
+Attrition,Spirit,14,58,57,57,0,30
+Attrition,Spirit,15,64,62,62,0,30
+Attrition,Spirit,16,66,64,64,0,30
+Attrition,Spirit,17,72,70,70,0,30
+Attrition,Spirit,18,78,75,75,0,30
+Attrition,Spirit,19,84,80,80,0,30
+Attrition,Spirit,20,90,86,86,0,30
+Lingering Illusion,Spirit,8,26,0,28,28,30
+Lingering Illusion,Spirit,9,31,0,32,32,30
+Lingering Illusion,Spirit,10,36,0,37,37,30
+Lingering Illusion,Spirit,11,41,0,41,41,30
+Lingering Illusion,Spirit,12,46,0,46,46,30
+Lingering Illusion,Spirit,13,52,0,51,51,30
+Lingering Illusion,Spirit,14,58,0,57,57,30
+Lingering Illusion,Spirit,15,64,0,62,62,30
+Lingering Illusion,Spirit,16,66,0,64,64,30
+Lingering Illusion,Spirit,17,72,0,70,70,30
+Lingering Illusion,Spirit,18,78,0,75,75,30
+Lingering Illusion,Spirit,19,84,0,80,80,30
+Lingering Illusion,Spirit,20,90,0,86,86,30
+Combat Frenzy,Spirit,8,26,0,48,0,30
+Combat Frenzy,Spirit,9,31,0,57,0,30
+Combat Frenzy,Spirit,10,36,0,65,0,30
+Combat Frenzy,Spirit,11,41,0,74,0,30
+Combat Frenzy,Spirit,12,46,0,82,0,30
+Combat Frenzy,Spirit,13,52,0,92,0,30
+Combat Frenzy,Spirit,14,58,0,103,0,30
+Combat Frenzy,Spirit,15,64,0,113,0,30
+Combat Frenzy,Spirit,16,66,0,116,0,30
+Combat Frenzy,Spirit,17,72,0,126,0,30
+Combat Frenzy,Spirit,18,78,0,137,0,30
+Combat Frenzy,Spirit,19,84,0,147,0,30
+Combat Frenzy,Spirit,20,90,0,157,0,30
+Grim Feast,Spirit,4,10,0,0,21,30
+Grim Feast,Spirit,5,14,0,0,28,30
+Grim Feast,Spirit,6,18,0,0,35,30
+Grim Feast,Spirit,7,22,0,0,41,30
+Grim Feast,Spirit,8,26,0,0,48,30
+Grim Feast,Spirit,9,31,0,0,57,30
+Grim Feast,Spirit,10,36,0,0,65,30
+Grim Feast,Spirit,11,41,0,0,74,30
+Grim Feast,Spirit,12,46,0,0,82,30
+Grim Feast,Spirit,13,52,0,0,92,30
+Grim Feast,Spirit,14,58,0,0,103,30
+Grim Feast,Spirit,15,64,0,0,113,30
+Grim Feast,Spirit,16,66,0,0,116,30
+Grim Feast,Spirit,17,72,0,0,126,30
+Grim Feast,Spirit,18,78,0,0,137,30
+Grim Feast,Spirit,19,84,0,0,147,30
+Grim Feast,Spirit,20,90,0,0,157,30
+Manifest Weapon,Item/ascendancy,1,0,0,0,0,0
+Manifest Weapon,Item/ascendancy,2,3,0,0,0,0
+Manifest Weapon,Item/ascendancy,3,6,0,0,0,0
+Manifest Weapon,Item/ascendancy,4,10,0,0,0,0
+Manifest Weapon,Item/ascendancy,5,14,0,0,0,0
+Manifest Weapon,Item/ascendancy,6,18,0,0,0,0
+Manifest Weapon,Item/ascendancy,7,22,0,0,0,0
+Manifest Weapon,Item/ascendancy,8,26,0,0,0,0
+Manifest Weapon,Item/ascendancy,9,31,0,0,0,0
+Manifest Weapon,Item/ascendancy,10,36,0,0,0,0
+Manifest Weapon,Item/ascendancy,11,41,0,0,0,0
+Manifest Weapon,Item/ascendancy,12,46,0,0,0,0
+Manifest Weapon,Item/ascendancy,13,52,0,0,0,0
+Manifest Weapon,Item/ascendancy,14,58,0,0,0,0
+Manifest Weapon,Item/ascendancy,15,64,0,0,0,0
+Manifest Weapon,Item/ascendancy,16,66,0,0,0,0
+Manifest Weapon,Item/ascendancy,17,72,0,0,0,0
+Manifest Weapon,Item/ascendancy,18,78,0,0,0,0
+Manifest Weapon,Item/ascendancy,19,84,0,0,0,0
+Manifest Weapon,Item/ascendancy,20,90,0,0,0,0
+Elemental Invocation,Spirit,8,26,0,28,28,60
+Elemental Invocation,Spirit,9,31,0,32,32,60
+Elemental Invocation,Spirit,10,36,0,37,37,60
+Elemental Invocation,Spirit,11,41,0,41,41,60
+Elemental Invocation,Spirit,12,46,0,46,46,60
+Elemental Invocation,Spirit,13,52,0,51,51,60
+Elemental Invocation,Spirit,14,58,0,57,57,60
+Elemental Invocation,Spirit,15,64,0,62,62,60
+Elemental Invocation,Spirit,16,66,0,64,64,60
+Elemental Invocation,Spirit,17,72,0,70,70,60
+Elemental Invocation,Spirit,18,78,0,75,75,60
+Elemental Invocation,Spirit,19,84,0,80,80,60
+Elemental Invocation,Spirit,20,90,0,86,86,60
+Radiance,Item/ascendancy,1,0,0,0,0,0
+Radiance,Item/ascendancy,2,3,0,0,0,0
+Radiance,Item/ascendancy,3,6,0,0,0,0
+Radiance,Item/ascendancy,4,10,0,0,0,0
+Radiance,Item/ascendancy,5,14,0,0,0,0
+Radiance,Item/ascendancy,6,18,0,0,0,0
+Radiance,Item/ascendancy,7,22,0,0,0,0
+Radiance,Item/ascendancy,8,26,0,0,0,0
+Radiance,Item/ascendancy,9,31,0,0,0,0
+Radiance,Item/ascendancy,10,36,0,0,0,0
+Radiance,Item/ascendancy,11,41,0,0,0,0
+Radiance,Item/ascendancy,12,46,0,0,0,0
+Radiance,Item/ascendancy,13,52,0,0,0,0
+Radiance,Item/ascendancy,14,58,0,0,0,0
+Radiance,Item/ascendancy,15,64,0,0,0,0
+Radiance,Item/ascendancy,16,66,0,0,0,0
+Radiance,Item/ascendancy,17,72,0,0,0,0
+Radiance,Item/ascendancy,18,78,0,0,0,0
+Radiance,Item/ascendancy,19,84,0,0,0,0
+Radiance,Item/ascendancy,20,90,0,0,0,0
+Ember Fusillade,Skill,5,14,0,0,28,0
+Ember Fusillade,Skill,6,18,0,0,35,0
+Ember Fusillade,Skill,7,22,0,0,41,0
+Ember Fusillade,Skill,8,26,0,0,48,0
+Ember Fusillade,Skill,9,31,0,0,57,0
+Ember Fusillade,Skill,10,36,0,0,65,0
+Ember Fusillade,Skill,11,41,0,0,74,0
+Ember Fusillade,Skill,12,46,0,0,82,0
+Ember Fusillade,Skill,13,52,0,0,92,0
+Ember Fusillade,Skill,14,58,0,0,103,0
+Ember Fusillade,Skill,15,64,0,0,113,0
+Ember Fusillade,Skill,16,66,0,0,116,0
+Ember Fusillade,Skill,17,72,0,0,126,0
+Ember Fusillade,Skill,18,78,0,0,137,0
+Ember Fusillade,Skill,19,84,0,0,147,0
+Ember Fusillade,Skill,20,90,0,0,157,0
+Frost Bomb,Skill,1,0,0,0,0,0
+Frost Bomb,Skill,2,3,0,0,9,0
+Frost Bomb,Skill,3,6,0,0,14,0
+Frost Bomb,Skill,4,10,0,0,21,0
+Frost Bomb,Skill,5,14,0,0,28,0
+Frost Bomb,Skill,6,18,0,0,35,0
+Frost Bomb,Skill,7,22,0,0,41,0
+Frost Bomb,Skill,8,26,0,0,48,0
+Frost Bomb,Skill,9,31,0,0,57,0
+Frost Bomb,Skill,10,36,0,0,65,0
+Frost Bomb,Skill,11,41,0,0,74,0
+Frost Bomb,Skill,12,46,0,0,82,0
+Frost Bomb,Skill,13,52,0,0,92,0
+Frost Bomb,Skill,14,58,0,0,103,0
+Frost Bomb,Skill,15,64,0,0,113,0
+Frost Bomb,Skill,16,66,0,0,116,0
+Frost Bomb,Skill,17,72,0,0,126,0
+Frost Bomb,Skill,18,78,0,0,137,0
+Frost Bomb,Skill,19,84,0,0,147,0
+Frost Bomb,Skill,20,90,0,0,157,0
+Orb of Storms,Skill,5,14,0,0,28,0
+Orb of Storms,Skill,6,18,0,0,35,0
+Orb of Storms,Skill,7,22,0,0,41,0
+Orb of Storms,Skill,8,26,0,0,48,0
+Orb of Storms,Skill,9,31,0,0,57,0
+Orb of Storms,Skill,10,36,0,0,65,0
+Orb of Storms,Skill,11,41,0,0,74,0
+Orb of Storms,Skill,12,46,0,0,82,0
+Orb of Storms,Skill,13,52,0,0,92,0
+Orb of Storms,Skill,14,58,0,0,103,0
+Orb of Storms,Skill,15,64,0,0,113,0
+Orb of Storms,Skill,16,66,0,0,116,0
+Orb of Storms,Skill,17,72,0,0,126,0
+Orb of Storms,Skill,18,78,0,0,137,0
+Orb of Storms,Skill,19,84,0,0,147,0
+Orb of Storms,Skill,20,90,0,0,157,0
+Solar Orb,Item/ascendancy,1,0,0,0,0,0
+Solar Orb,Item/ascendancy,2,3,0,0,9,0
+Solar Orb,Item/ascendancy,3,6,0,0,14,0
+Solar Orb,Item/ascendancy,4,10,0,0,21,0
+Solar Orb,Item/ascendancy,5,14,0,0,28,0
+Solar Orb,Item/ascendancy,6,18,0,0,35,0
+Solar Orb,Item/ascendancy,7,22,0,0,41,0
+Solar Orb,Item/ascendancy,8,26,0,0,48,0
+Solar Orb,Item/ascendancy,9,31,0,0,57,0
+Solar Orb,Item/ascendancy,10,36,0,0,65,0
+Solar Orb,Item/ascendancy,11,41,0,0,74,0
+Solar Orb,Item/ascendancy,12,46,0,0,82,0
+Solar Orb,Item/ascendancy,13,52,0,0,92,0
+Solar Orb,Item/ascendancy,14,58,0,0,103,0
+Solar Orb,Item/ascendancy,15,64,0,0,113,0
+Solar Orb,Item/ascendancy,16,66,0,0,116,0
+Solar Orb,Item/ascendancy,17,72,0,0,126,0
+Solar Orb,Item/ascendancy,18,78,0,0,137,0
+Solar Orb,Item/ascendancy,19,84,0,0,147,0
+Solar Orb,Item/ascendancy,20,90,0,0,157,0
+Despair,Skill,9,31,0,0,57,0
+Despair,Skill,10,36,0,0,65,0
+Despair,Skill,11,41,0,0,74,0
+Despair,Skill,12,46,0,0,82,0
+Despair,Skill,13,52,0,0,92,0
+Despair,Skill,14,58,0,0,103,0
+Despair,Skill,15,64,0,0,113,0
+Despair,Skill,16,66,0,0,116,0
+Despair,Skill,17,72,0,0,126,0
+Despair,Skill,18,78,0,0,137,0
+Despair,Skill,19,84,0,0,147,0
+Despair,Skill,20,90,0,0,157,0
+Elemental Weakness,Skill,7,22,0,0,41,0
+Elemental Weakness,Skill,8,26,0,0,48,0
+Elemental Weakness,Skill,9,31,0,0,57,0
+Elemental Weakness,Skill,10,36,0,0,65,0
+Elemental Weakness,Skill,11,41,0,0,74,0
+Elemental Weakness,Skill,12,46,0,0,82,0
+Elemental Weakness,Skill,13,52,0,0,92,0
+Elemental Weakness,Skill,14,58,0,0,103,0
+Elemental Weakness,Skill,15,64,0,0,113,0
+Elemental Weakness,Skill,16,66,0,0,116,0
+Elemental Weakness,Skill,17,72,0,0,126,0
+Elemental Weakness,Skill,18,78,0,0,137,0
+Elemental Weakness,Skill,19,84,0,0,147,0
+Elemental Weakness,Skill,20,90,0,0,157,0
+Enfeeble,Skill,3,6,0,0,14,0
+Enfeeble,Skill,4,10,0,0,21,0
+Enfeeble,Skill,5,14,0,0,28,0
+Enfeeble,Skill,6,18,0,0,35,0
+Enfeeble,Skill,7,22,0,0,41,0
+Enfeeble,Skill,8,26,0,0,48,0
+Enfeeble,Skill,9,31,0,0,57,0
+Enfeeble,Skill,10,36,0,0,65,0
+Enfeeble,Skill,11,41,0,0,74,0
+Enfeeble,Skill,12,46,0,0,82,0
+Enfeeble,Skill,13,52,0,0,92,0
+Enfeeble,Skill,14,58,0,0,103,0
+Enfeeble,Skill,15,64,0,0,113,0
+Enfeeble,Skill,16,66,0,0,116,0
+Enfeeble,Skill,17,72,0,0,126,0
+Enfeeble,Skill,18,78,0,0,137,0
+Enfeeble,Skill,19,84,0,0,147,0
+Enfeeble,Skill,20,90,0,0,157,0
+Temporal Chains,Skill,7,22,0,0,41,0
+Temporal Chains,Skill,8,26,0,0,48,0
+Temporal Chains,Skill,9,31,0,0,57,0
+Temporal Chains,Skill,10,36,0,0,65,0
+Temporal Chains,Skill,11,41,0,0,74,0
+Temporal Chains,Skill,12,46,0,0,82,0
+Temporal Chains,Skill,13,52,0,0,92,0
+Temporal Chains,Skill,14,58,0,0,103,0
+Temporal Chains,Skill,15,64,0,0,113,0
+Temporal Chains,Skill,16,66,0,0,116,0
+Temporal Chains,Skill,17,72,0,0,126,0
+Temporal Chains,Skill,18,78,0,0,137,0
+Temporal Chains,Skill,19,84,0,0,147,0
+Temporal Chains,Skill,20,90,0,0,157,0
+Flameblast,Skill,13,52,0,0,92,0
+Flameblast,Skill,14,58,0,0,103,0
+Flameblast,Skill,15,64,0,0,113,0
+Flameblast,Skill,16,66,0,0,116,0
+Flameblast,Skill,17,72,0,0,126,0
+Flameblast,Skill,18,78,0,0,137,0
+Flameblast,Skill,19,84,0,0,147,0
+Flameblast,Skill,20,90,0,0,157,0
+Firestorm,Skill,11,41,0,0,74,0
+Firestorm,Skill,12,46,0,0,82,0
+Firestorm,Skill,13,52,0,0,92,0
+Firestorm,Skill,14,58,0,0,103,0
+Firestorm,Skill,15,64,0,0,113,0
+Firestorm,Skill,16,66,0,0,116,0
+Firestorm,Skill,17,72,0,0,126,0
+Firestorm,Skill,18,78,0,0,137,0
+Firestorm,Skill,19,84,0,0,147,0
+Firestorm,Skill,20,90,0,0,157,0
+Fireball,Skill,3,6,0,0,14,0
+Fireball,Skill,4,10,0,0,21,0
+Fireball,Skill,5,14,0,0,28,0
+Fireball,Skill,6,18,0,0,35,0
+Fireball,Skill,7,22,0,0,41,0
+Fireball,Skill,8,26,0,0,48,0
+Fireball,Skill,9,31,0,0,57,0
+Fireball,Skill,10,36,0,0,65,0
+Fireball,Skill,11,41,0,0,74,0
+Fireball,Skill,12,46,0,0,82,0
+Fireball,Skill,13,52,0,0,92,0
+Fireball,Skill,14,58,0,0,103,0
+Fireball,Skill,15,64,0,0,113,0
+Fireball,Skill,16,66,0,0,116,0
+Fireball,Skill,17,72,0,0,126,0
+Fireball,Skill,18,78,0,0,137,0
+Fireball,Skill,19,84,0,0,147,0
+Fireball,Skill,20,90,0,0,157,0
+Rolling Slam,Skill,1,0,0,0,0,0
+Rolling Slam,Skill,2,3,9,0,0,0
+Rolling Slam,Skill,3,6,14,0,0,0
+Rolling Slam,Skill,4,10,21,0,0,0
+Rolling Slam,Skill,5,14,28,0,0,0
+Rolling Slam,Skill,6,18,35,0,0,0
+Rolling Slam,Skill,7,22,41,0,0,0
+Rolling Slam,Skill,8,26,48,0,0,0
+Rolling Slam,Skill,9,31,57,0,0,0
+Rolling Slam,Skill,10,36,65,0,0,0
+Rolling Slam,Skill,11,41,74,0,0,0
+Rolling Slam,Skill,12,46,82,0,0,0
+Rolling Slam,Skill,13,52,92,0,0,0
+Rolling Slam,Skill,14,58,103,0,0,0
+Rolling Slam,Skill,15,64,113,0,0,0
+Rolling Slam,Skill,16,66,116,0,0,0
+Rolling Slam,Skill,17,72,126,0,0,0
+Rolling Slam,Skill,18,78,137,0,0,0
+Rolling Slam,Skill,19,84,147,0,0,0
+Rolling Slam,Skill,20,90,157,0,0,0
+Boneshatter,Skill,1,0,0,0,0,0
+Boneshatter,Skill,2,3,9,0,0,0
+Boneshatter,Skill,3,6,14,0,0,0
+Boneshatter,Skill,4,10,21,0,0,0
+Boneshatter,Skill,5,14,28,0,0,0
+Boneshatter,Skill,6,18,35,0,0,0
+Boneshatter,Skill,7,22,41,0,0,0
+Boneshatter,Skill,8,26,48,0,0,0
+Boneshatter,Skill,9,31,57,0,0,0
+Boneshatter,Skill,10,36,65,0,0,0
+Boneshatter,Skill,11,41,74,0,0,0
+Boneshatter,Skill,12,46,82,0,0,0
+Boneshatter,Skill,13,52,92,0,0,0
+Boneshatter,Skill,14,58,103,0,0,0
+Boneshatter,Skill,15,64,113,0,0,0
+Boneshatter,Skill,16,66,116,0,0,0
+Boneshatter,Skill,17,72,126,0,0,0
+Boneshatter,Skill,18,78,137,0,0,0
+Boneshatter,Skill,19,84,147,0,0,0
+Boneshatter,Skill,20,90,157,0,0,0
+Fire Attunement,Support,1,0,0,0,0,0
+Searing Flame I,Support,1,0,0,0,0,0
+Searing Flame II,Support,1,0,0,0,0,0
+Searing Flame III,Support,1,0,0,0,0,0
+Ignite I,Support,1,0,0,0,0,0
+Ignite II,Support,1,0,0,0,0,0
+Ignite III,Support,1,0,0,0,0,0
+Eternal Flame I,Support,1,0,0,0,0,0
+Eternal Flame II,Support,1,0,0,0,0,0
+Swift Affliction I,Support,1,0,0,0,0,0
+Swift Affliction II,Support,1,0,0,0,0,0
+Magnified Area I,Support,1,0,0,0,0,0
+Magnified Area II,Support,1,0,0,0,0,0
+Wildfire,Support,1,0,0,0,0,0
+Scouring Flame,Support,1,0,0,0,0,0
+Fire Mastery,Support,1,0,0,0,0,0
+Inferno,Support,1,0,0,0,0,0
+Expanse,Support,1,0,0,0,0,0
+Vitality I,Support,1,0,0,0,0,20
+Vitality II,Support,1,0,0,0,0,40
+Clarity I,Support,1,0,0,0,0,10
+Clarity II,Support,1,0,0,0,0,20
+Cannibalism I,Support,1,0,0,0,0,15
+Cannibalism II,Support,1,0,0,0,0,30
+Herbalism I,Support,1,0,0,0,0,15
+Herbalism II,Support,1,0,0,0,0,30
+Precision I,Support,1,0,0,0,0,10
+Precision II,Support,1,0,0,0,0,20
+Cooldown Recovery I,Support,1,0,0,0,0,0
+Cooldown Recovery II,Support,1,0,0,0,0,0
+Controlled Destruction,Support,1,0,0,0,0,0
+Efficiency I,Support,1,0,0,0,0,0
+Efficiency II,Support,1,0,0,0,0,0
+Rapid Casting I,Support,1,0,0,0,0,0
+Rapid Casting II,Support,1,0,0,0,0,0
+Considered Casting,Support,1,0,0,0,0,0
+Prolonged Duration I,Support,1,0,0,0,0,0
+Prolonged Duration II,Support,1,0,0,0,0,0
+Elemental Focus,Support,1,0,0,0,0,0
+Elemental Penetration,Support,1,0,0,0,0,0
+Heightened Curse,Support,1,0,0,0,0,0
+Ritualistic Curse,Support,1,0,0,0,0,0
+Rising Tempest,Support,1,0,0,0,0,0
+Unleash,Support,1,0,0,0,0,0
+Concentrated Area,Support,1,0,0,0,0,0
+Multishot I,Support,1,0,0,0,0,0
+Minion Mastery,Support,1,0,0,0,0,0
+Feeding Frenzy I,Support,1,0,0,0,0,0
+Feeding Frenzy II,Support,1,0,0,0,0,0
+Fire Exposure,Support,1,0,0,0,0,0
+Cold Exposure,Support,1,0,0,0,0,0
+Lightning Exposure,Support,1,0,0,0,0,0
+Cold Mastery,Support,1,0,0,0,0,0
+Lightning Mastery,Support,1,0,0,0,0,0

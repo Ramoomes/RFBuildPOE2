@@ -1,0 +1,20 @@
+id,dps,duration,radius,speed,chip,depleted,regen,status,track
+DeepWidth28_2_2_triple,287057.643093,4.7844827586207,4.4,1.269,1,13419,366.2,historical neutral LAB/HOLD,endgame_HOLD
+N28_PEAK_sixPerfect,2397219.64872,1.5047770700637,2.5,1.25,1,2317,60,historical neutral LAB/HOLD,endgame_HOLD
+V28_Deep_widequick_reg25_gs2,519878.7711,2.4,3.7,1.269,1,12530,341.9,historical neutral LAB/HOLD,endgame_HOLD
+Width28_2_2_triple,358117.04448,4.3359375,4.8,1.175,1,10022,201.8,historical neutral LAB/HOLD,endgame_HOLD
+Deep_414_Regen,566742.151989,1.6139240506329,3.7,1.269,1,12088,414,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_600K_No_New_Mod,600545.9612295,2.2784810126582,3.7,1.269,1,12005,322.6,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_618K,618758.040303,2.2784810126582,3.7,1.269,1,12057,329.1,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_Donors_Observed,252515.43096,0.94736842105263,3.6,1.288,1,6904,118.4,neutral gear class explicit in selected native table,endgame_HOLD
+Endgame_Budget_Rules,13844.10555,4.7988505747126,3.6,1.15,1,4648,353.5,neutral gear class explicit in selected native table,rules_ordinary
+Endgame_Deep_ColdCap,98808.55686,1.3,3.4,1.222,1,6570,235.1,neutral gear class explicit in selected native table,rules_ordinary
+Endgame_Deep_Ordinary,98808.55686,1.3,3.4,1.222,1,6366,171.4,neutral gear class explicit in selected native table,rules_ordinary
+Endgame_Deep_Wand,55991.28132,1.3,3.6,1.222,1,6447,173.5,neutral gear class explicit in selected native table,rules_ordinary
+Endgame_Ordinary_Fire4,46021.49838,4.4224137931034,3.4,1.242,1,6226,191.3,neutral gear class explicit in selected native table,rules_ordinary
+Masterwork_Recovery_Paid8,391017.98736,5.2380952380952,3.7,1.242,1,8158,663.7,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_Boss_Flameblast15,519878.7711,2.4,3.7,1.269,1,12530,341.9,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_Duskblight_39,546179.5521,2.4,3.9,1.175,1,11418,276.8,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_Observed_Pale_Tags,426535.71792,1.1584158415842,3.6,1.329,1,6227,125,neutral gear class explicit in selected native table,endgame_HOLD
+Deep_Observed_Pale_Tags_Candle_Sensitivity,426535.71792,1.1584158415842,3.6,1.329,2.0,6227,125,hypothetical x2 chip conditional; not live,endgame_HOLD
+Wide_Quick_47,297898.368768,4.9553571428571,4.7,1.25,1,10022,201.8,neutral gear class explicit in selected native table,endgame_HOLD

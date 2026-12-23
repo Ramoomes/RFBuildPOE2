@@ -1,0 +1,1025 @@
+{
+ "verified": "two native engines; all active support lists, stats, reservation, intended groups; total color count including item supports",
+ "rows": [
+  {
+   "active": {
+    "Boneshatter": {
+     "effective": 1,
+     "supports": []
+    },
+    "Mace Strike": {
+     "effective": 1,
+     "supports": []
+    },
+    "Rolling Slam": {
+     "effective": 1,
+     "supports": []
+    }
+   },
+   "capacity": 0,
+   "dex": 7,
+   "free": 0,
+   "int": 7,
+   "level": 1,
+   "main": "Rolling Slam",
+   "req": [
+    0,
+    0,
+    0
+   ],
+   "str": 15,
+   "support_attr": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Boneshatter": {
+     "effective": 1,
+     "supports": []
+    },
+    "Mace Strike": {
+     "effective": 2,
+     "supports": []
+    },
+    "Rolling Slam": {
+     "effective": 1,
+     "supports": [
+      "Fire Attunement"
+     ]
+    }
+   },
+   "capacity": 0,
+   "dex": 22,
+   "free": 0,
+   "int": 7,
+   "level": 5,
+   "main": "Rolling Slam",
+   "req": [
+    5,
+    0,
+    0
+   ],
+   "str": 15,
+   "support_attr": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Boneshatter": {
+     "effective": 3,
+     "supports": [
+      "Fire Attunement"
+     ]
+    },
+    "Mace Strike": {
+     "effective": 4,
+     "supports": []
+    },
+    "Rolling Slam": {
+     "effective": 3,
+     "supports": [
+      "Fire Attunement",
+      "Rage I"
+     ]
+    }
+   },
+   "capacity": 0,
+   "dex": 27,
+   "free": 0,
+   "int": 7,
+   "level": 10,
+   "main": "Rolling Slam",
+   "req": [
+    15,
+    0,
+    0
+   ],
+   "str": 15,
+   "support_attr": [
+    15,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Boneshatter": {
+     "effective": 3,
+     "supports": [
+      "Fire Attunement"
+     ]
+    },
+    "Mace Strike": {
+     "effective": 5,
+     "supports": []
+    },
+    "Rolling Slam": {
+     "effective": 3,
+     "supports": [
+      "Fire Attunement",
+      "Rage I"
+     ]
+    }
+   },
+   "capacity": 0,
+   "dex": 27,
+   "free": 0,
+   "int": 7,
+   "level": 15,
+   "main": "Rolling Slam",
+   "req": [
+    15,
+    0,
+    0
+   ],
+   "str": 30,
+   "support_attr": [
+    15,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Mace Strike": {
+     "effective": 5,
+     "supports": []
+    },
+    "Radiance": {
+     "effective": 5,
+     "supports": [
+      "Eternal Flame I",
+      "Ignite I"
+     ]
+    }
+   },
+   "capacity": 30,
+   "dex": 27,
+   "free": 30,
+   "int": 7,
+   "level": 16,
+   "main": "Radiance",
+   "req": [
+    21,
+    25,
+    0
+   ],
+   "str": 55,
+   "support_attr": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Mace Strike": {
+     "effective": 6,
+     "supports": []
+    },
+    "Radiance": {
+     "effective": 6,
+     "supports": [
+      "Eternal Flame I",
+      "Ignite I"
+     ]
+    }
+   },
+   "capacity": 30,
+   "dex": 27,
+   "free": 30,
+   "int": 7,
+   "level": 20,
+   "main": "Radiance",
+   "req": [
+    21,
+    25,
+    0
+   ],
+   "str": 65,
+   "support_attr": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Mace Strike": {
+     "effective": 7,
+     "supports": []
+    },
+    "Radiance": {
+     "effective": 7,
+     "supports": [
+      "Eternal Flame I",
+      "Ignite I"
+     ]
+    }
+   },
+   "capacity": 30,
+   "dex": 32,
+   "free": 30,
+   "int": 7,
+   "level": 25,
+   "main": "Radiance",
+   "req": [
+    21,
+    25,
+    0
+   ],
+   "str": 80,
+   "support_attr": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Mace Strike": {
+     "effective": 8,
+     "supports": []
+    },
+    "Overwhelming Presence": {
+     "effective": 8,
+     "supports": []
+    },
+    "Radiance": {
+     "effective": 8,
+     "supports": [
+      "Eternal Flame I",
+      "Ignite I"
+     ]
+    }
+   },
+   "capacity": 30,
+   "dex": 32,
+   "free": 0,
+   "int": 12,
+   "level": 30,
+   "main": "Radiance",
+   "req": [
+    48,
+    25,
+    0
+   ],
+   "str": 105,
+   "support_attr": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Mace Strike": {
+     "effective": 9,
+     "supports": []
+    },
+    "Radiance": {
+     "effective": 9,
+     "supports": [
+      "Eternal Flame I",
+      "Ignite I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 9,
+     "supports": []
+    }
+   },
+   "capacity": 30,
+   "dex": 32,
+   "free": 0,
+   "int": 22,
+   "level": 35,
+   "main": "Radiance",
+   "req": [
+    45,
+    25,
+    19
+   ],
+   "str": 125,
+   "support_attr": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 7,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Overwhelming Presence": {
+     "effective": 10,
+     "supports": []
+    },
+    "Radiance": {
+     "effective": 10,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite II"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 7,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 10,
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    }
+   },
+   "capacity": 60,
+   "dex": 32,
+   "free": 0,
+   "int": 42,
+   "level": 40,
+   "main": "Radiance",
+   "req": [
+    65,
+    25,
+    41
+   ],
+   "str": 125,
+   "support_attr": [
+    15,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 7,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 11,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite II"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 7,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 11,
+     "supports": [
+      "Cooldown Recovery I"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 7,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 60,
+   "dex": 32,
+   "free": 0,
+   "int": 47,
+   "level": 45,
+   "main": "Radiance",
+   "req": [
+    58,
+    25,
+    41
+   ],
+   "str": 125,
+   "support_attr": [
+    20,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 12,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite II"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 12,
+     "supports": [
+      "Cooldown Recovery II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 60,
+   "dex": 32,
+   "free": 0,
+   "int": 67,
+   "level": 50,
+   "main": "Radiance",
+   "req": [
+    64,
+    25,
+    65
+   ],
+   "str": 125,
+   "support_attr": [
+    20,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 13,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite II"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 13,
+     "supports": [
+      "Cooldown Recovery II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 60,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 55,
+   "main": "Radiance",
+   "req": [
+    72,
+    25,
+    65
+   ],
+   "str": 130,
+   "support_attr": [
+    20,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 14,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite II"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 14,
+     "supports": [
+      "Cooldown Recovery II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 60,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 60,
+   "main": "Radiance",
+   "req": [
+    80,
+    25,
+    65
+   ],
+   "str": 150,
+   "support_attr": [
+    20,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 15,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 15,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 65,
+   "main": "Radiance",
+   "req": [
+    94,
+    25,
+    65
+   ],
+   "str": 175,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 16,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 16,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 70,
+   "main": "Radiance",
+   "req": [
+    94,
+    25,
+    65
+   ],
+   "str": 185,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 17,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 17,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 75,
+   "main": "Radiance",
+   "req": [
+    121,
+    25,
+    65
+   ],
+   "str": 185,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 18,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 18,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 80,
+   "main": "Radiance",
+   "req": [
+    121,
+    25,
+    65
+   ],
+   "str": 195,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 19,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 19,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 85,
+   "main": "Radiance",
+   "req": [
+    121,
+    25,
+    65
+   ],
+   "str": 215,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 19,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 20,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 90,
+   "main": "Radiance",
+   "req": [
+    122,
+    25,
+    65
+   ],
+   "str": 230,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 19,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 20,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 95,
+   "main": "Radiance",
+   "req": [
+    122,
+    25,
+    65
+   ],
+   "str": 255,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  },
+  {
+   "active": {
+    "Ember Fusillade": {
+     "effective": 10,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ]
+    },
+    "Radiance": {
+     "effective": 19,
+     "supports": [
+      "Eternal Flame II",
+      "Ignite III"
+     ]
+    },
+    "Solar Orb": {
+     "effective": 10,
+     "supports": [
+      "Considered Casting",
+      "Magnified Area I"
+     ]
+    },
+    "Time of Need": {
+     "effective": 20,
+     "supports": [
+      "Cooldown Recovery II",
+      "Vitality II"
+     ]
+    },
+    "Withering Presence": {
+     "effective": 10,
+     "supports": [
+      "Prolonged Duration II"
+     ]
+    }
+   },
+   "capacity": 100,
+   "dex": 32,
+   "free": 0,
+   "int": 72,
+   "level": 100,
+   "main": "Radiance",
+   "req": [
+    122,
+    25,
+    65
+   ],
+   "str": 255,
+   "support_attr": [
+    25,
+    5,
+    15
+   ]
+  }
+ ]
+}

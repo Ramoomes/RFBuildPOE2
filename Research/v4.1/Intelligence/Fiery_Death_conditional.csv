@@ -1,0 +1,8 @@
+eligible_equal_life_corpses,E_explosions,p_at_least_one_if_independent,E_base_fire_as_fraction_of_one_corpse_life_before_mitigation
+0,0.0,0.0,0.0
+1,0.6,0.6,0.06
+2,1.2,0.84,0.12
+3,1.8,0.936,0.18
+5,3.0,0.98976,0.3
+8,4.8,0.99934464,0.48
+10,6.0,0.99989514,0.6

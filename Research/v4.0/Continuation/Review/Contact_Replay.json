@@ -1,0 +1,41 @@
+{
+  "moving": {
+    "fixture": "V4_Auto_Double_Boon_1026k",
+    "HP": 1500000.0,
+    "square_metres_per_second_authors": [
+      1.1211804466857966,
+      5.363515821322115,
+      0.0,
+      5.363515821322115
+    ],
+    "square_metres_per_second_quadrature": [
+      1.1210367409520876,
+      5.364330348143356,
+      0.0,
+      5.364330348143356
+    ],
+    "offset_samples": 601,
+    "phase_samples": 701
+  },
+  "threshold": {
+    "exact_first_pass_g17": {
+      "fast_37": 0.3333333333333335,
+      "radius_38": 0.40370085030932623,
+      "radius_41": 0.6136394378550212
+    },
+    "fixture": "fast_37; retain-packets hypothesis; shared phase",
+    "gain12_5_single_gap2_gap9": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "gain17_single_gap2_gap9": [
+      0.3333333333333333,
+      1,
+      0.6666666666666666
+    ],
+    "window_seconds": 1.1666666666666667,
+    "period_seconds": 0.5,
+    "measured_game_probability": false
+  }
+}

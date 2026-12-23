@@ -1,0 +1,10 @@
+{
+  "unique_native_stable_cases": 230,
+  "unique_native_dev_cases": 78,
+  "exact_native_comparisons": 78,
+  "native_comparisons": 78,
+  "distinct_native_support_names": 55,
+  "map_replacement_cases": 6,
+  "retained_resolved_probe_diagnostics": 3,
+  "spirit_profiles_total": 84
+}

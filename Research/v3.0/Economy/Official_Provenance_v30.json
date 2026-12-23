@@ -1,0 +1,3039 @@
+{
+ "source": "https://web.poecdn.com/api/currency-exchange/poe2/1797825600",
+ "hour_utc": "2026-12-21T04:00:00+00:00",
+ "sha256_uncompressed": "275a0897c81d8fa76fc40b9c5eda19fa0cc92db70fa2f9895e184e56e3fba599",
+ "next_change_id": 1797829200,
+ "league": "Conquerors of Wraeclast",
+ "league_rows": 3159,
+ "coins_per_divine": {
+  "Chaos": "24.58581454",
+  "Exalted": "310.09720590",
+  "Divine": "1.00000000"
+ },
+ "selected": [
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": 140,
+    "Metadata/Items/Currency/CurrencyModValues": 13265
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": 77,
+    "Metadata/Items/Currency/CurrencyModValues": 7049
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": 102,
+    "Metadata/Items/Currency/CurrencyModValues": 9864
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 99
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 91
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 24,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 13
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 0,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 33
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 0,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 61
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 2,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 128,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 28
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 20,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 23
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 49,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 37
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 12,
+    "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyArmourQuality",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyArmourQuality"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 14757,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 75137
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 6798,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 24977
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 8313,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 32797
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 6
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 4
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyArmourQuality",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/CurrencyArmourQuality"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 108600,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 43556
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 32495,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 8096
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 57327,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 12415
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyArmourQuality",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyArmourQuality"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 424,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 48589
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 56,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 45813
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 73,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 64749
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 136
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyArmourQuality": 106
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyAddEquipmentSocket",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 767,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 7856
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 223,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 7723
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 301,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 9502
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 24
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 2
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddEquipmentSocket|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 8374,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 10989
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 1172,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 7452
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 1858,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 10632
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 6,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddEquipmentSocket",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 15,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 1763
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 3,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 7807
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 4,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 11273
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 120
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddEquipmentSocket": 116
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLife|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLife",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLife": 54,
+    "Metadata/Items/Currency/CurrencyRerollRare": 139
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLife": 44,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLife": 81,
+    "Metadata/Items/Currency/CurrencyRerollRare": 10
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLife": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 4
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLife": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLife|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLife",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLife": 49,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 435
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLife": 74,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 186
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLife": 79,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 302
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLife": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 30
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLife": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 79078,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1067706
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 23406,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 95100
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 34303,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 117815
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 14
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 11
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 4014716,
+    "Metadata/Items/Currency/CurrencyModValues": 163294
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1015498,
+    "Metadata/Items/Currency/CurrencyModValues": 15127
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1123837,
+    "Metadata/Items/Currency/CurrencyModValues": 19873
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 23,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 25,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneFire|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneFire",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneFire": 35,
+    "Metadata/Items/Currency/CurrencyRerollRare": 21
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneFire": 80,
+    "Metadata/Items/Currency/CurrencyRerollRare": 11
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneFire": 94,
+    "Metadata/Items/Currency/CurrencyRerollRare": 12
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneFire": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneFire": 6,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneFire|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneFire",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneFire": 68,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 560
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneFire": 59,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 192
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneFire": 84,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 209
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneFire": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 15
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneFire": 3,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 4014716,
+    "Metadata/Items/Currency/CurrencyModValues": 163294
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1015498,
+    "Metadata/Items/Currency/CurrencyModValues": 15127
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1123837,
+    "Metadata/Items/Currency/CurrencyModValues": 19873
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 23,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 25,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 11059,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3429365
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 1608,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 401634
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 2198,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 489451
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 320
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 79078,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1067706
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 23406,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 95100
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 34303,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 117815
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 14
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 11
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 11059,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3429365
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 1608,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 401634
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 2198,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 489451
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 320
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyVerisiumMetal2|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 3549,
+    "Metadata/Items/Currency/CurrencyRerollRare": 549
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 774,
+    "Metadata/Items/Currency/CurrencyRerollRare": 7
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 2005,
+    "Metadata/Items/Currency/CurrencyRerollRare": 43
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 2,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 25,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyVerisiumMetal2|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 3617,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5177
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 3874,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 538
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 4957,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5270
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 3,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyVerisiumMetal2|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 264,
+    "Metadata/Items/Currency/CurrencyModValues": 5
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 991,
+    "Metadata/Items/Currency/CurrencyModValues": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 1583,
+    "Metadata/Items/Currency/CurrencyModValues": 3
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 52,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal2": 53,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneCold",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneCold"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 50,
+    "Metadata/Items/SoulCores/RuneCold": 30
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 28,
+    "Metadata/Items/SoulCores/RuneCold": 10
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 30,
+    "Metadata/Items/SoulCores/RuneCold": 18
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/SoulCores/RuneCold": 6
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 5,
+    "Metadata/Items/SoulCores/RuneCold": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/SoulCores/RuneCold",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/SoulCores/RuneCold"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 247,
+    "Metadata/Items/SoulCores/RuneCold": 83
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 290,
+    "Metadata/Items/SoulCores/RuneCold": 264
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 348,
+    "Metadata/Items/SoulCores/RuneCold": 304
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/SoulCores/RuneCold": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4,
+    "Metadata/Items/SoulCores/RuneCold": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyFlaskQuality",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyFlaskQuality"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1766,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 7595
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 130,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 464
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 231,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 3060
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 12
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 2
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyFlaskQuality",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/CurrencyFlaskQuality"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 17767,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 5999
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 7603,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 291
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 10313,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 1504
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyFlaskQuality",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyFlaskQuality"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 31,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 2584
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 5,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 6779
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 9,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 7948
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 150
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyFlaskQuality": 76
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLifeGreater|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLifeGreater",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 373,
+    "Metadata/Items/Currency/CurrencyRerollRare": 257
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 2544,
+    "Metadata/Items/Currency/CurrencyRerollRare": 52
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 2876,
+    "Metadata/Items/Currency/CurrencyRerollRare": 71
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 7,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLifeGreater|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLifeGreater",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 1100,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3844
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 778,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2186
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 926,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2787
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLifeGreater|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLifeGreater",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 84,
+    "Metadata/Items/Currency/CurrencyModValues": 6
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 183,
+    "Metadata/Items/Currency/CurrencyModValues": 2
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 263,
+    "Metadata/Items/Currency/CurrencyModValues": 4
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 4,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeGreater": 16,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneFireGreater",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneFireGreater"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 45,
+    "Metadata/Items/SoulCores/RuneFireGreater": 213
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 0,
+    "Metadata/Items/SoulCores/RuneFireGreater": 878
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 0,
+    "Metadata/Items/SoulCores/RuneFireGreater": 1096
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/SoulCores/RuneFireGreater": 6
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/SoulCores/RuneFireGreater": 4
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/SoulCores/RuneFireGreater",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/SoulCores/RuneFireGreater"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1555,
+    "Metadata/Items/SoulCores/RuneFireGreater": 1585
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 26,
+    "Metadata/Items/SoulCores/RuneFireGreater": 391
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 242,
+    "Metadata/Items/SoulCores/RuneFireGreater": 780
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/SoulCores/RuneFireGreater": 7
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2,
+    "Metadata/Items/SoulCores/RuneFireGreater": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneColdGreater|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneColdGreater",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 134,
+    "Metadata/Items/Currency/CurrencyRerollRare": 44
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 767,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 933,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 4,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneColdGreater|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneColdGreater",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 942,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 998
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 1103,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 1392,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 14
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdGreater": 7,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhanceGreater|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhanceGreater",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 5525,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1698
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 13001,
+    "Metadata/Items/Currency/CurrencyRerollRare": 975
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 15190,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1298
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 4,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhanceGreater|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhanceGreater",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 4059,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 20068
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 1274,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3027
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 2767,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4485
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhanceGreater|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhanceGreater",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 1992,
+    "Metadata/Items/Currency/CurrencyModValues": 38
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 8829,
+    "Metadata/Items/Currency/CurrencyModValues": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 10760,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 50,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceGreater": 61,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddSkillGemSocket4|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 5962,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1051
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 4303,
+    "Metadata/Items/Currency/CurrencyRerollRare": 171
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 5090,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1179
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 10,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddSkillGemSocket4|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 5723,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 15323
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 4476,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 874
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 5050,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1931
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddSkillGemSocket4|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 995,
+    "Metadata/Items/Currency/CurrencyModValues": 14
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 4679,
+    "Metadata/Items/Currency/CurrencyModValues": 14
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 5807,
+    "Metadata/Items/Currency/CurrencyModValues": 14
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 20,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket4": 81,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyUpgradeToMagic2|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 15514,
+    "Metadata/Items/Currency/CurrencyRerollRare": 773
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 17471,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1352
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 21946,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1543
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 15,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 25,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyUpgradeToMagic2|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 9382,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4240
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 3088,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 362
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 4710,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3312
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 3,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyUpgradeToMagic2|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 5599,
+    "Metadata/Items/Currency/CurrencyModValues": 19
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 20234,
+    "Metadata/Items/Currency/CurrencyModValues": 10
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 24146,
+    "Metadata/Items/Currency/CurrencyModValues": 13
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 265,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic2": 385,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLightningGreater|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLightningGreater",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 157,
+    "Metadata/Items/Currency/CurrencyRerollRare": 78
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 723,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 1017,
+    "Metadata/Items/Currency/CurrencyRerollRare": 3
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 7,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLightningGreater|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLightningGreater",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 1359,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1452
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 722,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 1113,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 113
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 2,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLightningGreater|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLightningGreater",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 100,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 260,
+    "Metadata/Items/Currency/CurrencyModValues": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 260,
+    "Metadata/Items/Currency/CurrencyModValues": 0
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 100,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningGreater": 100,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneEnhance",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneEnhance"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 190,
+    "Metadata/Items/SoulCores/RuneEnhance": 86
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1140,
+    "Metadata/Items/SoulCores/RuneEnhance": 137
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1178,
+    "Metadata/Items/SoulCores/RuneEnhance": 171
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/SoulCores/RuneEnhance": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 3,
+    "Metadata/Items/SoulCores/RuneEnhance": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/SoulCores/RuneEnhance",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/SoulCores/RuneEnhance"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4360,
+    "Metadata/Items/SoulCores/RuneEnhance": 201
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6668,
+    "Metadata/Items/SoulCores/RuneEnhance": 77
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 8222,
+    "Metadata/Items/SoulCores/RuneEnhance": 132
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6,
+    "Metadata/Items/SoulCores/RuneEnhance": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 26,
+    "Metadata/Items/SoulCores/RuneEnhance": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/SoulCores/RuneEnhance",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/SoulCores/RuneEnhance"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneEnhance": 5
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 17,
+    "Metadata/Items/SoulCores/RuneEnhance": 54
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 17,
+    "Metadata/Items/SoulCores/RuneEnhance": 80
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneEnhance": 5
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneEnhance": 5
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLifeLesser|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLifeLesser",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 145,
+    "Metadata/Items/Currency/CurrencyRerollRare": 134
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 60,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 174,
+    "Metadata/Items/Currency/CurrencyRerollRare": 57
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 2,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLifeLesser|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLifeLesser",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 142,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1203
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 10,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 25
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 38,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 307
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 25
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLifeLesser": 2,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneFireLesser",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneFireLesser"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 8,
+    "Metadata/Items/SoulCores/RuneFireLesser": 26
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 0,
+    "Metadata/Items/SoulCores/RuneFireLesser": 486
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 0,
+    "Metadata/Items/SoulCores/RuneFireLesser": 512
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/SoulCores/RuneFireLesser": 4
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/SoulCores/RuneFireLesser": 3
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/SoulCores/RuneFireLesser",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/SoulCores/RuneFireLesser"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 81,
+    "Metadata/Items/SoulCores/RuneFireLesser": 53
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 0,
+    "Metadata/Items/SoulCores/RuneFireLesser": 879
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2,
+    "Metadata/Items/SoulCores/RuneFireLesser": 905
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/SoulCores/RuneFireLesser": 4
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3,
+    "Metadata/Items/SoulCores/RuneFireLesser": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneColdLesser|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneColdLesser",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 25,
+    "Metadata/Items/Currency/CurrencyRerollRare": 16
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 189,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 210,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 4,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneColdLesser|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneColdLesser",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 121,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 184
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 398,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 209
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 432,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 225
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneColdLesser": 3,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhanceLesser|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhanceLesser",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 79,
+    "Metadata/Items/Currency/CurrencyRerollRare": 46
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 425,
+    "Metadata/Items/Currency/CurrencyRerollRare": 328
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 449,
+    "Metadata/Items/Currency/CurrencyRerollRare": 335
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 4,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhanceLesser|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhanceLesser",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 253,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1497
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 278,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1015
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 336,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1380
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 9
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhanceLesser|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhanceLesser",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 20,
+    "Metadata/Items/Currency/CurrencyModValues": 4
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 360,
+    "Metadata/Items/Currency/CurrencyModValues": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 375,
+    "Metadata/Items/Currency/CurrencyModValues": 0
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 5,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhanceLesser": 5,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyAddSkillGemSocket3",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 24,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 1293
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 3,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 3551
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 4,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 4928
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 190
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 5
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyAddSkillGemSocket3",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 134,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 2860
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 16,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 4047
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 28,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 4855
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 55
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddSkillGemSocket3",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 2,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 388
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 0,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 2963
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 0,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 3788
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 195
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket3": 193
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLightningLesser|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLightningLesser",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 38,
+    "Metadata/Items/Currency/CurrencyRerollRare": 15
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 1083,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 1109,
+    "Metadata/Items/Currency/CurrencyRerollRare": 0
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 2,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 5,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLightningLesser|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLightningLesser",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 177,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 502
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 155,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 190
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 218,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 291
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningLesser": 2,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/DistilledEmotion4",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/DistilledEmotion4"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 546,
+    "Metadata/Items/Currency/DistilledEmotion4": 761
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 628,
+    "Metadata/Items/Currency/DistilledEmotion4": 1744
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 723,
+    "Metadata/Items/Currency/DistilledEmotion4": 2124
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/DistilledEmotion4": 3
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/DistilledEmotion4": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/DistilledEmotion4|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/DistilledEmotion4",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/DistilledEmotion4": 648,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6976
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/DistilledEmotion4": 104,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5855
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/DistilledEmotion4": 356,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6987
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/DistilledEmotion4": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 16
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/DistilledEmotion4": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/DistilledEmotion4",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/DistilledEmotion4"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 2,
+    "Metadata/Items/Currency/DistilledEmotion4": 24
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 4,
+    "Metadata/Items/Currency/DistilledEmotion4": 185
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 4,
+    "Metadata/Items/Currency/DistilledEmotion4": 209
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/DistilledEmotion4": 12
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/DistilledEmotion4": 12
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyJewelleryQualityMana|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 8275,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2112
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 2461,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2559
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 7712,
+    "Metadata/Items/Currency/CurrencyRerollRare": 3153
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 3,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 5,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyJewelleryQualityMana|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 3832,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 13916
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 2402,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5181
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 3447,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 11649
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyJewelleryQualityMana|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 1656,
+    "Metadata/Items/Currency/CurrencyModValues": 37
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 450,
+    "Metadata/Items/Currency/CurrencyModValues": 23
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 1751,
+    "Metadata/Items/Currency/CurrencyModValues": 37
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 30,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyJewelleryQualityMana": 62,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyAddModToMagic",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyAddModToMagic"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 737,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 37265
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 150,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 17416
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 259,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 26669
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 75
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 35
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyAddModToMagic",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/CurrencyAddModToMagic"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 7134,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 34790
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 756,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 18941
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1865,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 23216
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 8
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 3
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddModToMagic",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyAddModToMagic"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 26,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 23516
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 11,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 69597
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 13,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 87637
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 975
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddModToMagic": 900
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyUpgradeRandomly",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 13424,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 11316
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 15369,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 1765
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 21920,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 3376
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 2,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 3
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 2,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyUpgradeRandomly",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 54971,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 4024
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 27457,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 541
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 34494,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 706
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 11,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 19,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyUpgradeRandomly",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 835,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 15040
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 76,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 1562
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 256,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 6188
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 27
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyUpgradeRandomly": 14
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyUpgradeToMagic|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 23901,
+    "Metadata/Items/Currency/CurrencyRerollRare": 444
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 16028,
+    "Metadata/Items/Currency/CurrencyRerollRare": 193
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 19943,
+    "Metadata/Items/Currency/CurrencyRerollRare": 278
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 75,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 70,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyUpgradeToMagic|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 24941,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6511
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 7518,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 2358
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 9720,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 4419
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 3,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 4,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyUpgradeToMagic|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 14547,
+    "Metadata/Items/Currency/CurrencyModValues": 20
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 15858,
+    "Metadata/Items/Currency/CurrencyModValues": 12
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 26578,
+    "Metadata/Items/Currency/CurrencyModValues": 14
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 700,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyUpgradeToMagic": 750,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneLifePerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneLifePerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 4351,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 139
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 669,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 1
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1439,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 33
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 29,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 33,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/SoulCores/RuneLifePerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/SoulCores/RuneLifePerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 113,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 82
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 43,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 255
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 48,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 315
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 5,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 4
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 2,
+    "Metadata/Items/SoulCores/RuneLifePerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneFirePerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneFirePerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1818,
+    "Metadata/Items/SoulCores/RuneFirePerfect": 62
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 380,
+    "Metadata/Items/SoulCores/RuneFirePerfect": 80
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 437,
+    "Metadata/Items/SoulCores/RuneFirePerfect": 117
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 28,
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 31,
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneFirePerfect|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneFirePerfect",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 168
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 0,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1553
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 0,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1722
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 168
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 168
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneFirePerfect|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneFirePerfect",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 62,
+    "Metadata/Items/Currency/CurrencyModValues": 94
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 486,
+    "Metadata/Items/Currency/CurrencyModValues": 13
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 537,
+    "Metadata/Items/Currency/CurrencyModValues": 20
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneFirePerfect": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneColdPerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneColdPerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1244,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 42
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 225,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 3
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 606,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 64
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 26,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 32,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/SoulCores/RuneColdPerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/SoulCores/RuneColdPerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 400,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 2
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1254,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1855,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 0
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 200,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 200,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/SoulCores/RuneColdPerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/SoulCores/RuneColdPerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 68,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 44
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 0,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 340
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 8,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 378
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 2,
+    "Metadata/Items/SoulCores/RuneColdPerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhancePerfect|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhancePerfect",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 354,
+    "Metadata/Items/Currency/CurrencyRerollRare": 9115
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 245,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2156
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 425,
+    "Metadata/Items/Currency/CurrencyRerollRare": 2787
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 26
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 24
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhancePerfect|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhancePerfect",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 20,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 9778
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3882
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 18,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 5176
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 500
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 474
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneEnhancePerfect|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneEnhancePerfect",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 310,
+    "Metadata/Items/Currency/CurrencyModValues": 401
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 2247,
+    "Metadata/Items/Currency/CurrencyModValues": 237
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 2529,
+    "Metadata/Items/Currency/CurrencyModValues": 286
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneEnhancePerfect": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyAddSkillGemSocket5",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 115699,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 8403
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 66042,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 3200
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 88899,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 4780
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 7,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 15,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyAddSkillGemSocket5",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 196686,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 1075
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 14476,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 155
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 22041,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 200
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 155,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 200,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddSkillGemSocket5",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 2818,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 4556
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 4969,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 16981
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 5346,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 18604
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyAddSkillGemSocket5": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneLightningPerfect",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneLightningPerfect"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1096,
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 35
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 712,
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 0
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 800,
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 54
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 29,
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 33,
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/SoulCores/RuneLightningPerfect|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/SoulCores/RuneLightningPerfect",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 50,
+    "Metadata/Items/Currency/CurrencyModValues": 80
+   },
+   "lowest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 443,
+    "Metadata/Items/Currency/CurrencyModValues": 4
+   },
+   "highest_stock": {
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 488,
+    "Metadata/Items/Currency/CurrencyModValues": 7
+   },
+   "lowest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 2
+   },
+   "highest_ratio": {
+    "Metadata/Items/SoulCores/RuneLightningPerfect": 1,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/EndgameDistilledEmotion2",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/EndgameDistilledEmotion2"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 17189,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 377
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 6860,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 26
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 15234,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 69
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 40,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 50,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/EndgameDistilledEmotion2",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/Currency/EndgameDistilledEmotion2"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 8703,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 19
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 3442,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 8
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6719,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 14
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 397,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 610,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/EndgameDistilledEmotion2",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/EndgameDistilledEmotion2"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 410,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 206
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 348,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 96
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 568,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 153
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 5,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 3
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 2,
+    "Metadata/Items/Currency/EndgameDistilledEmotion2": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/RuneLightning",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/RuneLightning"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 48,
+    "Metadata/Items/SoulCores/RuneLightning": 17
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 38,
+    "Metadata/Items/SoulCores/RuneLightning": 272
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 39,
+    "Metadata/Items/SoulCores/RuneLightning": 286
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 2,
+    "Metadata/Items/SoulCores/RuneLightning": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 3,
+    "Metadata/Items/SoulCores/RuneLightning": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/SoulCores/RuneLightning",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyAddModToRare",
+    "Metadata/Items/SoulCores/RuneLightning"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 723,
+    "Metadata/Items/SoulCores/RuneLightning": 102
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 281,
+    "Metadata/Items/SoulCores/RuneLightning": 19
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 416,
+    "Metadata/Items/SoulCores/RuneLightning": 60
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1,
+    "Metadata/Items/SoulCores/RuneLightning": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyAddModToRare": 12,
+    "Metadata/Items/SoulCores/RuneLightning": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/SoulCores/RuneLightning",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/SoulCores/RuneLightning"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneLightning": 13
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 0,
+    "Metadata/Items/SoulCores/RuneLightning": 515
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 0,
+    "Metadata/Items/SoulCores/RuneLightning": 515
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneLightning": 13
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/SoulCores/RuneLightning": 13
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/SoulCores/TecrodsGaze",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/SoulCores/TecrodsGaze"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 4369,
+    "Metadata/Items/SoulCores/TecrodsGaze": 9
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 5035,
+    "Metadata/Items/SoulCores/TecrodsGaze": 1
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 9909,
+    "Metadata/Items/SoulCores/TecrodsGaze": 4
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 454,
+    "Metadata/Items/SoulCores/TecrodsGaze": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 540,
+    "Metadata/Items/SoulCores/TecrodsGaze": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/SoulCores/TecrodsGaze",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/SoulCores/TecrodsGaze"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 1807,
+    "Metadata/Items/SoulCores/TecrodsGaze": 89
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 805,
+    "Metadata/Items/SoulCores/TecrodsGaze": 110
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 1388,
+    "Metadata/Items/SoulCores/TecrodsGaze": 135
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 19,
+    "Metadata/Items/SoulCores/TecrodsGaze": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 21,
+    "Metadata/Items/SoulCores/TecrodsGaze": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyCorrupt|Metadata/Items/Currency/CurrencyRerollRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyCorrupt",
+    "Metadata/Items/Currency/CurrencyRerollRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 86552,
+    "Metadata/Items/Currency/CurrencyRerollRare": 32688
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 37901,
+    "Metadata/Items/Currency/CurrencyRerollRare": 16953
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 47632,
+    "Metadata/Items/Currency/CurrencyRerollRare": 20493
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 1,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 3,
+    "Metadata/Items/Currency/CurrencyRerollRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyCorrupt|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyCorrupt",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 20839,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 97298
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 2172,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 21223
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 8876,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 32009
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 6
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 1,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyCorrupt|Metadata/Items/Currency/CurrencyModValues",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyCorrupt",
+    "Metadata/Items/Currency/CurrencyModValues"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 72393,
+    "Metadata/Items/Currency/CurrencyModValues": 1139
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 29146,
+    "Metadata/Items/Currency/CurrencyModValues": 239
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 42774,
+    "Metadata/Items/Currency/CurrencyModValues": 323
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 60,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyCorrupt": 72,
+    "Metadata/Items/Currency/CurrencyModValues": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyVerisiumMetal1",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyRerollRare",
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 6889,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 3333366
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 2881,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 970484
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 4224,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 1405565
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 550
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyRerollRare": 1,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 200
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyVerisiumMetal1|Metadata/Items/Currency/CurrencyAddModToRare",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1",
+    "Metadata/Items/Currency/CurrencyAddModToRare"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 791546,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 24225
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 72661,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 12123
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 191871,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 16856
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 4,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 39,
+    "Metadata/Items/Currency/CurrencyAddModToRare": 1
+   }
+  },
+  {
+   "league": "Conquerors of Wraeclast",
+   "market_id": "Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyVerisiumMetal1",
+   "market_pair": [
+    "Metadata/Items/Currency/CurrencyModValues",
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1"
+   ],
+   "volume_traded": {
+    "Metadata/Items/Currency/CurrencyModValues": 177,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 1684719
+   },
+   "lowest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 148,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 573691
+   },
+   "highest_stock": {
+    "Metadata/Items/Currency/CurrencyModValues": 187,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 1312213
+   },
+   "lowest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 11900
+   },
+   "highest_ratio": {
+    "Metadata/Items/Currency/CurrencyModValues": 1,
+    "Metadata/Items/Currency/CurrencyVerisiumMetal1": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+  "scope": "Stable = native numeric on generation inputs; Dev = final XML native code; final numerical comparison applies only with non-null second_engine_exact_deltas. Empty object means exact parity on listed fields.",
+  "records": [
+    {
+      "id": "MP2_F_HardM",
+      "file_sha256": "1ceb4508e1258831b6f87080e1b0ceacb825893eabd0108404cad17681e6486d",
+      "code_sha256": "dc716103df3027959f68a59b60deb84ddfe8136fb93e88c995ff7093f3a7122d",
+      "planner_sha256": "481e56be1532cde5a4148a5d0e5ac12e4f751ee72cde21b309421bfcd950de6c",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MP2_F_RecM",
+      "file_sha256": "1287f269fd83251a5492105e1aaba9e0aeb8b26285c883cb505b78c7e8b6f428",
+      "code_sha256": "a6cce06a2817207a106c34d6969d291d4ca7b7e86084e1792a65d82353cad19f",
+      "planner_sha256": "750af789fe0b8d39a56496e419e4434761db677fbb1ae1b41a421bac61b9d8b6",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MP3_S_Freeze",
+      "file_sha256": "1833d5ead42aac2b19dfce6b323858b3d8279221a15046adba1842f8891a29b8",
+      "code_sha256": "81da581439e1c844b67d64ab3fc60e3f8e7723df0495ec4210a53edcebd525ac",
+      "planner_sha256": "1118e64f58fb59abe460a9de34735ecc0ca4f3e5d5e159122c1222d5f1c34755",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MPR_0",
+      "file_sha256": "29ac5fb9c29fb4b1b867007268770d33c0c6ea0491c1a0fa423c894f3ef6f859",
+      "code_sha256": "de6ab5953302f028c45012cb80929d3710d91f246db66ff9a76fd00927b9fe7a",
+      "planner_sha256": "b220d57bc6ce88bd3ebcdd47b79ef85c36f0f26b1f6fec82c19048d44b5f46c3",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MPR_4",
+      "file_sha256": "a3e4296bf12a94b09702ef3f8d7f7882184d0b691a3b4311c60d6a846106f129",
+      "code_sha256": "f39ce93841f18d51b5e1ee21f1977025525d78515c21567e00b0136f1d7a0531",
+      "planner_sha256": "5c8b1fbd6ffe4f5c34833015d2847b3106966d3233ead742dc3b0688d2ef81ee",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MPT_Long_HybridQ",
+      "file_sha256": "e6869b7f82e7eb475ca4a1caad1e8d99478deedc9991e3e8e1399771ea2c2712",
+      "code_sha256": "9818b10d28a836ed31361f4a7840df9bd29c6af10d568920284b308a9d7bd76f",
+      "planner_sha256": "03f84333c9739ba1e856ce97eab470d8464cb3f0ff673fddf3d029c837d2c29f",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MPT_Peak_HybridQ",
+      "file_sha256": "23f98ececcadc02b83b817c9a0511e85786d58390c6946f0bf4a72e84e1adb81",
+      "code_sha256": "556282fc02af2897672191541443fd9dfb03c04c924d0bbed3d163d7c28db932",
+      "planner_sha256": "8deb28f2fc5379e174c65a7199b6d6e41eefdd67f9c19fc7eaa444426f8c4317",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MP_F_M7",
+      "file_sha256": "8127ec5654d3292a3e391484aac45f697e784c4edd66c5f1c39a56f296ef8003",
+      "code_sha256": "86f3138e286274567e72f1d946e63c6a1eb5520c3ff5d5daae6593dad8638a74",
+      "planner_sha256": "9802ea58205516c7533301fc8bb09fabdebccc21e61a1be81c966408237760ca",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MP_L_M7",
+      "file_sha256": "ea967fcf4311a863e50ca0ad11d70728538d926afa64a72e2b7eb9ec84f19f99",
+      "code_sha256": "b57b449d14116ee45a679f1f9580008b71ebeffa415975f8c5502571a39fc686",
+      "planner_sha256": "fc758bcc085c61e15bee2d3e1c9bcbb8f4ffd06e882e47851ed3c0cb773bb73f",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MP_S_2V6GM",
+      "file_sha256": "b509f4d29719b95dd72e8dad980ca9b5c7e56873085a5de62dc28486b7984754",
+      "code_sha256": "d6553e5d4d72852ddde68b45e3306402d00db6e97c795a5997534300e6379d4f",
+      "planner_sha256": "cb25253ad580254c9ccf87e8580dda23777d1433eb66d2041e0b60eb11c84cee",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24"
+      ],
+      "second_engine_exact_deltas": {}
+    },
+    {
+      "id": "MP_S_M7",
+      "file_sha256": "46c2d3b61f5d54a17f9a9bff9699fda498f47e3fd8a2265b2c9885d65fa8cb78",
+      "code_sha256": "143aeecef71be32a408745df937bc061bde74e13ad5bfa85a731d1d5a3d06083",
+      "planner_sha256": "efbfb6d6eac5a4424a958abc2eb298acc26da258d9eb4b8db1d3a55f39b925cc",
+      "native_code": true,
+      "native_planner_tree_read": true,
+      "planner_native_unknown": 0,
+      "planner_native_loadout_loss": "item-granted skills via helm notes and PoB; not game/client. Planner is guide metadata; no item purchase or automatic loadout",
+      "hybrid_exact_ids": [
+        "19",
+        "20",
+        "22",
+        "23",
+        "24",
+        "30",
+        "31"
+      ],
+      "second_engine_exact_deltas": {}
+    }
+  ]
+}

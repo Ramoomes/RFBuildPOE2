@@ -1,0 +1,20 @@
+[
+  {
+    "case": "V4_Auto_Double_Boon_B17_D17",
+    "xml_exact_compact_code": true,
+    "actual_socket_count": 5,
+    "machine_support_ids": 4,
+    "Despair_is_separate_true_skill_with_manual_embedding_instruction": true,
+    "item_skill_tooltip_present": true,
+    "game_client_confirmed": false
+  },
+  {
+    "case": "V4_Auto_Double_Boon_B19_D18",
+    "xml_exact_compact_code": true,
+    "actual_socket_count": 5,
+    "machine_support_ids": 4,
+    "Despair_is_separate_true_skill_with_manual_embedding_instruction": true,
+    "item_skill_tooltip_present": true,
+    "game_client_confirmed": false
+  }
+]

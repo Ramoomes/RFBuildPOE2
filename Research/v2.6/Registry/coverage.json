@@ -1,0 +1,37 @@
+{
+  "reg": 60,
+  "sockets": 66,
+  "matrix": 1380,
+  "unique_names": 14,
+  "unique_name_bases": 16,
+  "keystone_anchors": 38,
+  "tree_m000_usable_nodes": 124,
+  "node_catalog": 5443,
+  "inaccessible_public_slotids": "two raw jewelSlots IDs have no isSocket in parsed tree; identified separately from all native Socket nodes",
+  "nonordinary": [
+    [
+      3367,
+      "Sinister Jewel Socket"
+    ],
+    [
+      11184,
+      "Zarokh's Gift"
+    ],
+    [
+      23960,
+      "Sinister Jewel Socket"
+    ],
+    [
+      26178,
+      "Sinister Jewel Socket"
+    ],
+    [
+      39087,
+      "Sinister Jewel Socket"
+    ],
+    [
+      62152,
+      "Sinister Jewel Socket"
+    ]
+  ]
+}

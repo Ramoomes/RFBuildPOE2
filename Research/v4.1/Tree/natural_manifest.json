@@ -1,0 +1,562 @@
+[
+ {
+  "id": "L70_recovery_0",
+  "level": 70,
+  "path": "recovery",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "1ad5c3ad88e2d5beb038c3647081f5834f40c4edf0eccb992ab2e92f2afeab47"
+ },
+ {
+  "id": "L70_recovery_1",
+  "level": 70,
+  "path": "recovery",
+  "earned": 1,
+  "last": 11329,
+  "label": "Life Regeneration",
+  "nodes": [
+   11329
+  ],
+  "sha256": "afea946813cb52a37a12b944fe598573236505eab8a3553ec7d7417921c37dae"
+ },
+ {
+  "id": "L70_recovery_2",
+  "level": 70,
+  "path": "recovery",
+  "earned": 2,
+  "last": 39759,
+  "label": "Life Regeneration",
+  "nodes": [
+   11329,
+   39759
+  ],
+  "sha256": "5a375aa017dd9e6f8930668bcf70a274c4b46aa68824c092e5933e8f91cc227f"
+ },
+ {
+  "id": "L70_recovery_3",
+  "level": 70,
+  "path": "recovery",
+  "earned": 3,
+  "last": 15374,
+  "label": "Hale Heart",
+  "nodes": [
+   11329,
+   39759,
+   15374
+  ],
+  "sha256": "0031d816b53832d1d30d691c725694b61d4c126fe84d82abd41e2a5bbd8e32e9"
+ },
+ {
+  "id": "L70_recovery_4",
+  "level": 70,
+  "path": "recovery",
+  "earned": 4,
+  "last": 53329,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   11329,
+   39759,
+   15374,
+   53329
+  ],
+  "sha256": "5b13b1fee9ac70c4158858762a72e8761d701aad7a0f0553351cd845418980be"
+ },
+ {
+  "id": "L70_recovery_5",
+  "level": 70,
+  "path": "recovery",
+  "earned": 5,
+  "last": 64724,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   11329,
+   39759,
+   15374,
+   53329,
+   64724
+  ],
+  "sha256": "82b68d73bff2ec24bcaed51c5e28aefceb558b7a736ac5834f40b94ac000cc20"
+ },
+ {
+  "id": "L70_damage_0",
+  "level": 70,
+  "path": "damage",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "1ad5c3ad88e2d5beb038c3647081f5834f40c4edf0eccb992ab2e92f2afeab47"
+ },
+ {
+  "id": "L70_damage_1",
+  "level": 70,
+  "path": "damage",
+  "earned": 1,
+  "last": 53329,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   53329
+  ],
+  "sha256": "8b77350fdbc45b47a7f82a253dacadfa1433a0e534c8295d5aede87e74b40698"
+ },
+ {
+  "id": "L70_damage_2",
+  "level": 70,
+  "path": "damage",
+  "earned": 2,
+  "last": 64724,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   53329,
+   64724
+  ],
+  "sha256": "9f772d0ae86d6219ba490efb3643c5a6dd9527fb62c0b46899206684f5625943"
+ },
+ {
+  "id": "L70_damage_3",
+  "level": 70,
+  "path": "damage",
+  "earned": 3,
+  "last": 11525,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   53329,
+   64724,
+   11525
+  ],
+  "sha256": "58fc2c5a19d75b80f730867ee02748e63f1c34ca9fd9de4d48ae09f498595df8"
+ },
+ {
+  "id": "L70_damage_4",
+  "level": 70,
+  "path": "damage",
+  "earned": 4,
+  "last": 53030,
+  "label": "Immolation",
+  "nodes": [
+   53329,
+   64724,
+   11525,
+   53030
+  ],
+  "sha256": "5f02b52dc41c57f2a17d12b4b81de9cd6ba0b5676509fda08c78e9abb8c83f5d"
+ },
+ {
+  "id": "L70_damage_5",
+  "level": 70,
+  "path": "damage",
+  "earned": 5,
+  "last": 11329,
+  "label": "Life Regeneration",
+  "nodes": [
+   53329,
+   64724,
+   11525,
+   53030,
+   11329
+  ],
+  "sha256": "2acaabf8c433e470e5537b676d485a0b91fd75b5e1d323e322a2dcaaaeee553e"
+ },
+ {
+  "id": "L70_alternative_0",
+  "level": 70,
+  "path": "alternative",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "1ad5c3ad88e2d5beb038c3647081f5834f40c4edf0eccb992ab2e92f2afeab47"
+ },
+ {
+  "id": "L70_alternative_1",
+  "level": 70,
+  "path": "alternative",
+  "earned": 1,
+  "last": 43461,
+  "label": "Fire Damage and Attack Damage",
+  "nodes": [
+   43461
+  ],
+  "sha256": "c79c7319193552f945193b6221d0d39fac4e024daf5709582cd555c8ca01db96"
+ },
+ {
+  "id": "L70_alternative_2",
+  "level": 70,
+  "path": "alternative",
+  "earned": 2,
+  "last": 25990,
+  "label": "Fire Damage and Attack Damage",
+  "nodes": [
+   43461,
+   25990
+  ],
+  "sha256": "8b33f4606703b89892d2de7b2d12127c9341064d9d8cff87a6c8504eaeed31f5"
+ },
+ {
+  "id": "L70_alternative_3",
+  "level": 70,
+  "path": "alternative",
+  "earned": 3,
+  "last": 25753,
+  "label": "Blazing Arms",
+  "nodes": [
+   43461,
+   25990,
+   25753
+  ],
+  "sha256": "918842c116025ed9ba57387db10832d4fd4631693e244bcb9a7a5b787bf8ef65"
+ },
+ {
+  "id": "L70_alternative_4",
+  "level": 70,
+  "path": "alternative",
+  "earned": 4,
+  "last": 9796,
+  "label": "Flammability Magnitude",
+  "nodes": [
+   43461,
+   25990,
+   25753,
+   9796
+  ],
+  "sha256": "16cfa57a280165c3fb86a5ea188ab969cb65d195ab56a142e900d25419226cfe"
+ },
+ {
+  "id": "L70_alternative_5",
+  "level": 70,
+  "path": "alternative",
+  "earned": 5,
+  "last": 62310,
+  "label": "Incendiary",
+  "nodes": [
+   43461,
+   25990,
+   25753,
+   9796,
+   62310
+  ],
+  "sha256": "9ded2df73a292a4d6d0bd0512e714a7bd8d5e6bbbfffa0aa80e5b6d1e9d7ddce"
+ },
+ {
+  "id": "L70_contact_0",
+  "level": 70,
+  "path": "contact",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "1ad5c3ad88e2d5beb038c3647081f5834f40c4edf0eccb992ab2e92f2afeab47"
+ },
+ {
+  "id": "L70_contact_1",
+  "level": 70,
+  "path": "contact",
+  "earned": 1,
+  "last": 9796,
+  "label": "Flammability Magnitude",
+  "nodes": [
+   9796
+  ],
+  "sha256": "6a0cbca190ed31273b86941b6fc7c9590a26f7c84fb222f3a282550ab5e04b25"
+ },
+ {
+  "id": "L70_contact_2",
+  "level": 70,
+  "path": "contact",
+  "earned": 2,
+  "last": 62310,
+  "label": "Incendiary",
+  "nodes": [
+   9796,
+   62310
+  ],
+  "sha256": "1a57294d41293cb5ab40d223dd3fcc7814e7fca27a39a1e1913fa02948fb63bd"
+ },
+ {
+  "id": "L70_contact_3",
+  "level": 70,
+  "path": "contact",
+  "earned": 3,
+  "last": 53329,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   9796,
+   62310,
+   53329
+  ],
+  "sha256": "0d95239014bd40d268f0b886e32b0a8a42743301c024500bd33bcf870322d069"
+ },
+ {
+  "id": "L70_contact_4",
+  "level": 70,
+  "path": "contact",
+  "earned": 4,
+  "last": 64724,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   9796,
+   62310,
+   53329,
+   64724
+  ],
+  "sha256": "c56e6bef9a092f6a83543e11f14a92c296e01de1b9edd27ca1644ce78e44e23a"
+ },
+ {
+  "id": "L70_contact_5",
+  "level": 70,
+  "path": "contact",
+  "earned": 5,
+  "last": 11525,
+  "label": "Flammability and Ignite Magnitude",
+  "nodes": [
+   9796,
+   62310,
+   53329,
+   64724,
+   11525
+  ],
+  "sha256": "5325e65f66d67a023f20ad63a9998cc186304b45ffa6b0741ea07413982f0463"
+ },
+ {
+  "id": "L80_balanced_0",
+  "level": 80,
+  "path": "balanced",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "b70fdad479dd69aee9745554c0422ebb4d9d8ca9e65242f559d5e9eb9c205654"
+ },
+ {
+  "id": "L80_balanced_1",
+  "level": 80,
+  "path": "balanced",
+  "earned": 1,
+  "last": 13610,
+  "label": "Faster Ignites and Flammability Magnitude",
+  "nodes": [
+   13610
+  ],
+  "sha256": "3cf55a67bddaa5b4be1ebc10fb930b6ee5a17185d71ba6f5010553b29c3d893e"
+ },
+ {
+  "id": "L80_balanced_2",
+  "level": 80,
+  "path": "balanced",
+  "earned": 2,
+  "last": 38707,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   38707
+  ],
+  "sha256": "800753b60265e693037b0a3504119ed36a5c7d3974fc1ca04d8ba925972b0cfb"
+ },
+ {
+  "id": "L80_balanced_3",
+  "level": 80,
+  "path": "balanced",
+  "earned": 3,
+  "last": 49734,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   38707,
+   49734
+  ],
+  "sha256": "a5da7e3dee0531a8a1da4c9ef9a9ac3a159c0c7a7cf25c3578d87902cba40cc9"
+ },
+ {
+  "id": "L80_balanced_4",
+  "level": 80,
+  "path": "balanced",
+  "earned": 4,
+  "last": 20115,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   38707,
+   49734,
+   20115
+  ],
+  "sha256": "849b048cf7ece0b5c25d7b9085a911a85d6beb491df7daab0f2238e0314da774"
+ },
+ {
+  "id": "L80_balanced_5",
+  "level": 80,
+  "path": "balanced",
+  "earned": 5,
+  "last": 51821,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   38707,
+   49734,
+   20115,
+   51821
+  ],
+  "sha256": "812ce4f3921ca7f78e2001e5b4bd234296f6e2ccd8491f5c62220002f630094c"
+ },
+ {
+  "id": "L80_stats_0",
+  "level": 80,
+  "path": "stats",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "b70fdad479dd69aee9745554c0422ebb4d9d8ca9e65242f559d5e9eb9c205654"
+ },
+ {
+  "id": "L80_stats_1",
+  "level": 80,
+  "path": "stats",
+  "earned": 1,
+  "last": 38707,
+  "label": "Attribute",
+  "nodes": [
+   38707
+  ],
+  "sha256": "cf776f9b13a4fdc447a71f18da5b41c5c976cb8a39d4dc7f4649f37f134c31d5"
+ },
+ {
+  "id": "L80_stats_2",
+  "level": 80,
+  "path": "stats",
+  "earned": 2,
+  "last": 49734,
+  "label": "Attribute",
+  "nodes": [
+   38707,
+   49734
+  ],
+  "sha256": "b4a95c6956acbc8b9e80c2733269ecdff464abf87326be625565d15bcaf3b202"
+ },
+ {
+  "id": "L80_stats_3",
+  "level": 80,
+  "path": "stats",
+  "earned": 3,
+  "last": 20115,
+  "label": "Attribute",
+  "nodes": [
+   38707,
+   49734,
+   20115
+  ],
+  "sha256": "7d3bf90c1005d40de8b63ce01766f756bc30c3045d7c8c59f12d3010ad3d162f"
+ },
+ {
+  "id": "L80_stats_4",
+  "level": 80,
+  "path": "stats",
+  "earned": 4,
+  "last": 51821,
+  "label": "Attribute",
+  "nodes": [
+   38707,
+   49734,
+   20115,
+   51821
+  ],
+  "sha256": "330c258acde374733daf9cc102e1c83d177998b34ea854401f5e9cfa525436ca"
+ },
+ {
+  "id": "L80_stats_5",
+  "level": 80,
+  "path": "stats",
+  "earned": 5,
+  "last": 38876,
+  "label": "Attribute",
+  "nodes": [
+   38707,
+   49734,
+   20115,
+   51821,
+   38876
+  ],
+  "sha256": "8e412c11f29f38f5b2f0d609311baa461a00865363ef9d5d343a57058dd31129"
+ },
+ {
+  "id": "L80_contact_0",
+  "level": 80,
+  "path": "contact",
+  "earned": 0,
+  "last": null,
+  "label": "",
+  "nodes": [],
+  "sha256": "b70fdad479dd69aee9745554c0422ebb4d9d8ca9e65242f559d5e9eb9c205654"
+ },
+ {
+  "id": "L80_contact_1",
+  "level": 80,
+  "path": "contact",
+  "earned": 1,
+  "last": 13610,
+  "label": "Faster Ignites and Flammability Magnitude",
+  "nodes": [
+   13610
+  ],
+  "sha256": "3cf55a67bddaa5b4be1ebc10fb930b6ee5a17185d71ba6f5010553b29c3d893e"
+ },
+ {
+  "id": "L80_contact_2",
+  "level": 80,
+  "path": "contact",
+  "earned": 2,
+  "last": 41447,
+  "label": "Attack Area and Flammability Magnitude",
+  "nodes": [
+   13610,
+   41447
+  ],
+  "sha256": "3c56b8f1893f020d2c3f1de36b9903c73a16b84a7909a5f69995eaeb3e9a4888"
+ },
+ {
+  "id": "L80_contact_3",
+  "level": 80,
+  "path": "contact",
+  "earned": 3,
+  "last": 38707,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   41447,
+   38707
+  ],
+  "sha256": "eec567c891950024d95b3191ebd235246a595d4427c3374aa7493f672b90bb58"
+ },
+ {
+  "id": "L80_contact_4",
+  "level": 80,
+  "path": "contact",
+  "earned": 4,
+  "last": 49734,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   41447,
+   38707,
+   49734
+  ],
+  "sha256": "1ba8384cc97087c7d5d8663c9cb79d1c6d696db823ec7cd5621a90ba2a2f6e33"
+ },
+ {
+  "id": "L80_contact_5",
+  "level": 80,
+  "path": "contact",
+  "earned": 5,
+  "last": 20115,
+  "label": "Attribute",
+  "nodes": [
+   13610,
+   41447,
+   38707,
+   49734,
+   20115
+  ],
+  "sha256": "88ba58884cc5618eb9ff3abb6b8732b8ad1bd35bd65bfaaeed36b2109fc92ac0"
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "stable_contexts": 744,
+  "dev_contexts": 344,
+  "all_shared_equal": true,
+  "unique_xml": 186,
+  "practical_rows": 10,
+  "target_gated_rows": 168,
+  "insufficient_actual_spirit_rows": 444,
+  "no_stack_source_rows": 46
+}

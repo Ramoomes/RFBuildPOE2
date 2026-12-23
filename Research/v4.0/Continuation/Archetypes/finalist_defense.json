@@ -1,0 +1,682 @@
+{
+  "stable": "fe64d19f40608af7595d4a737441c7651aa33e2f",
+  "dev": "e18d730c3521b3845ae0e251cbc07a4b3c8db9c7",
+  "scope": "Pinnacle L83, zero Wither; curse in effect. Missing depleted hits and typed Recoup expanded. Actual enabled groups from XML.",
+  "exact_stable_dev": [
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 15617,
+        "Cold": 30112,
+        "Fire": 30112,
+        "Lightning": 30112,
+        "Physical": 12040
+      },
+      "duration": 1.7565055762082,
+      "ehp": 58544.568197374,
+      "free": 9,
+      "freeze_immune": false,
+      "id": "V4_Auto_Boon_1009k",
+      "life": 3905,
+      "model": 1009133.7658802,
+      "move": 1.269,
+      "native": 864971.79932592,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 306.6,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 1,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 5,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II",
+          "Heightened Curse",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ]
+      ],
+      "source_xml_sha256": "5de8cf409788b3142efae331f091f17e46b64ca7abda81005eefed7d671aaf30",
+      "source_id": "V4_Auto_Boon_1009k"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 16217,
+        "Cold": 31266,
+        "Fire": 31266,
+        "Lightning": 31266,
+        "Physical": 12468
+      },
+      "duration": 1.7830188679245,
+      "ehp": 60589.839512752,
+      "free": 20,
+      "freeze_immune": false,
+      "id": "V4_Auto_Despair_S17",
+      "life": 4055,
+      "model": 969682.2873738,
+      "move": 1.269,
+      "native": 831156.2463204,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 315.7,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 111,
+      "boons_required": 0,
+      "dialla_in_groups": false,
+      "blasphemy_link_slots": 2,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II"
+        ]
+      ],
+      "source_xml_sha256": "6efcdf3558ba0ab9beaefd1eb7559f31eef42c3159748724b8f800e0a7d946a2",
+      "source_id": "V4_Auto_Despair_S17"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 15905,
+        "Cold": 30666,
+        "Fire": 30666,
+        "Lightning": 30666,
+        "Physical": 12248
+      },
+      "duration": 1.7830188679245,
+      "ehp": 59526.298428755,
+      "free": 20,
+      "freeze_immune": false,
+      "id": "V4_Auto_Despair_S20",
+      "life": 3977,
+      "model": 977830.878024,
+      "move": 1.269,
+      "native": 838140.752592,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 311,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 111,
+      "boons_required": 0,
+      "dialla_in_groups": false,
+      "blasphemy_link_slots": 2,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II"
+        ]
+      ],
+      "source_xml_sha256": "f05776e74b3c9562d584b861fce75c0681f10579732a60956dc4b63c9877cacc",
+      "source_id": "V4_Auto_Despair_S20"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 15837,
+        "Cold": 30535,
+        "Fire": 30535,
+        "Lightning": 30535,
+        "Physical": 12201
+      },
+      "duration": 1.7565055762082,
+      "ehp": 59294.501013012,
+      "free": 9,
+      "freeze_immune": false,
+      "id": "V4_Auto_Double_Boon_1026k",
+      "life": 3960,
+      "model": 1025676.9423701,
+      "move": 1.269,
+      "native": 879151.66488864,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 309.9,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 2,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 5,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II",
+          "Heightened Curse",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ]
+      ],
+      "source_xml_sha256": "3e106c55082e130d65f3830394b32bda9396a56f09811a6ccfdfdf1245c77192",
+      "source_id": "V4_Auto_Double_Boon_1026k"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 16261,
+        "Cold": 31350,
+        "Fire": 31350,
+        "Lightning": 31350,
+        "Physical": 12502
+      },
+      "duration": 1.7565055762082,
+      "ehp": 60739.826075879,
+      "free": 11,
+      "freeze_immune": false,
+      "id": "V4_Auto_Double_Boon_Wither",
+      "life": 4066,
+      "model": 984319.00114548,
+      "move": 1.269,
+      "native": 843702.00098184,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 316.3,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 2,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 4,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ],
+        [
+          "Withering Presence"
+        ]
+      ],
+      "source_xml_sha256": "17ebe34b32b6aedba49d4cf302fc57f231f367d99433d7813b91c099e5f9bc57",
+      "source_id": "V4_Auto_Double_Boon_Wither"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 16109,
+        "Cold": 31058,
+        "Fire": 31058,
+        "Lightning": 31058,
+        "Physical": 12395
+      },
+      "duration": 1.7830188679245,
+      "ehp": 60221.690675984,
+      "free": 11,
+      "freeze_immune": false,
+      "id": "V4_Manual_Despair_S18",
+      "life": 4028,
+      "model": 1075613.9658264,
+      "move": 1.269,
+      "native": 921954.8278512,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 314,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 111,
+      "boons_required": 0,
+      "dialla_in_groups": false,
+      "blasphemy_link_slots": 0,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Time of Need",
+          "Vitality II"
+        ],
+        [
+          "Withering Presence"
+        ],
+        [
+          "Despair"
+        ]
+      ],
+      "source_xml_sha256": "e502df2db26c785e9258dcfd11f7f54e21f50abeeaed75a45b29267c0e114f79",
+      "source_id": "V4_Manual_Despair_S18"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 16161,
+        "Cold": 31158,
+        "Fire": 31158,
+        "Lightning": 31158,
+        "Physical": 12429
+      },
+      "duration": 1.7565055762082,
+      "ehp": 60398.947523316,
+      "free": 9,
+      "freeze_immune": false,
+      "id": "V4_Auto_Double_Boon_B17_D17",
+      "life": 4041,
+      "model": 1017405.3541252,
+      "move": 1.269,
+      "native": 872061.73210728,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 314.8,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 2,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 5,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II",
+          "Heightened Curse",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ]
+      ],
+      "source_xml_sha256": "1d9f8ef5a299dc9e26aa29bde24148cf33f03988d480977752433e3b4fa0a2aa",
+      "source_id": "V4_Auto_Double_Boon_B17_D17"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 15949,
+        "Cold": 30750,
+        "Fire": 30750,
+        "Lightning": 30750,
+        "Physical": 12282
+      },
+      "duration": 1.7565055762082,
+      "ehp": 59676.284991883,
+      "free": 9,
+      "freeze_immune": false,
+      "id": "V4_Auto_Double_Boon_B19_D18",
+      "life": 3988,
+      "model": 1025676.9423701,
+      "move": 1.269,
+      "native": 879151.66488864,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 311.6,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 2,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 5,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Vitality II",
+          "Heightened Curse",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ]
+      ],
+      "source_xml_sha256": "2c2f913225a83df672aca479e5ca87a2079f1ca562a431b5a35fe2febd537153",
+      "source_id": "V4_Auto_Double_Boon_B19_D18"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 15673,
+        "Cold": 30227,
+        "Fire": 30227,
+        "Lightning": 30227,
+        "Physical": 12167
+      },
+      "duration": 1.8975903614458,
+      "ehp": 60524.843370914,
+      "free": 3,
+      "freeze_immune": false,
+      "id": "V4_Triple_NoBoons",
+      "life": 3919,
+      "model": 873356.95622448,
+      "move": 1.269,
+      "native": 746532.84376944,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 6,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 306.2,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 111,
+      "boons_required": 0,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 3,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ],
+        [
+          "Withering Presence",
+          "Prolonged Duration I"
+        ],
+        [
+          "Time of Need",
+          "Cooldown Recovery II"
+        ]
+      ],
+      "source_xml_sha256": "c79101d9a9a565a8ccf46aff52745208eb943f22de12a1f77c6a618e09bbdb87",
+      "source_id": "V4_Triple_NoBoons"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 16109,
+        "Cold": 31058,
+        "Fire": 31058,
+        "Lightning": 31058,
+        "Physical": 12395
+      },
+      "duration": 1.7565055762082,
+      "ehp": 60221.690675984,
+      "free": 6,
+      "freeze_immune": false,
+      "id": "V4_Triple_Ordinary",
+      "life": 4028,
+      "model": 949717.36820142,
+      "move": 1.269,
+      "native": 811804.61506326,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 300.3,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 2,
+      "dialla_in_groups": false,
+      "blasphemy_link_slots": 2,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Chaos Mastery"
+        ],
+        [
+          "Withering Presence",
+          "Prolonged Duration I"
+        ],
+        [
+          "Time of Need",
+          "Cooldown Recovery II"
+        ]
+      ],
+      "source_xml_sha256": "2f089d26e89d8fbc49be525bad1e39c5e93f89f0708637d77b01ee48a3211d91",
+      "source_id": "V4_Triple_Ordinary"
+    },
+    {
+      "chill_immune": false,
+      "dry": {
+        "Chaos": 15789,
+        "Cold": 30443,
+        "Fire": 30443,
+        "Lightning": 30443,
+        "Physical": 12167
+      },
+      "duration": 1.7565055762082,
+      "ehp": 59130.879307782,
+      "free": 13,
+      "freeze_immune": false,
+      "id": "V4_Triple_Peak",
+      "life": 3948,
+      "model": 953055.39772872,
+      "move": 1.269,
+      "native": 814657.91423016,
+      "phys_mitigated_recoup": 0,
+      "radius": 3.7,
+      "recoup": 0,
+      "recoup_type_specific": {
+        "Chaos": 0,
+        "Cold": 0,
+        "Fire": 0,
+        "Lightning": 0,
+        "Physical": 0
+      },
+      "regen": 311.1,
+      "res": [
+        90,
+        90,
+        90,
+        75
+      ],
+      "total": 121,
+      "boons_required": 2,
+      "dialla_in_groups": true,
+      "blasphemy_link_slots": 3,
+      "groups": [
+        [
+          "Radiance",
+          "Scouring Flame",
+          "Ignite III",
+          "Magnified Area II",
+          "Swift Affliction II",
+          "Fire Mastery"
+        ],
+        [
+          "Blasphemy",
+          "Despair",
+          "Dialla's Desire",
+          "Chaos Mastery"
+        ],
+        [
+          "Withering Presence",
+          "Prolonged Duration I"
+        ],
+        [
+          "Time of Need",
+          "Cooldown Recovery II"
+        ]
+      ],
+      "source_xml_sha256": "59465da6417799163378363c002aba0c25342426d103f50c61ecd0ecd2bfd7a1",
+      "source_id": "V4_Triple_Peak"
+    }
+  ]
+}

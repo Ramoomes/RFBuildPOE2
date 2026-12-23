@@ -1,5 +1,7 @@
 # Kitava RF — Path of Exile 2
 
+**MASTER PLAN 2.0 / Kitava RF v4.0:** [исследовательский отчёт](Research/v4.0/REPORT.md) · [внешние сборки и мета](Research/v4.0/External_Build_Intelligence.md) · [точка продолжения](Research/v4.0/STATE.json). Game LIVE и полный рыночный комплект не подтверждены.
+
 **Human Edition 3.0:** [стандарт карточек](PLANNER_STYLE_STANDARD.md) · [проверки Planner, Spirit и ручных навыков](Research/Human_Edition_3.0/REPORT.md). Персональные карточки поставляются владельцу отдельно; игровая механика 45 вариантов не изменяется.
 
 **MASTER PLAN 1.0:** [состояние](Research/MasterPlan/STATE.json) · [контрольная точка](Research/MasterPlan/CHECKPOINT.md) · [доказательства](Research/MasterPlan/EVIDENCE.csv).

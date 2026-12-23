@@ -1,0 +1,74 @@
+[
+  {
+    "stacks": 0,
+    "id": "DOUBLE_diallawithermastery_0_16_16_20_20",
+    "light": 984319.00114548,
+    "active": 843702.00098184,
+    "spirit": 11,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 0,
+    "id": "DOUBLE_heightdiallamastery_8_20_20_20_20",
+    "light": 1025676.9423701,
+    "active": 879151.66488864,
+    "spirit": 9,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 1,
+    "id": "DOUBLE_diallawithermastery_0_16_16_20_20",
+    "light": 1033534.9512028,
+    "active": 885887.10103093,
+    "spirit": 11,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 1,
+    "id": "DOUBLE_heightdiallamastery_8_20_20_20_20",
+    "light": 1025676.9423701,
+    "active": 879151.66488864,
+    "spirit": 9,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 3,
+    "id": "DOUBLE_diallawithermastery_0_16_16_20_20",
+    "light": 1131966.8513173,
+    "active": 970257.30112912,
+    "spirit": 11,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 3,
+    "id": "DOUBLE_heightdiallamastery_8_20_20_20_20",
+    "light": 1025676.9423701,
+    "active": 879151.66488864,
+    "spirit": 9,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 10,
+    "id": "DOUBLE_diallawithermastery_0_16_16_20_20",
+    "light": 1476478.5017182,
+    "active": 1265553.0014728,
+    "spirit": 11,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  },
+  {
+    "stacks": 10,
+    "id": "DOUBLE_heightdiallamastery_8_20_20_20_20",
+    "light": 1025676.9423701,
+    "active": 879151.66488864,
+    "spirit": 9,
+    "duration": 1.7565055762082,
+    "radius": 3.7
+  }
+]

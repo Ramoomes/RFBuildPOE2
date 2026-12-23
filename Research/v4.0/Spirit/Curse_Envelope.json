@@ -1,0 +1,74 @@
+[
+  {
+    "curse_radius": 4,
+    "effective_curse_level": 18,
+    "id": "V4_Auto_Boon_1009k",
+    "model": 1009133.7658802,
+    "native": 864971.79932592,
+    "penalty": 0
+  },
+  {
+    "curse_radius": 4,
+    "effective_curse_level": 18,
+    "id": "V4_Auto_Boon_1009k",
+    "model": 918146.29518612,
+    "native": 786982.53873096,
+    "penalty": -50
+  },
+  {
+    "curse_radius": 4,
+    "effective_curse_level": 18,
+    "id": "V4_Auto_Boon_1009k",
+    "model": 827158.824492,
+    "native": 708993.278136,
+    "penalty": -100
+  },
+  {
+    "curse_radius": 4.2,
+    "effective_curse_level": 22,
+    "id": "V4_Auto_Double_Boon_1026k",
+    "model": 1025676.9423701,
+    "native": 879151.66488864,
+    "penalty": 0
+  },
+  {
+    "curse_radius": 4.2,
+    "effective_curse_level": 22,
+    "id": "V4_Auto_Double_Boon_1026k",
+    "model": 926417.88343104,
+    "native": 794072.47151232,
+    "penalty": -50
+  },
+  {
+    "curse_radius": 4.2,
+    "effective_curse_level": 22,
+    "id": "V4_Auto_Double_Boon_1026k",
+    "model": 827158.824492,
+    "native": 708993.278136,
+    "penalty": -100
+  },
+  {
+    "curse_radius": 3,
+    "effective_curse_level": 18,
+    "id": "V4_Manual_Despair_S18",
+    "model": 1075613.9658264,
+    "native": 921954.8278512,
+    "penalty": 0
+  },
+  {
+    "curse_radius": 3,
+    "effective_curse_level": 18,
+    "id": "V4_Manual_Despair_S18",
+    "model": 945236.5154232,
+    "native": 810202.7275056,
+    "penalty": -50
+  },
+  {
+    "curse_radius": 3,
+    "effective_curse_level": 18,
+    "id": "V4_Manual_Despair_S18",
+    "model": 814859.06502,
+    "native": 698450.62716,
+    "penalty": -100
+  }
+]

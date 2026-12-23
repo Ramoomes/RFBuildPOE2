@@ -1,0 +1,546 @@
+[
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "",
+  "mods": [],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 894298.339467,
+   "R": 4.1,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 148,
+   "level": 28,
+   "light": 138,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Light Radius",
+  "mods": [
+   "LightRadius"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 138,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 4.1,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 148,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Area of Effect",
+  "mods": [
+   "AreaOfEffect"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 3.4,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 60,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 894298.339467,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Ignite Magnitude",
+  "mods": [
+   "AilmentMagnitude"
+  ],
+  "native": {
+   "D": 776132.793111,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 880180.044744,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 100787.26
+  },
+  "line": "50% increased Fire Damage",
+  "mods": [
+   "FireDamage"
+  ],
+  "native": {
+   "D": 754440.038352,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 100787.26
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 880180.044744,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 100787.26
+  },
+  "line": "50% increased Elemental Damage",
+  "mods": [
+   "ElementalDamage"
+  ],
+  "native": {
+   "D": 754440.038352,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 100787.26
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Chaos Damage",
+  "mods": [
+   "ChaosDamage"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Spell Damage",
+  "mods": [
+   "Damage"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Damage over Time",
+  "mods": [
+   "Damage"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 2.592936802974,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Duration of Damaging Ailments",
+  "mods": [
+   "EnemyIgniteDuration",
+   "EnemyBleedDuration",
+   "EnemyPoisonDuration"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 2.592936802974,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Skill Effect Duration",
+  "mods": [
+   "Duration"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 888657.621852,
+   "R": 3.7,
+   "T": 1.6349480968858,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "Ignites you inflict deal Damage 20% faster",
+  "mods": [
+   "IgniteFaster"
+  ],
+  "native": {
+   "D": 761706.533016,
+   "R": 2.9,
+   "T": 1.6349480968858,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 961222.474212,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 29,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 110067.23
+  },
+  "line": "+1 to Level of all Fire Skills",
+  "mods": [
+   "GemProperty"
+  ],
+  "native": {
+   "D": 823904.977896,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 29,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 110067.23
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Flammability Magnitude",
+  "mods": [
+   "EnemyIgniteChance"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 873494.634012,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 100021.73
+  },
+  "line": "Gain 20% of Damage as Extra Fire Damage",
+  "mods": [
+   "DamageGainAsFire"
+  ],
+  "native": {
+   "D": 748709.686296,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 100021.73
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 827158.824492,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 2822.5,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "Gain 20% of Damage as Extra Chaos Damage",
+  "mods": [
+   "DamageGainAsChaos"
+  ],
+  "native": {
+   "D": 708993.278136,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 2822.5,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ },
+ {
+  "corrected": {
+   "D": 894298.339467,
+   "R": 3.7,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 98,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "line": "50% increased Magnitude of Damaging Ailments",
+  "mods": [
+   "AilmentMagnitude"
+  ],
+  "native": {
+   "D": 776132.793111,
+   "R": 2.9,
+   "T": 1.7565055762082,
+   "chaos": 0,
+   "incAoE": 10,
+   "level": 28,
+   "light": 88,
+   "lightning": 0,
+   "proxy": 100,
+   "rawFire": 94715.93
+  },
+  "parsed": true,
+  "unparsed": ""
+ }
+]

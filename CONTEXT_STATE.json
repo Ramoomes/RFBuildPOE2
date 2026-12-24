@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-24",
+  "entry": "START_HERE.md",
+  "game": "PoE 2 1.0",
+  "league": "Conquerors of Wraeclast",
+  "personal": {
+    "last_original": "Personal/Snapshots/2026-12-24_L70_Staff.pob.txt",
+    "level_at_export": 70,
+    "export_status": "PRE_WEAPON_CHANGE",
+    "confirmed_purchases": [
+      "Ashcaller",
+      "Chernobog's Pillar",
+      "Cracklecreep"
+    ],
+    "current_pob": "MISSING_POST_CHANGE",
+    "status": "Personal/CURRENT.md"
+  },
+  "research": {
+    "latest_published_version": "4.4",
+    "latest_published_ref": "17043fbaf9c369b5559ad17f7568bdcfbc0778e2",
+    "independent_audit": "Research/Independent_Audit_2026-12-24.md",
+    "audit_archive_uploaded": false,
+    "next": "Research/NEXT.md"
+  },
+  "live": {
+    "level": 62,
+    "status": "STALE_DO_NOT_USE"
+  },
+  "next_status": "PENDING"
+}

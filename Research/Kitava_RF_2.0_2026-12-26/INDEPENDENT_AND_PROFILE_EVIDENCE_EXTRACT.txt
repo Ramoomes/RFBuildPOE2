@@ -1,0 +1,745 @@
+Extracted visible text from Kitava_RF.html, lines 2836–3578. Tables are flattened by the source text extraction. Original archive is identified in ARTIFACTS.md.
+
+Независимая проверка Kitava RF · 26 декабря 2026
+Версия и границы проверки
+Лига Conquerors of Wraeclast подтверждена списком GGG и индексом poe.ninja. Расчётная версия — Path of Building Community PoE2 0.28.0 от 24 декабря, дерево 1_0 с изменениями 1.0.1. Старый форум GGG направляет на новый сайт. Изучены патч 1.0.1 и его сводка в PoE2DB. В частности, изменены некоторые кластеры Flammability. Последнее найденное исправление — 1.0.1 Hotfix 5, 25 декабря. Для него использован архив изменений MaxDPS, так как прямое открытие темы без JavaScript не возвращало тело. Оно касается Temple. Номер установленного клиента пользователя неизвестен.
+Персонажей в игре не запускал. Результаты движка, расчёты и сообщения игроков ниже отмечены отдельно.
+Реальные варианты Radiance
+В PLAYERS.csv включены 35 снимков. Первые 32 получены из архива Kitava_RF_Independent_Architecture_Audit.zip от 24 декабря. Я сверил SHA-256 каждого кода с его манифестом и заново распаковал исходные коды. Из них 17 профилей с Radiance. Остальные 15 снимков других Smith, включая четыре стадии LexD, использованы как контроль и в частоты RF не вошли. Добавлены Pohx L96 из GitHub и два скачанных при этой проверке кода L89 и L87. Текущая страница профиля poe.ninja может отличаться от снимка. Обновить лестницу напрямую не удалось, сайт вернул 403. Это целевая выборка, по ней нельзя судить о долях игроков всей лиги.
+Отдельный процесс LuaJIT загрузил через HeadlessWrapper все 20 разных билдов с Radiance, с выбором Radiance как основного навыка. Другие настройки авторов сохранены. В таблице поля PoB относятся только к этим 20 строкам. Девять профилей имеют отрицательный остаток Spirit при загрузке. Это может быть результатом импорта переключаемых навыков, и переносить все группы одновременно опасно. Чужой DPS не ранжируется из-за разных настроек. При инициализации самого дерева движок пишет предупреждения missing node, этот запуск не подтверждает каждый маршрут чужого дерева.
+Наблюдение
+12 Smith
+Все 20
+Fireflower
+11
+19
+Blackflame на одном из колец
+8
+13
+Solerai’s Radiance
+10
+16
+Candlemaker
+3
+4
+Chernobog’s Pillar
+4
+6
+Svalinn
+4
+8
+Against the Darkness
+4
+5
+Self Immolation в Spec
+10
+17
+Heatproofing в Spec
+9
+9
+Forged in Flame в Spec
+0
+0
+Ignite III в Radiance
+12
+19
+Fire Mastery
+11
+18
+Swift Affliction II
+10
+16
+Scouring Flame
+9
+15
+Magnified Area II
+1
+4
+Узлы считались по ID в Spec, без приписывания дополнительных узлов с амулета. Предметы и камни в CSV — набор 1. Числа по другим классам включают 5 Ritualist, Shaman, Gemling Legionnaire и Acolyte of Chayula. Одна пара снимков Smith, №04 и №27, принадлежит одному аккаунту с разными персонажами.
+№05 — единственный Smith этой выборки со скипетром и щитом. У него Sacred Flame с +66% extra Fire, 48% reduced Spirit и Rabbit Idol, изменённый Rise of the Phoenix с +1 к Fire Skills и двумя Perfect Body Rune, Fireflower +5/126, Heart of the Well. Нет Blackflame. После загрузки 82/75/75/67, блок 25%, свободно 2 Spirit. Приписывать его результат обычному Rise опасно. Необычные модификаторы и флаги конфигурации сильно влияют на итог.
+№08 SLAMMTOPIA использует Cracklecreep, Blackflame и Chernobog. У него жезл, редкие перчатки, Solerai и Fireflower. Это подтверждает совместимость ключевых вещей, но не стоимость перехода.
+№33 Pohx имеет 1 свободный Spirit. Гайд автора и его видео о защите полезны как ориентир для теста первого контакта. Преимущества Ritualist, включая третье кольцо, у Smith отсутствуют. Автор рекомендует Candlemaker при медленном старте и Elemental Focus для Blazing Glare. В гайде KallTorak есть вариант с Contagion. В автоматическую зачистку его не включал. Версии о расходе здоровья при распространении требуют замера при одинаковой плотности.
+Как проверялся урон
+Игровой текст Ignite и PoB CalcOffence.lua задают базу 20% в секунду и базовую длительность 5 с. Для одиночного некритического Ignite без дополнительных источников средняя огненная основа умножается на 0,20, множитель величины Ignite, множитель скорости и множитель получаемого целью урона. Скорость сокращает длительность пропорционально. Суммарный урон одного Ignite равен DPS × длительность, если враг пережил весь эффект и тот не заменён.
+Проверочная арифметика на найденном L78 с Ashcaller и Soldier Cuirass, с настройками именно этого файла. Огненная основа (4089 + 6133) / 2 = 5111. Скорость 1,92 получается из +62% с дерева и +30% от Ignite III. 5111 × 0,20 × 9,36 × 1,92 × 1,14 = 20 941,98. Умножение на 3,984375 с даёт 83 440,71 за полное действие. Это совпало с движком. Числа не описывают чувствительность к порогу первого поджога или бой с конкретным боссом.
+Radiance в файле навыка задан как fakeHit, NeverCrit, EnemyIgniteChance 100. Проверка 100% в PoB не доказывает мгновенный первый Ignite. Это вторичная огненная основа. Чистый бонус к уровням Spell сам по себе не повышает Radiance. Изменения Light Radius уже работают на область и через шлем на величину Ignite.
+Blackflame меняет тип урона самого Ignite. Увеличения Fire и Gain as Extra Fire работают на основу. Для потерь от сопротивлений цели после этого важен Chaos, поэтому Despair полезен. Fire Penetration не пробивает DoT. В 1.0 Withered повышает весь получаемый DoT на 5% за стак до 10. Результаты с накопленными стаками нельзя подставлять в первый контакт.
+Searing Flame III меняет две величины. 0,60 × 2,50 = 1,50. Scouring Flame той же категории даёт ×1,50 и добавляет цену в Runic Ward в размере 25% стоимости жизни и маны. В сопоставимых контрольных запусках на L78 с Sacred Flame оба дали 22 918,99 DPS. Преимущество Scouring при первом контакте вероятно при зависимости Flammability от большей огненной основы. Это гипотеза до замера на карте. Overwhelming Presence снижает порог, пока цель в Presence, и это отдельный радиус. Cracklecreep требует 0,5 с нахождения рядом в радиусе 1,5 м.
+Sacred Flame имеет собственный бонус 40–60% extra Fire. Строки для союзников не прибавляются к личному урону и восстановлению. Снижение элементальных резистов цели не заменяет Despair с Blackflame. Guiding Palm of the Heart даёт 25% extra Fire, 25% Light Radius и 20–30 Strength. Обе текущие версии имеют 50% reduced Spirit. Purity of Fire даёт обычное сопротивление, а не максимум. Rabbit Idol в скипетре даёт 15% increased Spirit, лимит один. Greater Desert Rune даёт 16% extra Fire на жезле или посохе. Этот бонус не переносится на скипетр.
+Сопротивления, сокеты и самоподжог
+Coal Stoker и Forged in Flame решают разные задачи. Первый переносит половину модификаторов обычного огненного сопротивления на холод и молнию. Второй переносит модификаторы максимального сопротивления огню. Для принятия удара проверяется фактическое значение по каждому элементу. Например, при 82% вместо 77% одинаковый чистый элементальный удар оставляет 18/23 прежнего урона, то есть на 21,74% меньше, а предел удара растёт на 27,78%. Это до проникновения, брони и переноса типов.
+Puhuarte даёт +2 в перчатках, лимит 1. Unnatural Resilience требует 5 красных поддержек и даёт +2. На 79% ещё не хватает 11 пунктов. Rise добавляет 5 до 84% и 3% регенерации. Дополнительные 3% действуют только на Low Life. Потеря Chernobog означает также потерю 23–29 Chaos Resistance и доли extra Fire, связанной с блоком.
+Суффикс редкого щита +1/+2/+3 доступен с уровней предмета 68/75/81. Таблица модов. Обычная коррупция пояса даёт вариант +1–3. Отдельная запись +4–5 есть в ModItemExclusive под upgraded_corruption_mod. Доступность на конкретном поясе не доказана, в бюджет не закладывать. У Molten Tenet старые +3–5% относятся только к версиям до 1.0. Sunsplinter может совмещать +3 максимума огня и +2 Fire Skills, в обмен на другой тип щита. Дополнительные максимумы холода и молнии у него отдельные.
+Ruby — обычный суффикс +1. По таблице PoB у Time-Lost Ruby такого же стандартного суффикса нет, но встречается +4–6% Ignite Magnitude за крупный узел. На базовых самоцветах +8–12% получаемых зарядов талисманов относится к Emerald, восстановление 1–2% жизни за убийство к Sapphire. Нельзя объединять эти три обычных суффикса на одной Ruby. Отдельный источник — Heart of the Well, лимит 1. В №05 есть экземпляр с +1 максимума огня, дополнительным огнём и ускорением damaging ailments.
+Against the Darkness ограничен одним экземпляром. В текущей версии малый радиус 1000, в координатах PoB 1000 × 0,84 = 840. Важны два конкретных мода. Один даёт +1 максимума огня за взятый notable, вторым можно искать +6–8 Spirit за notable, 2–4% extra Fire за notable, +1 максимума хаоса за notable либо +8 Life за малый узел. Парсер PoB исключает атрибуты из малых узлов. На старом L78 при добавлении сокета 16878 в малом радиусе взят только Molten Carapace из трёх крупных, из пяти взятых обычных 28982 даёт Strength и исключается. Отсюда всего +1 максимума и до +8 Spirit или +32 Life вторым свойством. Через 17885 и 11392 можно получить Molten Being за ещё 2 очка, не отражая поджог. Покупать третий крупный узел Self Immolation только ради +1 опасно.
+Отражение и статус
+На реконструкции контрольного дерева L78 уже есть Flamekeeper −30% и малый узел 19794 −15%. Self Immolation добавляет −40%, итого 85%. Малый узел 17885 даёт ещё −15%. Если 19794 сохранён, путь 16878 → 17885 → 23630 позволяет взять отражение последним. После перестройки пересчитать заново. One With Flame даёт −50%, Heatproof даёт −30%, 10% брони и применяет дополнительно 30% брони к огню. Броня против огненных попаданий не снимает DoT. Heatproofing — другой узел восхождения, нагрудник даёт Unaffected by Damaging Ailments. По определению Unaffected состояние может накладываться без эффекта. Если отражение вообще не возникло, этот узел не создаст его.
+В парном тесте на L80 с Sacred Flame и Fire Mastery получено SelfIgniteEffect 15 и 0. В обоих случаях без принудительного флага максимум огня 77%. Только при включённом условии получилось 79%. Это не доказательство сохранения статуса на 100%. Игрок 17 декабря описал пропажу отражения с Blackflame, у владельца есть опыт опасного урона. Утверждать постоянную работу или полную защиту по этим сообщениям нельзя.
+Оценка порядка риска для теста с 85% снижением. При условном отражении всей исходной величины без модификаторов цели 22 918,99 / 1,14 × 0,15 ≈ 3015,66 в секунду до сопротивлений. При огненном DoT и 77% это 693,6, при хаосном и 74% — 784,1 против 292,7 восстановления в секунду. Это проверка двух гипотез, не измерение типа отражения. В таком сценарии ни одной защиты недостаточно. Испытание допустимо рассматривать только при уже действующем Heatproofing или полном снижении с резервом. В безопасной зоне с одним слабым врагом нужны наблюдения иконки Ignite и одновременно +2 к максимуму огня после контакта, без/с Blackflame, без снятия Ignite талисманом и без Fireflower. На уже достигнутых 90% изменение потолка не видно, проверять ниже 89%. До подтверждения Molten Carapace в постоянную защиту не входит.
+Fireflower и защита от серии ударов
+При неизменных остальных множителях из таблицы Radiance получаются следующие изменения средней базы.
+Эффективный уровень
+Средняя база до → после
+Прирост
+18 → 22
+1047,5 → 1891
++80,53%
+19 → 23
+1215 → 2191
++80,33%
+20 → 24
+1408,5 → 2538,5
++80,23%
+20 → 26
+1408,5 → 3411,5
++142,21%
+Fireflower имеет естественный максимум +4 и 100 урона. Обе строки масштабируются огненным качеством. В 19 образцах Fireflower пересчёт строк самим PoB через itemLib.applyRange дал 3 экземпляра +4, 14 экземпляров +5, 2 экземпляра +6. У №29 и №32 реальный экспорт после применения качества даёт пары +6/114 и +6/98. В этих же двух профилях дефицит Spirit. Таким образом, +6 подтверждено как наблюдаемый вариант предмета, но доступность в 10 Divine и перенос обоих персонажей не подтверждены. Для поиска нужно сортировать одновременно по итоговому уровню, урону и Spirit. Xoph’s Catalyst нужен для амулетов и колец, Refined — для самоцветов.
+По Wiki о самоповреждении это попадание по владельцу, на него могут действовать сопротивления, применимая броня и Guard. Считать блок источником защиты здесь рискованно. Нельзя подставлять FireTakenHitMult с боковой панели, ведь размер удара и проникновение у условного врага отличаются. Для чувствительности взяты 77% сопротивления и 3030,08 применимой к огню брони из отдельной пробы L80. PoB CalcDefence считает процент снижения брони как округлённые 100 × A / (A + 10 × H), до 90%. H — урон одной строки Fireflower без снижения, A — применимая броня. Ни проникновение врага, ни множители от шока, ни Guard в следующих расчётах не участвуют.
+H
+Снято за один удар без брони
+С бронёй
+20 срабатываний за 1 с
+50 одновременно
+Максимум срабатываний/с при 222,2 HP/с без прочего урона
+98
+22,54
+5,41
+108,2
+270,5
+41,1
+100
+23
+5,75
+115
+287,5
+38,6
+114
+26,22
+7,08
+141,6
+354,0
+31,4
+125
+28,75
+8,34
+166,8
+416,9
+26,7
+141
+32,43
+10,38
+207,6
+518,9
+21,4
+Для босса при одном срабатывании в секунду нагрузка равна колонке «С бронёй». Всплеск из 50 срабатываний не компенсируется заранее будущей регенерацией. Фактическое число срабатываний и округление в клиенте не измерялись. Указанный стенд L80 с обычным Fireflower +4 сам по себе не годится для игры, 97 INT при 116 требуемых. При замене амулета +48 Spirit на +15 теряются 33 Spirit. Таблица нужна для оценки опасности даже до устранения дефицита, особенно при потере брони. Практическое обсуждение смертей в Ritual подтверждает необходимость раздельной проверки плотности и восстановления.
+Ruby Charm реагирует на огненный Hit. Обычные +25% сопротивления не поднимают потолок, 5% less относятся к Wildwood Bonus. С базовым расходом 20/40 хватит на два полных применения по 4 секунды. Для непрерывного действия в таком режиме пришлось бы восполнять 5 зарядов в секунду, если каждое применение длится полностью. Модификатор increased charges gained без источника зарядов при нуле убийств даёт ноль. Guard — один временный буфер без сложения величин. Защиту первого активирующего удара и непрерывное обновление принимать в расчёт нельзя. Solerai’s Radiance через Blazing Glare требует попадания и успешного ослепления, у триггера перезарядка 1 с. Ускорение Ignite не гарантировано при первом контакте.
+Что можно оценить в валюте
+Файл CURRENCY.csv содержит 305 строк с ненулевыми объёмами для выбранных материалов из 3905 пар лиги в официальной сводке GGG за 26 декабря 14:00–15:00 UTC. Отношение объёмов сделок payment_qty / item_qty за час не является офертой или ценой одного экземпляра. Объёмы разных пар нельзя складывать как независимые покупки. На сайте обмена экипировкой возникла проверка доступа (403). Актуальных объявлений на щиты, самоцветы, скипетры и амулеты отсюда получить нельзя.
+Материал или действие
+Отдельная пара в Chaos
+Что это означает
+Divine Orb
+24,61
+418 564 Divine в этой паре за час
+Puhuarte
+2,15
+В расчёте по 306 шт. В паре Divine всего 7, по ней оценка менее устойчива
+Ox Idol / Rabbit Idol
+0,70 / 8,55
+Отдельные покупки в щит и скипетр
+Greater Iron / Body / Glacial
+0,18 / 0,59 / 0,17
+Уже установленные не покупать повторно
+Perfect Iron / Body
+32,50 / 36,22
+В прямых парах с Divine 1,51 / 1,62 за штуку
+Chakra of Sight
+10,63
+Два Liquid Despair и один Liquid Disgust. +30% Light Radius, защита от Blind
+Lay Siege
+28,31
+Два Concentrated Liquid Fear и один Liquid Envy. Оправданность зависит от блока
+Unnatural Resilience
+392,61
+Три Concentrated Liquid Isolation. По прямой паре 16,97 Divine за комплект
+Magnum Opus
+191,92
+Ferocity + Despair + Isolation, эффект требует пустых слотов
+Concentrated Liquid Isolation даёт гарантированный суффикс +1 максимума огня на редкой базовой Ruby, удаляя случайный мод. По прямой паре 5,66 Divine за одну попытку, без стоимости основы и потери свойства. Рассматривать это как ориентир альтернативной стоимости, не как цену готовой Ruby. Обычный и Ancient варианты валюты различаются. На амулете может быть только одно из перечисленных обычных помазаний. Первая замена уничтожит ценность предыдущей, поэтому затратные варианты на временном амулете особенно невыгодны.
+01_BASELINE_ACTUAL
+Предметы и свойства после расчёта PoB
+Spirit Snare, Plate Belt
++152 to Armour
+Has 2 Charm Slots
++133 to maximum Life
++29 to maximum Mana
+9% increased Flask Life Recovery rate
++33% to Fire Resistance
+32% increased Charm Charges gained
++18% to Chaos Resistance
+Invasion Span, Bound Sandals
+30% increased Movement Speed
+27% increased Energy Shield
++130 to maximum Life
++39% to Fire Resistance
++19% to Chaos Resistance
+10 Life Regeneration per second
++52 to Stun Threshold
+Cracklecreep, Ruby Ring
++20% to Fire Resistance
+30% increased Fire Damage
+3.6 Life Regeneration per second
+23% increased Mana Regeneration Rate
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+Bright Silver Charm of the Doctor
+Used when you are affected by a Slow
+Also grants 163 Guard
+26% Chance to gain a charge when you kill an enemy
+Dizzying Ultimate Life Flask of the Constant
+75% increased Life Recovered
+Removes 15% of Life Recovered from Mana when used
+30% increased Charges gained
+Persistent Ultimate Mana Flask of the Plentiful
+79% more Recovery if used while on Low Mana
+45% increased maximum Charges
+Hypnotic Medallion, Crimson Amulet
+3.9 Life Regeneration per second
++101 to maximum Life
++88 to maximum Mana
++48 to Spirit
++14 to all Attributes
++10 to Intelligence
+11% of Damage taken Recouped as Life
+Arakaali's Gift, Antidote Charm
+Used when you become Poisoned
+Recover Life equal to 58% of Mana Flask's Recovery Amount when used
+Recover Mana equal to 20% of Life Flask's Recovery Amount when used
+Floral Thawing Charm of the Apprentice
+Used when you become Frozen
+Recover 47 Life when Used
+15% reduced Charges per use
+Superior Ornate Plate
+Regenerate 2.5% of maximum Life per second
+36% increased Armour, Evasion and Energy Shield
++75 to maximum Life
+Candlemaker, Sombre Gloves
+Grants Skill: Level 17 Candlemaker's Incinerate
+62% increased Energy Shield
+40% increased Fire Damage
+19% reduced Cold Damage
++33% to Fire Resistance
+-17% to Cold Resistance
+Flammability Magnitude is doubled
++2% to Maximum Fire Resistance
+Radiant Grief, Lace Hood
+Grants Skill: Level 19 Radiance
+81% increased Evasion Rating
++30 to maximum Life
++31% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also apply to Ignite Magnitude
++30 to maximum Life
+Chernobog's Pillar, Blacksteel Tower Shield
+Grants Skill: Raise Shield
+133% increased Armour
+Gain 1% of damage as Fire damage per 1% Chance to Block
++31% to Fire Resistance
++29% to Chaos Resistance
++163 to Stun Threshold
+15% increased Block chance
+Ashcaller, Searing Wand
+Grants Skill: Level 14 Burning Effigy
+Grants Skill: Level 14 Spirits of Ngamahu
+Gain 50% of Damage as Extra Fire Damage
+55% more Spell Fire Damage
+The next 3 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted
+Ancestral Boost has 17% increased effect on your skills per summoned Spirit of Ngamahu
++1 to maximum Fire Infusions
+Gain 16% of Damage as Extra Fire Damage
+Blackflame, Amethyst Ring
++8% to Chaos Resistance
+25% increased Mana Regeneration Rate
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+99% increased Ignite Magnitude
+60% reduced Ignite Duration on Enemies
+Withered you inflict also increases Fire Hit Damage Taken
+Withered does not expire on Enemies Ignited by you
+Камни по группам, уровень и качество из XML до глобальных прибавок
+Burning Effigy 14/0 → Controlled Destruction 1/0 → Concentrated Area 1/0 → Fire Attunement 1/0 → Elemental Focus 1/0
+Spirit of Ngamahu 14/0 → Prolonged Duration II 1/0 → Rapid Casting II 1/0 → Magnified Area II 1/0 → Controlled Destruction 1/0
+Raise Shield 18/0 → Vanguard II 1/0
+Radiance 18/0 → Magnified Area II 1/0 → Searing Flame III 1/0 → Ignite III 1/0 → Eternal Flame II 1/0 → Swift Affliction II 1/0
+Candlemaker's Incinerate 16/0 → Swift Affliction II 1/0 → Deliberation 1/0 → Efficiency II 1/0 → Magnified Area II 1/0
+Blasphemy 14/20 → Despair 15/20 → Magnified Area II 1/0
+Withering Presence 15/0 → Chaos Mastery 1/0 → Prolonged Duration II 1/0
+Overwhelming Presence 14/0 → Cannibalism I 1/0
+Flameblast 16/0 → Searing Flame III 1/0 → Ancestral Inferno 1/0 → Swift Affliction II 1/0 → Eternal Flame II 1/0 → Controlled Destruction 1/0
+Распределение
+1913 Armour · +20 to Armour
+2617 Fire Damage · 12% increased Fire Damage
+3601 Fire Damage · 12% increased Fire Damage
+3936 Melee Damage · 10% increased Melee Damage
+4665 Life Regeneration · Regenerate 0.2% of maximum Life per second
+5852 Smith of Kitava ·
+6872 Armour Applies to Cold Damage Hits · +15% of Armour also applies to Cold Damage
+6898 Relentless Vindicator · 15% increased Stun Threshold if you've been Stunned Recently / 10% increased Damage / +5 to Strength and Intelligence
+7721 Relentless · 15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength
+8525 Leather Bindings · Body Armour grants regenerate 3% of maximum Life per second
+8554 Burning Nature · 25% increased Fire Damage / 15% increased Ignite Duration on Enemies
+9997 Molten Symbol · Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage
+11329 Life Regeneration · 10% increased Life Regeneration rate
+12245 Arsonist · Ignites you inflict deal Damage 18% faster
+12293 Faster Ignites · Ignites you inflict deal Damage 6% faster
+13233 Radial Force · 10% increased Area of Effect / 12% increased Immobilisation Buildup
+13326 Fire Damage · 12% increased Fire Damage
+13505 Resilient Soul · 20% increased Life Regeneration rate / 6% of Damage taken Recouped as Life
+14926 Life Regeneration · Regenerate 0.2% of maximum Life per second
+14960 Fire Resistance · +8% to Fire Resistance
+17517 Area of Effect · 5% increased Area of Effect
+17717 Faster Ignites · Ignites you inflict deal Damage 6% faster
+19794 Ignite Magnitude on You · 15% reduced Magnitude of Ignite on you
+19873 Area of Effect · 5% increased Area of Effect
+21213 Cirel of Tarth's Light · +10% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / 10% increased Light Radius / 10% increased Accuracy Rating / 10% increased Area of Effect
+22045 Life Regeneration · Regenerate 0.2% of maximum Life per second
+23930 Elemental Damage · 10% increased Elemental Damage
+24367 Fire Damage · 12% increased Fire Damage
+24430 Elemental Damage · 10% increased Elemental Damage
+25753 Blazing Arms · 16% increased Fire Damage / 30% increased Flammability Magnitude / 16% increased Attack Damage
+25990 Fire Damage and Attack Damage · 8% increased Fire Damage / 8% increased Attack Damage
+26952 Flammability Magnitude · 20% increased Flammability Magnitude
+28950 Devoted Protector · 15% increased Armour / +15% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / +5 to Strength and Intelligence
+30704 Life Regeneration and Damage · 5% increased Damage / Regenerate 0.1% of maximum Life per second
+31290 Armour and Energy Shield · +5% of Armour also applies to Elemental Damage / 4% faster start of Energy Shield Recharge
+32764 Armour and Energy Shield · +8% of Armour also applies to Elemental Damage
+32845 Fire Damage · 10% increased Fire Damage
+33939 Armour Applies to Cold Damage Hits · +15% of Armour also applies to Cold Damage
+38646 Armour · +20 to Armour
+39594 Fire Penetration · Damage Penetrates 6% Fire Resistance
+39884 Searing Heat · 100% increased Flammability Magnitude / Ignites you inflict deal Damage 10% faster
+43461 Fire Damage and Attack Damage · 8% increased Fire Damage / 8% increased Attack Damage
+44487 Ignite Magnitude · 12% increased Ignite Magnitude
+45137 Ignite Magnitude · 12% increased Ignite Magnitude
+47175 MARAUDER ·
+47191 Fire Damage · 12% increased Fire Damage
+47753 Fire Penetration · Damage Penetrates 8% Fire Resistance
+50609 Hard to Kill · 40% increased Flask Life Recovery rate / Regenerate 0.75% of maximum Life per second
+50629 Elemental Damage · 10% increased Elemental Damage
+51248 Fire Damage · 10% increased Fire Damage
+51868 Molten Carapace · 50% increased Armour while Ignited / +2% to Maximum Fire Resistance while Ignited / 50% increased Fire Damage while Ignited
+52669 Flamekeeper · 20% increased Fire Damage / 15% increased Ignite Magnitude / 30% reduced Magnitude of Ignite on you
+52746 Fire Damage · 12% increased Fire Damage
+53294 Burn Away · 15% increased Fire Damage / 10% increased Ignite Magnitude / Damage Penetrates 10% Fire Resistance
+54148 Smoke Inhalation · Ignites you inflict deal Damage 12% faster / 15% increased Duration of Damaging Ailments on Enemies
+55188 Fire Damage · 12% increased Fire Damage
+56910 Battle-hardened · Hits against you have 20% reduced Critical Damage Bonus / 20% increased Armour and Evasion Rating / +5 to Strength and Dexterity
+57959 Coal Stoker · Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value
+58713 Faster Ignites · Ignites you inflict deal Damage 6% faster
+59661 Faster Ignites and Flammability Magnitude · 15% increased Flammability Magnitude / Ignites you inflict deal Damage 4% faster
+60913 Kitavan Engraving · Body Armour grants 15% increased maximum Life
+61039 Tantalum Alloy · Body Armour grants +75% to Fire Resistance
+61534 Life Regeneration · Regenerate 0.2% of maximum Life per second
+62034 Prism Guard · +30% of Armour also applies to Elemental Damage
+64819 Fire Damage and Armour  · 6% increased Fire Damage / 10% increased Armour
+04_BUDGET_10_DIV
+Предметы и свойства после расчёта PoB
+Spirit Snare, Plate Belt
++152 to Armour
+Has 2 Charm Slots
++133 to maximum Life
++29 to maximum Mana
+9% increased Flask Life Recovery rate
++33% to Fire Resistance
+32% increased Charm Charges gained
++18% to Chaos Resistance
+Invasion Span, Bound Sandals
+30% increased Movement Speed
+27% increased Energy Shield
++130 to maximum Life
++39% to Fire Resistance
++19% to Chaos Resistance
+10 Life Regeneration per second
++52 to Stun Threshold
++75 to maximum Life
+Cracklecreep, Ruby Ring
++20% to Fire Resistance
+30% increased Fire Damage
+3.6 Life Regeneration per second
+23% increased Mana Regeneration Rate
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+Bright Silver Charm of the Doctor
+Used when you are affected by a Slow
+Also grants 163 Guard
+26% Chance to gain a charge when you kill an enemy
+Dizzying Ultimate Life Flask of the Constant
+75% increased Life Recovered
+Removes 15% of Life Recovered from Mana when used
+30% increased Charges gained
+Persistent Ultimate Mana Flask of the Plentiful
+79% more Recovery if used while on Low Mana
+45% increased maximum Charges
+Hypnotic Medallion, Crimson Amulet
+Allocates Burnout
+3.9 Life Regeneration per second
++101 to maximum Life
++88 to maximum Mana
++48 to Spirit
++14 to all Attributes
++10 to Intelligence
+11% of Damage taken Recouped as Life
+Arakaali's Gift, Antidote Charm
+Used when you become Poisoned
+Recover Life equal to 58% of Mana Flask's Recovery Amount when used
+Recover Mana equal to 20% of Life Flask's Recovery Amount when used
+Floral Thawing Charm of the Apprentice
+Used when you become Frozen
+Recover 47 Life when Used
+15% reduced Charges per use
+Superior Ornate Plate
+Regenerate 2.5% of maximum Life per second
+36% increased Armour, Evasion and Energy Shield
++75 to maximum Life
+Candlemaker, Sombre Gloves
+Grants Skill: Level 17 Candlemaker's Incinerate
+62% increased Energy Shield
+40% increased Fire Damage
+19% reduced Cold Damage
++33% to Fire Resistance
+-17% to Cold Resistance
+Flammability Magnitude is doubled
++2% to Maximum Fire Resistance
+Radiant Grief, Lace Hood
+Grants Skill: Level 19 Radiance
+81% increased Evasion Rating
++30 to maximum Life
++31% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also apply to Ignite Magnitude
++75 to maximum Life
+Chernobog's Pillar, Blacksteel Tower Shield
+Grants Skill: Raise Shield
+133% increased Armour
+Gain 1% of damage as Fire damage per 1% Chance to Block
++31% to Fire Resistance
++29% to Chaos Resistance
++163 to Stun Threshold
+15% increased Block chance
+Sacred Flame, Shrine Sceptre
+Grants Skill: Level 16 Purity of Fire
+50% reduced Spirit
+Gain 55% of Damage as Extra Fire Damage
+Allies in your Presence Regenerate 2.5% of their Maximum Life per second
+Allies in your Presence Gain 25% of Damage as Extra Fire Damage
+Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance
+15% increased Spirit
+Blackflame, Amethyst Ring
++8% to Chaos Resistance
+25% increased Mana Regeneration Rate
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+99% increased Ignite Magnitude
+60% reduced Ignite Duration on Enemies
+Withered you inflict also increases Fire Hit Damage Taken
+Withered does not expire on Enemies Ignited by you
+Flame Joy, Ruby
+10% increased Ignite Magnitude
++1% to Maximum Fire Resistance
+Камни по группам, уровень и качество из XML до глобальных прибавок
+Raise Shield 18/0 → Vanguard II 1/0
+Radiance 18/0 → Magnified Area II 1/0 → Searing Flame III 1/0 → Ignite III 1/0 → Swift Affliction II 1/0 → Fire Mastery 1/0
+Candlemaker's Incinerate 16/0 → Swift Affliction II 1/0 → Deliberation 1/0 → Efficiency II 1/0 → Magnified Area II 1/0
+Blasphemy 14/20 → Despair 15/20 → Magnified Area II 1/0
+Withering Presence 15/0 → Chaos Mastery 1/0 → Prolonged Duration II 1/0
+Overwhelming Presence 14/0 → Cannibalism I 1/0 → Vitality II 1/0
+Flameblast 16/0 → Searing Flame III 1/0 → Ancestral Inferno 1/0 → Swift Affliction II 1/0 → Eternal Flame II 1/0 → Controlled Destruction 1/0
+Time of Need 12/0
+Purity of Fire 16/0
+Распределение
+440 Shield Block · 5% increased Block chance
+1913 Armour · +20 to Armour
+2617 Fire Damage · 12% increased Fire Damage
+3601 Fire Damage · 12% increased Fire Damage
+3936 Melee Damage · 10% increased Melee Damage
+4665 Life Regeneration · Regenerate 0.2% of maximum Life per second
+5728 Ancient Aegis · 60% increased Armour from Equipped Body Armour / 60% increased Energy Shield from Equipped Body Armour
+5852 Smith of Kitava ·
+6133 Core of the Guardian · 20% reduced maximum Energy Shield / 30% increased Block chance
+6872 Armour Applies to Cold Damage Hits · +15% of Armour also applies to Cold Damage
+6898 Relentless Vindicator · 15% increased Stun Threshold if you've been Stunned Recently / 10% increased Damage / +5 to Strength and Intelligence
+7721 Relentless · 15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength
+7960 Jewel Socket ·
+8525 Leather Bindings · Body Armour grants regenerate 3% of maximum Life per second
+8554 Burning Nature · 25% increased Fire Damage / 15% increased Ignite Duration on Enemies
+9997 Molten Symbol · Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage
+11329 Life Regeneration · 10% increased Life Regeneration rate
+11525 Flammability and Ignite Magnitude · 15% increased Flammability Magnitude / 8% increased Ignite Magnitude
+12293 Faster Ignites · Ignites you inflict deal Damage 6% faster
+13233 Radial Force · 10% increased Area of Effect / 12% increased Immobilisation Buildup
+13326 Fire Damage · 12% increased Fire Damage
+13505 Resilient Soul · 20% increased Life Regeneration rate / 6% of Damage taken Recouped as Life
+14439 Armour and Energy Shield · 12% increased Armour / 12% increased maximum Energy Shield
+14926 Life Regeneration · Regenerate 0.2% of maximum Life per second
+14960 Fire Resistance · +8% to Fire Resistance
+17517 Area of Effect · 5% increased Area of Effect
+17717 Faster Ignites · Ignites you inflict deal Damage 6% faster
+18746 Shield Block · 5% increased Block chance
+19873 Area of Effect · 5% increased Area of Effect
+21213 Cirel of Tarth's Light · +10% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / 10% increased Light Radius / 10% increased Accuracy Rating / 10% increased Area of Effect
+22045 Life Regeneration · Regenerate 0.2% of maximum Life per second
+23930 Elemental Damage · 10% increased Elemental Damage
+23940 Fortified Aegis · 100% increased Armour, Evasion and Energy Shield from Equipped Shield
+24367 Fire Damage · 12% increased Fire Damage
+24430 Elemental Damage · 10% increased Elemental Damage
+27726 Armour · 15% increased Armour
+28950 Devoted Protector · 15% increased Armour / +15% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / +5 to Strength and Intelligence
+30704 Life Regeneration and Damage · 5% increased Damage / Regenerate 0.1% of maximum Life per second
+31290 Armour and Energy Shield · +5% of Armour also applies to Elemental Damage / 4% faster start of Energy Shield Recharge
+32416 Sturdy Metal · 80% increased Armour from Equipped Body Armour
+32764 Armour and Energy Shield · +8% of Armour also applies to Elemental Damage
+33939 Armour Applies to Cold Damage Hits · +15% of Armour also applies to Cold Damage
+38646 Armour · +20 to Armour
+39884 Searing Heat · 100% increased Flammability Magnitude / Ignites you inflict deal Damage 10% faster
+44487 Ignite Magnitude · 12% increased Ignite Magnitude
+45137 Ignite Magnitude · 12% increased Ignite Magnitude
+46384 Wide Barrier · 20% reduced Armour / 30% increased Block chance
+47175 MARAUDER ·
+47191 Fire Damage · 12% increased Fire Damage
+49256 Armour and Energy Shield · 12% increased Armour / 12% increased maximum Energy Shield
+50609 Hard to Kill · 40% increased Flask Life Recovery rate / Regenerate 0.75% of maximum Life per second
+50629 Elemental Damage · 10% increased Elemental Damage
+52669 Flamekeeper · 20% increased Fire Damage / 15% increased Ignite Magnitude / 30% reduced Magnitude of Ignite on you
+52746 Fire Damage · 12% increased Fire Damage
+53030 Immolation · 25% increased Ignite Magnitude / +10 to Strength
+53329 Flammability and Ignite Magnitude · 15% increased Flammability Magnitude / 8% increased Ignite Magnitude
+54148 Smoke Inhalation · Ignites you inflict deal Damage 12% faster / 15% increased Duration of Damaging Ailments on Enemies
+55188 Fire Damage · 12% increased Fire Damage
+55449 Stopping Power · 15% increased Bolt Speed / Ignites you inflict deal Damage 12% faster
+55888 Armour and Energy Shield · 12% increased Armour / 12% increased maximum Energy Shield
+56910 Battle-hardened · Hits against you have 20% reduced Critical Damage Bonus / 20% increased Armour and Evasion Rating / +5 to Strength and Dexterity
+57959 Coal Stoker · Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value
+58713 Faster Ignites · Ignites you inflict deal Damage 6% faster
+60913 Kitavan Engraving · Body Armour grants 15% increased maximum Life
+61039 Tantalum Alloy · Body Armour grants +75% to Fire Resistance
+61534 Life Regeneration · Regenerate 0.2% of maximum Life per second
+62034 Prism Guard · +30% of Armour also applies to Elemental Damage
+64724 Flammability and Ignite Magnitude · 15% increased Flammability Magnitude / 8% increased Ignite Magnitude
+11_RECOMMENDED_FINAL
+Предметы и свойства после расчёта PoB
+Spirit Snare, Plate Belt
++3% to Maximum Fire Resistance
++152 to Armour
+Has 2 Charm Slots
++133 to maximum Life
++29 to maximum Mana
+9% increased Flask Life Recovery rate
++33% to Fire Resistance
+32% increased Charm Charges gained
++18% to Chaos Resistance
+Invasion Span, Bound Sandals
+30% increased Movement Speed
+27% increased Energy Shield
++130 to maximum Life
++39% to Fire Resistance
++19% to Chaos Resistance
+10 Life Regeneration per second
++52 to Stun Threshold
++75 to maximum Life
+Cracklecreep, Ruby Ring
++20% to Fire Resistance
+30% increased Fire Damage
+3.6 Life Regeneration per second
+23% increased Mana Regeneration Rate
+Ignites you inflict spread to other Enemies that
+stay within 1.5 metres for 0.5 seconds
+Bright Silver Charm of the Doctor
+Used when you are affected by a Slow
+Also grants 163 Guard
+26% Chance to gain a charge when you kill an enemy
+Dizzying Ultimate Life Flask of the Constant
+75% increased Life Recovered
+Removes 15% of Life Recovered from Mana when used
+30% increased Charges gained
+Persistent Ultimate Mana Flask of the Plentiful
+79% more Recovery if used while on Low Mana
+45% increased maximum Charges
+Hypnotic Medallion, Crimson Amulet
+Allocates Burnout
+3.9 Life Regeneration per second
++101 to maximum Life
++88 to maximum Mana
++48 to Spirit
++14 to all Attributes
++10 to Intelligence
+11% of Damage taken Recouped as Life
+Arakaali's Gift, Antidote Charm
+Used when you become Poisoned
+Recover Life equal to 58% of Mana Flask's Recovery Amount when used
+Recover Mana equal to 20% of Life Flask's Recovery Amount when used
+Floral Thawing Charm of the Apprentice
+Used when you become Frozen
+Recover 47 Life when Used
+15% reduced Charges per use
+Superior Ornate Plate
+Regenerate 2.5% of maximum Life per second
+36% increased Armour, Evasion and Energy Shield
++75 to maximum Life
+Candlemaker, Sombre Gloves
+Grants Skill: Level 17 Candlemaker's Incinerate
+62% increased Energy Shield
+40% increased Fire Damage
+19% reduced Cold Damage
++33% to Fire Resistance
+-17% to Cold Resistance
+Flammability Magnitude is doubled
++2% to Maximum Fire Resistance
+Radiant Grief, Lace Hood
+Grants Skill: Level 20 Radiance
+81% increased Evasion Rating
++30 to maximum Life
++31% to Fire Resistance
+30% increased Light Radius
+Increases and Reductions to Light Radius also apply to Ignite Magnitude
++75 to maximum Life
+Chernobog's Pillar, Blacksteel Tower Shield
+Grants Skill: Raise Shield
+133% increased Armour
+Gain 1% of damage as Fire damage per 1% Chance to Block
++31% to Fire Resistance
++29% to Chaos Resistance
++163 to Stun Threshold
+15% increased Block chance
+Sacred Flame, Shrine Sceptre
+Grants Skill: Level 16 Purity of Fire
+50% reduced Spirit
+Gain 55% of Damage as Extra Fire Damage
+Allies in your Presence Regenerate 2.5% of their Maximum Life per second
+Allies in your Presence Gain 25% of Damage as Extra Fire Damage
+Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance
+15% increased Spirit
+Blackflame, Amethyst Ring
++8% to Chaos Resistance
+25% increased Mana Regeneration Rate
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+99% increased Ignite Magnitude
+60% reduced Ignite Duration on Enemies
+Withered you inflict also increases Fire Hit Damage Taken
+Withered does not expire on Enemies Ignited by you
+Against the Darkness, Time-Lost Diamond
+Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance
+Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage
+Flame Joy, Ruby
+10% increased Ignite Magnitude
+10% increased Fire Damage
++1% to Maximum Fire Resistance
+7% increased Life Regeneration rate
+Flame Joy, Ruby
+10% increased Ignite Magnitude
+10% increased Fire Damage
++1% to Maximum Fire Resistance
+7% increased Life Regeneration rate
+Flame Joy, Ruby
+10% increased Ignite Magnitude
+10% increased Fire Damage
++1% to Maximum Fire Resistance
+7% increased Life Regeneration rate
+Камни по группам, уровень и качество из XML до глобальных прибавок
+Raise Shield 20/0 → Vanguard II 1/0
+Radiance 20/0 → Magnified Area II 1/0 → Searing Flame III 1/0 → Ignite III 1/0 → Swift Affliction II 1/0 → Fire Mastery 1/0
+Candlemaker's Incinerate 16/0 → Swift Affliction II 1/0 → Deliberation 1/0 → Efficiency II 1/0 → Magnified Area II 1/0
+Blasphemy 14/20 → Despair 15/20 → Magnified Area II 1/0
+Withering Presence 15/0 → Chaos Mastery 1/0 → Prolonged Duration II 1/0
+Overwhelming Presence 14/0 → Cannibalism I 1/0 → Vitality II 1/0
+Flameblast 16/0 → Searing Flame III 1/0 → Ancestral Inferno 1/0 → Swift Affliction II 1/0 → Eternal Flame II 1/0 → Controlled Destruction 1/0
+Time of Need 12/0
+Purity of Fire 16/0
+Распределение
+440 Shield Block · 5% increased Block chance
+1913 Armour · +20 to Armour
+2617 Fire Damage · 12% increased Fire Damage
+3601 Fire Damage · 12% increased Fire Damage
+3936 Melee Damage · 10% increased Melee Damage
+4665 Life Regeneration · Regenerate 0.2% of maximum Life per second
+5728 Ancient Aegis · 60% increased Armour from Equipped Body Armour / 60% increased Energy Shield from Equipped Body Armour
+5852 Smith of Kitava ·
+6133 Core of the Guardian · 20% reduced maximum Energy Shield / 30% increased Block chance
+6872 Armour Applies to Cold Damage Hits · +15% of Armour also applies to Cold Damage
+6898 Relentless Vindicator · 15% increased Stun Threshold if you've been Stunned Recently / 10% increased Damage / +5 to Strength and Intelligence
+7721 Relentless · 15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength
+7960 Jewel Socket ·
+8525 Leather Bindings · Body Armour grants regenerate 3% of maximum Life per second
+8554 Burning Nature · 25% increased Fire Damage / 15% increased Ignite Duration on Enemies
+9414 Elemental Damage · 16% increased Elemental Damage
+9908 Price of Freedom · 15% increased Cost Efficiency of Attacks / 18% of Skill Mana Costs Converted to Life Costs
+9997 Molten Symbol · Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage
+10681 Defensive Stance · +4% to maximum Block chance
+11329 Life Regeneration · 10% increased Life Regeneration rate
+11392 Molten Being · Gain 5% of Damage as Extra Fire Damage / 5% of Physical Damage taken as Fire Damage
+11525 Flammability and Ignite Magnitude · 15% increased Flammability Magnitude / 8% increased Ignite Magnitude
+12293 Faster Ignites · Ignites you inflict deal Damage 6% faster
+13233 Radial Force · 10% increased Area of Effect / 12% increased Immobilisation Buildup
+13326 Fire Damage · 12% increased Fire Damage
+13505 Resilient Soul · 20% increased Life Regeneration rate / 6% of Damage taken Recouped as Life
+14439 Armour and Energy Shield · 12% increased Armour / 12% increased maximum Energy Shield
+14926 Life Regeneration · Regenerate 0.2% of maximum Life per second
+14960 Fire Resistance · +8% to Fire Resistance
+15484 Jewel Socket ·
+16311 Life Regeneration · 10% increased Life Regeneration rate
+16878 Jewel Socket ·
+17517 Area of Effect · 5% increased Area of Effect
+17717 Faster Ignites · Ignites you inflict deal Damage 6% faster
+17885 Ignite Magnitude on You · 15% reduced Magnitude of Ignite on you
+18746 Shield Block · 5% increased Block chance
+19873 Area of Effect · 5% increased Area of Effect
+20303 Life Regeneration · 10% increased Life Regeneration rate
+21213 Cirel of Tarth's Light · +10% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / 10% increased Light Radius / 10% increased Accuracy Rating / 10% increased Area of Effect
+22045 Life Regeneration · Regenerate 0.2% of maximum Life per second
+23930 Elemental Damage · 10% increased Elemental Damage
+23940 Fortified Aegis · 100% increased Armour, Evasion and Energy Shield from Equipped Shield
+24367 Fire Damage · 12% increased Fire Damage
+24430 Elemental Damage · 10% increased Elemental Damage
+27581 Shield Block · 5% increased Block chance
+27726 Armour · 15% increased Armour
+28950 Devoted Protector · 15% increased Armour / +15% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / +5 to Strength and Intelligence
+30704 Life Regeneration and Damage · 5% increased Damage / Regenerate 0.1% of maximum Life per second
+31290 Armour and Energy Shield · +5% of Armour also applies to Elemental Damage / 4% faster start of Energy Shield Recharge
+31746 Fire Penetration · Damage Penetrates 8% Fire Resistance
+32416 Sturdy Metal · 80% increased Armour from Equipped Body Armour
+32600 Life Regeneration · 10% increased Life Regeneration rate
+32764 Armour and Energy Shield · +8% of Armour also applies to Elemental Damage
+32845 Fire Damage · 10% increased Fire Damage
+33402 Shield Block · 5% increased Block chance
+33939 Armour Applies to Cold Damage Hits · +15% of Armour also applies to Cold Damage
+38646 Armour · +20 to Armour
+39884 Searing Heat · 100% increased Flammability Magnitude / Ignites you inflict deal Damage 10% faster
+41012 Fire Damage and Armour  · 6% increased Fire Damage / 10% increased Armour
+44487 Ignite Magnitude · 12% increased Ignite Magnitude
+45137 Ignite Magnitude · 12% increased Ignite Magnitude
+46384 Wide Barrier · 20% reduced Armour / 30% increased Block chance
+47175 MARAUDER ·
+47191 Fire Damage · 12% increased Fire Damage
+48537 Forged in Flame · Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance
+49256 Armour and Energy Shield · 12% increased Armour / 12% increased maximum Energy Shield
+50510 Shield Block · 5% increased Block chance
+50609 Hard to Kill · 40% increased Flask Life Recovery rate / Regenerate 0.75% of maximum Life per second
+50629 Elemental Damage · 10% increased Elemental Damage
+52669 Flamekeeper · 20% increased Fire Damage / 15% increased Ignite Magnitude / 30% reduced Magnitude of Ignite on you
+52746 Fire Damage · 12% increased Fire Damage
+52993 Elemental Damage · 16% increased Elemental Damage
+53030 Immolation · 25% increased Ignite Magnitude / +10 to Strength
+53329 Flammability and Ignite Magnitude · 15% increased Flammability Magnitude / 8% increased Ignite Magnitude
+54148 Smoke Inhalation · Ignites you inflict deal Damage 12% faster / 15% increased Duration of Damaging Ailments on Enemies
+55188 Fire Damage · 12% increased Fire Damage
+55449 Stopping Power · 15% increased Bolt Speed / Ignites you inflict deal Damage 12% faster
+55888 Armour and Energy Shield · 12% increased Armour / 12% increased maximum Energy Shield
+56910 Battle-hardened · Hits against you have 20% reduced Critical Damage Bonus / 20% increased Armour and Evasion Rating / +5 to Strength and Dexterity
+57242 Jewel Socket ·
+57959 Coal Stoker · Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value
+58713 Faster Ignites · Ignites you inflict deal Damage 6% faster
+60913 Kitavan Engraving · Body Armour grants 15% increased maximum Life
+61039 Tantalum Alloy · Body Armour grants +75% to Fire Resistance
+61534 Life Regeneration · Regenerate 0.2% of maximum Life per second
+62034 Prism Guard · +30% of Armour also applies to Elemental Damage
+63401 Fire Resistance · +8% to Fire Resistance
+64724 Flammability and Ignite Magnitude · 15% increased Flammability Magnitude / 8% increased Ignite Magnitude
+64819 Fire Damage and Armour  · 6% increased Fire Damage / 10% increased Armour
+К выбору профиля

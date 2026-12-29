@@ -2,14 +2,14 @@
   "version": "3.0",
   "status": "calculated, pending in-game checks and updated Instant Buyout",
   "date": "2026-12-29",
-  "commit": "39ecd54e95ef09a150148d8f3a6c01cad7e15665",
-  "commit_scope": "G, offline guide and native results. Use git log -1 -- Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0_Complete_Endgame.zip for the packaging revision.",
+  "commit": "4181ccb82bb7d282e97777ab2a2590aa496b7783",
+  "commit_scope": "H, archive and checked contents",
   "branch": "research/kitava-rf-3.0",
-  "report_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/research/kitava-rf-3.0/Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0.html",
-  "archive_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/research/kitava-rf-3.0/Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0_Complete_Endgame.zip",
+  "report_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/4181ccb82bb7d282e97777ab2a2590aa496b7783/Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0.html",
+  "archive_url": "https://github.com/Ramoomes/RFBuildPOE2/blob/4181ccb82bb7d282e97777ab2a2590aa496b7783/Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0_Complete_Endgame.zip",
   "archive_bytes": 5976680,
   "archive_sha256": "822bceb48ce267eb394f2226f4357af8363b42b5818fcaba3711ea0bf815b561",
-  "checkpoint": "https://github.com/Ramoomes/RFBuildPOE2/blob/research/kitava-rf-3.0/Research/Kitava_RF_3.0_Complete_Endgame/WORK-CHECKPOINT.md",
+  "checkpoint": "https://github.com/Ramoomes/RFBuildPOE2/blob/4181ccb82bb7d282e97777ab2a2590aa496b7783/Research/Kitava_RF_3.0_Complete_Endgame/WORK-CHECKPOINT.md",
   "engine": "Community PoE2 v0.28.0",
   "checks": {
     "profiles": 86,
@@ -22,11 +22,14 @@
     "offline_viewports": [
       375,
       1366
-    ]
+    ],
+    "remote_verification": "Fetched H and verified SHA-256 of complete ZIP, all 233 manifest entries against archive and Git blobs, and four preserved archives of version 2.3."
   },
   "blockers": [
     "Last full export L83. Unknown L85 passives.",
     "First ignite, clear speed and Palm chains require in-game verification.",
     "Fresh trade results blocked by Cloudflare. Last snapshot 2026-12-28/29."
-  ]
+  ],
+  "guide_commit": "39ecd54e95ef09a150148d8f3a6c01cad7e15665",
+  "main_index_commit": "7911bd6f19cecbd8fb58ac92a9f61fac1a586e83"
 }

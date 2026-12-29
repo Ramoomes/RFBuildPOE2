@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+export ROOT=$PWD
+cd "$POBSRC"
+export LUA_PATH="./?.lua;../runtime/lua/?.lua;../runtime/lua/?/init.lua;;"
+exec "$JIT" "$ROOT/SCRIPTS/engine.lua"

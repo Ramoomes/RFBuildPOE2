@@ -1,3 +1,6 @@
 # Kitava RF 3.0 • 29.12.2026 • A
 PoE 2 1.0 / Conquerors of Wraeclast, точный патч уточняется. PoB Community PoE2 v0.28.0. HEAD до A b0eb91fc50b610ea0dcdd4b99d9f78b1bbe867f5.
 Ветка research/kitava-rf-3.0. Архивы ../Kitava_RF_2.3 проверены CRC, см. SHA256SUMS. Распаковать Global_Tree.zip, читать START_HERE.md и EVIDENCE/ENGINE/README.md, запустить bash run для base. Исходный код импорта в SOURCES/L83.txt. Профили Best83, FBBudget, FBFast, FBBoss, Sac99 в POB архива. 2.0 и Ideas/Gloom_Explosion в main. Успешен пробный запуск base. Неизвестны текущие очки, цены Palm, тайминги. Продолжить по PLAN.md с B, не дублировать глобальный поиск. Последний коммит самой точки смотреть через git log -1 -- WORK-CHECKPOINT.md.
+
+## B · Native controls and Radiance screen · 29.12.2026 · перед этим подтверждён 3d53439a454fd9842417f3ecfb79570f734f27c1
+Скрипты в SCRIPTS, запуск см. README.md там. 658 одиночных проб, 172 включены движком. Old85 условно добавлены 33397 и 64819. Ref85 = Best83 +5088 и 49537. Free85 = Fire Mastery вместо Eternal Flame II, 37136 против 32042 при 3,5 м, потеря длительности 4,97 → 1,86 с, нужна проверка убийств за проход. Fast 92807 за 1,66 с. Дальше C — резерв, поддержка, проверка Lineage. XML и коды в profiles.zip, DATA/comparison.csv. Точный L85 и рынок не подтверждены.

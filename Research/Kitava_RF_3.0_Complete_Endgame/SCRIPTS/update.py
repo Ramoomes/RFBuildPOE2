@@ -6,6 +6,8 @@ for l in (85,100):
   if key!='Life':
    a.text=re.sub(r'(?m)^.*Bonded: .*\n','',a.text).replace('Implicits: 4','Implicits: 2')
    for m in a:m.set('id',str(int(m.get('id'))-2))
+  if key=="Egrin":
+   a[:]=[];a.text=re.sub(r"\{range:[^}]+\}","",a.text).replace("(80-100)","81").replace("(30-50)","30").replace("(25-35)","31")
   save(t,key+str(l),trial=False)
  for mode in ('None','Pinnacle'):
   for fire in (False,True):

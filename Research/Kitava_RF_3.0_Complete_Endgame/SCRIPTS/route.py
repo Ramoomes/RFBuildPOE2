@@ -32,5 +32,3 @@ if __name__=='__main__':
   a=t.find('.//Item[@id="31"]');v=u.find('.//Item[@id="31"]')
   if v is not None:
    a.text=v.text;save(t,'j_'+k)
- for n in ['Vitality I','Vitality II','Cannibalism II','Clarity I','Herbalism I'][:0]:
-  t=profile(85,asc=False);s=skill(t,O);s[:]=s[:1];skill(t,'Radiance').append(gem(n));save(t,'legal_'+n.replace(' ',''))

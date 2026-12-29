@@ -16,3 +16,6 @@ PALM_OF_THE_DREAMER.md и WEAPON_COMPARISON.md, в SOURCES/history теперь 
 
 ## F · Instant Buyout searches and dated offer evidence · 29.12.2026 · предыдущая точка 1b52b4d283ab83be14799a5ef3a0e631e40645e0
 44 запроса проверены декодированием URL. В DATA/offers.csv сохранена выборка 2.3. Нет live-цены Palm. Дальше G/H.
+
+## G · Offline planner, checkpoint routes and raw PoB results · 29.12.2026 · предыдущая точка 80a43a72ef7d0cc57c678ec818c0846af138ffb3
+Kitava_RF_3.0.html содержит 43 комплекта, оба кода каждого комплекта и расчёт смены числа вставок. В DATA/native.zip 635 JSON. Проверены 425 перестроек по графу, отдельные прогоны движка не приписываются промежуточным точкам. Проверить итоговый HTML, ZIP, оригиналы на GitHub и индексы в H.

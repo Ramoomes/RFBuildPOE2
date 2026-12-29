@@ -4,3 +4,6 @@ PoE 2 1.0 / Conquerors of Wraeclast, точный патч уточняется.
 
 ## B · Native controls and Radiance screen · 29.12.2026 · перед этим подтверждён 3d53439a454fd9842417f3ecfb79570f734f27c1
 Скрипты в SCRIPTS, запуск см. README.md там. 658 одиночных проб, 172 включены движком. Old85 условно добавлены 33397 и 64819. Ref85 = Best83 +5088 и 49537. Free85 = Fire Mastery вместо Eternal Flame II, 37136 против 32042 при 3,5 м, потеря длительности 4,97 → 1,86 с, нужна проверка убийств за проход. Fast 92807 за 1,66 с. Дальше C — резерв, поддержка, проверка Lineage. XML и коды в profiles.zip, DATA/comparison.csv. Точный L85 и рынок не подтверждены.
+
+## C · Spirit breakpoints, aura levels and support tradeoffs · 29.12.2026 · перед этим подтверждён 5c30679b5fc92293aaa4306e8aaaf230d5b09f1e
+См. AURA_OPTIMIZATION.md. 145/148 с Cannibalism II либо Time of Need. 147 STR, 126 INT. Подготовлены испытания оружия, далее D. Рынок пока показал проверку Cloudflare, цену Palm не подставлять.

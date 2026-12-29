@@ -7,3 +7,6 @@ JOB=scan bash SCRIPTS/run </dev/null
 bash SCRIPTS/batch
 python SCRIPTS/report.py
 Пропуски узлов при старте движка проверять по фактическому alloc. Команды выполняются без доступа к игровому аккаунту. profiles.zip в ветке содержит актуальные пары. Прежний Global_Tree лежит рядом с папкой исследования.
+
+C/D. python SCRIPTS/aura.py && python SCRIPTS/options.py && bash SCRIPTS/batch && python SCRIPTS/report.py
+Сокращения кодов находятся в aura.py. SpiritReserved у движка ограничен объёмом Spirit. Нужный резерв = Spirit − SpiritUnreserved, включая отрицательный остаток. Варианты с ok=False служат для отсечения.

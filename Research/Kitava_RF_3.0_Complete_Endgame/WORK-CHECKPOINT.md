@@ -7,3 +7,6 @@ PoE 2 1.0 / Conquerors of Wraeclast, точный патч уточняется.
 
 ## C · Spirit breakpoints, aura levels and support tradeoffs · 29.12.2026 · перед этим подтверждён 5c30679b5fc92293aaa4306e8aaaf230d5b09f1e
 См. AURA_OPTIMIZATION.md. 145/148 с Cannibalism II либо Time of Need. 147 STR, 126 INT. Подготовлены испытания оружия, далее D. Рынок пока показал проверку Cloudflare, цену Palm не подставлять.
+
+## D · Palm, Sacred Flame, Ashcaller and historical PoB originals · 29.12.2026 · перед этим подтверждён 511cc77d5e55f2b066c3b369599de9b7efc6fc20
+PALM_OF_THE_DREAMER.md и WEAPON_COMPARISON.md, в SOURCES/history теперь также исходники 2.0–2.2. Новые XML в profiles.zip — кандидаты, расчёты E и независимая проверка ещё идут. Запустить python SCRIPTS/route.py и python SCRIPTS/final.py перед batch, затем report.py. В ранних черновиках зачарования смещались индексы ModRange. Исправлено перед финальными профилями. Продолжить E–H.

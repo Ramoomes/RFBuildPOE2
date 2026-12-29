@@ -6,6 +6,7 @@ def weapon(t,w,rabbit=False):
  if w=='Ash':return t
  for name in ['Burning Effigy','Spirit of Ngamahu']:skills(t).remove(skill(t,name))
  a=t.find('.//Item[@id="13"]')
+ a[:]=[]
  if w=='Sac':
   a.text=xml('Sac99').find('.//Item[@id="13"]').text;skills(t).append(cp(skill(xml('Sac99'),'Purity of Fire')))
  else:

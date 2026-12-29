@@ -6,7 +6,12 @@ unzip -oq ../Kitava_RF_3.0_Complete_Endgame/profiles.zip -d src30
 unzip -p ../Kitava_RF_3.0_Complete_Endgame/SOURCES/inputs23.zip nodes.json > nodes.json
 python SCRIPTS/dual.py
 python SCRIPTS/variants.py
+python SCRIPTS/final.py
+python SCRIPTS/isolate.py
+python SCRIPTS/refine.py
+python SCRIPTS/controls.py
 bash SCRIPTS/batch
-python SCRIPTS/show.py
+python SCRIPTS/model.py
+python SCRIPTS/report.py
 ```
 Число параллельных процессов в batch можно уменьшить, изменив оба параметра 5. Файлы rt_ получены из кода импорта. Не задавай JOB. Файлы в tests содержат и промежуточные контроли, их нельзя все принимать за рекомендованные.

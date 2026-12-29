@@ -12,6 +12,7 @@ end
 function dataout()
  local a={}
  for k,v in pairs(o) do if type(v)=='number' and math.abs(v)<1e20 then a[k]=v end end
+ a.ws=env.weaponSet;a.equip={};for k,v in pairs(env.player.itemList or {})do if type(v)=="table"then a.equip[k]=v.name end end;a.active={};for _,v in ipairs(env.player.activeSkillList)do table.insert(a.active,v.activeEffect.grantedEffect.name)end
  a.points={s:CountAllocNodes()};a.lv=b.characterLevel;a.skill=skill.activeEffect.grantedEffect.name;a.sl=skill.activeEffect.level;a.rads={}
  for i,n in pairs(s.allocNodes) do if n.type=='Socket' then table.insert(a.rads,n.id) end end
  a.act={}

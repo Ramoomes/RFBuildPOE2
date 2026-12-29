@@ -1,6 +1,6 @@
 > **Актуальный игровой контекст 29.12.2026 (L85):** [решения владельца, состояние персонажа и новые наблюдения](Live/Snapshots/2026-12-29_L85/CHAT_CONTEXT_RU.md). Старое дерево ещё используется; 2.3/3.0 не внедрены. Для расчётов читать актуальный checkpoint рабочей ветки 3.0.
 
-> [Kitava RF 3.0 • исследование в работе](https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-3.0/Research/Kitava_RF_3.0_Complete_Endgame) · [архивы 2.3](https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-3.0/Research/Kitava_RF_2.3)
+> [Kitava RF 3.0 • расчётный гайд L85–100](https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-3.0/Research/Kitava_RF_3.0_Complete_Endgame) · [полный ZIP](https://github.com/Ramoomes/RFBuildPOE2/blob/4181ccb82bb7d282e97777ab2a2590aa496b7783/Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0_Complete_Endgame.zip?raw=true) · [архивы 2.3](https://github.com/Ramoomes/RFBuildPOE2/tree/research/kitava-rf-3.0/Research/Kitava_RF_2.3)
 
 > **Обновление 26.12.2026:** актуальная независимая работа [Kitava RF 2.0](Research/Kitava_RF_2.0_2026-12-26/START_HERE.md), [игровой снимок L79](Live/Snapshots/2026-12-26_L79/README.md). Потенциальная архитектура [Ideas/Gloom Explosion 2.1–2.2](Ideas/Gloom_Explosion/START_HERE.md) — эксперимент, не замена основной сборки; сохранять распространение Ignite и проверить в игре. Нижеследующий контекст от 24.12 исторический, при расхождении читать свежие документы.
 

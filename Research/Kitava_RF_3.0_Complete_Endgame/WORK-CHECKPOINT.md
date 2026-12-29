@@ -1,0 +1,3 @@
+# Kitava RF 3.0 • 29.12.2026 • A
+PoE 2 1.0 / Conquerors of Wraeclast, точный патч уточняется. PoB Community PoE2 v0.28.0. HEAD до A b0eb91fc50b610ea0dcdd4b99d9f78b1bbe867f5.
+Ветка research/kitava-rf-3.0. Архивы ../Kitava_RF_2.3 проверены CRC, см. SHA256SUMS. Распаковать Global_Tree.zip, читать START_HERE.md и EVIDENCE/ENGINE/README.md, запустить bash run для base. Исходный код импорта в SOURCES/L83.txt. Профили Best83, FBBudget, FBFast, FBBoss, Sac99 в POB архива. 2.0 и Ideas/Gloom_Explosion в main. Успешен пробный запуск base. Неизвестны текущие очки, цены Palm, тайминги. Продолжить по PLAN.md с B, не дублировать глобальный поиск. Последний коммит самой точки смотреть через git log -1 -- WORK-CHECKPOINT.md.

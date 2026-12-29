@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+mkdir -p out tests
+ls tests/*.xml|sed 's,^tests/,,;s/\.xml$//'|while read -r n; do if [[ ! -s out/$n.json || tests/$n.xml -nt out/$n.json ]]; then echo "$n";fi;done > to_run
+if [ -s to_run ]; then
+ split -n r/5 to_run batch_
+ printf '%s\n' batch_?? | xargs -P5 -n1 bash -c 'bash SCRIPTS/run < "$0" > "$0".log 2>&1' 
+ rm -f batch_??
+fi

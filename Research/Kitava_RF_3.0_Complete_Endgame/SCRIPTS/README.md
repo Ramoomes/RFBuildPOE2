@@ -25,3 +25,11 @@ python SCRIPTS/independent.py --sample
 Сборка планировщика после генерации данных требует Pandoc и Python. Выполни `python SCRIPTS/html.py`. Для повторной упаковки выполни `python SCRIPTS/package.py`. Результаты исходных запусков в DATA/native.zip можно извлечь в корень версии с сохранением каталога out/. В таком случае заново запускать PoB для просмотра JSON не требуется.
 
 Проверка промежуточных маршрутов — `python SCRIPTS/verify_routes.py` после подготовки переменных, профилей и out/. Для сборки с нуля получи из GitHub исходные архивы. Для хранения исходных JSON запусти в корне версии `zip -9 DATA/native.zip out/*.json` перед упаковкой.
+
+Автономные входные файлы 2.3 включены в SOURCES/inputs23.zip. Вместо поиска исходников по соседним каталогам перед выполнением команд укажи локальные пути
+```bash
+unzip -q SOURCES/inputs23.zip -d inputs23
+export T="$PWD/inputs23"
+export NODES="$T/nodes.json"
+```
+Движок и LuaJIT устанавливаются отдельно. Для проверки графа и повторных импортов из сохранённых JSON без установки движка достаточно извлечь inputs23 и DATA/native.zip и выполнить `python SCRIPTS/verify_routes.py`. При работе из ветки предварительно распаковать profiles.zip. Флаг --sample требует движок.

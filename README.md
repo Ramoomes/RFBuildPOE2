@@ -1,5 +1,10 @@
 # Kitava RF — Path of Exile 2
 
+## 29.12.2026 · Kitava RF 3.0, уровни 85–100
+[Начать](Research/Kitava_RF_3.0_Complete_Endgame/START_HERE.md) · [Гайд](Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0.html) · [Скачать архив](https://github.com/Ramoomes/RFBuildPOE2/blob/research/kitava-rf-3.0/Research/Kitava_RF_3.0_Complete_Endgame/Kitava_RF_3.0_Complete_Endgame.zip?raw=true) · [Состояние исследования](Research/Kitava_RF_3.0_Complete_Endgame/WORK-CHECKPOINT.md)
+
+Модель PoB 0.28.0. Персонаж играет на старом дереве. Актуальный контекст L85 — в [журнале основной ветки](https://github.com/Ramoomes/RFBuildPOE2/blob/921b6696f70376ae601d3922103cfae63d6f5bc6/Live/Snapshots/2026-12-29_L85/CHAT_CONTEXT_RU.md). Более ранние записи ниже сохранены для истории.
+
 Warrior / Smith of Kitava / Radiance (Radiant Grief). Цель — автоматическая зачистка движением, быстрый первый Ignite, достаточная защита и доступная прогрессия. Контрольная дата 24.12.2026, игра 1.0, Conquerors of Wraeclast.
 
 ## Начать здесь — в том числе с нового аккаунта

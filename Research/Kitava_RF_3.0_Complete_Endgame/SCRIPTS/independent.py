@@ -121,5 +121,5 @@ PoB показывает один наносящий урон Ignite. Не су�
 
 Для повторения после основного расчёта укажи T, POBSRC, JIT по SCRIPTS/README.md и NODES как полный путь к nodes.json из Work_C. Выполни python SCRIPTS/independent.py --sample из папки версии 3.0. Игровой клиент и цены эта проверка не затрагивает.
 """
-Path('DATA/independent.md').write_text(text)
+if __name__=='__main__':Path('DATA/independent.md').write_text(text)
 print(text)

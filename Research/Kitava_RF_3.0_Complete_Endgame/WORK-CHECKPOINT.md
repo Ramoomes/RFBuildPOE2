@@ -13,3 +13,6 @@ PALM_OF_THE_DREAMER.md и WEAPON_COMPARISON.md, в SOURCES/history теперь 
 
 ## E · Progression to 100, matched stress tests and helmet branches · 29.12.2026 · предыдущая точка 3ec0a7f7405251682017769f25b23ea1d72b9271
 Свежий контекст L85 из main 921b6696 подтверждает два шлема, старое дерево и нагрудник, XML нет. 86 пар XML/код с повторным расчётом, 549 испытаний плюс 658 поддержек. См. DATA/independent.md. Далее F торговые фильтры, G гайд, H финальная проверка. PoE 2 1.0.1, PoB v0.28.0.
+
+## F · Instant Buyout searches and dated offer evidence · 29.12.2026 · предыдущая точка 1b52b4d283ab83be14799a5ef3a0e631e40645e0
+44 запроса проверены декодированием URL. В DATA/offers.csv сохранена выборка 2.3. Нет live-цены Palm. Дальше G/H.

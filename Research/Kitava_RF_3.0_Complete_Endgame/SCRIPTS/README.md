@@ -10,3 +10,14 @@ python SCRIPTS/report.py
 
 C/D. python SCRIPTS/aura.py && python SCRIPTS/options.py && bash SCRIPTS/batch && python SCRIPTS/report.py
 Сокращения кодов находятся в aura.py. SpiritReserved у движка ограничен объёмом Spirit. Нужный резерв = Spirit − SpiritUnreserved, включая отрицательный остаток. Варианты с ok=False служат для отсечения.
+
+E–H. Извлечь nodes.json из Kitava_RF_23_Work_C.zip и задать export NODES=/абсолютный/путь/nodes.json. Из каталога версии выполнить после B/C/D
+```bash
+for module in route final helm extra update; do python SCRIPTS/$module.py; done
+bash SCRIPTS/batch
+python SCRIPTS/report.py
+python SCRIPTS/data.py
+python SCRIPTS/trade.py
+python SCRIPTS/independent.py --sample
+```
+Уровни и редкости предметов в контрольных вариантах моделируются по данным 2.3. Для получения 3.0 нужны оригиналы Global Tree и Work_C из соседнего каталога GitHub. Для чтения, импорта и сравнения готового комплекта повторная сборка не требуется.
